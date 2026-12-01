@@ -584,87 +584,87 @@ rect 4140 -10740 7080 -10420
 rect 7820 -10740 7940 -10420
 rect 4140 -10840 7940 -10740
 rect 4140 -10980 4920 -10840
-use nfet_05v0_6F38LB  nfet_05v0_6F38LB_0
+use MG_6T_OTA_nfet_05v0_6F38LB  nfet_05v0_6F38LB_0
 timestamp 1787960809
 transform 1 0 3024 0 1 -2060
 box -1284 -300 1284 300
-use nfet_05v0_6F38LB  nfet_05v0_6F38LB_1
+use MG_6T_OTA_nfet_05v0_6F38LB  nfet_05v0_6F38LB_1
 timestamp 1787960809
 transform 1 0 12064 0 1 -2100
 box -1284 -300 1284 300
-use nfet_05v0_37MYH2  nfet_05v0_37MYH2_0
+use MG_6T_OTA_nfet_05v0_37MYH2  nfet_05v0_37MYH2_0
 timestamp 1787960809
 transform 1 0 8715 0 1 -6756
 box -245 -324 245 324
-use nfet_05v0_37MYH2  nfet_05v0_37MYH2_1
+use MG_6T_OTA_nfet_05v0_37MYH2  nfet_05v0_37MYH2_1
 timestamp 1787960809
 transform 1 0 5765 0 1 -6786
 box -245 -324 245 324
-use nfet_05v0_37MYH2  nfet_05v0_37MYH2_2
+use MG_6T_OTA_nfet_05v0_37MYH2  nfet_05v0_37MYH2_2
 timestamp 1787960809
 transform 1 0 935 0 1 -2006
 box -245 -324 245 324
-use nfet_05v0_37MYH2  nfet_05v0_37MYH2_3
+use MG_6T_OTA_nfet_05v0_37MYH2  nfet_05v0_37MYH2_3
 timestamp 1787960809
 transform 1 0 5005 0 1 -1956
 box -245 -324 245 324
-use nfet_05v0_37MYH2  nfet_05v0_37MYH2_4
+use MG_6T_OTA_nfet_05v0_37MYH2  nfet_05v0_37MYH2_4
 timestamp 1787960809
 transform 1 0 10365 0 1 -2016
 box -245 -324 245 324
-use nfet_05v0_37MYH2  nfet_05v0_37MYH2_5
+use MG_6T_OTA_nfet_05v0_37MYH2  nfet_05v0_37MYH2_5
 timestamp 1787960809
 transform 1 0 13865 0 1 -2146
 box -245 -324 245 324
-use nfet_05v0_DT85VJ  nfet_05v0_DT85VJ_0
+use MG_6T_OTA_nfet_05v0_DT85VJ  nfet_05v0_DT85VJ_0
 timestamp 1787960809
 transform 1 0 7124 0 1 -4710
 box -1484 -250 1484 250
-use nfet_05v0_HMNUDZ  nfet_05v0_HMNUDZ_0
+use MG_6T_OTA_nfet_05v0_HMNUDZ  nfet_05v0_HMNUDZ_0
 timestamp 1787924804
 transform 1 0 7016 0 1 -6850
 box -776 -250 776 250
-use nmoscap_6p0_Q5BHEH  nmoscap_6p0_Q5BHEH_0
+use MG_6T_OTA_nmoscap_6p0_Q5BHEH  nmoscap_6p0_Q5BHEH_0
 timestamp 1787960809
 transform 1 0 9332 0 1 -14884
 box -3852 -3856 3852 3856
-use nmoscap_6p0_Q5BHEH  nmoscap_6p0_Q5BHEH_1
+use MG_6T_OTA_nmoscap_6p0_Q5BHEH  nmoscap_6p0_Q5BHEH_1
 timestamp 1787960809
 transform 1 0 18632 0 1 -14864
 box -3852 -3856 3852 3856
-use nmoscap_6p0_Q5BHEH  nmoscap_6p0_Q5BHEH_2
+use MG_6T_OTA_nmoscap_6p0_Q5BHEH  nmoscap_6p0_Q5BHEH_2
 timestamp 1787960809
 transform 1 0 5812 0 1 8336
 box -3852 -3856 3852 3856
-use pfet_05v0_YY6U8W  pfet_05v0_JCJSTU_0
+use MG_6T_OTA_pfet_05v0_YY6U8W  pfet_05v0_JCJSTU_0
 timestamp 1787960809
 transform 1 0 3650 0 1 354
 box -3650 -354 3650 354
-use pfet_05v0_YY6U8W  pfet_05v0_YY6U8W_0
+use MG_6T_OTA_pfet_05v0_YY6U8W  pfet_05v0_YY6U8W_0
 timestamp 1787960809
 transform 1 0 12202 0 1 354
 box -3650 -354 3650 354
-use ppolyf_u_1k_6p0_E84NSY  ppolyf_u_1k_6p0_E84NSY_0
+use MG_6T_OTA_ppolyf_u_1k_6p0_E84NSY  ppolyf_u_1k_6p0_E84NSY_0
 timestamp 1787927083
 transform 1 0 -1604 0 1 -13622
 box -444 -8366 444 8366
-use ppolyf_u_1k_6p0_E84NSY  ppolyf_u_1k_6p0_E84NSY_1
+use MG_6T_OTA_ppolyf_u_1k_6p0_E84NSY  ppolyf_u_1k_6p0_E84NSY_1
 timestamp 1787927083
 transform 1 0 -3196 0 1 -13454
 box -444 -8366 444 8366
-use ppolyf_u_1k_6p0_E84NSY  ppolyf_u_1k_6p0_E84NSY_2
+use MG_6T_OTA_ppolyf_u_1k_6p0_E84NSY  ppolyf_u_1k_6p0_E84NSY_2
 timestamp 1787927083
 transform 1 0 -5316 0 1 -13334
 box -444 -8366 444 8366
-use ppolyf_u_1k_6p0_E84NSY  ppolyf_u_1k_6p0_E84NSY_3
+use MG_6T_OTA_ppolyf_u_1k_6p0_E84NSY  ppolyf_u_1k_6p0_E84NSY_3
 timestamp 1787927083
 transform 1 0 2324 0 1 -13534
 box -444 -8366 444 8366
-use ppolyf_u_1k_6p0_E84NSY  ppolyf_u_1k_6p0_E84NSY_4
+use MG_6T_OTA_ppolyf_u_1k_6p0_E84NSY  ppolyf_u_1k_6p0_E84NSY_4
 timestamp 1787927083
 transform 1 0 1184 0 1 -13474
 box -444 -8366 444 8366
-use ppolyf_u_1k_6p0_E84NSY  ppolyf_u_1k_6p0_E84NSY_5
+use MG_6T_OTA_ppolyf_u_1k_6p0_E84NSY  ppolyf_u_1k_6p0_E84NSY_5
 timestamp 1787927083
 transform 1 0 -7186 0 1 -13484
 box -444 -8366 444 8366

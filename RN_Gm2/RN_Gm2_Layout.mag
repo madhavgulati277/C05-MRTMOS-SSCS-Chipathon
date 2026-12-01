@@ -675,59 +675,59 @@ rect 8340 -20490 9560 -19930
 rect 8340 -21040 8720 -20490
 rect 9100 -21040 9560 -20490
 rect 8340 -25760 9560 -21040
-use nfet_05v0_6CDBVM  nfet_05v0_6CDBVM_0
+use RN_Gm2_nfet_05v0_6CDBVM  nfet_05v0_6CDBVM_0
 timestamp 1788004626
 transform 1 0 362 0 1 -2828
 box -1444 -799 1444 324
-use nfet_05v0_6CDBVM  nfet_05v0_6CDBVM_1
+use RN_Gm2_nfet_05v0_6CDBVM  nfet_05v0_6CDBVM_1
 timestamp 1788004626
 transform 1 0 3268 0 1 -2828
 box -1444 -799 1444 324
-use nfet_05v0_6CDBVM  nfet_05v0_6CDBVM_2
+use RN_Gm2_nfet_05v0_6CDBVM  nfet_05v0_6CDBVM_2
 timestamp 1788004626
 transform 1 0 6179 0 1 -2828
 box -1444 -799 1444 324
-use nfet_05v0_FBRZKH  nfet_05v0_FBRZKH_0
+use RN_Gm2_nfet_05v0_FBRZKH  nfet_05v0_FBRZKH_0
 timestamp 1788004626
 transform -1 0 5056 0 -1 -1443
 box -1588 -758 1588 324
-use nfet_05v0_FBRZKH  nfet_05v0_FBRZKH_2
+use RN_Gm2_nfet_05v0_FBRZKH  nfet_05v0_FBRZKH_2
 timestamp 1788004626
 transform -1 0 1306 0 -1 -1443
 box -1588 -758 1588 324
-use nmoscap_6p0_SBPANC  nmoscap_6p0_SBPANC_0
+use RN_Gm2_nmoscap_6p0_SBPANC  nmoscap_6p0_SBPANC_0
 timestamp 1788257250
 transform 0 -1 3466 1 0 8742
 box -3152 -3633 3198 3635
-use nmoscap_6p0_SBPANC  nmoscap_6p0_SBPANC_1
+use RN_Gm2_nmoscap_6p0_SBPANC  nmoscap_6p0_SBPANC_1
 timestamp 1788257250
 transform -1 0 3068 0 -1 -6774
 box -3152 -3633 3198 3635
-use pfet_05v0_886J8L  pfet_05v0_886J8L_0
+use RN_Gm2_pfet_05v0_886J8L  pfet_05v0_886J8L_0
 timestamp 1788004626
 transform 1 0 1488 0 1 418
 box -1548 -750 1592 442
-use pfet_05v0_886J8L  pfet_05v0_886J8L_1
+use RN_Gm2_pfet_05v0_886J8L  pfet_05v0_886J8L_1
 timestamp 1788004626
 transform 1 0 4848 0 1 418
 box -1548 -750 1592 442
-use pfet_05v0_886J8L  pfet_05v0_886J8L_2
+use RN_Gm2_pfet_05v0_886J8L  pfet_05v0_886J8L_2
 timestamp 1788004626
 transform -1 0 4848 0 -1 4008
 box -1548 -750 1592 442
-use pfet_05v0_886J8L  pfet_05v0_886J8L_3
+use RN_Gm2_pfet_05v0_886J8L  pfet_05v0_886J8L_3
 timestamp 1788004626
 transform -1 0 1488 0 -1 4008
 box -1548 -750 1592 442
-use resistive_divider_1v25_RN_Gm2  resistive_divider_1v25_0
+use RN_Gm2_resistive_divider_1v25  resistive_divider_1v25_0
 timestamp 1788460256
 transform -1 0 7770 0 -1 -12135
 box -1090 -1320 10640 10310
-use resistive_divider_3v0_RN_Gm2  resistive_divider_3v0_0
+use RN_Gm2_resistive_divider_3v0  resistive_divider_3v0_0
 timestamp 1788460256
 transform 1 0 11500 0 1 -10530
 box -1662 -11669 40751 32450
-use resistive_divider_3v0_RN_Gm2  resistive_divider_3v0_1
+use RN_Gm2_resistive_divider_3v0  resistive_divider_3v0_1
 timestamp 1788460256
 transform -1 0 -4504 0 1 -10600
 box -1662 -11669 40751 32450

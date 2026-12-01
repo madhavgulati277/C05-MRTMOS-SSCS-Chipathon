@@ -184,23 +184,23 @@ rect 498 13 639 191
 rect 498 -25 640 13
 rect 499 -373 640 -25
 rect -2381 -540 640 -373
-use nfet_05v0_L8FQZ4  nfet_05v0_L8FQZ4_0
+use MG_switch_nfet_05v0_L8FQZ4  nfet_05v0_L8FQZ4_0
 timestamp 1787959664
 transform 0 1 -1967 -1 0 876
 box 0 0 1 1
-use nfet_05v0_ZE6K9W  nfet_05v0_ZE6K9W_0
+use MG_switch_nfet_05v0_ZE6K9W  nfet_05v0_ZE6K9W_0
 timestamp 1787959664
 transform 0 1 -1893 -1 0 719
 box -312 -224 572 224
-use nfet_05v0_ZZNR9W_MG_switch  nfet_05v0_ZZNR9W_0
+use MG_switch_nfet_05v0_ZZNR9W  nfet_05v0_ZZNR9W_0
 timestamp 1787759295
 transform 0 1 564 -1 0 568
 box -192 -224 358 226
-use pfet_05v0_M2W5S5  pfet_05v0_M2W5S5_0
+use MG_switch_pfet_05v0_M2W5S5  pfet_05v0_M2W5S5_0
 timestamp 1787957736
 transform 0 1 -789 -1 0 845
 box -1061 -278 1023 289
-use pfet_05v0_2VHNWJ  XM1
+use MG_switch_pfet_05v0_2VHNWJ  XM1
 timestamp 1787836214
 transform 1 0 566 0 1 1308
 box -406 -308 434 442

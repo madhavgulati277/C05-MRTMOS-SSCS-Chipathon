@@ -132,27 +132,27 @@ rect 928 210 1040 880
 rect -2600 30 -720 130
 rect 928 75 1490 210
 rect -870 20 -780 30
-use nfet_05v0_EGQXBG  nfet_05v0_EGQXBG_0
+use MG_decoder_nfet_05v0_EGQXBG  nfet_05v0_EGQXBG_0
 timestamp 1788873717
 transform 0 1 -470 -1 0 626
 box -324 -506 438 324
-use nfet_05v0_EGQXBG  nfet_05v0_EGQXBG_1
+use MG_decoder_nfet_05v0_EGQXBG  nfet_05v0_EGQXBG_1
 timestamp 1788873717
 transform 0 1 -1630 -1 0 646
 box -324 -506 438 324
-use pfet_05v0_E5NMY2  pfet_05v0_E5NMY2_0
+use MG_decoder_pfet_05v0_E5NMY2  pfet_05v0_E5NMY2_0
 timestamp 1787828174
 transform 1 0 -1551 0 1 1312
 box -446 -288 414 452
-use pfet_05v0_2VHNWJ_MG_decoder  XM1
+use MG_decoder_pfet_05v0_2VHNWJ  XM1
 timestamp 1787836214
 transform 1 0 566 0 1 1308
 box -406 -308 434 442
-use nfet_05v0_ZZNR9W_MG_decoder  XM2
+use MG_decoder_nfet_05v0_ZZNR9W  XM2
 timestamp 1787759295
 transform 0 1 564 -1 0 568
 box -192 -224 358 226
-use pfet_05v0_E5NMY2  XM3
+use MG_decoder_pfet_05v0_E5NMY2  XM3
 timestamp 1787828174
 transform 1 0 -564 0 1 1308
 box -446 -288 414 452

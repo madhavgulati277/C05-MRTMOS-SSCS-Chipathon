@@ -1,16 +1,20 @@
 magic
 tech gf180mcuD
 magscale 1 10
-timestamp 1796131012
+timestamp 1796140787
 << error_s >>
-rect 177100 175370 180900 176900
-rect 177100 175290 180978 175370
-rect 177100 174850 180978 174930
-rect 177100 173100 180900 174850
-rect 163130 155010 172944 155120
-rect 173156 155010 182970 155120
-rect 163010 154890 172944 155000
-rect 173156 154890 183090 155000
+rect 178550 176900 178630 176978
+rect 178840 176900 178928 192000
+rect 177100 173100 178950 176900
+rect 178840 160000 178928 173100
+rect 158630 154900 158710 154978
+rect 158630 153290 158900 154900
+rect 158630 153210 158978 153290
+rect 158630 152770 158978 152850
+rect 158630 151100 158900 152770
+rect 177022 132900 178630 132978
+rect 178840 132900 178928 144000
+rect 177100 130670 180900 132900
 rect 158430 110900 158510 110978
 rect 158430 107100 158900 110900
 rect 198760 99390 198790 119390
@@ -28,6 +32,18 @@ rect 64000 65112 73723 65200
 rect 96000 65112 114900 65200
 rect 67100 64000 70900 65112
 rect 111100 64000 114900 65112
+rect 171190 37290 171191 37291
+rect 191489 37290 191490 37291
+rect 171189 37289 171190 37290
+rect 191490 37289 191491 37290
+rect 171189 32290 171190 32291
+rect 191490 32290 191491 32291
+rect 171190 32289 171191 32290
+rect 191489 32289 191490 32290
+rect 140690 31040 140691 31041
+rect 140689 31039 140690 31040
+rect 79600 30160 79601 30161
+rect 79599 30159 79600 30160
 << nwell >>
 rect 3900 216900 221600 218100
 rect 3900 40350 5100 216900
@@ -1866,7 +1882,7 @@ rect 202900 19100 221000 22900
 rect 1000 19000 221000 19100
 use cap_mim_2p0fF_BE8D2G  cap_mim_2p0fF_BE8D2G_0
 timestamp 1796131000
-transform 1 0 173170 0 1 164930
+transform 1 0 168750 0 1 163210
 box -10240 -30540 10240 30540
 use cap_mim_2p0fF_BE8D2G  cap_mim_2p0fF_BE8D2G_1
 timestamp 1796131000
@@ -1876,6 +1892,58 @@ use cap_mim_2p0fF_BE8D2G  cap_mim_2p0fF_BE8D2G_2
 timestamp 1796131000
 transform 0 1 84030 -1 0 75290
 box -10240 -30540 10240 30540
+use cmos_cross_switch  cmos_cross_switch_0 /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_switch
+timestamp 1788810448
+transform 1 0 108954 0 1 93643
+box -7444 -4633 6523 4906
+use cmos_cross_switch  cmos_cross_switch_1
+timestamp 1788810448
+transform 1 0 82714 0 1 93643
+box -7444 -4633 6523 4906
+use cmos_cross_switch  cmos_cross_switch_2
+timestamp 1788810448
+transform 1 0 36274 0 1 146683
+box -7444 -4633 6523 4906
+use cmos_neg_switch  cmos_neg_switch_0 /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_switch
+timestamp 1788807713
+transform 1 0 140431 0 1 200490
+box -2381 -540 1140 2729
+use cmos_neg_switch  cmos_neg_switch_1
+timestamp 1788807713
+transform 1 0 103311 0 1 191360
+box -2381 -540 1140 2729
+use cmos_neg_switch  cmos_neg_switch_2
+timestamp 1788807713
+transform 1 0 192291 0 1 190170
+box -2381 -540 1140 2729
+use cmos_switch  cmos_switch_0 /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_switch
+timestamp 1788111427
+transform 1 0 188661 0 1 90196
+box -2381 -726 1110 2729
+use cmos_switch  cmos_switch_1
+timestamp 1788111427
+transform 1 0 117081 0 1 200376
+box -2381 -726 1110 2729
+use cmos_switch  cmos_switch_2
+timestamp 1788111427
+transform 1 0 131721 0 1 200586
+box -2381 -726 1110 2729
+use cmos_switch  cmos_switch_3
+timestamp 1788111427
+transform 1 0 102371 0 1 200446
+box -2381 -726 1110 2729
+use cmos_switch  cmos_switch_4
+timestamp 1788111427
+transform 1 0 189711 0 1 194556
+box -2381 -726 1110 2729
+use cmos_switch  cmos_switch_5
+timestamp 1788111427
+transform 1 0 51851 0 1 178226
+box -2381 -726 1110 2729
+use MG_6T_OTA_Layout  MG_6T_OTA_Layout_0 /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_6T_OTA
+timestamp 1788886977
+transform 1 0 192290 0 1 171210
+box -9340 -26400 27300 15980
 use MG_decoder_Layout  MG_decoder_Layout_0 /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_decoder
 timestamp 1788877814
 transform 1 0 29410 0 1 115940
@@ -1960,6 +2028,18 @@ use MG_ESD_protection  MG_ESD_protection_19
 timestamp 1795283515
 transform 1 0 206310 0 1 213800
 box -310 -6450 12270 1290
+use MG_power_clamp_ESD  MG_power_clamp_ESD_0 /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_ESD_protection
+timestamp 1796136588
+transform 1 0 57500 0 1 19160
+box 0 0 38800 18400
+use MG_power_clamp_ESD  MG_power_clamp_ESD_1
+timestamp 1796136588
+transform 1 0 118590 0 1 20040
+box 0 0 38800 18400
+use MG_power_clamp_ESD  MG_power_clamp_ESD_2
+timestamp 1796136588
+transform 1 0 169390 0 1 21290
+box 0 0 38800 18400
 use RN_buffer  RN_buffer_0 /foss/designs/C05-MRTMOS-SSCS-Chipathon/RN_buffer
 timestamp 1788886977
 transform 1 0 165750 0 1 78087
@@ -1972,13 +2052,9 @@ use RN_GM3_Layout  RN_GM3_Layout_0 /foss/designs/C05-MRTMOS-SSCS-Chipathon/RN_Gm
 timestamp 1788368914
 transform 1 0 51086 0 1 152807
 box 3344 -52537 47556 46386
-use TG_Gm_ff_Layout  TG_Gm_ff_Layout_0 /foss/designs/C05-MRTMOS-SSCS-Chipathon/TG_gm_ff
+use TG_Gm_ff_Layout  TG_Gm_ff_Layout_1 /foss/designs/C05-MRTMOS-SSCS-Chipathon/TG_gm_ff
 timestamp 1796131012
-transform 1 0 181610 0 1 171700
-box 6350 -22970 35670 21970
-use TG_Gm_ff_Layout  TG_Gm_ff_Layout_1
-timestamp 1796131012
-transform 1 0 16360 0 1 176700
+transform 1 0 14060 0 1 176620
 box 6350 -22970 35670 21970
 << labels >>
 rlabel metal2 0 8828 200 10878 0 pin15

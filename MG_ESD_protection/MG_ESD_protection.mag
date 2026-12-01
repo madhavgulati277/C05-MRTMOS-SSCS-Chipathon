@@ -468,55 +468,55 @@ rect 7830 -5500 12270 -5270
 rect 7030 -5590 12270 -5500
 rect 7770 -5610 12270 -5590
 rect 11400 -5710 12270 -5610
-use diode_nd2ps_06v0_67PAP3  diode_nd2ps_06v0_67PAP3_0
+use MG_ESD_protection_diode_nd2ps_06v0_67PAP3  diode_nd2ps_06v0_67PAP3_0
 timestamp 1792231577
 transform 1 0 9646 0 1 -5523
 box -1676 -266 1676 266
-use diode_nd2ps_06v0_XZ9LFE  diode_nd2ps_06v0_XZ9LFE_0
+use MG_ESD_protection_diode_nd2ps_06v0_XZ9LFE  diode_nd2ps_06v0_XZ9LFE_0
 timestamp 1792181836
 transform 1 0 8531 0 1 350
 box -2676 -266 2676 266
-use diode_nd2ps_06v0_XZ9LFE  diode_nd2ps_06v0_XZ9LFE_1
+use MG_ESD_protection_diode_nd2ps_06v0_XZ9LFE  diode_nd2ps_06v0_XZ9LFE_1
 timestamp 1792181836
 transform 1 0 8540 0 1 -574
 box -2676 -266 2676 266
-use diode_nd2ps_06v0_XZ9LFE  diode_nd2ps_06v0_XZ9LFE_2
+use MG_ESD_protection_diode_nd2ps_06v0_XZ9LFE  diode_nd2ps_06v0_XZ9LFE_2
 timestamp 1792181836
 transform 1 0 8558 0 1 -1450
 box -2676 -266 2676 266
-use diode_nd2ps_06v0_XZ9LFE  diode_nd2ps_06v0_XZ9LFE_3
+use MG_ESD_protection_diode_nd2ps_06v0_XZ9LFE  diode_nd2ps_06v0_XZ9LFE_3
 timestamp 1792181836
 transform 1 0 8576 0 1 -2361
 box -2676 -266 2676 266
-use diode_nd2ps_06v0_XZ9LFE  diode_nd2ps_06v0_XZ9LFE_4
+use MG_ESD_protection_diode_nd2ps_06v0_XZ9LFE  diode_nd2ps_06v0_XZ9LFE_4
 timestamp 1792181836
 transform 1 0 8584 0 1 -3224
 box -2676 -266 2676 266
-use diode_pd2nw_06v0_QD74SH  diode_pd2nw_06v0_QD74SH_0
+use MG_ESD_protection_diode_pd2nw_06v0_QD74SH  diode_pd2nw_06v0_QD74SH_0
 timestamp 1792231577
 transform 1 0 2716 0 1 -5403
 box -1852 -442 1852 442
-use diode_pd2nw_06v0_WSMRF6  diode_pd2nw_06v0_WSMRF6_0
+use MG_ESD_protection_diode_pd2nw_06v0_WSMRF6  diode_pd2nw_06v0_WSMRF6_0
 timestamp 1792181836
 transform -1 0 2608 0 1 232
 box -2852 -442 2852 442
-use diode_pd2nw_06v0_WSMRF6  diode_pd2nw_06v0_WSMRF6_1
+use MG_ESD_protection_diode_pd2nw_06v0_WSMRF6  diode_pd2nw_06v0_WSMRF6_1
 timestamp 1792181836
 transform -1 0 2623 0 1 -850
 box -2852 -442 2852 442
-use diode_pd2nw_06v0_WSMRF6  diode_pd2nw_06v0_WSMRF6_2
+use MG_ESD_protection_diode_pd2nw_06v0_WSMRF6  diode_pd2nw_06v0_WSMRF6_2
 timestamp 1792181836
 transform -1 0 2624 0 1 -1982
 box -2852 -442 2852 442
-use diode_pd2nw_06v0_WSMRF6  diode_pd2nw_06v0_WSMRF6_3
+use MG_ESD_protection_diode_pd2nw_06v0_WSMRF6  diode_pd2nw_06v0_WSMRF6_3
 timestamp 1792181836
 transform -1 0 2638 0 1 -3153
 box -2852 -442 2852 442
-use diode_pd2nw_06v0_WSMRF6  diode_pd2nw_06v0_WSMRF6_4
+use MG_ESD_protection_diode_pd2nw_06v0_WSMRF6  diode_pd2nw_06v0_WSMRF6_4
 timestamp 1792181836
 transform -1 0 2658 0 1 -4289
 box -2852 -442 2852 442
-use ppolyf_u_1k_6p0_84E4CZ  ppolyf_u_1k_6p0_84E4CZ_0
+use MG_ESD_protection_ppolyf_u_1k_6p0_84E4CZ  ppolyf_u_1k_6p0_84E4CZ_0
 timestamp 1792224657
 transform 0 1 7300 -1 0 -4428
 box -744 -1366 744 1366
