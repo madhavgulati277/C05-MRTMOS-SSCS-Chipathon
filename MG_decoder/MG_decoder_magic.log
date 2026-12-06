@@ -1,0 +1,47 @@
+
+Magic 8.3 revision 636 - Compiled on Thu Apr 16 09:13:57 PM CEST 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology gf180mcuD ...
+10 Magic internal units = 1 Lambda
+Input style import: scaleFactor=10, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    obsactive mvobsactive filldiff fillpoly m1hole obsm1 fillm1 obsv1 m2hole obsm2 fillm2 obsv2 m3hole obsm3 fillm3 m4hole obsm4 fillm4 m5hole obsm5 fillm5 glass fillblock lvstext obscomment 
+Scaled tech values by 10 / 1 to match internal grid scaling
+Loading gf180mcuD Device Generator Menu ...
+Using technology "gf180mcuD", version 1.0.575-2-g7b70722
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   ( 0.000,  0.000), ( 0.000,  0.000)
+lambda:     0.00 x 0.00    (  0.00,  0.00 ), (  0.00,  0.00 )
+internal:      0 x 0       (     0,  0    ), (     0,  0    )
+Warning: cell <MG_decoder_Layout> from file MG_decoder_Layout.mag is not writeable
+Cell MG_decoder_Layout read from current working directory
+Cell MG_and_gate read from current working directory
+Cell MG_decoder_nfet_05v0_EGQXBG read from current working directory
+Warning: cell <MG_decoder_pfet_05v0_2VHNWJ> from file MG_decoder_pfet_05v0_2VHNWJ.mag is not writeable
+Cell MG_decoder_pfet_05v0_2VHNWJ read from current working directory
+Warning: cell <MG_decoder_nfet_05v0_ZZNR9W> from file MG_decoder_nfet_05v0_ZZNR9W.mag is not writeable
+Cell MG_decoder_nfet_05v0_ZZNR9W read from current working directory
+Warning: cell <MG_or_gate> from file MG_or_gate.mag is not writeable
+Cell MG_or_gate read from current working directory
+Warning: cell <MG_decoder_pfet_05v0_E5NMY2> from file MG_decoder_pfet_05v0_E5NMY2.mag is not writeable
+Cell MG_decoder_pfet_05v0_E5NMY2 read from current working directory
+Warning: cell <MG_not_gate> from file MG_not_gate.mag is not writeable
+Cell MG_not_gate read from current working directory
+Extracting MG_decoder_nfet_05v0_EGQXBG into MG_decoder_nfet_05v0_EGQXBG.ext:
+Extracting MG_decoder_pfet_05v0_2VHNWJ into MG_decoder_pfet_05v0_2VHNWJ.ext:
+Extracting MG_decoder_nfet_05v0_ZZNR9W into MG_decoder_nfet_05v0_ZZNR9W.ext:
+Extracting MG_and_gate into MG_and_gate.ext:
+Extracting MG_decoder_pfet_05v0_E5NMY2 into MG_decoder_pfet_05v0_E5NMY2.ext:
+Extracting MG_or_gate into MG_or_gate.ext:
+Extracting MG_not_gate into MG_not_gate.ext:
+Extracting MG_decoder_Layout into MG_decoder_Layout.ext:
+exttospice finished.

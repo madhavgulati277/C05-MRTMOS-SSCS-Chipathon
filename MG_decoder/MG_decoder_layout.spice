@@ -1,0 +1,75 @@
+* NGSPICE file created from MG_decoder_Layout.ext - technology: gf180mcuD
+
+.subckt MG_decoder_pfet_05v0_2VHNWJ a_192_n110# a_n280_n110# a_n52_n110# w_n406_n308#
++ a_n192_n282#
+X0 a_192_n110# a_n192_n282# a_n52_n110# w_n406_n308# pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X1 a_n52_n110# a_n192_n282# a_n280_n110# w_n406_n308# pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+.ends
+
+.subckt MG_decoder_nfet_05v0_ZZNR9W a_70_n100# a_n158_n100# a_n70_n192# VSUBS
+X0 a_70_n100# a_n70_n192# a_n158_n100# VSUBS nfet_05v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=0.7u
+.ends
+
+.subckt MG_not_gate Vdd GND Vin Vout
+XXM1 Vdd Vdd Vout Vdd Vin MG_decoder_pfet_05v0_2VHNWJ
+Xnfet_05v0_ZZNR9W_0 GND Vout Vin GND MG_decoder_nfet_05v0_ZZNR9W
+.ends
+
+.subckt MG_decoder_nfet_05v0_EGQXBG a_n158_n200# a_n70_n292# a_70_n200# VSUBS
+X0 a_70_n200# a_n70_n292# a_n158_n200# VSUBS nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=0.7u
+.ends
+
+.subckt MG_decoder_pfet_05v0_E5NMY2 a_n192_n268# a_192_n110# a_n280_n110# a_n52_n110#
++ w_n446_n288#
+X0 a_192_n110# a_n192_n268# a_n52_n110# w_n446_n288# pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X1 a_n52_n110# a_n192_n268# a_n280_n110# w_n446_n288# pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+.ends
+
+.subckt MG_or_gate Vdd GND Vout Vin_B Vin_A
+XXM1 Vdd Vdd Vout Vdd m1_650_1060# MG_decoder_pfet_05v0_2VHNWJ
+XXM2 GND Vout m1_650_1060# GND MG_decoder_nfet_05v0_ZZNR9W
+Xnfet_05v0_EGQXBG_0 m1_650_1060# Vin_B GND GND MG_decoder_nfet_05v0_EGQXBG
+Xpfet_05v0_E5NMY2_0 Vin_A Vdd Vdd m1_n1596_1203# Vdd MG_decoder_pfet_05v0_E5NMY2
+XXM3 Vin_B m1_n1596_1203# m1_n1596_1203# m1_650_1060# Vdd MG_decoder_pfet_05v0_E5NMY2
+Xnfet_05v0_EGQXBG_1 m1_650_1060# Vin_A GND GND MG_decoder_nfet_05v0_EGQXBG
+.ends
+
+.subckt MG_and_gate Vdd GND Vout Vin_A Vin_B
+XXM1 Vdd Vdd Vout Vdd m1_650_1060# MG_decoder_pfet_05v0_2VHNWJ
+Xnfet_05v0_EGQXBG_0 m1_n1089_609# Vin_B m1_650_1060# GND MG_decoder_nfet_05v0_EGQXBG
+Xnfet_05v0_ZZNR9W_0 GND Vout m1_650_1060# GND MG_decoder_nfet_05v0_ZZNR9W
+XXM6 GND Vin_A m1_n1089_609# GND MG_decoder_nfet_05v0_EGQXBG
+Xpfet_05v0_2VHNWJ_0 Vdd Vdd m1_650_1060# Vdd Vin_B MG_decoder_pfet_05v0_2VHNWJ
+Xpfet_05v0_2VHNWJ_1 Vdd Vdd m1_650_1060# Vdd Vin_A MG_decoder_pfet_05v0_2VHNWJ
+.ends
+
+.subckt MG_decoder_Layout P13 P14 P15 P16 P17 P19 S5 S4 S7
+XMG_not_gate_0 MG_not_gate_0/Vdd VSUBS P13 MG_or_gate_2/Vin_B MG_not_gate
+XMG_not_gate_1 MG_not_gate_1/Vdd VSUBS P14 MG_or_gate_1/Vin_A MG_not_gate
+XMG_not_gate_2 MG_not_gate_2/Vdd VSUBS P15 MG_not_gate_2/Vout MG_not_gate
+XMG_not_gate_3 MG_not_gate_3/Vdd VSUBS P16 MG_not_gate_3/Vout MG_not_gate
+XMG_or_gate_0 MG_or_gate_0/Vdd VSUBS S4 MG_or_gate_1/Vin_A MG_or_gate_2/Vin_B MG_or_gate
+XMG_or_gate_1 MG_or_gate_1/Vdd VSUBS MG_or_gate_1/Vout MG_or_gate_1/Vin_B MG_or_gate_1/Vin_A
++ MG_or_gate
+XMG_or_gate_2 MG_or_gate_2/Vdd VSUBS MG_or_gate_2/Vout MG_or_gate_2/Vin_B MG_or_gate_2/Vin_A
++ MG_or_gate
+XMG_or_gate_4 MG_or_gate_4/Vdd VSUBS MG_or_gate_4/Vout MG_or_gate_4/Vin_B MG_or_gate_4/Vin_A
++ MG_or_gate
+XMG_and_gate_0 MG_and_gate_0/Vdd VSUBS MG_or_gate_1/Vin_B MG_not_gate_2/Vout P16 MG_and_gate
+XMG_and_gate_1 MG_and_gate_1/Vdd VSUBS MG_or_gate_2/Vin_A P15 MG_not_gate_3/Vout MG_and_gate
+XMG_and_gate_3 MG_and_gate_3/Vdd VSUBS MG_and_gate_3/Vout P13 P14 MG_and_gate
+XMG_and_gate_2 MG_and_gate_2/Vdd VSUBS MG_and_gate_2/Vout P13 P14 MG_and_gate
+XMG_and_gate_4 MG_and_gate_4/Vdd VSUBS S5 P15 S4 MG_and_gate
+XMG_and_gate_10 MG_and_gate_10/Vdd VSUBS MG_and_gate_10/Vout MG_or_gate_1/Vout P13
++ MG_and_gate
+XMG_and_gate_11 MG_and_gate_11/Vdd VSUBS MG_and_gate_11/Vout MG_or_gate_2/Vout P14
++ MG_and_gate
+XMG_and_gate_5 MG_and_gate_5/Vdd VSUBS MG_and_gate_5/Vout P15 MG_and_gate_2/Vout MG_and_gate
+XMG_and_gate_12 MG_and_gate_12/Vdd VSUBS MG_and_gate_12/Vout MG_and_gate_5/Vout P16
++ MG_and_gate
+XMG_and_gate_6 MG_and_gate_6/Vdd VSUBS MG_or_gate_4/Vin_A S4 P16 MG_and_gate
+XMG_and_gate_7 MG_and_gate_7/Vdd VSUBS MG_or_gate_4/Vin_B MG_and_gate_3/Vout P17 MG_and_gate
+XMG_and_gate_8 MG_and_gate_8/Vdd VSUBS S7 S4 P17 MG_and_gate
+XMG_and_gate_9 MG_and_gate_9/Vdd VSUBS MG_and_gate_9/Vout MG_or_gate_4/Vout P19 MG_and_gate
+.ends
+

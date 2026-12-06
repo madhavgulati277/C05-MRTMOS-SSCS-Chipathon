@@ -1,0 +1,59 @@
+
+Circuit 1 cell pfet_05v0 and Circuit 2 cell pfet_05v0 are black boxes.
+Warning: Equate pins:  cell pfet_05v0 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell pfet_05v0 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: pfet_05v0                       |Circuit 2: pfet_05v0                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes pfet_05v0 and pfet_05v0 are equivalent.
+
+Circuit 1 cell nfet_05v0 and Circuit 2 cell nfet_05v0 are black boxes.
+Warning: Equate pins:  cell nfet_05v0 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell nfet_05v0 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: nfet_05v0                       |Circuit 2: nfet_05v0                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes nfet_05v0 and nfet_05v0 are equivalent.
+Flattening unmatched subcell MG_decoder_pfet_05v0_2VHNWJ in circuit MG_and_gate (0)(3 instances)
+Flattening unmatched subcell MG_decoder_nfet_05v0_EGQXBG in circuit MG_and_gate (0)(2 instances)
+Flattening unmatched subcell MG_decoder_nfet_05v0_ZZNR9W in circuit MG_and_gate (0)(1 instance)
+
+Class MG_and_gate (0):  Merged 3 parallel devices.
+Subcircuit summary:
+Circuit 1: MG_and_gate                     |Circuit 2: MG_and_gate                     
+-------------------------------------------|-------------------------------------------
+pfet_05v0 (6->3)                           |pfet_05v0 (3)                              
+nfet_05v0 (3)                              |nfet_05v0 (3)                              
+Number of devices: 6                       |Number of devices: 6                       
+Number of nets: 7                          |Number of nets: 7                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: MG_and_gate                     |Circuit 2: MG_and_gate                     
+-------------------------------------------|-------------------------------------------
+GND                                        |GND                                        
+Vout                                       |Vout                                       
+Vin_A                                      |Vin_A                                      
+Vin_B                                      |Vin_B                                      
+Vdd                                        |Vdd                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes MG_and_gate and MG_and_gate are equivalent.
+
+Final result: Circuits match uniquely.
+.

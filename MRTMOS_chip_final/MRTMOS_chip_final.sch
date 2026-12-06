@@ -33,6 +33,13 @@ N 170 340 180 340 {lab=#net7}
 N 180 240 180 340 {lab=#net7}
 N 180 70 180 180 {lab=Vout}
 N 170 70 180 70 {lab=Vout}
+N -980 -250 -590 -250 {lab=0}
+N -1380 -250 -980 -250 {lab=0}
+N -1380 -370 -980 -370 {lab=Vdd}
+N -980 -370 -590 -370 {lab=Vdd}
+N -1070 -460 -1010 -460 {lab=Vdd}
+N -1010 -460 -1010 -370 {lab=Vdd}
+N -980 -250 -980 -200 {lab=0}
 C {code.sym} 200 30 0 0 {name=SIMULATIONS only_toplevel=false value="
 .include /foss/pdks/gf180mcuD/libs.tech/ngspice/design.ngspice
 .lib /foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice typical
@@ -152,3 +159,8 @@ value=50p
 footprint=1206
 device="ceramic capacitor"}
 C {/foss/designs/C05-MRTMOS-SSCS-Chipathon/TG_gm_ff/TG_gm_ff.sym} -1290 340 0 0 {name=x5}
+C {/foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_ESD_protection/MG_power_clamp_ESD.sym} -1380 -310 0 0 {name=x4}
+C {/foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_ESD_protection/MG_power_clamp_ESD.sym} -980 -310 0 0 {name=x6}
+C {/foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_ESD_protection/MG_power_clamp_ESD.sym} -590 -310 0 0 {name=x7}
+C {lab_pin.sym} -1070 -460 0 0 {name=p15 sig_type=std_logic lab=Vdd}
+C {gnd.sym} -980 -200 0 0 {name=l14 lab=0}

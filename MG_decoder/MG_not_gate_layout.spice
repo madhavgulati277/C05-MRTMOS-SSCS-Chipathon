@@ -1,0 +1,17 @@
+* NGSPICE file created from MG_not_gate.ext - technology: gf180mcuD
+
+.subckt MG_decoder_pfet_05v0_2VHNWJ a_192_n110# a_n280_n110# a_n52_n110# w_n406_n308#
++ a_n192_n282#
+X0 a_192_n110# a_n192_n282# a_n52_n110# w_n406_n308# pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X1 a_n52_n110# a_n192_n282# a_n280_n110# w_n406_n308# pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+.ends
+
+.subckt MG_decoder_nfet_05v0_ZZNR9W a_70_n100# a_n158_n100# a_n70_n192# VSUBS
+X0 a_70_n100# a_n70_n192# a_n158_n100# VSUBS nfet_05v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=0.7u
+.ends
+
+.subckt MG_not_gate Vdd GND Vin Vout
+XXM1 Vdd Vdd Vout Vdd Vin MG_decoder_pfet_05v0_2VHNWJ
+Xnfet_05v0_ZZNR9W_0 GND Vout Vin GND MG_decoder_nfet_05v0_ZZNR9W
+.ends
+

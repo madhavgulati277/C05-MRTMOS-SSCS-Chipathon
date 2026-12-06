@@ -1,7 +1,7 @@
 magic
 tech gf180mcuD
 magscale 1 10
-timestamp 1788873752
+timestamp 1796494282
 << pwell >>
 rect -1007 210 -936 374
 << mvpsubdiff >>
@@ -184,4 +184,5 @@ port 7 n signal output
 rlabel metal1 -1812 1064 -1129 1170 1 Vin_A
 port 8 n signal input
 rlabel metal2 -790 1036 -594 1170 1 Vin_B
+port 9 n analog input
 << end >>

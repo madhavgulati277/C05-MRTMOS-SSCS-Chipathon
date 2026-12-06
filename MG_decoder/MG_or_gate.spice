@@ -1,0 +1,10 @@
+** sch_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_decoder/MG_or_gate.sch
+.subckt MG_or_gate Vdd Vin_A Vout Vin_B GND
+*.PININFO Vdd:I GND:I Vin_A:I Vout:O Vin_B:I
+XM1 Vout net1 Vdd Vdd pfet_05v0 L=0.7u W=2.2u nf=2
+XM2 Vout net1 GND GND nfet_05v0 L=0.7u W=1u nf=1
+XM3 net1 Vin_B net2 Vdd pfet_05v0 L=0.7u W=2.2u nf=2
+XM4 net2 Vin_A Vdd Vdd pfet_05v0 L=0.7u W=2.2u nf=2
+XM5 net1 Vin_A GND GND nfet_05v0 L=0.7u W=2u nf=1
+XM6 net1 Vin_B GND GND nfet_05v0 L=0.7u W=2u nf=1
+.ends
