@@ -1,27 +1,31 @@
 ** sch_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_decoder/MG_decoder.sch
-.subckt MG_decoder P15 S4 S5 P16 S1 P17 S2 GND VDD P18 S3 P19 P20 S6 S9 S7
-*.PININFO P15:I P16:I P17:I P18:I P19:I P20:I VDD:I GND:I S4:O S5:O S7:O S1:O S2:O S3:O S6:O S9:O
-xINV13 VDD P15 net1 GND MG_not_gate
-xINV14 VDD P16 net2 GND MG_not_gate
-xINV15 VDD P17 net3 GND MG_not_gate
-xINV16 VDD P18 net4 GND MG_not_gate
-xOR_S4 VDD net1 S4 net2 GND MG_or_gate
-xAND1 VDD net3 P18 net5 GND MG_and_gate
-xAND2 VDD P17 net4 net6 GND MG_and_gate
-xAND3 VDD P15 P16 net7 GND MG_and_gate
-xAND6 VDD P16 P15 net8 GND MG_and_gate
-xAND_S5 VDD P17 S4 S5 GND MG_and_gate
-xOR1 VDD net2 net9 net5 GND MG_or_gate
-xOR2 VDD net1 net10 net6 GND MG_or_gate
-xAND4 VDD net7 P17 net11 GND MG_and_gate
-xAND5 VDD S4 P18 net12 GND MG_and_gate
-xAND7 VDD P19 net8 net13 GND MG_and_gate
-xAND_S7 VDD S4 P19 S7 GND MG_and_gate
-xAND_S1 VDD P15 net9 S1 GND MG_and_gate
-xAND_S2 VDD P16 net10 S2 GND MG_and_gate
-xAND_S3 VDD P18 net11 S3 GND MG_and_gate
-xOR_S6 VDD net12 S6 net13 GND MG_or_gate
-xAND_S9 VDD S6 P20 S9 GND MG_and_gate
+.subckt MG_decoder P15 S5 S4 GND P16 Vdd_INV13 Vdd_INV14 S1 Vdd_INV15 Vdd_INV16 Vdd_OR_S4 P17 Vdd_AND1 Vdd_AND2 S2 Vdd_AND3
++ Vdd_AND6 Vdd_AND_S5 P18 Vdd_OR1 Vdd_OR2 S3 Vdd_AND4 Vdd_AND5 Vdd_AND7 P19 Vdd_AND_S7 Vdd_AND_S1 Vdd_AND_S2 Vdd_AND_S3 Vdd_OR_S6 P20
++ Vdd_AND_S9 S9 S6 S7
+*.PININFO P15:I P16:I P17:I P18:I P19:I P20:I S4:O S5:O S7:O S1:O S2:O S3:O S6:O S9:O GND:I Vdd_INV13:I Vdd_INV14:I Vdd_INV15:I
+*+ Vdd_INV16:I Vdd_OR_S4:I Vdd_AND1:I Vdd_AND2:I Vdd_AND3:I Vdd_AND6:I Vdd_AND_S5:I Vdd_OR1:I Vdd_OR2:I Vdd_AND4:I Vdd_AND5:I Vdd_AND7:I
+*+ Vdd_AND_S7:I Vdd_AND_S1:I Vdd_AND_S2:I Vdd_AND_S3:I Vdd_OR_S6:I Vdd_AND_S9:I
+xINV13 Vdd_INV13 P15 net1 GND MG_not_gate
+xINV14 Vdd_INV14 P16 net2 GND MG_not_gate
+xINV15 Vdd_INV15 P17 net3 GND MG_not_gate
+xINV16 Vdd_INV16 P18 net4 GND MG_not_gate
+xOR_S4 Vdd_OR_S4 net1 S4 net2 GND MG_or_gate
+xAND1 Vdd_AND1 net3 P18 net5 GND MG_and_gate
+xAND2 Vdd_AND2 P17 net4 net6 GND MG_and_gate
+xAND3 Vdd_AND3 P15 P16 net7 GND MG_and_gate
+xAND6 Vdd_AND6 P16 P15 net8 GND MG_and_gate
+xAND_S5 Vdd_AND_S5 P17 S4 S5 GND MG_and_gate
+xOR1 Vdd_OR1 net2 net9 net5 GND MG_or_gate
+xOR2 Vdd_OR2 net1 net10 net6 GND MG_or_gate
+xAND4 Vdd_AND4 net7 P17 net11 GND MG_and_gate
+xAND5 Vdd_AND5 S4 P18 net12 GND MG_and_gate
+xAND7 Vdd_AND7 P19 net8 net13 GND MG_and_gate
+xAND_S7 Vdd_AND_S7 S4 P19 S7 GND MG_and_gate
+xAND_S1 Vdd_AND_S1 P15 net9 S1 GND MG_and_gate
+xAND_S2 Vdd_AND_S2 P16 net10 S2 GND MG_and_gate
+xAND_S3 Vdd_AND_S3 P18 net11 S3 GND MG_and_gate
+xOR_S6 Vdd_OR_S6 net12 S6 net13 GND MG_or_gate
+xAND_S9 Vdd_AND_S9 S6 P20 S9 GND MG_and_gate
 .ends
 
 * expanding   symbol:  MG_not_gate.sym # of pins=4
@@ -29,8 +33,8 @@ xAND_S9 VDD S6 P20 S9 GND MG_and_gate
 ** sch_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_decoder/MG_not_gate.sch
 .subckt MG_not_gate Vdd Vin Vout GND
 *.PININFO Vdd:I GND:I Vin:I Vout:O
-M1 Vout Vin Vdd Vdd pfet_05v0 L=0.7u W=2.2u nf=2
-M2 Vout Vin GND GND nfet_05v0 L=0.7u W=1u nf=1
+XM1 Vout Vin Vdd Vdd pfet_05v0 L=0.7u W=2.2u nf=2
+XM2 Vout Vin GND GND nfet_05v0 L=0.7u W=1u nf=1
 .ends
 
 
@@ -39,12 +43,12 @@ M2 Vout Vin GND GND nfet_05v0 L=0.7u W=1u nf=1
 ** sch_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_decoder/MG_or_gate.sch
 .subckt MG_or_gate Vdd Vin_A Vout Vin_B GND
 *.PININFO Vdd:I GND:I Vin_A:I Vout:O Vin_B:I
-M1 Vout net1 Vdd Vdd pfet_05v0 L=0.7u W=2.2u nf=2
-M2 Vout net1 GND GND nfet_05v0 L=0.7u W=1u nf=1
-M3 net1 Vin_B net2 Vdd pfet_05v0 L=0.7u W=2.2u nf=2
-M4 net2 Vin_A Vdd Vdd pfet_05v0 L=0.7u W=2.2u nf=2
-M5 net1 Vin_A GND GND nfet_05v0 L=0.7u W=2u nf=1
-M6 net1 Vin_B GND GND nfet_05v0 L=0.7u W=2u nf=1
+XM1 Vout net1 Vdd Vdd pfet_05v0 L=0.7u W=2.2u nf=2
+XM2 Vout net1 GND GND nfet_05v0 L=0.7u W=1u nf=1
+XM3 net1 Vin_B net2 Vdd pfet_05v0 L=0.7u W=2.2u nf=2
+XM4 net2 Vin_A Vdd Vdd pfet_05v0 L=0.7u W=2.2u nf=2
+XM5 net1 Vin_A GND GND nfet_05v0 L=0.7u W=2u nf=1
+XM6 net1 Vin_B GND GND nfet_05v0 L=0.7u W=2u nf=1
 .ends
 
 
@@ -53,11 +57,11 @@ M6 net1 Vin_B GND GND nfet_05v0 L=0.7u W=2u nf=1
 ** sch_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_decoder/MG_and_gate.sch
 .subckt MG_and_gate Vdd Vin_A Vin_B Vout GND
 *.PININFO Vdd:I GND:I Vin_A:I Vout:O Vin_B:I
-M1 Vout net1 Vdd Vdd pfet_05v0 L=0.7u W=2.2u nf=2
-M2 Vout net1 GND GND nfet_05v0 L=0.7u W=1u nf=1
-M3 net1 Vin_A Vdd Vdd pfet_05v0 L=0.7u W=2.2u nf=2
-M4 net1 Vin_B Vdd Vdd pfet_05v0 L=0.7u W=2.2u nf=2
-M5 net1 Vin_A net2 GND nfet_05v0 L=0.7u W=2u nf=1
-M6 net2 Vin_B GND GND nfet_05v0 L=0.7u W=2u nf=1
+XM1 Vout net1 Vdd Vdd pfet_05v0 L=0.7u W=2.2u nf=2
+XM2 Vout net1 GND GND nfet_05v0 L=0.7u W=1u nf=1
+XM3 net1 Vin_B Vdd Vdd pfet_05v0 L=0.7u W=2.2u nf=2
+XM4 net1 Vin_A Vdd Vdd pfet_05v0 L=0.7u W=2.2u nf=2
+XM5 net1 Vin_B net2 GND nfet_05v0 L=0.7u W=2u nf=1
+XM6 net2 Vin_A GND GND nfet_05v0 L=0.7u W=2u nf=1
 .ends
 

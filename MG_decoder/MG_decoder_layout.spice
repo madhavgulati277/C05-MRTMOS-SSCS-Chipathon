@@ -43,33 +43,32 @@ Xpfet_05v0_2VHNWJ_0 Vdd Vdd m1_650_1060# Vdd Vin_B MG_decoder_pfet_05v0_2VHNWJ
 Xpfet_05v0_2VHNWJ_1 Vdd Vdd m1_650_1060# Vdd Vin_A MG_decoder_pfet_05v0_2VHNWJ
 .ends
 
-.subckt MG_decoder_Layout P13 P14 P15 P16 P17 P19 S5 S4 S7
-XMG_not_gate_0 MG_not_gate_0/Vdd VSUBS P13 MG_or_gate_2/Vin_B MG_not_gate
-XMG_not_gate_1 MG_not_gate_1/Vdd VSUBS P14 MG_or_gate_1/Vin_A MG_not_gate
-XMG_not_gate_2 MG_not_gate_2/Vdd VSUBS P15 MG_not_gate_2/Vout MG_not_gate
-XMG_not_gate_3 MG_not_gate_3/Vdd VSUBS P16 MG_not_gate_3/Vout MG_not_gate
-XMG_or_gate_0 MG_or_gate_0/Vdd VSUBS S4 MG_or_gate_1/Vin_A MG_or_gate_2/Vin_B MG_or_gate
-XMG_or_gate_1 MG_or_gate_1/Vdd VSUBS MG_or_gate_1/Vout MG_or_gate_1/Vin_B MG_or_gate_1/Vin_A
+.subckt MG_decoder_Layout P15 P16 P17 P18 P19 P20 S1 S2 S3 S6 S9 S5 S4 S7 Vdd_INV13
++ Vdd_INV14 Vdd_INV15 Vdd_INV16 Vdd_OR_S4 Vdd_OR1 Vdd_OR2 Vdd_OR_S6 Vdd_AND1 Vdd_AND2
++ Vdd_AND3 Vdd_AND6 Vdd_AND_S5 Vdd_AND4 Vdd_AND5 Vdd_AND7 Vdd_AND_S7 Vdd_AND_S9 Vdd_AND_S1
++ Vdd_AND_S2 Vdd_AND_S3 GND
+XMG_not_gate_0 Vdd_INV13 GND P15 MG_or_gate_2/Vin_A MG_not_gate
+XMG_not_gate_1 Vdd_INV14 GND P16 MG_or_gate_1/Vin_A MG_not_gate
+XMG_not_gate_2 Vdd_INV15 GND P17 MG_not_gate_2/Vout MG_not_gate
+XMG_not_gate_3 Vdd_INV16 GND P18 MG_not_gate_3/Vout MG_not_gate
+XMG_or_gate_0 Vdd_OR_S4 GND S4 MG_or_gate_1/Vin_A MG_or_gate_2/Vin_A MG_or_gate
+XMG_or_gate_1 Vdd_OR1 GND MG_or_gate_1/Vout MG_or_gate_1/Vin_B MG_or_gate_1/Vin_A
 + MG_or_gate
-XMG_or_gate_2 MG_or_gate_2/Vdd VSUBS MG_or_gate_2/Vout MG_or_gate_2/Vin_B MG_or_gate_2/Vin_A
+XMG_or_gate_2 Vdd_OR2 GND MG_or_gate_2/Vout MG_or_gate_2/Vin_B MG_or_gate_2/Vin_A
 + MG_or_gate
-XMG_or_gate_4 MG_or_gate_4/Vdd VSUBS MG_or_gate_4/Vout MG_or_gate_4/Vin_B MG_or_gate_4/Vin_A
-+ MG_or_gate
-XMG_and_gate_0 MG_and_gate_0/Vdd VSUBS MG_or_gate_1/Vin_B MG_not_gate_2/Vout P16 MG_and_gate
-XMG_and_gate_1 MG_and_gate_1/Vdd VSUBS MG_or_gate_2/Vin_A P15 MG_not_gate_3/Vout MG_and_gate
-XMG_and_gate_3 MG_and_gate_3/Vdd VSUBS MG_and_gate_3/Vout P13 P14 MG_and_gate
-XMG_and_gate_2 MG_and_gate_2/Vdd VSUBS MG_and_gate_2/Vout P13 P14 MG_and_gate
-XMG_and_gate_4 MG_and_gate_4/Vdd VSUBS S5 P15 S4 MG_and_gate
-XMG_and_gate_10 MG_and_gate_10/Vdd VSUBS MG_and_gate_10/Vout MG_or_gate_1/Vout P13
-+ MG_and_gate
-XMG_and_gate_11 MG_and_gate_11/Vdd VSUBS MG_and_gate_11/Vout MG_or_gate_2/Vout P14
-+ MG_and_gate
-XMG_and_gate_5 MG_and_gate_5/Vdd VSUBS MG_and_gate_5/Vout P15 MG_and_gate_2/Vout MG_and_gate
-XMG_and_gate_12 MG_and_gate_12/Vdd VSUBS MG_and_gate_12/Vout MG_and_gate_5/Vout P16
-+ MG_and_gate
-XMG_and_gate_6 MG_and_gate_6/Vdd VSUBS MG_or_gate_4/Vin_A S4 P16 MG_and_gate
-XMG_and_gate_7 MG_and_gate_7/Vdd VSUBS MG_or_gate_4/Vin_B MG_and_gate_3/Vout P17 MG_and_gate
-XMG_and_gate_8 MG_and_gate_8/Vdd VSUBS S7 S4 P17 MG_and_gate
-XMG_and_gate_9 MG_and_gate_9/Vdd VSUBS MG_and_gate_9/Vout MG_or_gate_4/Vout P19 MG_and_gate
+XMG_or_gate_4 Vdd_OR_S6 GND S6 MG_or_gate_4/Vin_B MG_or_gate_4/Vin_A MG_or_gate
+XMG_and_gate_0 Vdd_AND1 GND MG_or_gate_1/Vin_B MG_not_gate_2/Vout P18 MG_and_gate
+XMG_and_gate_1 Vdd_AND2 GND MG_or_gate_2/Vin_B P17 MG_not_gate_3/Vout MG_and_gate
+XMG_and_gate_2 Vdd_AND3 GND MG_and_gate_2/Vout P15 P16 MG_and_gate
+XMG_and_gate_3 Vdd_AND6 GND MG_and_gate_3/Vout P16 P15 MG_and_gate
+XMG_and_gate_4 Vdd_AND_S5 GND S5 P17 S4 MG_and_gate
+XMG_and_gate_10 Vdd_AND_S1 GND S1 P15 MG_or_gate_1/Vout MG_and_gate
+XMG_and_gate_11 Vdd_AND_S2 GND S2 P16 MG_or_gate_2/Vout MG_and_gate
+XMG_and_gate_5 Vdd_AND4 GND MG_and_gate_5/Vout MG_and_gate_2/Vout P17 MG_and_gate
+XMG_and_gate_12 Vdd_AND_S3 GND S3 P18 MG_and_gate_5/Vout MG_and_gate
+XMG_and_gate_6 Vdd_AND5 GND MG_or_gate_4/Vin_A S4 P18 MG_and_gate
+XMG_and_gate_7 Vdd_AND7 GND MG_or_gate_4/Vin_B P19 MG_and_gate_3/Vout MG_and_gate
+XMG_and_gate_8 Vdd_AND_S7 GND S7 S4 P19 MG_and_gate
+XMG_and_gate_9 Vdd_AND_S9 GND S9 S6 P20 MG_and_gate
 .ends
 

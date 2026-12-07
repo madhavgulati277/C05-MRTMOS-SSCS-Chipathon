@@ -1,0 +1,198 @@
+Netgen 1.5.318 compiled on Thu Apr 16 09:02:45 PM CEST 2026
+Warning: netgen command 'format' use fully-qualified name '::netgen::format'
+Warning: netgen command 'global' use fully-qualified name '::netgen::global'
+Reading netlist file MG_decoder_layout.spice for MG_decoder_layout.spice MG_decoder_Layout
+Call to undefined subcircuit pfet_05v0
+Creating placeholder cell definition.
+Call to undefined subcircuit nfet_05v0
+Creating placeholder cell definition.
+Reading netlist file MG_decoder.spice for MG_decoder.spice MG_decoder
+Call to undefined subcircuit MG_not_gate
+Creating placeholder cell definition.
+Call to undefined subcircuit MG_or_gate
+Creating placeholder cell definition.
+Call to undefined subcircuit MG_and_gate
+Creating placeholder cell definition.
+Call to undefined subcircuit pfet_05v0
+Creating placeholder cell definition.
+Call to undefined subcircuit nfet_05v0
+Creating placeholder cell definition.
+
+Reading setup file /foss/pdks/gf180mcuD/libs.tech/netgen/gf180mcuD_setup.tcl
+
+Model nfet_05v0 pin 1 == 3
+No property par1 found for device nfet_05v0
+No property NRD found for device nfet_05v0
+No property NRS found for device nfet_05v0
+No property par found for device nfet_05v0
+No property sa found for device nfet_05v0
+No property sb found for device nfet_05v0
+No property sd found for device nfet_05v0
+No property par found for device nfet_05v0
+No property dtemp found for device nfet_05v0
+No property nf found for device nfet_05v0
+No property $D found for device nfet_05v0
+No property $X found for device nfet_05v0
+No property $Y found for device nfet_05v0
+Model nfet_05v0 pin 1 == 3
+No property par1 found for device nfet_05v0
+No property NRD found for device nfet_05v0
+No property NRS found for device nfet_05v0
+No property par found for device nfet_05v0
+No property sa found for device nfet_05v0
+No property sb found for device nfet_05v0
+No property sd found for device nfet_05v0
+No property par found for device nfet_05v0
+No property dtemp found for device nfet_05v0
+No property as found for device nfet_05v0
+No property ad found for device nfet_05v0
+No property ps found for device nfet_05v0
+No property pd found for device nfet_05v0
+No property $D found for device nfet_05v0
+No property $X found for device nfet_05v0
+No property $Y found for device nfet_05v0
+Model pfet_05v0 pin 1 == 3
+No property par1 found for device pfet_05v0
+No property NRD found for device pfet_05v0
+No property NRS found for device pfet_05v0
+No property par found for device pfet_05v0
+No property sa found for device pfet_05v0
+No property sb found for device pfet_05v0
+No property sd found for device pfet_05v0
+No property par found for device pfet_05v0
+No property dtemp found for device pfet_05v0
+No property nf found for device pfet_05v0
+No property $D found for device pfet_05v0
+No property $X found for device pfet_05v0
+No property $Y found for device pfet_05v0
+Model pfet_05v0 pin 1 == 3
+No property par1 found for device pfet_05v0
+No property NRD found for device pfet_05v0
+No property NRS found for device pfet_05v0
+No property par found for device pfet_05v0
+No property sa found for device pfet_05v0
+No property sb found for device pfet_05v0
+No property sd found for device pfet_05v0
+No property par found for device pfet_05v0
+No property dtemp found for device pfet_05v0
+No property as found for device pfet_05v0
+No property ad found for device pfet_05v0
+No property ps found for device pfet_05v0
+No property pd found for device pfet_05v0
+No property $D found for device pfet_05v0
+No property $X found for device pfet_05v0
+No property $Y found for device pfet_05v0
+Comparison output logged to file lvs_result.out
+Logging to file "lvs_result.out" enabled
+Circuit pfet_05v0 contains no devices.
+Circuit nfet_05v0 contains no devices.
+
+Contents of circuit 1:  Circuit: 'MG_not_gate'
+Circuit MG_not_gate contains 3 device instances.
+  Class: pfet_05v0             instances:   2
+  Class: nfet_05v0             instances:   1
+Circuit contains 4 nets.
+Contents of circuit 2:  Circuit: 'MG_not_gate'
+Circuit MG_not_gate contains 2 device instances.
+  Class: pfet_05v0             instances:   1
+  Class: nfet_05v0             instances:   1
+Circuit contains 4 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'MG_not_gate'
+Circuit MG_not_gate contains 2 device instances.
+  Class: pfet_05v0             instances:   1
+  Class: nfet_05v0             instances:   1
+Circuit contains 4 nets.
+Contents of circuit 2:  Circuit: 'MG_not_gate'
+Circuit MG_not_gate contains 2 device instances.
+  Class: pfet_05v0             instances:   1
+  Class: nfet_05v0             instances:   1
+Circuit contains 4 nets.
+
+Circuit 1 contains 2 devices, Circuit 2 contains 2 devices.
+Circuit 1 contains 4 nets,    Circuit 2 contains 4 nets.
+
+
+Contents of circuit 1:  Circuit: 'MG_or_gate'
+Circuit MG_or_gate contains 9 device instances.
+  Class: pfet_05v0             instances:   6
+  Class: nfet_05v0             instances:   3
+Circuit contains 7 nets.
+Contents of circuit 2:  Circuit: 'MG_or_gate'
+Circuit MG_or_gate contains 6 device instances.
+  Class: pfet_05v0             instances:   3
+  Class: nfet_05v0             instances:   3
+Circuit contains 7 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'MG_or_gate'
+Circuit MG_or_gate contains 6 device instances.
+  Class: pfet_05v0             instances:   3
+  Class: nfet_05v0             instances:   3
+Circuit contains 7 nets.
+Contents of circuit 2:  Circuit: 'MG_or_gate'
+Circuit MG_or_gate contains 6 device instances.
+  Class: pfet_05v0             instances:   3
+  Class: nfet_05v0             instances:   3
+Circuit contains 7 nets.
+
+Circuit 1 contains 6 devices, Circuit 2 contains 6 devices.
+Circuit 1 contains 7 nets,    Circuit 2 contains 7 nets.
+
+
+Contents of circuit 1:  Circuit: 'MG_and_gate'
+Circuit MG_and_gate contains 9 device instances.
+  Class: pfet_05v0             instances:   6
+  Class: nfet_05v0             instances:   3
+Circuit contains 7 nets.
+Contents of circuit 2:  Circuit: 'MG_and_gate'
+Circuit MG_and_gate contains 6 device instances.
+  Class: pfet_05v0             instances:   3
+  Class: nfet_05v0             instances:   3
+Circuit contains 7 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'MG_and_gate'
+Circuit MG_and_gate contains 6 device instances.
+  Class: pfet_05v0             instances:   3
+  Class: nfet_05v0             instances:   3
+Circuit contains 7 nets.
+Contents of circuit 2:  Circuit: 'MG_and_gate'
+Circuit MG_and_gate contains 6 device instances.
+  Class: pfet_05v0             instances:   3
+  Class: nfet_05v0             instances:   3
+Circuit contains 7 nets.
+
+Circuit 1 contains 6 devices, Circuit 2 contains 6 devices.
+Circuit 1 contains 7 nets,    Circuit 2 contains 7 nets.
+
+
+Contents of circuit 1:  Circuit: 'MG_decoder_Layout'
+Circuit MG_decoder_Layout contains 21 device instances.
+  Class: MG_or_gate            instances:   4
+  Class: MG_and_gate           instances:  13
+  Class: MG_not_gate           instances:   4
+Circuit contains 49 nets.
+Contents of circuit 2:  Circuit: 'MG_decoder'
+Circuit MG_decoder contains 21 device instances.
+  Class: MG_or_gate            instances:   4
+  Class: MG_and_gate           instances:  13
+  Class: MG_not_gate           instances:   4
+Circuit contains 49 nets.
+
+Circuit 1 contains 21 devices, Circuit 2 contains 21 devices.
+Circuit 1 contains 49 nets,    Circuit 2 contains 49 nets.
+
+
+Final result: 
+Circuits match uniquely.
+.
+Logging to file "lvs_result.out" disabled
+LVS Done.

@@ -26,50 +26,48 @@ T {xAND_S2   S2 = P14 . N4} 2310 700 0 0 0.3 0.3 {}
 T {xAND_S3   S3 = P16 . N6} 2310 1000 0 0 0.3 0.3 {}
 T {xOR_S6   S6 = N7 + N9} 2310 1600 0 0 0.3 0.3 {}
 T {xAND_S9   S9 = S6 . P19} 3510 1600 0 0 0.3 0.3 {}
-N -1200 -80 -1200 -40 {lab=VDD}
+N -1200 -80 -1200 -40 {lab=Vdd_INV13}
 N -1200 40 -1200 80 {lab=GND}
-N -1200 220 -1200 260 {lab=VDD}
+N -1200 220 -1200 260 {lab=Vdd_INV14}
 N -1200 340 -1200 380 {lab=GND}
-N -1200 520 -1200 560 {lab=VDD}
+N -1200 520 -1200 560 {lab=Vdd_INV15}
 N -1200 640 -1200 680 {lab=GND}
-N -1200 820 -1200 860 {lab=VDD}
+N -1200 820 -1200 860 {lab=Vdd_INV16}
 N -1200 940 -1200 980 {lab=GND}
-N 0 -80 0 -40 {lab=VDD}
+N 0 -80 0 -40 {lab=Vdd_OR_S4}
 N 0 40 0 80 {lab=GND}
-N 0 220 0 260 {lab=VDD}
+N 0 220 0 260 {lab=Vdd_AND1}
 N 0 340 0 380 {lab=GND}
-N 0 520 0 560 {lab=VDD}
+N 0 520 0 560 {lab=Vdd_AND2}
 N 0 640 0 680 {lab=GND}
-N 0 820 0 860 {lab=VDD}
+N 0 820 0 860 {lab=Vdd_AND3}
 N 0 940 0 980 {lab=GND}
-N 0 1120 0 1160 {lab=VDD}
+N 0 1120 0 1160 {lab=Vdd_AND6}
 N 0 1240 0 1280 {lab=GND}
-N 1200 -80 1200 -40 {lab=VDD}
+N 1200 -80 1200 -40 {lab=Vdd_AND_S5}
 N 1200 40 1200 80 {lab=GND}
-N 1200 220 1200 260 {lab=VDD}
+N 1200 220 1200 260 {lab=Vdd_OR1}
 N 1200 340 1200 380 {lab=GND}
-N 1200 520 1200 560 {lab=VDD}
+N 1200 520 1200 560 {lab=Vdd_OR2}
 N 1200 640 1200 680 {lab=GND}
-N 1200 820 1200 860 {lab=VDD}
+N 1200 820 1200 860 {lab=Vdd_AND4}
 N 1200 940 1200 980 {lab=GND}
-N 1200 1120 1200 1160 {lab=VDD}
+N 1200 1120 1200 1160 {lab=Vdd_AND5}
 N 1200 1240 1200 1280 {lab=GND}
-N 1200 1420 1200 1460 {lab=VDD}
+N 1200 1420 1200 1460 {lab=Vdd_AND7}
 N 1200 1540 1200 1580 {lab=GND}
-N 1200 1720 1200 1760 {lab=VDD}
+N 1200 1720 1200 1760 {lab=Vdd_AND_S7}
 N 1200 1840 1200 1880 {lab=GND}
-N 2400 220 2400 260 {lab=VDD}
+N 2400 220 2400 260 {lab=Vdd_AND_S1}
 N 2400 340 2400 380 {lab=GND}
-N 2400 520 2400 560 {lab=VDD}
+N 2400 520 2400 560 {lab=Vdd_AND_S2}
 N 2400 640 2400 680 {lab=GND}
-N 2400 820 2400 860 {lab=VDD}
+N 2400 820 2400 860 {lab=Vdd_AND_S3}
 N 2400 940 2400 980 {lab=GND}
-N 2400 1420 2400 1460 {lab=VDD}
+N 2400 1420 2400 1460 {lab=Vdd_OR_S6}
 N 2400 1540 2400 1580 {lab=GND}
-N 3600 1420 3600 1460 {lab=VDD}
+N 3600 1420 3600 1460 {lab=Vdd_AND_S9}
 N 3600 1540 3600 1580 {lab=GND}
-N 2990 720 3110 720 {lab=VDD}
-N 2990 620 3110 620 {lab=GND}
 N -2400 -150 1320 -150 {lab=P15}
 N -2280 -150 -2280 0 {lab=P15}
 N -2280 0 -1280 0 {lab=P15}
@@ -176,68 +174,71 @@ N 2680 1480 3520 1480 {lab=S6}
 N 2720 1500 2720 1690 {lab=S6}
 N 2780 1520 3450 1520 {lab=P20}
 N 2520 1350 2780 1350 {lab=P20}
+N -2810 40 -2770 40 {lab=GND}
+N 3450 1520 3520 1520 {lab=P20}
+N 3680 1500 3750 1500 {lab=S9}
 C {MG_not_gate.sym} -1200 0 0 0 {name=xINV13}
-C {lab_pin.sym} -1200 -80 1 0 {name=l1 sig_type=std_logic lab=VDD}
+C {lab_pin.sym} -1200 -80 1 0 {name=l1 sig_type=std_logic lab=Vdd_INV13}
 C {lab_pin.sym} -1200 80 3 0 {name=l2 sig_type=std_logic lab=GND}
 C {MG_not_gate.sym} -1200 300 0 0 {name=xINV14}
-C {lab_pin.sym} -1200 220 1 0 {name=l3 sig_type=std_logic lab=VDD}
+C {lab_pin.sym} -1200 220 1 0 {name=l3 sig_type=std_logic lab=Vdd_INV14}
 C {lab_pin.sym} -1200 380 3 0 {name=l4 sig_type=std_logic lab=GND}
 C {MG_not_gate.sym} -1200 600 0 0 {name=xINV15}
-C {lab_pin.sym} -1200 520 1 0 {name=l5 sig_type=std_logic lab=VDD}
+C {lab_pin.sym} -1200 520 1 0 {name=l5 sig_type=std_logic lab=Vdd_INV15}
 C {lab_pin.sym} -1200 680 3 0 {name=l6 sig_type=std_logic lab=GND}
 C {MG_not_gate.sym} -1200 900 0 0 {name=xINV16}
-C {lab_pin.sym} -1200 820 1 0 {name=l7 sig_type=std_logic lab=VDD}
+C {lab_pin.sym} -1200 820 1 0 {name=l7 sig_type=std_logic lab=Vdd_INV16}
 C {lab_pin.sym} -1200 980 3 0 {name=l8 sig_type=std_logic lab=GND}
 C {MG_or_gate.sym} 0 0 0 0 {name=xOR_S4}
-C {lab_pin.sym} 0 -80 1 0 {name=l9 sig_type=std_logic lab=VDD}
+C {lab_pin.sym} 0 -80 1 0 {name=l9 sig_type=std_logic lab=Vdd_OR_S4}
 C {lab_pin.sym} 0 80 3 0 {name=l10 sig_type=std_logic lab=GND}
 C {MG_and_gate.sym} 0 300 0 0 {name=xAND1}
-C {lab_pin.sym} 0 220 1 0 {name=l11 sig_type=std_logic lab=VDD}
+C {lab_pin.sym} 0 220 1 0 {name=l11 sig_type=std_logic lab=Vdd_AND1}
 C {lab_pin.sym} 0 380 3 0 {name=l12 sig_type=std_logic lab=GND}
 C {MG_and_gate.sym} 0 600 0 0 {name=xAND2}
-C {lab_pin.sym} 0 520 1 0 {name=l13 sig_type=std_logic lab=VDD}
+C {lab_pin.sym} 0 520 1 0 {name=l13 sig_type=std_logic lab=Vdd_AND2}
 C {lab_pin.sym} 0 680 3 0 {name=l14 sig_type=std_logic lab=GND}
 C {MG_and_gate.sym} 0 900 0 0 {name=xAND3}
-C {lab_pin.sym} 0 820 1 0 {name=l15 sig_type=std_logic lab=VDD}
+C {lab_pin.sym} 0 820 1 0 {name=l15 sig_type=std_logic lab=Vdd_AND3}
 C {lab_pin.sym} 0 980 3 0 {name=l16 sig_type=std_logic lab=GND}
 C {MG_and_gate.sym} 0 1200 0 0 {name=xAND6}
-C {lab_pin.sym} 0 1120 1 0 {name=l17 sig_type=std_logic lab=VDD}
+C {lab_pin.sym} 0 1120 1 0 {name=l17 sig_type=std_logic lab=Vdd_AND6}
 C {lab_pin.sym} 0 1280 3 0 {name=l18 sig_type=std_logic lab=GND}
 C {MG_and_gate.sym} 1200 0 0 0 {name=xAND_S5}
-C {lab_pin.sym} 1200 -80 1 0 {name=l19 sig_type=std_logic lab=VDD}
+C {lab_pin.sym} 1200 -80 1 0 {name=l19 sig_type=std_logic lab=Vdd_AND_S5}
 C {lab_pin.sym} 1200 80 3 0 {name=l20 sig_type=std_logic lab=GND}
 C {MG_or_gate.sym} 1200 300 0 0 {name=xOR1}
-C {lab_pin.sym} 1200 220 1 0 {name=l21 sig_type=std_logic lab=VDD}
+C {lab_pin.sym} 1200 220 1 0 {name=l21 sig_type=std_logic lab=Vdd_OR1}
 C {lab_pin.sym} 1200 380 3 0 {name=l22 sig_type=std_logic lab=GND}
 C {MG_or_gate.sym} 1200 600 0 0 {name=xOR2}
-C {lab_pin.sym} 1200 520 1 0 {name=l23 sig_type=std_logic lab=VDD}
+C {lab_pin.sym} 1200 520 1 0 {name=l23 sig_type=std_logic lab=Vdd_OR2}
 C {lab_pin.sym} 1200 680 3 0 {name=l24 sig_type=std_logic lab=GND}
 C {MG_and_gate.sym} 1200 900 0 0 {name=xAND4}
-C {lab_pin.sym} 1200 820 1 0 {name=l25 sig_type=std_logic lab=VDD}
+C {lab_pin.sym} 1200 820 1 0 {name=l25 sig_type=std_logic lab=Vdd_AND4}
 C {lab_pin.sym} 1200 980 3 0 {name=l26 sig_type=std_logic lab=GND}
 C {MG_and_gate.sym} 1200 1200 0 0 {name=xAND5}
-C {lab_pin.sym} 1200 1120 1 0 {name=l27 sig_type=std_logic lab=VDD}
+C {lab_pin.sym} 1200 1120 1 0 {name=l27 sig_type=std_logic lab=Vdd_AND5}
 C {lab_pin.sym} 1200 1280 3 0 {name=l28 sig_type=std_logic lab=GND}
 C {MG_and_gate.sym} 1200 1500 0 0 {name=xAND7}
-C {lab_pin.sym} 1200 1420 1 0 {name=l29 sig_type=std_logic lab=VDD}
+C {lab_pin.sym} 1200 1420 1 0 {name=l29 sig_type=std_logic lab=Vdd_AND7}
 C {lab_pin.sym} 1200 1580 3 0 {name=l30 sig_type=std_logic lab=GND}
 C {MG_and_gate.sym} 1200 1800 0 0 {name=xAND_S7}
-C {lab_pin.sym} 1200 1720 1 0 {name=l31 sig_type=std_logic lab=VDD}
+C {lab_pin.sym} 1200 1720 1 0 {name=l31 sig_type=std_logic lab=Vdd_AND_S7}
 C {lab_pin.sym} 1200 1880 3 0 {name=l32 sig_type=std_logic lab=GND}
 C {MG_and_gate.sym} 2400 300 0 0 {name=xAND_S1}
-C {lab_pin.sym} 2400 220 1 0 {name=l33 sig_type=std_logic lab=VDD}
+C {lab_pin.sym} 2400 220 1 0 {name=l33 sig_type=std_logic lab=Vdd_AND_S1}
 C {lab_pin.sym} 2400 380 3 0 {name=l34 sig_type=std_logic lab=GND}
 C {MG_and_gate.sym} 2400 600 0 0 {name=xAND_S2}
-C {lab_pin.sym} 2400 520 1 0 {name=l35 sig_type=std_logic lab=VDD}
+C {lab_pin.sym} 2400 520 1 0 {name=l35 sig_type=std_logic lab=Vdd_AND_S2}
 C {lab_pin.sym} 2400 680 3 0 {name=l36 sig_type=std_logic lab=GND}
 C {MG_and_gate.sym} 2400 900 0 0 {name=xAND_S3}
-C {lab_pin.sym} 2400 820 1 0 {name=l37 sig_type=std_logic lab=VDD}
+C {lab_pin.sym} 2400 820 1 0 {name=l37 sig_type=std_logic lab=Vdd_AND_S3}
 C {lab_pin.sym} 2400 980 3 0 {name=l38 sig_type=std_logic lab=GND}
 C {MG_or_gate.sym} 2400 1500 0 0 {name=xOR_S6}
-C {lab_pin.sym} 2400 1420 1 0 {name=l39 sig_type=std_logic lab=VDD}
+C {lab_pin.sym} 2400 1420 1 0 {name=l39 sig_type=std_logic lab=Vdd_OR_S6}
 C {lab_pin.sym} 2400 1580 3 0 {name=l40 sig_type=std_logic lab=GND}
 C {MG_and_gate.sym} 3600 1500 0 0 {name=xAND_S9}
-C {lab_pin.sym} 3600 1420 1 0 {name=l41 sig_type=std_logic lab=VDD}
+C {lab_pin.sym} 3600 1420 1 0 {name=l41 sig_type=std_logic lab=Vdd_AND_S9}
 C {lab_pin.sym} 3600 1580 3 0 {name=l42 sig_type=std_logic lab=GND}
 C {ipin.sym} -2400 -150 0 0 {name=p_P13 lab=P15}
 C {ipin.sym} -2400 150 0 0 {name=p_P14 lab=P16}
@@ -245,8 +246,6 @@ C {ipin.sym} -2400 450 0 0 {name=p_P15 lab=P17}
 C {ipin.sym} -2400 750 0 0 {name=p_P16 lab=P18}
 C {ipin.sym} -2390 1050 0 0 {name=p_P17 lab=P19}
 C {ipin.sym} -2380 1350 0 0 {name=p_P19 lab=P20}
-C {ipin.sym} 2990 720 0 0 {name=p_VDD lab=VDD}
-C {ipin.sym} 2990 620 0 0 {name=p_GND lab=GND}
 C {opin.sym} 440 0 0 0 {name=p_S4 lab=S4}
 C {opin.sym} 1440 0 0 0 {name=p_S5 lab=S5}
 C {opin.sym} 1680 1800 0 0 {name=p_S7 lab=S7}
@@ -255,5 +254,26 @@ C {opin.sym} 2600 600 0 0 {name=p_S2 lab=S2}
 C {opin.sym} 2640 900 0 0 {name=p_S3 lab=S3}
 C {opin.sym} 2720 1690 0 0 {name=p_S6 lab=S6}
 C {opin.sym} 3750 1500 0 0 {name=p_S9 lab=S9}
-C {lab_pin.sym} 3110 720 1 0 {name=l56 sig_type=std_logic lab=VDD}
-C {lab_pin.sym} 3110 620 3 0 {name=l57 sig_type=std_logic lab=GND}
+C {lab_pin.sym} -2770 40 2 0 {name=l44 sig_type=std_logic lab=GND}
+C {ipin.sym} -2810 40 0 0 {name=p_P2 lab=GND}
+C {ipin.sym} -2830 200 0 0 {name=p_Vdd_INV13 lab=Vdd_INV13}
+C {ipin.sym} -2830 260 0 0 {name=p_Vdd_INV14 lab=Vdd_INV14}
+C {ipin.sym} -2830 320 0 0 {name=p_Vdd_INV15 lab=Vdd_INV15}
+C {ipin.sym} -2830 380 0 0 {name=p_Vdd_INV16 lab=Vdd_INV16}
+C {ipin.sym} -2830 440 0 0 {name=p_Vdd_OR_S4 lab=Vdd_OR_S4}
+C {ipin.sym} -2830 500 0 0 {name=p_Vdd_AND1 lab=Vdd_AND1}
+C {ipin.sym} -2830 560 0 0 {name=p_Vdd_AND2 lab=Vdd_AND2}
+C {ipin.sym} -2830 620 0 0 {name=p_Vdd_AND3 lab=Vdd_AND3}
+C {ipin.sym} -2830 680 0 0 {name=p_Vdd_AND6 lab=Vdd_AND6}
+C {ipin.sym} -2830 740 0 0 {name=p_Vdd_AND_S5 lab=Vdd_AND_S5}
+C {ipin.sym} -2830 800 0 0 {name=p_Vdd_OR1 lab=Vdd_OR1}
+C {ipin.sym} -2830 860 0 0 {name=p_Vdd_OR2 lab=Vdd_OR2}
+C {ipin.sym} -2830 920 0 0 {name=p_Vdd_AND4 lab=Vdd_AND4}
+C {ipin.sym} -2830 980 0 0 {name=p_Vdd_AND5 lab=Vdd_AND5}
+C {ipin.sym} -2830 1040 0 0 {name=p_Vdd_AND7 lab=Vdd_AND7}
+C {ipin.sym} -2830 1100 0 0 {name=p_Vdd_AND_S7 lab=Vdd_AND_S7}
+C {ipin.sym} -2830 1160 0 0 {name=p_Vdd_AND_S1 lab=Vdd_AND_S1}
+C {ipin.sym} -2830 1220 0 0 {name=p_Vdd_AND_S2 lab=Vdd_AND_S2}
+C {ipin.sym} -2830 1280 0 0 {name=p_Vdd_AND_S3 lab=Vdd_AND_S3}
+C {ipin.sym} -2830 1340 0 0 {name=p_Vdd_OR_S6 lab=Vdd_OR_S6}
+C {ipin.sym} -2830 1400 0 0 {name=p_Vdd_AND_S9 lab=Vdd_AND_S9}
