@@ -1,0 +1,32 @@
+** sch_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_switch/cmos_cross_switch.sch
+.subckt cmos_cross_switch Vin_A Vin_C Vdd Vin gnd Vin_D Vin_B
+*.PININFO Vin:I Vin_A:B Vin_B:B Vin_C:B Vin_D:B Vdd:B gnd:B
+x5 Vdd Vin_A Vin gnd Vin_C cmos_switch
+x3 Vdd Vin_B Vin gnd Vin_D cmos_switch
+x2 Vdd Vin_B Vin gnd Vin_C cmos_neg_switch
+x1 Vdd Vin_A Vin gnd Vin_D cmos_neg_switch
+.ends
+
+* expanding   symbol:  cmos_switch.sym # of pins=5
+** sym_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_switch/cmos_switch.sym
+** sch_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_switch/cmos_switch.sch
+.subckt cmos_switch Vdd in Vin GND out
+*.PININFO Vdd:I Vin:I in:I out:I GND:I
+XM1 in Vin out GND nfet_05v0 L=0.7u W=2u nf=2
+XM2 out net1 in Vdd pfet_05v0 L=0.7u W=6u nf=6
+XM3 net1 Vin GND GND nfet_05v0 L=0.7u W=1u nf=1
+XM4 net1 Vin Vdd Vdd pfet_05v0 L=0.7u W=2.2u nf=2
+.ends
+
+
+* expanding   symbol:  cmos_neg_switch.sym # of pins=5
+** sym_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_switch/cmos_neg_switch.sym
+** sch_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_switch/cmos_neg_switch.sch
+.subckt cmos_neg_switch Vdd in Vin GND out
+*.PININFO Vdd:I Vin:I in:I out:I GND:I
+XM1 in net1 out GND nfet_05v0 L=0.7u W=2u nf=2
+XM2 out Vin in Vdd pfet_05v0 L=0.7u W=6u nf=6
+XM3 net1 Vin GND GND nfet_05v0 L=0.7u W=1u nf=1
+XM4 net1 Vin Vdd Vdd pfet_05v0 L=0.7u W=2.2u nf=1
+.ends
+

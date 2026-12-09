@@ -1,0 +1,47 @@
+
+Circuit 1 cell ppolyf_u_1k_6p0 and Circuit 2 cell ppolyf_u_1k_6p0 are black boxes.
+Warning: Equate pins:  cell ppolyf_u_1k_6p0 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell ppolyf_u_1k_6p0 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: ppolyf_u_1k_6p0                 |Circuit 2: ppolyf_u_1k_6p0                 
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes ppolyf_u_1k_6p0 and ppolyf_u_1k_6p0 are equivalent.
+Flattening unmatched subcell MG_ESD_protection_diode_nd2ps_06v0_XZ9LFE in circuit MG_ESD_protection (0)(5 instances)
+Flattening unmatched subcell MG_ESD_protection_diode_pd2nw_06v0_WSMRF6 in circuit MG_ESD_protection (0)(5 instances)
+Flattening unmatched subcell MG_ESD_protection_diode_pd2nw_06v0_QD74SH in circuit MG_ESD_protection (0)(1 instance)
+Flattening unmatched subcell MG_ESD_protection_ppolyf_u_1k_6p0_84E4CZ in circuit MG_ESD_protection (0)(1 instance)
+Flattening unmatched subcell MG_ESD_protection_diode_nd2ps_06v0_67PAP3 in circuit MG_ESD_protection (0)(1 instance)
+
+Class MG_ESD_protection (0):  Merged 8 parallel devices.
+Class MG_ESD_protection (1):  Merged 8 parallel devices.
+Subcircuit summary:
+Circuit 1: MG_ESD_protection               |Circuit 2: MG_ESD_protection               
+-------------------------------------------|-------------------------------------------
+diode_nd2ps_06v0 (6->2)                    |diode_nd2ps_06v0 (6->2)                    
+diode_pd2nw_06v0 (6->2)                    |diode_pd2nw_06v0 (6->2)                    
+ppolyf_u_1k_6p0 (1)                        |ppolyf_u_1k_6p0 (1)                        
+Number of devices: 5                       |Number of devices: 5                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: MG_ESD_protection               |Circuit 2: MG_ESD_protection               
+-------------------------------------------|-------------------------------------------
+Vdd                                        |Vdd                                        
+external_input_pin                         |external_input_pin                         
+pin_facing_input                           |pin_facing_input                           
+GND                                        |GND                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes MG_ESD_protection and MG_ESD_protection are equivalent.
+
+Final result: Circuits match uniquely.
+.

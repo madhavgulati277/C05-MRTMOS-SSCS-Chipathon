@@ -1,0 +1,38 @@
+* NGSPICE file created from MG_ESD_protection.ext - technology: gf180mcuD
+
+.subckt MG_ESD_protection_diode_nd2ps_06v0_XZ9LFE a_n2652_n242# a_n2500_n90#
+D0 a_n2652_n242# a_n2500_n90# diode_nd2ps_06v0 pj=51.8u area=22.5p
+.ends
+
+.subckt MG_ESD_protection_diode_pd2nw_06v0_WSMRF6 a_n2500_n90# w_n2676_n266#
+D0 a_n2500_n90# w_n2676_n266# diode_pd2nw_06v0 pj=51.8u area=22.5p
+.ends
+
+.subckt MG_ESD_protection_diode_pd2nw_06v0_QD74SH a_n1500_n90# w_n1676_n266#
+D0 a_n1500_n90# w_n1676_n266# diode_pd2nw_06v0 pj=31.8u area=13.5p
+.ends
+
+.subckt MG_ESD_protection_ppolyf_u_1k_6p0_84E4CZ a_n500_1000# a_n500_n1122# a_n712_n1334#
+X0 a_n500_1000# a_n500_n1122# a_n712_n1334# ppolyf_u_1k_6p0 r_width=5u r_length=10u
+.ends
+
+.subckt MG_ESD_protection_diode_nd2ps_06v0_67PAP3 a_n1652_n242# a_n1500_n90#
+D0 a_n1652_n242# a_n1500_n90# diode_nd2ps_06v0 pj=31.8u area=13.5p
+.ends
+
+.subckt MG_ESD_protection Vdd GND pin_facing_input external_input_pin
+Xdiode_nd2ps_06v0_XZ9LFE_0 GND external_input_pin MG_ESD_protection_diode_nd2ps_06v0_XZ9LFE
+Xdiode_nd2ps_06v0_XZ9LFE_1 GND external_input_pin MG_ESD_protection_diode_nd2ps_06v0_XZ9LFE
+Xdiode_pd2nw_06v0_WSMRF6_0 external_input_pin Vdd MG_ESD_protection_diode_pd2nw_06v0_WSMRF6
+Xdiode_nd2ps_06v0_XZ9LFE_2 GND external_input_pin MG_ESD_protection_diode_nd2ps_06v0_XZ9LFE
+Xdiode_pd2nw_06v0_WSMRF6_1 external_input_pin Vdd MG_ESD_protection_diode_pd2nw_06v0_WSMRF6
+Xdiode_pd2nw_06v0_WSMRF6_2 external_input_pin Vdd MG_ESD_protection_diode_pd2nw_06v0_WSMRF6
+Xdiode_nd2ps_06v0_XZ9LFE_3 GND external_input_pin MG_ESD_protection_diode_nd2ps_06v0_XZ9LFE
+Xdiode_nd2ps_06v0_XZ9LFE_4 GND external_input_pin MG_ESD_protection_diode_nd2ps_06v0_XZ9LFE
+Xdiode_pd2nw_06v0_WSMRF6_3 external_input_pin Vdd MG_ESD_protection_diode_pd2nw_06v0_WSMRF6
+Xdiode_pd2nw_06v0_QD74SH_0 pin_facing_input Vdd MG_ESD_protection_diode_pd2nw_06v0_QD74SH
+Xdiode_pd2nw_06v0_WSMRF6_4 external_input_pin Vdd MG_ESD_protection_diode_pd2nw_06v0_WSMRF6
+Xppolyf_u_1k_6p0_84E4CZ_0 pin_facing_input external_input_pin GND MG_ESD_protection_ppolyf_u_1k_6p0_84E4CZ
+Xdiode_nd2ps_06v0_67PAP3_0 GND pin_facing_input MG_ESD_protection_diode_nd2ps_06v0_67PAP3
+.ends
+

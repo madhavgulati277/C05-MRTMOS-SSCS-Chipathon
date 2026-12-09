@@ -1,22 +1,17 @@
-* SPICE3 file created from MG_ESD_protection.ext - technology: gf180mcuD
-
-.option scale=5n
-
-D0 GND external_input_pin diode_nd2ps_06v0 pj=10360 area=900000
-D1 GND external_input_pin diode_nd2ps_06v0 pj=10360 area=900000
-D2 external_input_pin Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D3 GND external_input_pin diode_nd2ps_06v0 pj=10360 area=900000
-D4 external_input_pin Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D5 external_input_pin Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D6 GND external_input_pin diode_nd2ps_06v0 pj=10360 area=900000
-D7 GND external_input_pin diode_nd2ps_06v0 pj=10360 area=900000
-D8 external_input_pin Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D9 pin_facing_input Vdd diode_pd2nw_06v0 pj=6360 area=540000
-D10 external_input_pin Vdd diode_pd2nw_06v0 pj=10360 area=900000
-X0 pin_facing_input external_input_pin GND ppolyf_u_1k_6p0 r_width=1000 r_length=2000
-D11 GND pin_facing_input diode_nd2ps_06v0 pj=6360 area=540000
-C0 Vdd pin_facing_input 5.34268f
-C1 external_input_pin Vdd 44.85186f
-C2 external_input_pin GND 59.50604f
-C3 pin_facing_input GND 14.4182f
-C4 Vdd GND 99.8007f
+** sch_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_ESD_protection/MG_ESD_protection.sch
+.subckt MG_ESD_protection Vdd external_input_pin pin_facing_input GND
+*.PININFO external_input_pin:I Vdd:I GND:I pin_facing_input:O
+D2 external_input_pin Vdd diode_pd2nw_06v0 area='25u * 0.9u ' pj='2*25u + 2*0.9u '
+XR2 pin_facing_input external_input_pin GND ppolyf_u_1k_6p0 r_width=5e-6 r_length=10e-6
+D1 GND external_input_pin diode_nd2ps_06v0 area='25u * 0.9u ' pj='2*25u + 2*0.9u '
+D3 GND pin_facing_input diode_nd2ps_06v0 area='15u * 0.9u ' pj='2*15u + 2*0.9u '
+D4 pin_facing_input Vdd diode_pd2nw_06v0 area='15u * 0.9u ' pj='2*15u + 2*0.9u '
+D5 external_input_pin Vdd diode_pd2nw_06v0 area='25u * 0.9u ' pj='2*25u + 2*0.9u '
+D6 GND external_input_pin diode_nd2ps_06v0 area='25u * 0.9u ' pj='2*25u + 2*0.9u '
+D11 external_input_pin Vdd diode_pd2nw_06v0 area='25u * 0.9u ' pj='2*25u + 2*0.9u '
+D12 GND external_input_pin diode_nd2ps_06v0 area='25u * 0.9u ' pj='2*25u + 2*0.9u '
+D7 external_input_pin Vdd diode_pd2nw_06v0 area='25u * 0.9u ' pj='2*25u + 2*0.9u '
+D8 GND external_input_pin diode_nd2ps_06v0 area='25u * 0.9u ' pj='2*25u + 2*0.9u '
+D9 external_input_pin Vdd diode_pd2nw_06v0 area='25u * 0.9u ' pj='2*25u + 2*0.9u '
+D10 GND external_input_pin diode_nd2ps_06v0 area='25u * 0.9u ' pj='2*25u + 2*0.9u '
+.ends

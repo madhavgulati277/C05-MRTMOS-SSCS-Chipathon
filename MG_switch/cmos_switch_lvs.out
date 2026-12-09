@@ -28,10 +28,10 @@ Circuit 1: nfet_05v0                       |Circuit 2: nfet_05v0
 ---------------------------------------------------------------------------------------
 Cell pin lists are equivalent.
 Device classes nfet_05v0 and nfet_05v0 are equivalent.
-Flattening unmatched subcell pfet_05v0_2VHNWJ in circuit cmos_switch (0)(1 instance)
-Flattening unmatched subcell nfet_05v0_ZZNR9W_MG_switch in circuit cmos_switch (0)(1 instance)
-Flattening unmatched subcell nfet_05v0_ZE6K9W in circuit cmos_switch (0)(1 instance)
-Flattening unmatched subcell pfet_05v0_M2W5S5 in circuit cmos_switch (0)(1 instance)
+Flattening unmatched subcell MG_switch_pfet_05v0_2VHNWJ in circuit cmos_switch (0)(1 instance)
+Flattening unmatched subcell MG_switch_nfet_05v0_ZZNR9W in circuit cmos_switch (0)(1 instance)
+Flattening unmatched subcell MG_switch_nfet_05v0_ZE6K9W in circuit cmos_switch (0)(1 instance)
+Flattening unmatched subcell MG_switch_pfet_05v0_M2W5S5 in circuit cmos_switch (0)(1 instance)
 
 Class cmos_switch (0):  Merged 7 parallel devices.
 Subcircuit summary:

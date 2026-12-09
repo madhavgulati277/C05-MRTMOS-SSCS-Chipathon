@@ -1,0 +1,55 @@
+* NGSPICE file created from MG_power_clamp_ESD.ext - technology: gf180mcuD
+
+.subckt MG_power_clamp_ESD Vdd GND
+X0 net8 net7 GND ppolyf_u_1k_6p0 r_width=2u r_length=60u
+X1 GND clamp Vdd GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X2 Vdd clamp GND GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X3 clamp net1 Vdd Vdd pfet_05v0 ad=1.8p pd=6.6u as=1.8p ps=6.6u w=6u l=0.9u
+X4 GND net1 clamp GND nfet_05v0 ad=1.8p pd=6.6u as=1.8p ps=6.6u w=6u l=0.9u
+X5 net1 GND cap_nmos_06v0 c_width=25u c_length=50u
+X6 Vdd net1 clamp Vdd pfet_05v0 ad=1.8p pd=6.6u as=1.8p ps=6.6u w=6u l=0.9u
+X7 net4 net5 GND ppolyf_u_1k_6p0 r_width=2u r_length=60u
+X8 GND clamp Vdd GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X9 Vdd clamp GND GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X10 net8 Vdd GND ppolyf_u_1k_6p0 r_width=2u r_length=60u
+X11 clamp net1 Vdd Vdd pfet_05v0 ad=1.8p pd=6.6u as=3.6p ps=13.2u w=6u l=0.9u
+X12 GND clamp Vdd GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X13 Vdd net1 clamp Vdd pfet_05v0 ad=1.8p pd=6.6u as=1.8p ps=6.6u w=6u l=0.9u
+X14 Vdd clamp GND GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X15 net6 net5 GND ppolyf_u_1k_6p0 r_width=2u r_length=60u
+X16 GND clamp Vdd GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X17 Vdd clamp GND GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X18 Vdd net1 clamp Vdd pfet_05v0 ad=1.8p pd=6.6u as=1.8p ps=6.6u w=6u l=0.9u
+X19 clamp net1 GND GND nfet_05v0 ad=1.8p pd=6.6u as=1.8p ps=6.6u w=6u l=0.9u
+X20 clamp net1 Vdd Vdd pfet_05v0 ad=1.8p pd=6.6u as=1.8p ps=6.6u w=6u l=0.9u
+X21 GND clamp Vdd GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X22 Vdd clamp GND GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X23 net6 net3 GND ppolyf_u_1k_6p0 r_width=2u r_length=60u
+X24 clamp net1 GND GND nfet_05v0 ad=1.8p pd=6.6u as=3.6p ps=13.2u w=6u l=0.9u
+X25 GND clamp Vdd GND nfet_05v0 ad=40p pd=53.2u as=20p ps=26.6u w=25u l=0.9u
+X26 GND clamp Vdd GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X27 clamp net1 Vdd Vdd pfet_05v0 ad=1.8p pd=6.6u as=1.8p ps=6.6u w=6u l=0.9u
+X28 Vdd clamp GND GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X29 GND clamp Vdd GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X30 GND clamp Vdd GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X31 GND net1 clamp GND nfet_05v0 ad=3.6p pd=13.2u as=1.8p ps=6.6u w=6u l=0.9u
+X32 Vdd clamp GND GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X33 GND clamp Vdd GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X34 Vdd net1 clamp Vdd pfet_05v0 ad=3.6p pd=13.2u as=1.8p ps=6.6u w=6u l=0.9u
+X35 net2 net3 GND ppolyf_u_1k_6p0 r_width=2u r_length=60u
+X36 GND clamp Vdd GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X37 Vdd clamp GND GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X38 net1 GND cap_nmos_06v0 c_width=25u c_length=50u
+X39 Vdd clamp GND GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X40 Vdd clamp GND GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X41 net2 net7 GND ppolyf_u_1k_6p0 r_width=2u r_length=60u
+X42 Vdd net1 clamp Vdd pfet_05v0 ad=1.8p pd=6.6u as=1.8p ps=6.6u w=6u l=0.9u
+X43 Vdd clamp GND GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X44 GND clamp Vdd GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X45 Vdd clamp GND GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X46 Vdd clamp GND GND nfet_05v0 ad=20p pd=26.6u as=40p ps=53.2u w=25u l=0.9u
+X47 net4 net1 GND ppolyf_u_1k_6p0 r_width=2u r_length=60u
+X48 GND clamp Vdd GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X49 clamp net1 Vdd Vdd pfet_05v0 ad=1.8p pd=6.6u as=1.8p ps=6.6u w=6u l=0.9u
+.ends
+

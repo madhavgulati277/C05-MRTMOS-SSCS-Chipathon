@@ -1,7 +1,7 @@
 magic
 tech gf180mcuD
 magscale 1 10
-timestamp 1788810448
+timestamp 1796821036
 << metal1 >>
 rect -5683 4303 4744 4906
 rect -5683 -500 -4903 4303
@@ -113,4 +113,12 @@ rlabel metal2 -1022 -491 6523 -202 1 Vin
 port 2 n analog input
 rlabel metal1 -7444 -876 -4903 -500 1 Vdd
 port 3 n power input
+rlabel metal2 -4815 -2527 -4585 3455 1 Vin_C
+port 4 n analog bidirectional
+rlabel metal2 -3046 3774 3899 4104 1 Vin_A
+port 5 n analog bidirectional
+rlabel metal2 3475 282 3927 2369 1 Vin_D
+port 6 n analog bidirectional
+rlabel metal2 -4771 -4162 2170 -3832 1 Vin_B
+port 7 n analog bidirectional
 << end >>

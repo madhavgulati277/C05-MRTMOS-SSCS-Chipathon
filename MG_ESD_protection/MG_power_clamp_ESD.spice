@@ -1,0 +1,41 @@
+** sch_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_ESD_protection/MG_power_clamp_ESD.sch
+.subckt MG_power_clamp_ESD Vdd GND
+*.PININFO Vdd:I GND:I
+XC1 net1 GND cap_nmos_06v0 c_width=50e-6 c_length=50e-6
+XMM_clamp3 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+XMM_clamp1 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+XMM_clamp2 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+XMM_clamp4 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+XMM_clamp5 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+XMM_clamp6 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+XMM_clamp7 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+XMM_clamp8 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+XMM_clamp9 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+XMM_clamp10 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+XMM_clamp11 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+XMM_clamp12 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+XR5 net2 net3 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=6e-5
+XMM_clamp13 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+XMM_clamp14 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+XMM_clamp15 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+XMM_clamp16 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+XMM_clamp17 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+XMM_clamp18 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+XMM_clamp19 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+XMM_clamp20 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+XMM_clamp21 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+XMM_clamp22 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+XMM_clamp23 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+XMM_clamp24 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+XMM_p2 clamp net1 Vdd Vdd pfet_05v0 L=0.9u W=60u nf=10
+XMM_n2 clamp net1 GND GND nfet_05v0 L=0.9u W=24u nf=4
+XR1 net4 net1 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=6e-5
+XR2 net5 net4 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=6e-5
+XR3 net6 net5 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=6e-5
+XR4 net3 net6 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=6e-5
+XR6 net7 net2 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=6e-5
+XR7 net8 net7 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=6e-5
+XR8 Vdd net8 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=6e-5
+XMM_clamp25 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+XMM_clamp26 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+.ends

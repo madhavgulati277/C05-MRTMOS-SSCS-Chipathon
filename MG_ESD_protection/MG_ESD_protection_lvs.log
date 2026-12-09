@@ -1,0 +1,68 @@
+Netgen 1.5.318 compiled on Thu Apr 16 09:02:45 PM CEST 2026
+Warning: netgen command 'format' use fully-qualified name '::netgen::format'
+Warning: netgen command 'global' use fully-qualified name '::netgen::global'
+Reading netlist file MG_ESD_protection_layout.spice for MG_ESD_protection_layout.spice MG_ESD_protection
+Call to undefined subcircuit ppolyf_u_1k_6p0
+Creating placeholder cell definition.
+Reading netlist file MG_ESD_protection.spice for MG_ESD_protection.spice MG_ESD_protection
+Call to undefined subcircuit ppolyf_u_1k_6p0
+Creating placeholder cell definition.
+
+Reading setup file /foss/pdks/gf180mcuD/libs.tech/netgen/gf180mcuD_setup.tcl
+
+Model ppolyf_u_1k_6p0 pin 1 == 2
+No property par1 found for device ppolyf_u_1k_6p0
+No property pm found for device ppolyf_u_1k_6p0
+No property par found for device ppolyf_u_1k_6p0
+No property r found for device ppolyf_u_1k_6p0
+Model ppolyf_u_1k_6p0 pin 1 == 2
+No property par1 found for device ppolyf_u_1k_6p0
+No property pm found for device ppolyf_u_1k_6p0
+No property par found for device ppolyf_u_1k_6p0
+No property r found for device ppolyf_u_1k_6p0
+No property par1 found for device diode_nd2ps_06v0
+No property par1 found for device diode_nd2ps_06v0
+No property par1 found for device diode_pd2nw_06v0
+No property par1 found for device diode_pd2nw_06v0
+Comparison output logged to file MG_ESD_protection_lvs.out
+Logging to file "MG_ESD_protection_lvs.out" enabled
+Circuit ppolyf_u_1k_6p0 contains no devices.
+
+Contents of circuit 1:  Circuit: 'MG_ESD_protection'
+Circuit MG_ESD_protection contains 13 device instances.
+  Class: ppolyf_u_1k_6p0       instances:   1
+  Class: diode_pd2nw_06v0      instances:   6
+  Class: diode_nd2ps_06v0      instances:   6
+Circuit contains 4 nets.
+Contents of circuit 2:  Circuit: 'MG_ESD_protection'
+Circuit MG_ESD_protection contains 13 device instances.
+  Class: ppolyf_u_1k_6p0       instances:   1
+  Class: diode_pd2nw_06v0      instances:   6
+  Class: diode_nd2ps_06v0      instances:   6
+Circuit contains 4 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'MG_ESD_protection'
+Circuit MG_ESD_protection contains 5 device instances.
+  Class: ppolyf_u_1k_6p0       instances:   1
+  Class: diode_pd2nw_06v0      instances:   2
+  Class: diode_nd2ps_06v0      instances:   2
+Circuit contains 4 nets.
+Contents of circuit 2:  Circuit: 'MG_ESD_protection'
+Circuit MG_ESD_protection contains 5 device instances.
+  Class: ppolyf_u_1k_6p0       instances:   1
+  Class: diode_pd2nw_06v0      instances:   2
+  Class: diode_nd2ps_06v0      instances:   2
+Circuit contains 4 nets.
+
+Circuit 1 contains 5 devices, Circuit 2 contains 5 devices.
+Circuit 1 contains 4 nets,    Circuit 2 contains 4 nets.
+
+
+Final result: 
+Circuits match uniquely.
+.
+Logging to file "MG_ESD_protection_lvs.out" disabled
+LVS Done.
