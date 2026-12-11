@@ -214,73 +214,200 @@ spiceprefix=X
 m=1}
 C {symbols/ppolyf_u_1k_6p0.sym} -80 -230 0 0 {name=R1
 W=2e-6
-L=100e-6
+L=200e-6
 model=ppolyf_u_1k_6p0
 spiceprefix=X
 m=1}
 C {symbols/ppolyf_u_1k_6p0.sym} -130 -230 0 0 {name=R2
 W=2e-6
-L=100e-6
+L=200e-6
 model=ppolyf_u_1k_6p0
 spiceprefix=X
 m=1}
 C {symbols/ppolyf_u_1k_6p0.sym} -250 -230 0 0 {name=R3
 W=2e-6
-L=100e-6
+L=200e-6
 model=ppolyf_u_1k_6p0
 spiceprefix=X
 m=1}
 C {symbols/ppolyf_u_1k_6p0.sym} -30 -120 0 0 {name=R4
 W=2e-6
-L=100e-6
+L=200e-6
 model=ppolyf_u_1k_6p0
 spiceprefix=X
 m=1}
 C {symbols/ppolyf_u_1k_6p0.sym} -70 -120 0 1 {name=R5
 W=2e-6
-L=100e-6
+L=200e-6
 model=ppolyf_u_1k_6p0
 spiceprefix=X
 m=1}
 C {symbols/ppolyf_u_1k_6p0.sym} -190 -120 0 0 {name=R6
 W=2e-6
-L=100e-6
+L=200e-6
 model=ppolyf_u_1k_6p0
 spiceprefix=X
 m=1}
 C {symbols/ppolyf_u_1k_6p0.sym} -230 -120 0 1 {name=R7
 W=2e-6
-L=100e-6
+L=200e-6
 model=ppolyf_u_1k_6p0
 spiceprefix=X
 m=1}
 C {symbols/ppolyf_u_1k_6p0.sym} -340 -120 0 0 {name=R8
 W=2e-6
-L=100e-6
+L=200e-6
 model=ppolyf_u_1k_6p0
 spiceprefix=X
 m=1}
 C {symbols/ppolyf_u_1k_6p0.sym} -380 -120 0 1 {name=R9
 W=2e-6
-L=100e-6
+L=200e-6
 model=ppolyf_u_1k_6p0
 spiceprefix=X
 m=1}
 C {symbols/ppolyf_u_1k_6p0.sym} -500 -120 0 0 {name=R10
 W=2e-6
-L=100e-6
+L=200e-6
 model=ppolyf_u_1k_6p0
 spiceprefix=X
 m=1}
-C {symbols/cap_nmos_06v0.sym} -110 -400 1 0 {name=C1
+C {symbols/cap_nmos_06v0_b.sym} -110 -400 3 0 {name=C1
 W=30e-6
 L=30e-6
-model=cap_nmos_06v0
+model=cap_nmos_06v0_b
 spiceprefix=X
 m=1}
-C {symbols/cap_nmos_06v0.sym} -30 -360 1 0 {name=C2
+C {symbols/cap_nmos_06v0_b.sym} -30 -360 3 0 {name=C2
 W=30e-6
 L=30e-6
-model=cap_nmos_06v0
+model=cap_nmos_06v0_b
 spiceprefix=X
 m=1}
+C {lab_pin.sym} -150 -230 0 0 {name=l1 sig_type=std_logic lab=GND}
+C {symbols/ppolyf_u_1k_6p0.sym} -500 100 0 0 {name=RD1
+W=2e-6
+L=200e-6
+model=ppolyf_u_1k_6p0
+spiceprefix=X
+m=1}
+C {lab_pin.sym} -500 70 0 0 {name=l2 sig_type=std_logic lab=GND}
+C {lab_pin.sym} -500 130 0 0 {name=l3 sig_type=std_logic lab=GND}
+C {lab_pin.sym} -520 100 0 0 {name=l4 sig_type=std_logic lab=GND}
+C {symbols/ppolyf_u_1k_6p0.sym} -400 100 0 0 {name=RD2
+W=2e-6
+L=200e-6
+model=ppolyf_u_1k_6p0
+spiceprefix=X
+m=1}
+C {lab_pin.sym} -400 70 0 0 {name=l5 sig_type=std_logic lab=GND}
+C {lab_pin.sym} -400 130 0 0 {name=l6 sig_type=std_logic lab=GND}
+C {lab_pin.sym} -420 100 0 0 {name=l7 sig_type=std_logic lab=GND}
+C {symbols/ppolyf_u_1k_6p0.sym} -300 100 0 0 {name=RD3
+W=2e-6
+L=200e-6
+model=ppolyf_u_1k_6p0
+spiceprefix=X
+m=1}
+C {lab_pin.sym} -300 70 0 0 {name=l8 sig_type=std_logic lab=GND}
+C {lab_pin.sym} -300 130 0 0 {name=l9 sig_type=std_logic lab=GND}
+C {lab_pin.sym} -320 100 0 0 {name=l10 sig_type=std_logic lab=GND}
+C {symbols/ppolyf_u_1k_6p0.sym} -200 100 0 0 {name=RD4
+W=2e-6
+L=200e-6
+model=ppolyf_u_1k_6p0
+spiceprefix=X
+m=1}
+C {lab_pin.sym} -200 70 0 0 {name=l11 sig_type=std_logic lab=GND}
+C {lab_pin.sym} -200 130 0 0 {name=l12 sig_type=std_logic lab=GND}
+C {lab_pin.sym} -220 100 0 0 {name=l13 sig_type=std_logic lab=GND}
+C {symbols/ppolyf_u_1k_6p0.sym} -100 100 0 0 {name=RD5
+W=2e-6
+L=200e-6
+model=ppolyf_u_1k_6p0
+spiceprefix=X
+m=1}
+C {lab_pin.sym} -100 70 0 0 {name=l14 sig_type=std_logic lab=GND}
+C {lab_pin.sym} -100 130 0 0 {name=l15 sig_type=std_logic lab=GND}
+C {lab_pin.sym} -120 100 0 0 {name=l16 sig_type=std_logic lab=GND}
+C {symbols/ppolyf_u_1k_6p0.sym} 0 100 0 0 {name=RD6
+W=2e-6
+L=200e-6
+model=ppolyf_u_1k_6p0
+spiceprefix=X
+m=1}
+C {lab_pin.sym} 0 70 0 0 {name=l17 sig_type=std_logic lab=dmy_open1}
+C {lab_pin.sym} 0 130 0 0 {name=l18 sig_type=std_logic lab=dmy_open2}
+C {lab_pin.sym} -20 100 0 0 {name=l19 sig_type=std_logic lab=GND}
+C {/foss/pdks/ciel/gf180mcu/versions/7b70722e33c03fcb5dabcf4d479fb0822d9251c9/gf180mcuD/libs.tech/xschem/symbols/pfet_05v0.sym} 150 250 0 0 {name=MD1
+L=0.7u
+W=2u
+nf=1
+m=1
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=pfet_05v0
+spiceprefix=X
+}
+C {lab_pin.sym} 170 280 0 0 {name=l20 sig_type=std_logic lab=Vdd}
+C {lab_pin.sym} 130 250 0 0 {name=l21 sig_type=std_logic lab=Vdd}
+C {lab_pin.sym} 170 220 0 0 {name=l22 sig_type=std_logic lab=Vdd}
+C {lab_pin.sym} 170 250 0 0 {name=l23 sig_type=std_logic lab=Vdd}
+C {/foss/pdks/ciel/gf180mcu/versions/7b70722e33c03fcb5dabcf4d479fb0822d9251c9/gf180mcuD/libs.tech/xschem/symbols/pfet_05v0.sym} 250 250 0 0 {name=MD2
+L=0.7u
+W=2u
+nf=1
+m=1
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=pfet_05v0
+spiceprefix=X
+}
+C {lab_pin.sym} 270 280 0 0 {name=l24 sig_type=std_logic lab=Vdd}
+C {lab_pin.sym} 230 250 0 0 {name=l25 sig_type=std_logic lab=Vdd}
+C {lab_pin.sym} 270 220 0 0 {name=l26 sig_type=std_logic lab=Vdd}
+C {lab_pin.sym} 270 250 0 0 {name=l27 sig_type=std_logic lab=Vdd}
+C {/foss/pdks/ciel/gf180mcu/versions/7b70722e33c03fcb5dabcf4d479fb0822d9251c9/gf180mcuD/libs.tech/xschem/symbols/pfet_05v0.sym} 350 250 0 0 {name=MD3
+L=1u
+W=3u
+nf=1
+m=1
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=pfet_05v0
+spiceprefix=X
+}
+C {lab_pin.sym} 370 280 0 0 {name=l28 sig_type=std_logic lab=Vout}
+C {lab_pin.sym} 330 250 0 0 {name=l29 sig_type=std_logic lab=Vout}
+C {lab_pin.sym} 370 220 0 0 {name=l30 sig_type=std_logic lab=Vout}
+C {lab_pin.sym} 370 250 0 0 {name=l31 sig_type=std_logic lab=Vout}
+C {/foss/pdks/ciel/gf180mcu/versions/7b70722e33c03fcb5dabcf4d479fb0822d9251c9/gf180mcuD/libs.tech/xschem/symbols/pfet_05v0.sym} 450 250 0 0 {name=MD4
+L=1u
+W=3u
+nf=1
+m=1
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=pfet_05v0
+spiceprefix=X
+}
+C {lab_pin.sym} 470 280 0 0 {name=l32 sig_type=std_logic lab=Vout}
+C {lab_pin.sym} 430 250 0 0 {name=l33 sig_type=std_logic lab=Vout}
+C {lab_pin.sym} 470 220 0 0 {name=l34 sig_type=std_logic lab=Vout}
+C {lab_pin.sym} 470 250 0 0 {name=l35 sig_type=std_logic lab=Vout}

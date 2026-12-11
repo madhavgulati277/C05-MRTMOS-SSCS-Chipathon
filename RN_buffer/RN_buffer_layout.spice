@@ -1,0 +1,86 @@
+* NGSPICE file created from RN_buffer.ext - technology: gf180mcuD
+
+.subckt RN_buffer_ppolyf_u_1k_6p0_XM9FDM a_n434_n20348# a_n200_n20122# a_n200_20000#
+X0 a_n200_20000# a_n200_n20122# a_n434_n20348# ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+.ends
+
+.subckt RN_buffer_pfet_05v0_V5ACYY w_n2267_n478# a_356_n383# a_556_n300# a_252_n300#
++ a_52_n383# a_1268_n383# a_1468_n300# a_n1556_n300# a_964_n383# a_n556_n383# a_1164_n300#
++ a_660_n383# a_n1468_n383# a_n356_n300# a_n1268_n300# a_n252_n383# a_860_n300# a_n1164_n383#
++ a_n52_n300# a_n964_n300# a_n860_n383# a_n660_n300#
+X0 a_n356_n300# a_n556_n383# a_n660_n300# w_n2267_n478# pfet_05v0 ad=0.78p pd=3.52u as=0.78p ps=3.52u w=3u l=1u
+X1 a_n1268_n300# a_n1468_n383# a_n1556_n300# w_n2267_n478# pfet_05v0 ad=0.78p pd=3.52u as=1.32p ps=6.88u w=3u l=1u
+X2 a_1164_n300# a_964_n383# a_860_n300# w_n2267_n478# pfet_05v0 ad=0.78p pd=3.52u as=0.78p ps=3.52u w=3u l=1u
+X3 a_n660_n300# a_n860_n383# a_n964_n300# w_n2267_n478# pfet_05v0 ad=0.78p pd=3.52u as=0.78p ps=3.52u w=3u l=1u
+X4 a_1468_n300# a_1268_n383# a_1164_n300# w_n2267_n478# pfet_05v0 ad=1.32p pd=6.88u as=0.78p ps=3.52u w=3u l=1u
+X5 a_556_n300# a_356_n383# a_252_n300# w_n2267_n478# pfet_05v0 ad=0.78p pd=3.52u as=0.78p ps=3.52u w=3u l=1u
+X6 a_252_n300# a_52_n383# a_n52_n300# w_n2267_n478# pfet_05v0 ad=0.78p pd=3.52u as=0.78p ps=3.52u w=3u l=1u
+X7 a_n52_n300# a_n252_n383# a_n356_n300# w_n2267_n478# pfet_05v0 ad=0.78p pd=3.52u as=0.78p ps=3.52u w=3u l=1u
+X8 a_n964_n300# a_n1164_n383# a_n1268_n300# w_n2267_n478# pfet_05v0 ad=0.78p pd=3.52u as=0.78p ps=3.52u w=3u l=1u
+X9 a_860_n300# a_660_n383# a_556_n300# w_n2267_n478# pfet_05v0 ad=0.78p pd=3.52u as=0.78p ps=3.52u w=3u l=1u
+.ends
+
+.subckt RN_buffer_pfet_05v0_FFMYWC a_n158_n200# a_n70_n292# w_n649_n378# a_70_n200#
+X0 a_70_n200# a_n70_n292# a_n158_n200# w_n649_n378# pfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=0.7u
+.ends
+
+.subckt RN_buffer_pfet_05v0_KAFUQX a_n52_n200# w_n648_n756# a_296_n263# a_52_n263#
++ a_436_n200# a_192_n200# a_n436_n263# a_n524_n200# a_n192_n263# a_n296_n200#
+X0 a_192_n200# a_52_n263# a_n52_n200# w_n648_n756# pfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=0.7u
+X1 a_n52_n200# a_n192_n263# a_n296_n200# w_n648_n756# pfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=0.7u
+X2 a_n296_n200# a_n436_n263# a_n524_n200# w_n648_n756# pfet_05v0 ad=0.52p pd=2.52u as=0.88p ps=4.88u w=2u l=0.7u
+X3 a_436_n200# a_296_n263# a_192_n200# w_n648_n756# pfet_05v0 ad=0.88p pd=4.88u as=0.52p ps=2.52u w=2u l=0.7u
+.ends
+
+.subckt RN_buffer_pfet_05v0_Z5N35L a_n188_n300# w_n274_n478# a_n100_n392# a_100_n300#
+X0 a_100_n300# a_n100_n392# a_n188_n300# w_n274_n478# pfet_05v0 ad=1.32p pd=6.88u as=1.32p ps=6.88u w=3u l=1u
+.ends
+
+.subckt RN_buffer_nmoscap_6p0_SBPANC w_n3120_n3124# a_n3000_n3092#
+X0 a_n3000_n3092# w_n3120_n3124# cap_nmos_06v0_b c_width=30u c_length=30u
+.ends
+
+.subckt RN_buffer Vdd GND Vout Vin
+Xppolyf_u_1k_6p0_XM9FDM_21 GND GND GND RN_buffer_ppolyf_u_1k_6p0_XM9FDM
+Xppolyf_u_1k_6p0_XM9FDM_10 GND Vdd m1_n3850_2490# RN_buffer_ppolyf_u_1k_6p0_XM9FDM
+Xppolyf_u_1k_6p0_XM9FDM_22 GND GND GND RN_buffer_ppolyf_u_1k_6p0_XM9FDM
+Xppolyf_u_1k_6p0_XM9FDM_11 GND m1_n44050_1350# m1_n3850_2490# RN_buffer_ppolyf_u_1k_6p0_XM9FDM
+Xppolyf_u_1k_6p0_XM9FDM_23 GND GND GND RN_buffer_ppolyf_u_1k_6p0_XM9FDM
+Xppolyf_u_1k_6p0_XM9FDM_12 GND m1_n44050_1350# m1_580_3940# RN_buffer_ppolyf_u_1k_6p0_XM9FDM
+Xppolyf_u_1k_6p0_XM9FDM_13 GND m1_n44060_n2940# m1_580_3940# RN_buffer_ppolyf_u_1k_6p0_XM9FDM
+Xppolyf_u_1k_6p0_XM9FDM_24 GND GND GND RN_buffer_ppolyf_u_1k_6p0_XM9FDM
+Xppolyf_u_1k_6p0_XM9FDM_0 GND m1_7780_2360# Vdd RN_buffer_ppolyf_u_1k_6p0_XM9FDM
+Xppolyf_u_1k_6p0_XM9FDM_14 GND m1_n44060_n2940# m1_n3850_n3950# RN_buffer_ppolyf_u_1k_6p0_XM9FDM
+Xppolyf_u_1k_6p0_XM9FDM_25 GND ppolyf_u_1k_6p0_XM9FDM_25/a_n200_n20122# m1_47910_n9270#
++ RN_buffer_ppolyf_u_1k_6p0_XM9FDM
+Xppolyf_u_1k_6p0_XM9FDM_1 GND m1_7780_2360# m1_47950_1340# RN_buffer_ppolyf_u_1k_6p0_XM9FDM
+Xppolyf_u_1k_6p0_XM9FDM_15 GND m1_n44050_n5070# m1_n3850_n3950# RN_buffer_ppolyf_u_1k_6p0_XM9FDM
+Xppolyf_u_1k_6p0_XM9FDM_2 GND m1_7780_410# m1_47950_n550# RN_buffer_ppolyf_u_1k_6p0_XM9FDM
+Xppolyf_u_1k_6p0_XM9FDM_17 GND m1_n44060_n7250# m1_n3860_n6140# RN_buffer_ppolyf_u_1k_6p0_XM9FDM
+Xppolyf_u_1k_6p0_XM9FDM_16 GND m1_n44050_n5070# m1_n3860_n6140# RN_buffer_ppolyf_u_1k_6p0_XM9FDM
+Xppolyf_u_1k_6p0_XM9FDM_3 GND m1_7780_410# m1_47950_1340# RN_buffer_ppolyf_u_1k_6p0_XM9FDM
+Xppolyf_u_1k_6p0_XM9FDM_18 GND m1_n44060_n7250# m1_n3860_n8300# RN_buffer_ppolyf_u_1k_6p0_XM9FDM
+Xpfet_05v0_V5ACYY_0 Vout Vin GND Vout Vin Vin Vout Vout Vin Vin GND Vin Vin Vout GND
++ Vin Vout Vin GND Vout Vin GND RN_buffer_pfet_05v0_V5ACYY
+Xppolyf_u_1k_6p0_XM9FDM_4 GND m1_7770_n8290# m1_47960_n7310# RN_buffer_ppolyf_u_1k_6p0_XM9FDM
+Xppolyf_u_1k_6p0_XM9FDM_19 GND GND m1_n3860_n8300# RN_buffer_ppolyf_u_1k_6p0_XM9FDM
+Xppolyf_u_1k_6p0_XM9FDM_5 GND m1_7770_n6300# m1_47960_n7310# RN_buffer_ppolyf_u_1k_6p0_XM9FDM
+XXM1 Vout Vin GND Vout Vin Vin Vout Vout Vin Vin GND Vin Vin Vout GND Vin Vout Vin
++ GND Vout Vin GND RN_buffer_pfet_05v0_V5ACYY
+Xppolyf_u_1k_6p0_XM9FDM_6 GND m1_7770_n6300# m1_47960_n5360# RN_buffer_ppolyf_u_1k_6p0_XM9FDM
+Xppolyf_u_1k_6p0_XM9FDM_8 GND Vin m1_47950_n550# RN_buffer_ppolyf_u_1k_6p0_XM9FDM
+Xppolyf_u_1k_6p0_XM9FDM_7 GND Vin m1_47960_n5360# RN_buffer_ppolyf_u_1k_6p0_XM9FDM
+Xppolyf_u_1k_6p0_XM9FDM_9 GND m1_7770_n8290# GND RN_buffer_ppolyf_u_1k_6p0_XM9FDM
+Xpfet_05v0_FFMYWC_0 Vdd Vdd Vdd Vdd RN_buffer_pfet_05v0_FFMYWC
+Xpfet_05v0_KAFUQX_0 Vdd Vdd m1_580_3940# m1_580_3940# Vdd Vout m1_580_3940# Vdd m1_580_3940#
++ Vout RN_buffer_pfet_05v0_KAFUQX
+Xpfet_05v0_FFMYWC_1 Vdd Vdd Vdd Vdd RN_buffer_pfet_05v0_FFMYWC
+Xpfet_05v0_KAFUQX_2 Vdd Vdd m1_580_3940# m1_580_3940# Vdd Vout m1_580_3940# Vdd m1_580_3940#
++ Vout RN_buffer_pfet_05v0_KAFUQX
+Xpfet_05v0_Z5N35L_0 Vout Vout Vout Vout RN_buffer_pfet_05v0_Z5N35L
+Xpfet_05v0_Z5N35L_1 Vout Vout Vout Vout RN_buffer_pfet_05v0_Z5N35L
+Xnmoscap_6p0_SBPANC_0 Vdd GND RN_buffer_nmoscap_6p0_SBPANC
+Xnmoscap_6p0_SBPANC_1 m1_580_3940# GND RN_buffer_nmoscap_6p0_SBPANC
+Xppolyf_u_1k_6p0_XM9FDM_20 GND GND GND RN_buffer_ppolyf_u_1k_6p0_XM9FDM
+.ends
+

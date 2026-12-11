@@ -1,0 +1,40 @@
+** sch_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/RN_buffer/RN_buffer.sch
+.subckt RN_buffer Vdd Vout Vin GND
+*.PININFO Vdd:I GND:I Vin:B Vout:B
+XM1 GND Vin Vout Vout pfet_05v0 L=1u W=30u nf=10
+XM2 Vout net3 Vdd Vdd pfet_05v0 L=0.7u W=8u nf=4
+XM3 GND Vin Vout Vout pfet_05v0 L=1u W=30u nf=10
+XM4 Vout net3 Vdd Vdd pfet_05v0 L=0.7u W=8u nf=4
+XR11 net10 Vdd GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XR12 net10 net11 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XR13 net12 net11 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XR14 net12 net13 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XR15 Vin net13 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XR16 GND net17 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XR17 net16 net17 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XR18 net16 net15 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XR19 net14 net15 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XR20 net14 Vin GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XR1 net3 net1 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XR2 net2 net1 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XR3 net2 Vdd GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XR4 net4 net3 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XR5 net4 net5 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XR6 net6 net5 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XR7 net6 net7 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XR8 net8 net7 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XR9 net8 net9 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XR10 GND net9 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XC1 GND Vdd cap_nmos_06v0_b c_width=30e-6 c_length=30e-6
+XC2 GND net3 cap_nmos_06v0_b c_width=30e-6 c_length=30e-6
+XRD1 GND GND GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XRD2 GND GND GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XRD3 GND GND GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XRD4 GND GND GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XRD5 GND GND GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XRD6 dmy_open2 dmy_open1 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XMD1 Vdd Vdd Vdd Vdd pfet_05v0 L=0.7u W=2u nf=1
+XMD2 Vdd Vdd Vdd Vdd pfet_05v0 L=0.7u W=2u nf=1
+XMD3 Vout Vout Vout Vout pfet_05v0 L=1u W=3u nf=1
+XMD4 Vout Vout Vout Vout pfet_05v0 L=1u W=3u nf=1
+.ends
