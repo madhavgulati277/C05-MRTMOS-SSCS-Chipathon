@@ -1,0 +1,107 @@
+* NGSPICE file created from MG_6T_OTA_Layout.ext - technology: gf180mcuD
+
+.subckt MG_6T_OTA_nfet_05v0_37MYH2 a_125_n200# a_n213_n200# a_n125_n256# VSUBS
+X0 a_125_n200# a_n125_n256# a_n213_n200# VSUBS nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=1.25u
+.ends
+
+.subckt MG_6T_OTA_ppolyf_u_1k_6p0_E84NSY a_n412_n8334# a_n200_8000# a_n200_n8122#
+X0 a_n200_8000# a_n200_n8122# a_n412_n8334# ppolyf_u_1k_6p0 r_width=2u r_length=80u
+.ends
+
+.subckt MG_6T_OTA_pfet_05v0_YY6U8W a_n2068_n176# a_n3076_n176# a_n956_n232# a_1060_n232#
++ a_1964_n176# a_556_n232# a_n1964_n232# a_2972_n176# a_n2972_n232# a_n52_n176# a_2468_n176#
++ a_n2468_n232# w_n3650_n354# a_3476_n176# a_n1060_n176# a_n3564_n176# a_n3476_n232#
++ a_452_n176# a_1564_n232# a_2572_n232# a_n452_n232# a_n556_n176# a_2068_n232# a_1460_n176#
++ a_3076_n232# a_n1460_n232# a_n1564_n176# a_956_n176# a_n2572_n176# a_52_n232#
+X0 a_1964_n176# a_1564_n232# a_1460_n176# w_n3650_n354# pfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=2u
+X1 a_2468_n176# a_2068_n232# a_1964_n176# w_n3650_n354# pfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=2u
+X2 a_452_n176# a_52_n232# a_n52_n176# w_n3650_n354# pfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=2u
+X3 a_2972_n176# a_2572_n232# a_2468_n176# w_n3650_n354# pfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=2u
+X4 a_956_n176# a_556_n232# a_452_n176# w_n3650_n354# pfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=2u
+X5 a_1460_n176# a_1060_n232# a_956_n176# w_n3650_n354# pfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=2u
+X6 a_3476_n176# a_3076_n232# a_2972_n176# w_n3650_n354# pfet_05v0 ad=0.88p pd=4.88u as=0.52p ps=2.52u w=2u l=2u
+X7 a_n1564_n176# a_n1964_n232# a_n2068_n176# w_n3650_n354# pfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=2u
+X8 a_n1060_n176# a_n1460_n232# a_n1564_n176# w_n3650_n354# pfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=2u
+X9 a_n2572_n176# a_n2972_n232# a_n3076_n176# w_n3650_n354# pfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=2u
+X10 a_n2068_n176# a_n2468_n232# a_n2572_n176# w_n3650_n354# pfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=2u
+X11 a_n556_n176# a_n956_n232# a_n1060_n176# w_n3650_n354# pfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=2u
+X12 a_n3076_n176# a_n3476_n232# a_n3564_n176# w_n3650_n354# pfet_05v0 ad=0.52p pd=2.52u as=0.88p ps=4.88u w=2u l=2u
+X13 a_n52_n176# a_n452_n232# a_n556_n176# w_n3650_n354# pfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=2u
+.ends
+
+.subckt MG_6T_OTA_nfet_05v0_DT85VJ a_n1114_n126# a_n760_n126# a_n302_n182# a_302_n126#
++ a_n656_n182# a_656_n126# a_760_n182# a_1114_n182# a_n52_n126# a_n406_n126# a_n1010_n182#
++ a_n1364_n182# a_1364_n126# a_1010_n126# a_n1452_n126# a_406_n182# a_52_n182# VSUBS
+X0 a_n52_n126# a_n302_n182# a_n406_n126# VSUBS nfet_05v0 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.25u
+X1 a_1364_n126# a_1114_n182# a_1010_n126# VSUBS nfet_05v0 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.25u
+X2 a_n1114_n126# a_n1364_n182# a_n1452_n126# VSUBS nfet_05v0 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.25u
+X3 a_n760_n126# a_n1010_n182# a_n1114_n126# VSUBS nfet_05v0 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.25u
+X4 a_656_n126# a_406_n182# a_302_n126# VSUBS nfet_05v0 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.25u
+X5 a_1010_n126# a_760_n182# a_656_n126# VSUBS nfet_05v0 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.25u
+X6 a_n406_n126# a_n656_n182# a_n760_n126# VSUBS nfet_05v0 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.25u
+X7 a_302_n126# a_52_n182# a_n52_n126# VSUBS nfet_05v0 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.25u
+.ends
+
+.subckt MG_6T_OTA_nmoscap_6p0_Q5BHEH a_n3700_n3756# w_n3820_n3824#
+X0 a_n3700_n3756# w_n3820_n3824# cap_nmos_06v0_b c_width=37u c_length=37u
+.ends
+
+.subckt MG_6T_OTA_nfet_05v0_HMNUDZ a_n302_n182# a_302_n126# a_n656_n182# a_656_n126#
++ a_n52_n126# a_n406_n126# a_n744_n126# a_406_n182# a_52_n182# VSUBS
+X0 a_n52_n126# a_n302_n182# a_n406_n126# VSUBS nfet_05v0 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.25u
+X1 a_656_n126# a_406_n182# a_302_n126# VSUBS nfet_05v0 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.25u
+X2 a_n406_n126# a_n656_n182# a_n744_n126# VSUBS nfet_05v0 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.25u
+X3 a_302_n126# a_52_n182# a_n52_n126# VSUBS nfet_05v0 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.25u
+.ends
+
+.subckt MG_6T_OTA_nfet_05v0_6F38LB a_964_n232# a_n556_n232# a_660_n232# a_1164_n176#
++ a_n356_n176# a_n1252_n176# a_n252_n232# a_n1164_n232# a_860_n176# a_n52_n176# a_n860_n232#
++ a_n964_n176# a_n660_n176# a_356_n232# a_556_n176# a_52_n232# a_252_n176# VSUBS
+X0 a_252_n176# a_52_n232# a_n52_n176# VSUBS nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1u
+X1 a_n52_n176# a_n252_n232# a_n356_n176# VSUBS nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1u
+X2 a_n964_n176# a_n1164_n232# a_n1252_n176# VSUBS nfet_05v0 ad=0.52p pd=2.52u as=0.88p ps=4.88u w=2u l=1u
+X3 a_860_n176# a_660_n232# a_556_n176# VSUBS nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1u
+X4 a_n356_n176# a_n556_n232# a_n660_n176# VSUBS nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1u
+X5 a_1164_n176# a_964_n232# a_860_n176# VSUBS nfet_05v0 ad=0.88p pd=4.88u as=0.52p ps=2.52u w=2u l=1u
+X6 a_n660_n176# a_n860_n232# a_n964_n176# VSUBS nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1u
+X7 a_556_n176# a_356_n232# a_252_n176# VSUBS nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1u
+.ends
+
+.subckt MG_6T_OTA_Layout GND Vout Vin- Vin+ Vdd
+Xnfet_05v0_37MYH2_0 GND GND GND GND MG_6T_OTA_nfet_05v0_37MYH2
+Xnfet_05v0_37MYH2_1 GND GND GND GND MG_6T_OTA_nfet_05v0_37MYH2
+Xppolyf_u_1k_6p0_E84NSY_1 GND m1_n3280_n6080# m1_n5560_n21880# MG_6T_OTA_ppolyf_u_1k_6p0_E84NSY
+Xppolyf_u_1k_6p0_E84NSY_0 GND m1_n3280_n6080# m1_n1880_n22120# MG_6T_OTA_ppolyf_u_1k_6p0_E84NSY
+Xnfet_05v0_37MYH2_2 GND GND GND GND MG_6T_OTA_nfet_05v0_37MYH2
+Xppolyf_u_1k_6p0_E84NSY_2 GND Vdd m1_n5560_n21880# MG_6T_OTA_ppolyf_u_1k_6p0_E84NSY
+Xnfet_05v0_37MYH2_3 GND GND GND GND MG_6T_OTA_nfet_05v0_37MYH2
+Xppolyf_u_1k_6p0_E84NSY_3 GND m1_860_n5540# GND MG_6T_OTA_ppolyf_u_1k_6p0_E84NSY
+Xpfet_05v0_YY6U8W_0 Vout Vout m1_n220_n220# m1_n220_n220# Vout m1_n220_n220# m1_n220_n220#
++ Vout m1_n220_n220# Vout Vdd m1_n220_n220# Vdd Vdd Vout Vdd m1_n220_n220# Vdd m1_n220_n220#
++ m1_n220_n220# m1_n220_n220# Vdd m1_n220_n220# Vdd m1_n220_n220# m1_n220_n220# Vdd
++ Vout Vdd m1_n220_n220# MG_6T_OTA_pfet_05v0_YY6U8W
+Xnfet_05v0_37MYH2_5 GND GND GND GND MG_6T_OTA_nfet_05v0_37MYH2
+Xnfet_05v0_37MYH2_4 GND GND GND GND MG_6T_OTA_nfet_05v0_37MYH2
+Xppolyf_u_1k_6p0_E84NSY_4 GND m1_860_n5540# m1_n1880_n22120# MG_6T_OTA_ppolyf_u_1k_6p0_E84NSY
+Xppolyf_u_1k_6p0_E84NSY_5 GND GND GND MG_6T_OTA_ppolyf_u_1k_6p0_E84NSY
+Xnfet_05v0_DT85VJ_0 m1_1670_n2560# m1_5620_n5220# m1_n1880_n22120# m1_1670_n2560#
++ m1_n1880_n22120# m1_5620_n5220# m1_n1880_n22120# m1_n1880_n22120# m1_5620_n5220#
++ m1_1670_n2560# m1_n1880_n22120# m1_n1880_n22120# m1_5620_n5220# m1_1670_n2560# m1_5620_n5220#
++ m1_n1880_n22120# m1_n1880_n22120# GND MG_6T_OTA_nfet_05v0_DT85VJ
+Xnmoscap_6p0_Q5BHEH_0 m1_n1880_n22120# GND MG_6T_OTA_nmoscap_6p0_Q5BHEH
+Xpfet_05v0_JCJSTU_0 m1_n220_n220# m1_n220_n220# m1_n220_n220# m1_n220_n220# m1_n220_n220#
++ m1_n220_n220# m1_n220_n220# m1_n220_n220# m1_n220_n220# m1_n220_n220# Vdd m1_n220_n220#
++ Vdd Vdd m1_n220_n220# Vdd m1_n220_n220# Vdd m1_n220_n220# m1_n220_n220# m1_n220_n220#
++ Vdd m1_n220_n220# Vdd m1_n220_n220# m1_n220_n220# Vdd m1_n220_n220# Vdd m1_n220_n220#
++ MG_6T_OTA_pfet_05v0_YY6U8W
+Xnmoscap_6p0_Q5BHEH_1 m1_860_n5540# GND MG_6T_OTA_nmoscap_6p0_Q5BHEH
+Xnmoscap_6p0_Q5BHEH_2 Vdd GND MG_6T_OTA_nmoscap_6p0_Q5BHEH
+Xnfet_05v0_HMNUDZ_0 m1_860_n5540# m1_5620_n5220# m1_860_n5540# GND GND m1_5620_n5220#
++ GND m1_860_n5540# m1_860_n5540# GND MG_6T_OTA_nfet_05v0_HMNUDZ
+Xnfet_05v0_6F38LB_0 Vin+ Vin+ Vin+ m1_1670_n2560# m1_n220_n220# m1_1670_n2560# Vin+
++ Vin+ m1_n220_n220# m1_1670_n2560# Vin+ m1_n220_n220# m1_1670_n2560# Vin+ m1_1670_n2560#
++ Vin+ m1_n220_n220# GND MG_6T_OTA_nfet_05v0_6F38LB
+Xnfet_05v0_6F38LB_1 Vin- Vin- Vin- m1_1670_n2560# Vout m1_1670_n2560# Vin- Vin- Vout
++ m1_1670_n2560# Vin- Vout m1_1670_n2560# Vin- m1_1670_n2560# Vin- Vout GND MG_6T_OTA_nfet_05v0_6F38LB
+.ends
+

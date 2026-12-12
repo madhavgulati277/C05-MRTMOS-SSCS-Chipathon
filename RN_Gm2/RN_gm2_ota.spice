@@ -1,0 +1,71 @@
+** sch_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/RN_Gm2/RN_gm2_ota.sch
+.subckt RN_gm2_ota VDD Vout Vin- Vin+ GND
+*.PININFO Vout:O Vin+:I Vin-:I VDD:I GND:I
+M1 Vout Vin- int2 GND nfet_05v0 L=1u W=20u nf=10
+M2 int1 Vin+ int2 GND nfet_05v0 L=1u W=20u nf=10
+M3 int2 net1 GND GND nfet_05v0 L=1.2u W=16u nf=8 m=3
+M4 Vout int1 VDD VDD pfet_05v0 L=1.2u W=20u nf=8 m=2
+M5 int1 int1 VDD VDD pfet_05v0 L=1.2u W=20u nf=8 m=2
+XR3 net1 net45 GND ppolyf_u_3k r_width=2e-6 r_length=600e-6
+XR4 net46 net1 GND ppolyf_u_3k r_width=2e-6 r_length=200e-6
+XC3 VDD GND cap_nmos_06v0 c_width=30e-6 c_length=30e-6 m=4
+XR1 net11 VDD GND ppolyf_u_3k r_width=2e-6 r_length=400e-6
+XR2 net10 GND GND ppolyf_u_3k r_width=2e-6 r_length=600e-6
+XR25 net9 net10 GND ppolyf_u_3k r_width=2e-6 r_length=600e-6
+XR26 net8 net9 GND ppolyf_u_3k r_width=2e-6 r_length=600e-6
+XR27 net7 net8 GND ppolyf_u_3k r_width=2e-6 r_length=600e-6
+XR28 net6 net7 GND ppolyf_u_3k r_width=2e-6 r_length=600e-6
+XR29 net5 net6 GND ppolyf_u_3k r_width=2e-6 r_length=600e-6
+XR30 net4 net5 GND ppolyf_u_3k r_width=2e-6 r_length=600e-6
+XR31 net3 net4 GND ppolyf_u_3k r_width=2e-6 r_length=600e-6
+XR32 net3 net2 GND ppolyf_u_3k r_width=2e-6 r_length=600e-6
+XR33 net2 Vin+ GND ppolyf_u_3k r_width=2e-6 r_length=600e-6
+XR34 net11 net12 GND ppolyf_u_3k r_width=2e-6 r_length=400e-6
+XR35 net13 net12 GND ppolyf_u_3k r_width=2e-6 r_length=400e-6
+XR36 net13 net14 GND ppolyf_u_3k r_width=2e-6 r_length=400e-6
+XR37 net15 net14 GND ppolyf_u_3k r_width=2e-6 r_length=400e-6
+XR38 net15 net16 GND ppolyf_u_3k r_width=2e-6 r_length=400e-6
+XR39 net17 net16 GND ppolyf_u_3k r_width=2e-6 r_length=400e-6
+XR40 net17 net18 GND ppolyf_u_3k r_width=2e-6 r_length=400e-6
+XR41 net19 net18 GND ppolyf_u_3k r_width=2e-6 r_length=400e-6
+XR42 Vin+ net19 GND ppolyf_u_3k r_width=2e-6 r_length=400e-6
+XR5 net29 VDD GND ppolyf_u_3k r_width=2e-6 r_length=400e-6
+XR6 net28 GND GND ppolyf_u_3k r_width=2e-6 r_length=600e-6
+XR43 net27 net28 GND ppolyf_u_3k r_width=2e-6 r_length=600e-6
+XR44 net26 net27 GND ppolyf_u_3k r_width=2e-6 r_length=600e-6
+XR45 net25 net26 GND ppolyf_u_3k r_width=2e-6 r_length=600e-6
+XR46 net24 net25 GND ppolyf_u_3k r_width=2e-6 r_length=600e-6
+XR47 net23 net24 GND ppolyf_u_3k r_width=2e-6 r_length=600e-6
+XR48 net22 net23 GND ppolyf_u_3k r_width=2e-6 r_length=600e-6
+XR49 net21 net22 GND ppolyf_u_3k r_width=2e-6 r_length=600e-6
+XR50 net21 net20 GND ppolyf_u_3k r_width=2e-6 r_length=600e-6
+XR51 net20 Vin- GND ppolyf_u_3k r_width=2e-6 r_length=600e-6
+XR52 net29 net30 GND ppolyf_u_3k r_width=2e-6 r_length=400e-6
+XR53 net31 net30 GND ppolyf_u_3k r_width=2e-6 r_length=400e-6
+XR54 net31 net32 GND ppolyf_u_3k r_width=2e-6 r_length=400e-6
+XR55 net33 net32 GND ppolyf_u_3k r_width=2e-6 r_length=400e-6
+XR56 net33 net34 GND ppolyf_u_3k r_width=2e-6 r_length=400e-6
+XR57 net35 net34 GND ppolyf_u_3k r_width=2e-6 r_length=400e-6
+XR58 net35 net36 GND ppolyf_u_3k r_width=2e-6 r_length=400e-6
+XR59 net37 net36 GND ppolyf_u_3k r_width=2e-6 r_length=400e-6
+XR60 Vin- net37 GND ppolyf_u_3k r_width=2e-6 r_length=400e-6
+XR7 net47 net46 GND ppolyf_u_3k r_width=2e-6 r_length=200e-6
+XR8 net38 net47 GND ppolyf_u_3k r_width=2e-6 r_length=200e-6
+XR9 net38 net48 GND ppolyf_u_3k r_width=2e-6 r_length=200e-6
+XR10 net48 net49 GND ppolyf_u_3k r_width=2e-6 r_length=200e-6
+XR11 net49 net39 GND ppolyf_u_3k r_width=2e-6 r_length=200e-6
+XR12 net50 net39 GND ppolyf_u_3k r_width=2e-6 r_length=200e-6
+XR13 net51 net50 GND ppolyf_u_3k r_width=2e-6 r_length=200e-6
+XR14 net40 net51 GND ppolyf_u_3k r_width=2e-6 r_length=200e-6
+XR15 net40 GND GND ppolyf_u_3k r_width=2e-6 r_length=200e-6
+XR16 net45 net43 GND ppolyf_u_3k r_width=2e-6 r_length=600e-6
+XR17 net43 net42 GND ppolyf_u_3k r_width=2e-6 r_length=600e-6
+XR18 net42 net41 GND ppolyf_u_3k r_width=2e-6 r_length=600e-6
+XR19 net41 net52 GND ppolyf_u_3k r_width=2e-6 r_length=600e-6
+XR20 net52 net44 GND ppolyf_u_3k r_width=2e-6 r_length=600e-6
+XR21 net53 net44 GND ppolyf_u_3k r_width=2e-6 r_length=600e-6
+XR22 net54 net53 GND ppolyf_u_3k r_width=2e-6 r_length=600e-6
+XR24 net55 net54 GND ppolyf_u_3k r_width=2e-6 r_length=600e-6
+XR61 VDD net55 GND ppolyf_u_3k r_width=2e-6 r_length=600e-6
+XC2 net1 GND cap_nmos_06v0 c_width=30e-6 c_length=30e-6 m=4
+.ends

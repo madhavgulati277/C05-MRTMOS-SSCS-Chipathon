@@ -1,0 +1,94 @@
+
+Circuit 1 cell nfet_05v0 and Circuit 2 cell nfet_05v0 are black boxes.
+Warning: Equate pins:  cell nfet_05v0 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell nfet_05v0 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: nfet_05v0                       |Circuit 2: nfet_05v0                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes nfet_05v0 and nfet_05v0 are equivalent.
+
+Circuit 1 cell ppolyf_u_1k_6p0 and Circuit 2 cell ppolyf_u_1k_6p0 are black boxes.
+Warning: Equate pins:  cell ppolyf_u_1k_6p0 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell ppolyf_u_1k_6p0 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: ppolyf_u_1k_6p0                 |Circuit 2: ppolyf_u_1k_6p0                 
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes ppolyf_u_1k_6p0 and ppolyf_u_1k_6p0 are equivalent.
+
+Circuit 1 cell pfet_05v0 and Circuit 2 cell pfet_05v0 are black boxes.
+Warning: Equate pins:  cell pfet_05v0 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell pfet_05v0 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: pfet_05v0                       |Circuit 2: pfet_05v0                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes pfet_05v0 and pfet_05v0 are equivalent.
+
+Circuit 1 cell cap_nmos_06v0_b and Circuit 2 cell cap_nmos_06v0_b are black boxes.
+Warning: Equate pins:  cell cap_nmos_06v0_b is a placeholder, treated as a black box.
+Warning: Equate pins:  cell cap_nmos_06v0_b is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: cap_nmos_06v0_b                 |Circuit 2: cap_nmos_06v0_b                 
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cap_nmos_06v0_b and cap_nmos_06v0_b are equivalent.
+Flattening unmatched subcell MG_6T_OTA_nfet_05v0_37MYH2 in circuit MG_6T_OTA_Layout (0)(6 instances)
+Flattening unmatched subcell MG_6T_OTA_ppolyf_u_1k_6p0_E84NSY in circuit MG_6T_OTA_Layout (0)(6 instances)
+Flattening unmatched subcell MG_6T_OTA_pfet_05v0_YY6U8W in circuit MG_6T_OTA_Layout (0)(2 instances)
+Flattening unmatched subcell MG_6T_OTA_nfet_05v0_DT85VJ in circuit MG_6T_OTA_Layout (0)(1 instance)
+Flattening unmatched subcell MG_6T_OTA_nmoscap_6p0_Q5BHEH in circuit MG_6T_OTA_Layout (0)(3 instances)
+Flattening unmatched subcell MG_6T_OTA_nfet_05v0_HMNUDZ in circuit MG_6T_OTA_Layout (0)(1 instance)
+Flattening unmatched subcell MG_6T_OTA_nfet_05v0_6F38LB in circuit MG_6T_OTA_Layout (0)(2 instances)
+
+Class MG_6T_OTA_Layout (0):  Merged 55 parallel devices.
+Class MG_6T_OTA_Layout (0):  Merged 2 series devices.
+Class MG_6T_OTA (1):  Merged 5 parallel devices.
+Subcircuit summary:
+Circuit 1: MG_6T_OTA_Layout                |Circuit 2: MG_6T_OTA                       
+-------------------------------------------|-------------------------------------------
+nfet_05v0 (34->5)                          |nfet_05v0 (10->5)                          
+ppolyf_u_1k_6p0 (6->4)                     |ppolyf_u_1k_6p0 (4)                        
+pfet_05v0 (28->2)                          |pfet_05v0 (2)                              
+cap_nmos_06v0_b (3)                        |cap_nmos_06v0_b (3)                        
+Number of devices: 14                      |Number of devices: 14                      
+Number of nets: 10                         |Number of nets: 10                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: MG_6T_OTA_Layout                |Circuit 2: MG_6T_OTA                       
+-------------------------------------------|-------------------------------------------
+Vin-                                       |Vin-                                       
+Vin+                                       |Vin+                                       
+Vout                                       |Vout                                       
+Vdd                                        |Vdd                                        
+GND                                        |GND                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes MG_6T_OTA_Layout and MG_6T_OTA are equivalent.
+
+Final result: Circuits match uniquely.
+.

@@ -1,0 +1,197 @@
+* NGSPICE file created from RN_Gm2_Layout.ext - technology: gf180mcuD
+
+.subckt RN_Gm2_pfet_05v0_886J8L a_52_n342# a_1084_n342# a_396_n342# a_980_n250# a_n980_n342#
++ w_n1548_n750# a_n740_n250# a_n1084_n250# a_n1324_n342# a_292_n250# a_n292_n342#
++ a_n52_n250# a_1324_n250# a_n1412_n250# a_636_n250# a_n396_n250# a_n636_n342# a_740_n342#
+X0 a_n396_n250# a_n636_n342# a_n740_n250# w_n1548_n750# pfet_05v0 ad=0.65p pd=3.02u as=0.65p ps=3.02u w=2.5u l=1.2u
+X1 a_n740_n250# a_n980_n342# a_n1084_n250# w_n1548_n750# pfet_05v0 ad=0.65p pd=3.02u as=0.65p ps=3.02u w=2.5u l=1.2u
+X2 a_n1084_n250# a_n1324_n342# a_n1412_n250# w_n1548_n750# pfet_05v0 ad=0.65p pd=3.02u as=1.1p ps=5.88u w=2.5u l=1.2u
+X3 a_n52_n250# a_n292_n342# a_n396_n250# w_n1548_n750# pfet_05v0 ad=0.65p pd=3.02u as=0.65p ps=3.02u w=2.5u l=1.2u
+X4 a_292_n250# a_52_n342# a_n52_n250# w_n1548_n750# pfet_05v0 ad=0.65p pd=3.02u as=0.65p ps=3.02u w=2.5u l=1.2u
+X5 a_636_n250# a_396_n342# a_292_n250# w_n1548_n750# pfet_05v0 ad=0.65p pd=3.02u as=0.65p ps=3.02u w=2.5u l=1.2u
+X6 a_980_n250# a_740_n342# a_636_n250# w_n1548_n750# pfet_05v0 ad=0.65p pd=3.02u as=0.65p ps=3.02u w=2.5u l=1.2u
+X7 a_1324_n250# a_1084_n342# a_980_n250# w_n1548_n750# pfet_05v0 ad=1.1p pd=5.88u as=0.65p ps=3.02u w=2.5u l=1.2u
+.ends
+
+.subckt RN_Gm2_nfet_05v0_6CDBVM a_740_n292# a_52_n292# a_n396_n200# a_1084_n292# a_396_n292#
++ a_n980_n292# a_n1324_n292# a_n292_n292# a_980_n200# a_n1084_n200# a_292_n200# a_n636_n292#
++ VSUBS
+X0 a_292_n200# a_52_n292# a_n52_n200# VSUBS nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1.2u
+X1 a_636_n200# a_396_n292# a_292_n200# VSUBS nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1.2u
+X2 a_980_n200# a_740_n292# a_636_n200# VSUBS nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1.2u
+X3 a_1324_n200# a_1084_n292# a_980_n200# VSUBS nfet_05v0 ad=0.88p pd=4.88u as=0.52p ps=2.52u w=2u l=1.2u
+X4 a_n396_n200# a_n636_n292# a_n740_n200# VSUBS nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1.2u
+X5 a_n740_n200# a_n980_n292# a_n1084_n200# VSUBS nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1.2u
+X6 a_n1084_n200# a_n1324_n292# a_n1412_n200# VSUBS nfet_05v0 ad=0.52p pd=2.52u as=0.88p ps=4.88u w=2u l=1.2u
+X7 a_n52_n200# a_n292_n292# a_n396_n200# VSUBS nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1.2u
+.ends
+
+.subckt RN_Gm2_nfet_05v0_FBRZKH a_n52_n200# a_356_n292# a_52_n292# a_n964_n200# a_1268_n292#
++ a_n660_n200# a_964_n292# a_n556_n292# a_660_n292# a_n1468_n292# a_n252_n292# a_n1164_n292#
++ a_556_n200# a_252_n200# a_n860_n292# a_1468_n200# a_n1556_n200# a_1164_n200# a_n356_n200#
++ a_n1268_n200# a_860_n200# VSUBS
+X0 a_252_n200# a_52_n292# a_n52_n200# VSUBS nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1u
+X1 a_n52_n200# a_n252_n292# a_n356_n200# VSUBS nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1u
+X2 a_n964_n200# a_n1164_n292# a_n1268_n200# VSUBS nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1u
+X3 a_860_n200# a_660_n292# a_556_n200# VSUBS nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1u
+X4 a_n356_n200# a_n556_n292# a_n660_n200# VSUBS nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1u
+X5 a_n1268_n200# a_n1468_n292# a_n1556_n200# VSUBS nfet_05v0 ad=0.52p pd=2.52u as=0.88p ps=4.88u w=2u l=1u
+X6 a_1164_n200# a_964_n292# a_860_n200# VSUBS nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1u
+X7 a_n660_n200# a_n860_n292# a_n964_n200# VSUBS nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1u
+X8 a_1468_n200# a_1268_n292# a_1164_n200# VSUBS nfet_05v0 ad=0.88p pd=4.88u as=0.52p ps=2.52u w=2u l=1u
+X9 a_556_n200# a_356_n292# a_252_n200# VSUBS nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1u
+.ends
+
+.subckt RN_Gm2_ppolyf_u_1k_6p0_45EQGM a_n200_n2000# a_n412_n2334# a_n200_2000# a_n200_n2122#
+X0 a_n200_2000# a_n200_n2122# a_n412_n2334# ppolyf_u_1k_6p0 r_width=2u r_length=20u
+.ends
+
+.subckt RN_Gm2_resistor_10k ppolyf_u_1k_6p0_45EQGM_0/a_n200_2000# ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#
++ VSUBS ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2000#
+Xppolyf_u_1k_6p0_45EQGM_0 ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2000# VSUBS ppolyf_u_1k_6p0_45EQGM_0/a_n200_2000#
++ ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122# RN_Gm2_ppolyf_u_1k_6p0_45EQGM
+.ends
+
+.subckt RN_Gm2_resistive_divider_1v25 m1_8789_4393# m1_8767_8367# m1_n1090_8367# VSUBS
+Xresistor_10k_23 m1_4608_1365# m1_n534_1394# VSUBS resistor_10k_23/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2000#
++ RN_Gm2_resistor_10k
+Xresistor_10k_0 m1_n534_1394# m1_3967_1408# VSUBS resistor_10k_0/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2000#
++ RN_Gm2_resistor_10k
+Xresistor_10k_1 m1_n202_2348# m1_3967_1408# VSUBS resistor_10k_1/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2000#
++ RN_Gm2_resistor_10k
+Xresistor_10k_3 m1_n202_4351# m1_3967_3376# VSUBS resistor_10k_3/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2000#
++ RN_Gm2_resistor_10k
+Xresistor_10k_2 m1_n202_2348# m1_3967_3376# VSUBS resistor_10k_2/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2000#
++ RN_Gm2_resistor_10k
+Xresistor_10k_16 m1_4597_7353# m1_8767_8367# VSUBS ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2000#
++ RN_Gm2_resistor_10k
+Xresistor_10k_4 m1_n202_4351# m1_3956_5364# VSUBS resistor_10k_4/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2000#
++ RN_Gm2_resistor_10k
+Xresistor_10k_18 m1_4597_5375# m1_8778_6407# VSUBS resistor_10k_18/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2000#
++ RN_Gm2_resistor_10k
+Xresistor_10k_17 m1_4597_7353# m1_8778_6407# VSUBS resistor_10k_17/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2000#
++ RN_Gm2_resistor_10k
+Xresistor_10k_5 m1_n223_6375# m1_3956_5364# VSUBS resistor_10k_5/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2000#
++ RN_Gm2_resistor_10k
+Xresistor_10k_6 m1_n223_6375# m1_3967_7342# VSUBS resistor_10k_6/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2000#
++ RN_Gm2_resistor_10k
+Xresistor_10k_19 m1_4597_5375# m1_8789_4393# VSUBS resistor_10k_19/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2000#
++ RN_Gm2_resistor_10k
+Xresistor_10k_7 m1_n1090_8367# m1_3967_7342# VSUBS resistor_10k_7/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2000#
++ RN_Gm2_resistor_10k
+Xresistor_10k_8 VSUBS resistor_10k_8/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122# VSUBS
++ resistor_10k_8/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2000# RN_Gm2_resistor_10k
+Xresistor_10k_9 VSUBS resistor_10k_9/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122# VSUBS
++ resistor_10k_9/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2000# RN_Gm2_resistor_10k
+Xppolyf_u_1k_6p0_45EQGM_0 ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2000# VSUBS m1_4597_7353#
++ m1_8767_8367# RN_Gm2_ppolyf_u_1k_6p0_45EQGM
+Xppolyf_u_1k_6p0_45EQGM_1 ppolyf_u_1k_6p0_45EQGM_1/a_n200_n2000# VSUBS ppolyf_u_1k_6p0_45EQGM_1/a_n200_2000#
++ VSUBS RN_Gm2_ppolyf_u_1k_6p0_45EQGM
+Xresistor_10k_20 m1_4576_3365# m1_8789_4393# VSUBS resistor_10k_20/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2000#
++ RN_Gm2_resistor_10k
+Xresistor_10k_21 m1_4576_3365# m1_8767_2358# VSUBS resistor_10k_21/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2000#
++ RN_Gm2_resistor_10k
+Xresistor_10k_10 resistor_10k_10/ppolyf_u_1k_6p0_45EQGM_0/a_n200_2000# VSUBS VSUBS
++ resistor_10k_10/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2000# RN_Gm2_resistor_10k
+Xresistor_10k_22 m1_4608_1365# m1_8767_2358# VSUBS resistor_10k_22/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2000#
++ RN_Gm2_resistor_10k
+.ends
+
+.subckt RN_Gm2_ppolyf_u_1k_6p0_XM9FDM a_n436_n20334# a_n200_n20122# a_n200_20000#
+X0 a_n200_20000# a_n200_n20122# a_n436_n20334# ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+.ends
+
+.subckt RN_Gm2_resistor_100k ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000# ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#
++ a_310_n30# a_310_720#
+Xppolyf_u_1k_6p0_XM9FDM_0 a_310_n30# ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122# ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#
++ RN_Gm2_ppolyf_u_1k_6p0_XM9FDM
+.ends
+
+.subckt RN_Gm2_resistive_divider_3v0 m1_n1660_13170# m1_n1661_30377# m1_55_n839# VSUBS
+Xresistor_100k_1 m1_94_1146# m1_40313_105# VSUBS VSUBS RN_Gm2_resistor_100k
+Xresistor_100k_0 m1_55_n839# m1_40313_105# VSUBS VSUBS RN_Gm2_resistor_100k
+Xresistor_100k_2 m1_94_1146# m1_40332_2139# VSUBS VSUBS RN_Gm2_resistor_100k
+Xresistor_100k_3 m1_103_3200# m1_40332_2139# VSUBS VSUBS RN_Gm2_resistor_100k
+Xresistor_100k_4 m1_103_3200# m1_40351_4105# VSUBS VSUBS RN_Gm2_resistor_100k
+Xresistor_100k_5 m1_123_5127# m1_40351_4105# VSUBS VSUBS RN_Gm2_resistor_100k
+Xresistor_100k_6 m1_123_5127# m1_40332_6130# VSUBS VSUBS RN_Gm2_resistor_100k
+Xresistor_100k_7 m1_84_7181# m1_40332_6130# VSUBS VSUBS RN_Gm2_resistor_100k
+Xresistor_100k_8 m1_84_7181# m1_40322_8164# VSUBS VSUBS RN_Gm2_resistor_100k
+Xresistor_100k_9 m1_80_9130# m1_40322_8164# VSUBS VSUBS RN_Gm2_resistor_100k
+Xresistor_100k_40 VSUBS VSUBS VSUBS VSUBS RN_Gm2_resistor_100k
+Xresistor_100k_30 m1_74_28332# m1_40329_27281# VSUBS VSUBS RN_Gm2_resistor_100k
+Xresistor_100k_41 m1_123_n3010# m1_40283_n2027# VSUBS VSUBS RN_Gm2_resistor_100k
+Xresistor_100k_31 m1_55_26181# m1_40329_27281# VSUBS VSUBS RN_Gm2_resistor_100k
+Xresistor_100k_32 m1_55_26181# m1_40313_25247# VSUBS VSUBS RN_Gm2_resistor_100k
+Xresistor_100k_21 m1_64_20137# m1_40274_21198# VSUBS VSUBS RN_Gm2_resistor_100k
+Xresistor_100k_20 m1_64_20137# m1_40313_19076# VSUBS VSUBS RN_Gm2_resistor_100k
+Xresistor_100k_10 m1_80_9130# resistor_100k_10/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#
++ VSUBS VSUBS RN_Gm2_resistor_100k
+Xresistor_100k_42 m1_123_n3010# m1_40322_n3983# VSUBS VSUBS RN_Gm2_resistor_100k
+Xresistor_100k_11 m1_40_11140# m1_40293_11114# VSUBS VSUBS RN_Gm2_resistor_100k
+Xresistor_100k_22 m1_55_n839# m1_40283_n2027# VSUBS VSUBS RN_Gm2_resistor_100k
+Xresistor_100k_33 m1_74_n5025# m1_40322_n3983# VSUBS VSUBS RN_Gm2_resistor_100k
+Xresistor_100k_23 m1_55_22268# m1_40244_23222# VSUBS VSUBS RN_Gm2_resistor_100k
+Xresistor_100k_12 m1_40_11140# m1_40293_11114# VSUBS VSUBS RN_Gm2_resistor_100k
+Xresistor_100k_34 m1_74_n5025# m1_40342_n5959# VSUBS VSUBS RN_Gm2_resistor_100k
+Xresistor_100k_24 m1_55_22268# m1_40274_21198# VSUBS VSUBS RN_Gm2_resistor_100k
+Xresistor_100k_13 m1_n1660_13170# m1_40322_13099# VSUBS VSUBS RN_Gm2_resistor_100k
+Xresistor_100k_35 m1_84_n7001# m1_40342_n5959# VSUBS VSUBS RN_Gm2_resistor_100k
+Xresistor_100k_25 m1_64_24273# m1_40244_23222# VSUBS VSUBS RN_Gm2_resistor_100k
+Xresistor_100k_14 resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000# m1_40322_13099#
++ VSUBS VSUBS RN_Gm2_resistor_100k
+Xresistor_100k_36 m1_84_n7001# m1_40332_n7974# VSUBS VSUBS RN_Gm2_resistor_100k
+Xresistor_100k_26 m1_64_24273# m1_40313_25247# VSUBS VSUBS RN_Gm2_resistor_100k
+Xresistor_100k_15 m1_n1660_13170# m1_40313_15104# VSUBS VSUBS RN_Gm2_resistor_100k
+Xresistor_100k_37 m1_113_n9006# m1_40332_n7974# VSUBS VSUBS RN_Gm2_resistor_100k
+Xresistor_100k_27 VSUBS VSUBS VSUBS VSUBS RN_Gm2_resistor_100k
+Xresistor_100k_16 m1_103_16097# m1_40313_15104# VSUBS VSUBS RN_Gm2_resistor_100k
+Xresistor_100k_38 m1_113_n9006# m1_40293_n10057# VSUBS VSUBS RN_Gm2_resistor_100k
+Xresistor_100k_28 m1_n1661_30377# m1_40235_29286# VSUBS VSUBS RN_Gm2_resistor_100k
+Xresistor_100k_17 m1_103_16097# m1_40361_17148# VSUBS VSUBS RN_Gm2_resistor_100k
+Xresistor_100k_39 VSUBS m1_40293_n10057# VSUBS VSUBS RN_Gm2_resistor_100k
+Xresistor_100k_29 m1_74_28332# m1_40235_29286# VSUBS VSUBS RN_Gm2_resistor_100k
+Xresistor_100k_19 m1_74_18131# m1_40313_19076# VSUBS VSUBS RN_Gm2_resistor_100k
+Xresistor_100k_18 m1_74_18131# m1_40361_17148# VSUBS VSUBS RN_Gm2_resistor_100k
+.ends
+
+.subckt RN_Gm2_nmoscap_6p0_SBPANC w_n3120_n3124# a_n3000_n3092#
+X0 a_n3000_n3092# w_n3120_n3124# cap_nmos_06v0_b c_width=30u c_length=30u
+.ends
+
+.subckt RN_Gm2_Layout Vdd Vout Vin- Vin+
+Xpfet_05v0_886J8L_3 m1_20_n1381# m1_20_n1381# m1_20_n1381# Vout m1_20_n1381# Vdd Vdd
++ Vout m1_20_n1381# Vout m1_20_n1381# Vdd Vdd Vdd Vdd Vout m1_20_n1381# m1_20_n1381#
++ RN_Gm2_pfet_05v0_886J8L
+Xnfet_05v0_6CDBVM_0 m1_n2793_n17882# m1_n2793_n17882# a_2789_n1537# m1_n2793_n17882#
++ m1_n2793_n17882# m1_n2793_n17882# m1_n2793_n17882# m1_n2793_n17882# a_2789_n1537#
++ a_2789_n1537# a_2789_n1537# m1_n2793_n17882# pfet_05v0_886J8L_3/VSUBS RN_Gm2_nfet_05v0_6CDBVM
+Xnfet_05v0_6CDBVM_1 m1_n2793_n17882# m1_n2793_n17882# a_2789_n1537# m1_n2793_n17882#
++ m1_n2793_n17882# m1_n2793_n17882# m1_n2793_n17882# m1_n2793_n17882# a_2789_n1537#
++ a_2789_n1537# a_2789_n1537# m1_n2793_n17882# pfet_05v0_886J8L_3/VSUBS RN_Gm2_nfet_05v0_6CDBVM
+Xnfet_05v0_6CDBVM_2 m1_n2793_n17882# m1_n2793_n17882# a_2789_n1537# m1_n2793_n17882#
++ m1_n2793_n17882# m1_n2793_n17882# m1_n2793_n17882# m1_n2793_n17882# a_2789_n1537#
++ a_2789_n1537# a_2789_n1537# m1_n2793_n17882# pfet_05v0_886J8L_3/VSUBS RN_Gm2_nfet_05v0_6CDBVM
+Xnfet_05v0_FBRZKH_0 Vout Vin- Vin- a_2789_n1537# Vin- Vout Vin- Vin- Vin- Vin- Vin-
++ Vin- Vout a_2789_n1537# Vin- a_2789_n1537# a_2789_n1537# Vout a_2789_n1537# Vout
++ a_2789_n1537# pfet_05v0_886J8L_3/VSUBS RN_Gm2_nfet_05v0_FBRZKH
+Xresistive_divider_1v25_0 m1_n2793_n17882# m1_n3539_n21557# Vdd pfet_05v0_886J8L_3/VSUBS
++ RN_Gm2_resistive_divider_1v25
+Xnfet_05v0_FBRZKH_2 m1_20_n1381# Vin+ Vin+ a_2789_n1537# Vin+ m1_20_n1381# Vin+ Vin+
++ Vin+ Vin+ Vin+ Vin+ m1_20_n1381# a_2789_n1537# Vin+ a_2789_n1537# a_2789_n1537#
++ m1_20_n1381# a_2789_n1537# m1_20_n1381# a_2789_n1537# pfet_05v0_886J8L_3/VSUBS RN_Gm2_nfet_05v0_FBRZKH
+Xresistive_divider_3v0_0 Vin- Vdd m1_11810_n10400# pfet_05v0_886J8L_3/VSUBS RN_Gm2_resistive_divider_3v0
+Xnmoscap_6p0_SBPANC_0 Vdd nmoscap_6p0_SBPANC_0/a_n3000_n3092# RN_Gm2_nmoscap_6p0_SBPANC
+Xnmoscap_6p0_SBPANC_1 m1_n2793_n17882# pfet_05v0_886J8L_3/VSUBS RN_Gm2_nmoscap_6p0_SBPANC
+Xpfet_05v0_886J8L_0 m1_20_n1381# m1_20_n1381# m1_20_n1381# m1_20_n1381# m1_20_n1381#
++ Vdd Vdd m1_20_n1381# m1_20_n1381# m1_20_n1381# m1_20_n1381# Vdd Vdd Vdd Vdd m1_20_n1381#
++ m1_20_n1381# m1_20_n1381# RN_Gm2_pfet_05v0_886J8L
+Xresistive_divider_3v0_1 Vin+ Vdd m1_n4880_n10400# pfet_05v0_886J8L_3/VSUBS RN_Gm2_resistive_divider_3v0
+Xpfet_05v0_886J8L_1 m1_20_n1381# m1_20_n1381# m1_20_n1381# Vout m1_20_n1381# Vdd Vdd
++ Vout m1_20_n1381# Vout m1_20_n1381# Vdd Vdd Vdd Vdd Vout m1_20_n1381# m1_20_n1381#
++ RN_Gm2_pfet_05v0_886J8L
+Xpfet_05v0_886J8L_2 m1_20_n1381# m1_20_n1381# m1_20_n1381# m1_20_n1381# m1_20_n1381#
++ Vdd Vdd m1_20_n1381# m1_20_n1381# m1_20_n1381# m1_20_n1381# Vdd Vdd Vdd Vdd m1_20_n1381#
++ m1_20_n1381# m1_20_n1381# RN_Gm2_pfet_05v0_886J8L
+.ends
+
