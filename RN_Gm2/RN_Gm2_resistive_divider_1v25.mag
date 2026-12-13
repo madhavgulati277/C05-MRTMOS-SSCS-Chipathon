@@ -48,6 +48,7 @@ rect 1391 -1093 2779 -649
 rect 6272 -1093 7660 -649
 rect 8745 -655 8894 -649
 rect 1391 -1320 7660 -1093
+rect 8787 8857 8932 9397
 << via1 >>
 rect -439 1499 -203 1735
 rect 8888 1499 9124 1735
@@ -57,10 +58,6 @@ rect -542 1499 -439 1735
 rect -203 1499 8888 1735
 rect 9124 1499 9232 1735
 rect -542 1388 9232 1499
-use RN_Gm2_ppolyf_u_1k_6p0_45EQGM  ppolyf_u_1k_6p0_45EQGM_0
-timestamp 1788190411
-transform 0 -1 6758 1 0 8616
-box -444 -2366 444 2366
 use RN_Gm2_ppolyf_u_1k_6p0_45EQGM  ppolyf_u_1k_6p0_45EQGM_1
 timestamp 1788190411
 transform 0 -1 6758 1 0 9616

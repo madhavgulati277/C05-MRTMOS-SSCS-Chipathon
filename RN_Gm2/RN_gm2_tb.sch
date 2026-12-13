@@ -37,10 +37,10 @@ C {code.sym} 200 30 0 0 {name=SIMULATIONS only_toplevel=false value="
   print v(Vout) v(Vin+) v(Vin-)
   
   * B. AC Sweep (Bode Plot: Gain & Phase)
-  *ac dec 20 1 100Meg
-  *set units = degrees
-  *plot vdb(Vout) vs frequency title 'Open-Loop AC Gain (dB)'
-  *plot cph(Vout) vs frequency title 'Open-Loop AC Phase (Degrees)'
+  ac dec 20 1 100Meg
+  set units = degrees
+  plot vdb(Vout) vs frequency title 'Open-Loop AC Gain (dB)'
+  plot cph(Vout) vs frequency title 'Open-Loop AC Phase (Degrees)'
   
   * C. Transient Analysis (1 MHz Step Response)
   * Run for 5 microseconds (5 complete 1MHz cycles) with a 1ns step

@@ -75,6 +75,9 @@ rect 40293 -10057 40673 -8460
 rect 39390 -10630 39580 -10300
 rect 39390 -10780 40400 -10630
 rect 39390 -11110 39580 -10780
+rect 40293 10130 40673 11114
+rect 420 12600 503 14737
+rect 40 14140 420 14737
 use RN_Gm2_resistor_100k  resistor_100k_0
 timestamp 1788460256
 transform 1 0 70 0 1 70
@@ -122,10 +125,6 @@ box -128 -68 40604 820
 use RN_Gm2_resistor_100k  resistor_100k_11
 timestamp 1788460256
 transform 1 0 70 0 1 11070
-box -128 -68 40604 820
-use RN_Gm2_resistor_100k  resistor_100k_12
-timestamp 1788460256
-transform 1 0 70 0 1 12070
 box -128 -68 40604 820
 use RN_Gm2_resistor_100k  resistor_100k_13
 timestamp 1788460256
