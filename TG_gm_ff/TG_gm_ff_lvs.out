@@ -1,0 +1,78 @@
+
+Circuit 1 cell nfet_05v0 and Circuit 2 cell nfet_05v0 are black boxes.
+Warning: Equate pins:  cell nfet_05v0 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell nfet_05v0 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: nfet_05v0                       |Circuit 2: nfet_05v0                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes nfet_05v0 and nfet_05v0 are equivalent.
+
+Circuit 1 cell pfet_05v0 and Circuit 2 cell pfet_05v0 are black boxes.
+Warning: Equate pins:  cell pfet_05v0 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell pfet_05v0 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: pfet_05v0                       |Circuit 2: pfet_05v0                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes pfet_05v0 and pfet_05v0 are equivalent.
+
+Circuit 1 cell cap_nmos_06v0_b and Circuit 2 cell cap_nmos_06v0_b are black boxes.
+Warning: Equate pins:  cell cap_nmos_06v0_b is a placeholder, treated as a black box.
+Warning: Equate pins:  cell cap_nmos_06v0_b is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: cap_nmos_06v0_b                 |Circuit 2: cap_nmos_06v0_b                 
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cap_nmos_06v0_b and cap_nmos_06v0_b are equivalent.
+Flattening unmatched subcell TG_gm_ff_nfet_05v0_4EKCKL in circuit TG_Gm_ff_Layout (0)(4 instances)
+Flattening unmatched subcell TG_gm_ff_nfet_05v0_SF24D3 in circuit TG_Gm_ff_Layout (0)(8 instances)
+Flattening unmatched subcell TG_gm_ff_nfet_05v0_37MYH2 in circuit TG_Gm_ff_Layout (0)(3 instances)
+Flattening unmatched subcell TG_gm_ff_pfet_05v0_B5NW4X in circuit TG_Gm_ff_Layout (0)(4 instances)
+Flattening unmatched subcell TG_gm_ff_nmoscap_6p0_3UAEB3 in circuit TG_Gm_ff_Layout (0)(8 instances)
+Flattening unmatched subcell TG_gm_ff_pfet_05v0_63BLP2 in circuit TG_Gm_ff_Layout (0)(2 instances)
+
+Class TG_Gm_ff_Layout (0):  Merged 107 parallel devices.
+Class TG_gm_ff (1):  Merged 3 parallel devices.
+Subcircuit summary:
+Circuit 1: TG_Gm_ff_Layout                 |Circuit 2: TG_gm_ff                        
+-------------------------------------------|-------------------------------------------
+nfet_05v0 (67->5)                          |nfet_05v0 (15->5)                          
+pfet_05v0 (42->3)                          |pfet_05v0 (6->3)                           
+cap_nmos_06v0_b (8->2)                     |cap_nmos_06v0_b (8->2)                     
+Number of devices: 10                      |Number of devices: 10                      
+Number of nets: 8                          |Number of nets: 8                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: TG_Gm_ff_Layout                 |Circuit 2: TG_gm_ff                        
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+Vout                                       |Vout                                       
+Vin-                                       |Vin-                                       
+Vin+                                       |Vin+                                       
+ext_bias                                   |ext_bias                                   
+GND                                        |GND                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes TG_Gm_ff_Layout and TG_gm_ff are equivalent.
+
+Final result: Circuits match uniquely.
+.

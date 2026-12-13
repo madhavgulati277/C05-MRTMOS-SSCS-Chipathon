@@ -52,19 +52,19 @@ N 190 -370 190 -350 {lab=VDD}
 N 120 -370 190 -370 {lab=VDD}
 N 60 -20 190 -20 {lab=GND}
 C {ipin.sym} -200 40 0 1 {name=p4 lab=ext_bias}
-C {symbols/cap_nmos_06v0.sym} -270 50 0 1 {name=C3
-W=60e-6
-L=10e-6
-model=cap_nmos_06v0
+C {symbols/cap_nmos_06v0_b.sym} -270 50 0 1 {name=C3
+W=30e-6
+L=30e-6
+model=cap_nmos_06v0_b
 spiceprefix=X
-m=6}
+m=4}
 C {lab_pin.sym} -270 80 0 0 {name=p20 sig_type=std_logic lab=GND}
-C {symbols/cap_nmos_06v0.sym} 120 -340 0 1 {name=C1
-W=60e-6
-L=10e-6
-model=cap_nmos_06v0
+C {symbols/cap_nmos_06v0_b.sym} 120 -340 0 1 {name=C1
+W=30e-6
+L=30e-6
+model=cap_nmos_06v0_b
 spiceprefix=X
-m=6}
+m=4}
 C {lab_pin.sym} 120 -310 0 0 {name=p2 sig_type=std_logic lab=GND}
 C {symbols/nfet_05v0.sym} 160 70 0 0 {name=M7
 L=1.2u
@@ -82,7 +82,7 @@ spiceprefix=X
 }
 C {symbols/nfet_05v0.sym} 320 -80 0 1 {name=M8
 L=1u
-W=7.5u
+W=7.52u
 nf=4
 m=4
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
@@ -124,7 +124,7 @@ spiceprefix=X
 }
 C {symbols/nfet_05v0.sym} 60 -80 0 0 {name=M1
 L=1u
-W=7.5u
+W=7.52u
 nf=4
 m=4
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
@@ -155,3 +155,93 @@ C {ipin.sym} 340 -80 0 1 {name=p8 lab=Vin-}
 C {ipin.sym} 180 140 0 0 {name=p1 lab=GND}
 C {ipin.sym} 190 -340 0 1 {name=p5 lab=VDD}
 C {opin.sym} 360 -130 0 0 {name=p3 lab=Vout}
+C {symbols/nfet_05v0.sym} -270 300 0 0 {name=MD1
+L=1.25u
+W=2u
+nf=1
+m=1
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=nfet_05v0
+spiceprefix=X
+}
+C {lab_pin.sym} -290 300 0 0 {name=l1 sig_type=std_logic lab=GND}
+C {lab_pin.sym} -250 270 0 1 {name=l2 sig_type=std_logic lab=GND}
+C {lab_pin.sym} -250 330 0 1 {name=l3 sig_type=std_logic lab=GND}
+C {lab_pin.sym} -250 300 0 1 {name=l4 sig_type=std_logic lab=GND}
+C {symbols/nfet_05v0.sym} -130 300 0 0 {name=MD2
+L=1.25u
+W=2u
+nf=1
+m=1
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=nfet_05v0
+spiceprefix=X
+}
+C {lab_pin.sym} -150 300 0 0 {name=l5 sig_type=std_logic lab=GND}
+C {lab_pin.sym} -110 270 0 1 {name=l6 sig_type=std_logic lab=GND}
+C {lab_pin.sym} -110 330 0 1 {name=l7 sig_type=std_logic lab=GND}
+C {lab_pin.sym} -110 300 0 1 {name=l8 sig_type=std_logic lab=GND}
+C {symbols/nfet_05v0.sym} 10 300 0 0 {name=MD3
+L=1.25u
+W=2u
+nf=1
+m=1
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=nfet_05v0
+spiceprefix=X
+}
+C {lab_pin.sym} -10 300 0 0 {name=l9 sig_type=std_logic lab=GND}
+C {lab_pin.sym} 30 270 0 1 {name=l10 sig_type=std_logic lab=GND}
+C {lab_pin.sym} 30 330 0 1 {name=l11 sig_type=std_logic lab=GND}
+C {lab_pin.sym} 30 300 0 1 {name=l12 sig_type=std_logic lab=GND}
+C {symbols/pfet_05v0.sym} 150 300 0 0 {name=MD4
+L=1.25u
+W=2u
+nf=1
+m=1
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=pfet_05v0
+spiceprefix=X
+}
+C {lab_pin.sym} 130 300 0 0 {name=l13 sig_type=std_logic lab=VDD}
+C {lab_pin.sym} 170 270 0 1 {name=l14 sig_type=std_logic lab=VDD}
+C {lab_pin.sym} 170 330 0 1 {name=l15 sig_type=std_logic lab=VDD}
+C {lab_pin.sym} 170 300 0 1 {name=l16 sig_type=std_logic lab=VDD}
+C {symbols/pfet_05v0.sym} 290 300 0 0 {name=MD5
+L=1.25u
+W=2u
+nf=1
+m=1
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=pfet_05v0
+spiceprefix=X
+}
+C {lab_pin.sym} 270 300 0 0 {name=l17 sig_type=std_logic lab=VDD}
+C {lab_pin.sym} 310 270 0 1 {name=l18 sig_type=std_logic lab=VDD}
+C {lab_pin.sym} 310 330 0 1 {name=l19 sig_type=std_logic lab=VDD}
+C {lab_pin.sym} 310 300 0 1 {name=l20 sig_type=std_logic lab=VDD}
