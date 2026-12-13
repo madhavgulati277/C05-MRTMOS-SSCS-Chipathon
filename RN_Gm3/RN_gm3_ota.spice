@@ -1,0 +1,29 @@
+** sch_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/RN_Gm3/RN_gm3_ota.sch
+.subckt RN_gm3_ota Vdd Vout Vin+ Vin- GND
+*.PININFO Vout:O Vin+:I Vin-:I Vdd:I GND:I
+XM3 net1 net3 GND GND nfet_05v0 L=1.2u W=16u nf=8 m=2
+XM2 net2 Vin+ net1 GND nfet_05v0 L=1u W=7.52u nf=4 m=4
+XM5 net2 net2 Vdd Vdd pfet_05v0 L=2u W=17u nf=10 m=2
+XC3 GND net3 cap_nmos_06v0_b c_width=30e-6 c_length=30e-6
+XC4 GND Vdd cap_nmos_06v0_b c_width=30e-6 c_length=30e-6
+XM1 Vout Vin- net1 GND nfet_05v0 L=1u W=7.52u nf=4 m=4
+XM4 Vout net2 Vdd Vdd pfet_05v0 L=2u W=17u nf=10 m=2
+XR2 GND net3 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=80e-6
+XR7 net3 Vdd GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=240e-6
+XR1 Vin+ Vdd GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=3200e-6
+XR3 GND Vin+ GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=4800e-6
+XR4 Vin- Vdd GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=3200e-6
+XR5 GND Vin- GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=4800e-6
+XMD1 GND GND GND GND nfet_05v0 L=1u W=2u nf=1
+XMD2 GND GND GND GND nfet_05v0 L=1u W=2u nf=1
+XMD3 Vdd Vdd Vdd Vdd pfet_05v0 L=1u W=1.75u nf=1
+XMD4 Vdd Vdd Vdd Vdd pfet_05v0 L=1u W=1.75u nf=1
+XRD1 net4 GND GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=20e-6
+XRD2 net5 GND GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=20e-6
+XRD3 net6 GND GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=20e-6
+XRD4 net7 GND GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=20e-6
+XRD5 GND GND GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XRD6 GND GND GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XRD7 GND GND GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XRD8 GND GND GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+.ends

@@ -56,10 +56,6 @@ rect -542 1499 -439 1735
 rect -203 1499 8888 1735
 rect 9124 1499 9232 1735
 rect -542 1388 9232 1499
-use RN_Gm3_ppolyf_u_1k_6p0_45EQGM  ppolyf_u_1k_6p0_45EQGM_0
-timestamp 1788190411
-transform 0 -1 6758 1 0 8616
-box -444 -2366 444 2366
 use RN_Gm3_ppolyf_u_1k_6p0_45EQGM  ppolyf_u_1k_6p0_45EQGM_1
 timestamp 1788190411
 transform 0 -1 6758 1 0 9616

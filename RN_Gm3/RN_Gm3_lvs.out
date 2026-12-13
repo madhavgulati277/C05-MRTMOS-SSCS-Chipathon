@@ -1,0 +1,99 @@
+
+Circuit 1 cell ppolyf_u_1k_6p0 and Circuit 2 cell ppolyf_u_1k_6p0 are black boxes.
+Warning: Equate pins:  cell ppolyf_u_1k_6p0 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell ppolyf_u_1k_6p0 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: ppolyf_u_1k_6p0                 |Circuit 2: ppolyf_u_1k_6p0                 
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes ppolyf_u_1k_6p0 and ppolyf_u_1k_6p0 are equivalent.
+
+Circuit 1 cell nfet_05v0 and Circuit 2 cell nfet_05v0 are black boxes.
+Warning: Equate pins:  cell nfet_05v0 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell nfet_05v0 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: nfet_05v0                       |Circuit 2: nfet_05v0                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes nfet_05v0 and nfet_05v0 are equivalent.
+
+Circuit 1 cell pfet_05v0 and Circuit 2 cell pfet_05v0 are black boxes.
+Warning: Equate pins:  cell pfet_05v0 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell pfet_05v0 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: pfet_05v0                       |Circuit 2: pfet_05v0                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes pfet_05v0 and pfet_05v0 are equivalent.
+
+Circuit 1 cell cap_nmos_06v0_b and Circuit 2 cell cap_nmos_06v0_b are black boxes.
+Warning: Equate pins:  cell cap_nmos_06v0_b is a placeholder, treated as a black box.
+Warning: Equate pins:  cell cap_nmos_06v0_b is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: cap_nmos_06v0_b                 |Circuit 2: cap_nmos_06v0_b                 
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cap_nmos_06v0_b and cap_nmos_06v0_b are equivalent.
+Flattening unmatched subcell RN_Gm3_nfet_05v0_4EKCKL in circuit RN_GM3_Layout (0)(2 instances)
+Flattening unmatched subcell RN_Gm3_nfet_05v0_SF24D3 in circuit RN_GM3_Layout (0)(8 instances)
+Flattening unmatched subcell RN_Gm3_resistive_divider_1v25 in circuit RN_GM3_Layout (0)(1 instance)
+Flattening unmatched subcell RN_Gm3_resistor_10k in circuit RN_GM3_Layout (0)(19 instances)
+Flattening unmatched subcell RN_Gm3_ppolyf_u_1k_6p0_45EQGM in circuit RN_GM3_Layout (0)(20 instances)
+Flattening unmatched subcell RN_Gm3_pfet_05v0_B5NW4X in circuit RN_GM3_Layout (0)(4 instances)
+Flattening unmatched subcell RN_Gm3_nmoscap_6p0_3UAEB3 in circuit RN_GM3_Layout (0)(2 instances)
+Flattening unmatched subcell RN_Gm3_nfet_05v0_MN8BMK in circuit RN_GM3_Layout (0)(2 instances)
+Flattening unmatched subcell RN_Gm3_resistive_divider_3v0 in circuit RN_GM3_Layout (0)(2 instances)
+Flattening unmatched subcell RN_Gm3_resistor_100k in circuit RN_GM3_Layout (0)(84 instances)
+Flattening unmatched subcell RN_Gm3_ppolyf_u_1k_6p0_XM9FDM in circuit RN_GM3_Layout (0)(84 instances)
+Flattening unmatched subcell RN_Gm3_pfet_05v0_RM65KH in circuit RN_GM3_Layout (0)(2 instances)
+
+Class RN_GM3_Layout (0):  Merged 91 parallel devices.
+Class RN_GM3_Layout (0):  Merged 90 series devices.
+Class RN_gm3_ota (1):  Merged 8 parallel devices.
+Subcircuit summary:
+Circuit 1: RN_GM3_Layout                   |Circuit 2: RN_gm3_ota                      
+-------------------------------------------|-------------------------------------------
+nfet_05v0 (50->4)                          |nfet_05v0 (12->4)                          
+ppolyf_u_1k_6p0 (104->8)                   |ppolyf_u_1k_6p0 (14->8)                    
+pfet_05v0 (42->3)                          |pfet_05v0 (6->3)                           
+cap_nmos_06v0_b (2)                        |cap_nmos_06v0_b (2)                        
+Number of devices: 17                      |Number of devices: 17                      
+Number of nets: 9                          |Number of nets: 9                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: RN_GM3_Layout                   |Circuit 2: RN_gm3_ota                      
+-------------------------------------------|-------------------------------------------
+VDD                                        |Vdd                                        
+Vout                                       |Vout                                       
+Vin+                                       |Vin+                                       
+Vin-                                       |Vin-                                       
+GND                                        |GND                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes RN_GM3_Layout and RN_gm3_ota are equivalent.
+
+Final result: Circuits match uniquely.
+.
