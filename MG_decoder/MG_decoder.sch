@@ -63,7 +63,6 @@ N 2400 340 2400 380 {lab=GND}
 N 2400 520 2400 560 {lab=Vdd_AND_S2}
 N 2400 640 2400 680 {lab=GND}
 N 2400 820 2400 860 {lab=Vdd_AND_S3}
-N 2400 940 2400 980 {lab=GND}
 N 2400 1420 2400 1460 {lab=Vdd_OR_S6}
 N 2400 1540 2400 1580 {lab=GND}
 N 3600 1420 3600 1460 {lab=Vdd_AND_S9}
@@ -177,67 +176,51 @@ N 2520 1350 2780 1350 {lab=P20}
 N -2810 40 -2770 40 {lab=GND}
 N 3450 1520 3520 1520 {lab=P20}
 N 3680 1500 3750 1500 {lab=S9}
-C {MG_not_gate.sym} -1200 0 0 0 {name=xINV13}
+N 2400 940 2400 980 {lab=GND}
+C {/foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_decoder/MG_not_gate.sym} -1200 0 0 0 {name=xINV13}
 C {lab_pin.sym} -1200 -80 1 0 {name=l1 sig_type=std_logic lab=Vdd_INV13}
 C {lab_pin.sym} -1200 80 3 0 {name=l2 sig_type=std_logic lab=GND}
-C {MG_not_gate.sym} -1200 300 0 0 {name=xINV14}
+C {/foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_decoder/MG_not_gate.sym} -1200 300 0 0 {name=xINV14}
 C {lab_pin.sym} -1200 220 1 0 {name=l3 sig_type=std_logic lab=Vdd_INV14}
 C {lab_pin.sym} -1200 380 3 0 {name=l4 sig_type=std_logic lab=GND}
-C {MG_not_gate.sym} -1200 600 0 0 {name=xINV15}
 C {lab_pin.sym} -1200 520 1 0 {name=l5 sig_type=std_logic lab=Vdd_INV15}
 C {lab_pin.sym} -1200 680 3 0 {name=l6 sig_type=std_logic lab=GND}
-C {MG_not_gate.sym} -1200 900 0 0 {name=xINV16}
 C {lab_pin.sym} -1200 820 1 0 {name=l7 sig_type=std_logic lab=Vdd_INV16}
 C {lab_pin.sym} -1200 980 3 0 {name=l8 sig_type=std_logic lab=GND}
-C {MG_or_gate.sym} 0 0 0 0 {name=xOR_S4}
+C {/foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_decoder/MG_or_gate.sym} 0 0 0 0 {name=xOR_S4}
 C {lab_pin.sym} 0 -80 1 0 {name=l9 sig_type=std_logic lab=Vdd_OR_S4}
 C {lab_pin.sym} 0 80 3 0 {name=l10 sig_type=std_logic lab=GND}
-C {MG_and_gate.sym} 0 300 0 0 {name=xAND1}
 C {lab_pin.sym} 0 220 1 0 {name=l11 sig_type=std_logic lab=Vdd_AND1}
 C {lab_pin.sym} 0 380 3 0 {name=l12 sig_type=std_logic lab=GND}
-C {MG_and_gate.sym} 0 600 0 0 {name=xAND2}
 C {lab_pin.sym} 0 520 1 0 {name=l13 sig_type=std_logic lab=Vdd_AND2}
 C {lab_pin.sym} 0 680 3 0 {name=l14 sig_type=std_logic lab=GND}
-C {MG_and_gate.sym} 0 900 0 0 {name=xAND3}
 C {lab_pin.sym} 0 820 1 0 {name=l15 sig_type=std_logic lab=Vdd_AND3}
 C {lab_pin.sym} 0 980 3 0 {name=l16 sig_type=std_logic lab=GND}
-C {MG_and_gate.sym} 0 1200 0 0 {name=xAND6}
 C {lab_pin.sym} 0 1120 1 0 {name=l17 sig_type=std_logic lab=Vdd_AND6}
 C {lab_pin.sym} 0 1280 3 0 {name=l18 sig_type=std_logic lab=GND}
-C {MG_and_gate.sym} 1200 0 0 0 {name=xAND_S5}
+C {/foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_decoder/MG_and_gate.sym} 1200 0 0 0 {name=xAND_S5}
 C {lab_pin.sym} 1200 -80 1 0 {name=l19 sig_type=std_logic lab=Vdd_AND_S5}
 C {lab_pin.sym} 1200 80 3 0 {name=l20 sig_type=std_logic lab=GND}
-C {MG_or_gate.sym} 1200 300 0 0 {name=xOR1}
 C {lab_pin.sym} 1200 220 1 0 {name=l21 sig_type=std_logic lab=Vdd_OR1}
 C {lab_pin.sym} 1200 380 3 0 {name=l22 sig_type=std_logic lab=GND}
-C {MG_or_gate.sym} 1200 600 0 0 {name=xOR2}
 C {lab_pin.sym} 1200 520 1 0 {name=l23 sig_type=std_logic lab=Vdd_OR2}
 C {lab_pin.sym} 1200 680 3 0 {name=l24 sig_type=std_logic lab=GND}
-C {MG_and_gate.sym} 1200 900 0 0 {name=xAND4}
 C {lab_pin.sym} 1200 820 1 0 {name=l25 sig_type=std_logic lab=Vdd_AND4}
 C {lab_pin.sym} 1200 980 3 0 {name=l26 sig_type=std_logic lab=GND}
-C {MG_and_gate.sym} 1200 1200 0 0 {name=xAND5}
 C {lab_pin.sym} 1200 1120 1 0 {name=l27 sig_type=std_logic lab=Vdd_AND5}
 C {lab_pin.sym} 1200 1280 3 0 {name=l28 sig_type=std_logic lab=GND}
-C {MG_and_gate.sym} 1200 1500 0 0 {name=xAND7}
 C {lab_pin.sym} 1200 1420 1 0 {name=l29 sig_type=std_logic lab=Vdd_AND7}
 C {lab_pin.sym} 1200 1580 3 0 {name=l30 sig_type=std_logic lab=GND}
-C {MG_and_gate.sym} 1200 1800 0 0 {name=xAND_S7}
 C {lab_pin.sym} 1200 1720 1 0 {name=l31 sig_type=std_logic lab=Vdd_AND_S7}
 C {lab_pin.sym} 1200 1880 3 0 {name=l32 sig_type=std_logic lab=GND}
-C {MG_and_gate.sym} 2400 300 0 0 {name=xAND_S1}
 C {lab_pin.sym} 2400 220 1 0 {name=l33 sig_type=std_logic lab=Vdd_AND_S1}
 C {lab_pin.sym} 2400 380 3 0 {name=l34 sig_type=std_logic lab=GND}
-C {MG_and_gate.sym} 2400 600 0 0 {name=xAND_S2}
 C {lab_pin.sym} 2400 520 1 0 {name=l35 sig_type=std_logic lab=Vdd_AND_S2}
 C {lab_pin.sym} 2400 680 3 0 {name=l36 sig_type=std_logic lab=GND}
-C {MG_and_gate.sym} 2400 900 0 0 {name=xAND_S3}
 C {lab_pin.sym} 2400 820 1 0 {name=l37 sig_type=std_logic lab=Vdd_AND_S3}
 C {lab_pin.sym} 2400 980 3 0 {name=l38 sig_type=std_logic lab=GND}
-C {MG_or_gate.sym} 2400 1500 0 0 {name=xOR_S6}
 C {lab_pin.sym} 2400 1420 1 0 {name=l39 sig_type=std_logic lab=Vdd_OR_S6}
 C {lab_pin.sym} 2400 1580 3 0 {name=l40 sig_type=std_logic lab=GND}
-C {MG_and_gate.sym} 3600 1500 0 0 {name=xAND_S9}
 C {lab_pin.sym} 3600 1420 1 0 {name=l41 sig_type=std_logic lab=Vdd_AND_S9}
 C {lab_pin.sym} 3600 1580 3 0 {name=l42 sig_type=std_logic lab=GND}
 C {ipin.sym} -2400 -150 0 0 {name=p_P13 lab=P15}
@@ -254,8 +237,8 @@ C {opin.sym} 2600 600 0 0 {name=p_S2 lab=S2}
 C {opin.sym} 2640 900 0 0 {name=p_S3 lab=S3}
 C {opin.sym} 2720 1690 0 0 {name=p_S6 lab=S6}
 C {opin.sym} 3750 1500 0 0 {name=p_S9 lab=S9}
-C {lab_pin.sym} -2770 40 2 0 {name=l44 sig_type=std_logic lab=GND}
 C {ipin.sym} -2810 40 0 0 {name=p_P2 lab=GND}
+C {lab_pin.sym} -2770 40 2 0 {name=l44 sig_type=std_logic lab=GND}
 C {ipin.sym} -2830 200 0 0 {name=p_Vdd_INV13 lab=Vdd_INV13}
 C {ipin.sym} -2830 260 0 0 {name=p_Vdd_INV14 lab=Vdd_INV14}
 C {ipin.sym} -2830 320 0 0 {name=p_Vdd_INV15 lab=Vdd_INV15}
@@ -277,3 +260,21 @@ C {ipin.sym} -2830 1220 0 0 {name=p_Vdd_AND_S2 lab=Vdd_AND_S2}
 C {ipin.sym} -2830 1280 0 0 {name=p_Vdd_AND_S3 lab=Vdd_AND_S3}
 C {ipin.sym} -2830 1340 0 0 {name=p_Vdd_OR_S6 lab=Vdd_OR_S6}
 C {ipin.sym} -2830 1400 0 0 {name=p_Vdd_AND_S9 lab=Vdd_AND_S9}
+C {lab_pin.sym} -2830 200 2 0 {name=l43 sig_type=std_logic lab=Vdd_INV13}
+C {/foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_decoder/MG_not_gate.sym} -1200 600 0 0 {name=xINV1}
+C {/foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_decoder/MG_not_gate.sym} -1200 900 0 0 {name=xINV2}
+C {/foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_decoder/MG_or_gate.sym} 1200 300 0 0 {name=xOR_S1}
+C {/foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_decoder/MG_or_gate.sym} 1200 600 0 0 {name=xOR_S2}
+C {/foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_decoder/MG_or_gate.sym} 2400 1500 0 0 {name=xOR_S3}
+C {/foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_decoder/MG_and_gate.sym} 2400 300 0 0 {name=xAND_S1}
+C {/foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_decoder/MG_and_gate.sym} 2400 600 0 0 {name=xAND_S2}
+C {/foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_decoder/MG_and_gate.sym} 2400 900 0 0 {name=xAND_S3}
+C {/foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_decoder/MG_and_gate.sym} 3600 1500 0 0 {name=xAND_S4}
+C {/foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_decoder/MG_and_gate.sym} 1200 1500 0 0 {name=xAND_S6}
+C {/foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_decoder/MG_and_gate.sym} 1200 1200 0 0 {name=xAND_S7}
+C {/foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_decoder/MG_and_gate.sym} 1200 900 0 0 {name=xAND_S8}
+C {/foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_decoder/MG_and_gate.sym} 0 300 0 0 {name=xOR_S5}
+C {/foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_decoder/MG_and_gate.sym} 0 600 0 0 {name=xOR_S6}
+C {/foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_decoder/MG_and_gate.sym} 0 900 0 0 {name=xOR_S7}
+C {/foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_decoder/MG_and_gate.sym} 0 1200 0 0 {name=xOR_S8}
+C {/foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_decoder/MG_and_gate.sym} 1200 1800 0 0 {name=xOR_S9}

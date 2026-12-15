@@ -7,25 +7,25 @@
 *+ Vdd_AND_S7:I Vdd_AND_S1:I Vdd_AND_S2:I Vdd_AND_S3:I Vdd_OR_S6:I Vdd_AND_S9:I
 xINV13 Vdd_INV13 P15 net1 GND MG_not_gate
 xINV14 Vdd_INV14 P16 net2 GND MG_not_gate
-xINV15 Vdd_INV15 P17 net3 GND MG_not_gate
-xINV16 Vdd_INV16 P18 net4 GND MG_not_gate
 xOR_S4 Vdd_OR_S4 net1 S4 net2 GND MG_or_gate
-xAND1 Vdd_AND1 net3 P18 net5 GND MG_and_gate
-xAND2 Vdd_AND2 P17 net4 net6 GND MG_and_gate
-xAND3 Vdd_AND3 P15 P16 net7 GND MG_and_gate
-xAND6 Vdd_AND6 P16 P15 net8 GND MG_and_gate
 xAND_S5 Vdd_AND_S5 P17 S4 S5 GND MG_and_gate
-xOR1 Vdd_OR1 net2 net9 net5 GND MG_or_gate
-xOR2 Vdd_OR2 net1 net10 net6 GND MG_or_gate
-xAND4 Vdd_AND4 net7 P17 net11 GND MG_and_gate
-xAND5 Vdd_AND5 S4 P18 net12 GND MG_and_gate
-xAND7 Vdd_AND7 P19 net8 net13 GND MG_and_gate
-xAND_S7 Vdd_AND_S7 S4 P19 S7 GND MG_and_gate
+xINV1 Vdd_INV15 P17 net3 GND MG_not_gate
+xINV2 Vdd_INV16 P18 net4 GND MG_not_gate
+xOR_S1 Vdd_OR1 net2 net9 net5 GND MG_or_gate
+xOR_S2 Vdd_OR2 net1 net10 net6 GND MG_or_gate
+xOR_S3 Vdd_OR_S6 net12 S6 net13 GND MG_or_gate
 xAND_S1 Vdd_AND_S1 P15 net9 S1 GND MG_and_gate
 xAND_S2 Vdd_AND_S2 P16 net10 S2 GND MG_and_gate
 xAND_S3 Vdd_AND_S3 P18 net11 S3 GND MG_and_gate
-xOR_S6 Vdd_OR_S6 net12 S6 net13 GND MG_or_gate
-xAND_S9 Vdd_AND_S9 S6 P20 S9 GND MG_and_gate
+xAND_S4 Vdd_AND_S9 S6 P20 S9 GND MG_and_gate
+xAND_S6 Vdd_AND7 P19 net8 net13 GND MG_and_gate
+xAND_S7 Vdd_AND5 S4 P18 net12 GND MG_and_gate
+xAND_S8 Vdd_AND4 net7 P17 net11 GND MG_and_gate
+xOR_S5 Vdd_AND1 net3 P18 net5 GND MG_and_gate
+xOR_S6 Vdd_AND2 P17 net4 net6 GND MG_and_gate
+xOR_S7 Vdd_AND3 P15 P16 net7 GND MG_and_gate
+xOR_S8 Vdd_AND6 P16 P15 net8 GND MG_and_gate
+xOR_S9 Vdd_AND_S7 S4 P19 S7 GND MG_and_gate
 .ends
 
 * expanding   symbol:  MG_not_gate.sym # of pins=4

@@ -411,3 +411,5 @@ C {lab_pin.sym} 470 280 0 0 {name=l32 sig_type=std_logic lab=Vout}
 C {lab_pin.sym} 430 250 0 0 {name=l33 sig_type=std_logic lab=Vout}
 C {lab_pin.sym} 470 220 0 0 {name=l34 sig_type=std_logic lab=Vout}
 C {lab_pin.sym} 470 250 0 0 {name=l35 sig_type=std_logic lab=Vout}
+C {noconn.sym} 0 70 0 0 {name=lNC1}
+C {noconn.sym} 0 130 0 0 {name=lNC2}

@@ -1,331 +1,442 @@
-* SPICE3 file created from MRTMOS_chip_final.ext - technology: gf180mcuD
+** sch_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/MRTMOS_chip_final/MRTMOS_chip_final.sch
+.subckt MRTMOS_chip_final P1 P2 P3 P4 P5 P6 P7 P8 P9 P10 P11 P12 P13 P14 P15 P16 P17 P18 P19 P20 VDD GND
+*.PININFO P1:B P2:B P3:B P4:B P5:B P6:B P7:B P8:B P9:B P10:B P11:B P12:B P13:B P14:B P15:B P16:B P17:B P18:B P19:B P20:B VDD:I
+*+ GND:I
+XGm1 VDD GM1_OUT GM1_N GM1_P GND MG_6T_OTA
+XGm2 VDD GM2_OUT GM2_N GM2_P GND RN_gm2_ota
+XGm3 VDD GM3_OUT GM3_P GM3_N GND RN_gm3_ota
+XGmff VDD GMFF_OUT GMFF_N GMFF_P GMFF_AUX GND TG_gm_ff
+XBUF VDD BUF_OUT BUF_IN GND RN_buffer
+XS1 VDD CBUF_R CTRL_S1 GND GM3_OUT cmos_switch
+XS2 VDD BUF_OUT CTRL_S2 GND GM3_OUT cmos_switch
+XS3 VDD GM1_OUT CTRL_S3 GND GM2_OUT cmos_switch
+XS4A VDD CAP12_R CTRL_S4 GND SIG2 cmos_switch
+XS4A_N VDD GM1_OUT CTRL_S4 GND SIG2 cmos_neg_switch
+XS4B VDD GM2_OUT CTRL_S4 GND CAP23_L cmos_switch
+XS4B_N VDD SIG3 CTRL_S4 GND COMP_P4 cmos_neg_switch
+XS5 VDD GM1_OUT CTRL_S5 GND COMP_P4 cmos_switch
+XS5_N VDD COMP_P4 CTRL_S5 GND GM3_OUT cmos_neg_switch
+XS6 VDD GMFF_OUT CTRL_S6 GND GM3_OUT cmos_switch
+XS7 CTRL_S7 VDD GND GM2_P GM2_N SIG2 S7_B cmos_cross_switch
+XS8 CTRL_S8 VDD GND GM3_P GM3_N SIG3 S8_B cmos_cross_switch
+XS9 CTRL_S9 VDD GND GMFF_P GMFF_N S9_A S9_B cmos_cross_switch
+XESD01 VDD P1 GM1_P GND MG_ESD_protection
+XESD02 VDD P2 GM1_N GND MG_ESD_protection
+XESD03 VDD P3 GM1_OUT GND MG_ESD_protection
+XESD04 VDD P4 COMP_P4 GND MG_ESD_protection
+XESD05 VDD P5 BUF_OUT GND MG_ESD_protection
+XESD06 VDD P6 GM1_OUT GND MG_ESD_protection
+XESD07 VDD P7 GM2_OUT GND MG_ESD_protection
+XESD08 VDD P8 S7_B GND MG_ESD_protection
+XESD09 VDD P9 S8_B GND MG_ESD_protection
+XESD10 VDD P10 GM3_OUT GND MG_ESD_protection
+XESD11 VDD P11 S9_A GND MG_ESD_protection
+XESD12 VDD P12 S9_B GND MG_ESD_protection
+XESD13 VDD P13 GMFF_AUX GND MG_ESD_protection
+XESD14 VDD P14 CTRL_S8 GND MG_ESD_protection
+XESD15 VDD P15 DEC_15 GND MG_ESD_protection
+XESD16 VDD P16 DEC_16 GND MG_ESD_protection
+XESD17 VDD P17 DEC_17 GND MG_ESD_protection
+XESD18 VDD P18 DEC_18 GND MG_ESD_protection
+XESD19 VDD P19 DEC_19 GND MG_ESD_protection
+XESD20 VDD P20 DEC_20 GND MG_ESD_protection
+XCLAMP1 VDD GND MG_power_clamp_ESD
+XCLAMP2 VDD GND MG_power_clamp_ESD
+XCLAMP3 VDD GND MG_power_clamp_ESD
+XC23 SIG3 CAP23_L cap_mim_2f0fF c_width=100e-6 c_length=100e-6 m=3
+XCBUF CBUF_R BUF_IN cap_mim_2f0fF c_width=100e-6 c_length=100e-6 m=3
+XC12 CAP12_R GM1_OUT cap_mim_2f0fF c_width=100e-6 c_length=100e-6 m=3
+x1 DEC_15 CTRL_S5 CTRL_S4 GND DEC_16 VDD VDD CTRL_S1 VDD VDD VDD DEC_17 VDD VDD CTRL_S2 VDD VDD VDD DEC_18 VDD VDD CTRL_S3 VDD VDD
++ VDD DEC_19 VDD VDD VDD VDD VDD DEC_20 VDD CTRL_S9 CTRL_S6 CTRL_S7 MG_decoder
+.ends
 
-.option scale=5n
+* expanding   symbol:  ../MG_6T_OTA/MG_6T_OTA.sym # of pins=5
+** sym_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_6T_OTA/MG_6T_OTA.sym
+** sch_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_6T_OTA/MG_6T_OTA.sch
+.subckt MG_6T_OTA Vdd Vout Vin- Vin+ GND
+*.PININFO Vdd:I Vin+:I Vin-:I GND:I Vout:O
+M4 Vout net1 Vdd Vdd pfet_05v0 L=2u W=28u nf=14
+M2 Vout Vin- net2 GND nfet_05v0 L=1u W=16u nf=8
+M1 net1 Vin+ net2 GND nfet_05v0 L=1u W=16u nf=8
+M3 net1 net1 Vdd Vdd pfet_05v0 L=2u W=28u nf=14
+M5b net2 net4 net3 GND nfet_05v0 L=1.25u W=12u nf=8
+M5a net3 net5 GND GND nfet_05v0 L=1.25u W=6u nf=4
+XR1 net4 Vdd GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=240e-6
+XR2 net5 net4 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=80e-6
+XR3 GND net5 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=80e-6
+XC1 Vdd GND cap_nmos_06v0_b c_width=37e-6 c_length=37e-6
+XC2 net4 GND cap_nmos_06v0_b c_width=37e-6 c_length=37e-6
+XC3 net5 GND cap_nmos_06v0_b c_width=37e-6 c_length=37e-6
+XRD1 GND GND GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=80e-6
+MD1 GND GND GND GND nfet_05v0 L=1.25u W=2u nf=1
+MD2 GND GND GND GND nfet_05v0 L=1.25u W=2u nf=1
+MD3 GND GND GND GND nfet_05v0 L=1.25u W=2u nf=1
+MD4 GND GND GND GND nfet_05v0 L=1.25u W=2u nf=1
+MD5 GND GND GND GND nfet_05v0 L=1.25u W=2u nf=1
+MD6 GND GND GND GND nfet_05v0 L=1.25u W=2u nf=1
+.ends
 
-D0 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D1 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D2 pin9 MG_ESD_protection_0/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D3 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D4 pin9 MG_ESD_protection_0/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D5 pin9 MG_ESD_protection_0/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D6 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D7 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D8 pin9 MG_ESD_protection_0/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D9 MG_ESD_protection_0/pin_facing_input MG_ESD_protection_0/Vdd diode_pd2nw_06v0 pj=6360 area=540000
-D10 pin9 MG_ESD_protection_0/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-X0 MG_ESD_protection_0/pin_facing_input pin9 pin9 ppolyf_u_1k_6p0 r_width=1000 r_length=2000
-D11 pin9 MG_ESD_protection_0/pin_facing_input diode_nd2ps_06v0 pj=6360 area=540000
-D12 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D13 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D14 pin9 MG_ESD_protection_10/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D15 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D16 pin9 MG_ESD_protection_10/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D17 pin9 MG_ESD_protection_10/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D18 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D19 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D20 pin9 MG_ESD_protection_10/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D21 MG_ESD_protection_10/pin_facing_input MG_ESD_protection_10/Vdd diode_pd2nw_06v0 pj=6360 area=540000
-D22 pin9 MG_ESD_protection_10/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-X1 MG_ESD_protection_10/pin_facing_input pin9 pin9 ppolyf_u_1k_6p0 r_width=1000 r_length=2000
-D23 pin9 MG_ESD_protection_10/pin_facing_input diode_nd2ps_06v0 pj=6360 area=540000
-D24 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D25 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D26 pin9 MG_ESD_protection_1/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D27 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D28 pin9 MG_ESD_protection_1/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D29 pin9 MG_ESD_protection_1/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D30 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D31 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D32 pin9 MG_ESD_protection_1/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D33 MG_ESD_protection_1/pin_facing_input MG_ESD_protection_1/Vdd diode_pd2nw_06v0 pj=6360 area=540000
-D34 pin9 MG_ESD_protection_1/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-X2 MG_ESD_protection_1/pin_facing_input pin9 pin9 ppolyf_u_1k_6p0 r_width=1000 r_length=2000
-D35 pin9 MG_ESD_protection_1/pin_facing_input diode_nd2ps_06v0 pj=6360 area=540000
-D36 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D37 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D38 pin9 MG_ESD_protection_11/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D39 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D40 pin9 MG_ESD_protection_11/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D41 pin9 MG_ESD_protection_11/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D42 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D43 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D44 pin9 MG_ESD_protection_11/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D45 MG_ESD_protection_11/pin_facing_input MG_ESD_protection_11/Vdd diode_pd2nw_06v0 pj=6360 area=540000
-D46 pin9 MG_ESD_protection_11/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-X3 MG_ESD_protection_11/pin_facing_input pin9 pin9 ppolyf_u_1k_6p0 r_width=1000 r_length=2000
-D47 pin9 MG_ESD_protection_11/pin_facing_input diode_nd2ps_06v0 pj=6360 area=540000
-D48 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D49 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D50 pin9 MG_ESD_protection_2/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D51 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D52 pin9 MG_ESD_protection_2/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D53 pin9 MG_ESD_protection_2/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D54 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D55 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D56 pin9 MG_ESD_protection_2/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D57 MG_ESD_protection_2/pin_facing_input MG_ESD_protection_2/Vdd diode_pd2nw_06v0 pj=6360 area=540000
-D58 pin9 MG_ESD_protection_2/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-X4 MG_ESD_protection_2/pin_facing_input pin9 pin9 ppolyf_u_1k_6p0 r_width=1000 r_length=2000
-D59 pin9 MG_ESD_protection_2/pin_facing_input diode_nd2ps_06v0 pj=6360 area=540000
-D60 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D61 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D62 pin9 MG_ESD_protection_13/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D63 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D64 pin9 MG_ESD_protection_13/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D65 pin9 MG_ESD_protection_13/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D66 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D67 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D68 pin9 MG_ESD_protection_13/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D69 MG_ESD_protection_13/pin_facing_input MG_ESD_protection_13/Vdd diode_pd2nw_06v0 pj=6360 area=540000
-D70 pin9 MG_ESD_protection_13/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-X5 MG_ESD_protection_13/pin_facing_input pin9 pin9 ppolyf_u_1k_6p0 r_width=1000 r_length=2000
-D71 pin9 MG_ESD_protection_13/pin_facing_input diode_nd2ps_06v0 pj=6360 area=540000
-D72 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D73 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D74 pin9 MG_ESD_protection_12/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D75 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D76 pin9 MG_ESD_protection_12/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D77 pin9 MG_ESD_protection_12/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D78 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D79 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D80 pin9 MG_ESD_protection_12/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D81 MG_ESD_protection_12/pin_facing_input MG_ESD_protection_12/Vdd diode_pd2nw_06v0 pj=6360 area=540000
-D82 pin9 MG_ESD_protection_12/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-X6 MG_ESD_protection_12/pin_facing_input pin9 pin9 ppolyf_u_1k_6p0 r_width=1000 r_length=2000
-D83 pin9 MG_ESD_protection_12/pin_facing_input diode_nd2ps_06v0 pj=6360 area=540000
-D84 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D85 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D86 pin9 MG_ESD_protection_3/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D87 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D88 pin9 MG_ESD_protection_3/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D89 pin9 MG_ESD_protection_3/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D90 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D91 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D92 pin9 MG_ESD_protection_3/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D93 MG_ESD_protection_3/pin_facing_input MG_ESD_protection_3/Vdd diode_pd2nw_06v0 pj=6360 area=540000
-D94 pin9 MG_ESD_protection_3/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-X7 MG_ESD_protection_3/pin_facing_input pin9 pin9 ppolyf_u_1k_6p0 r_width=1000 r_length=2000
-D95 pin9 MG_ESD_protection_3/pin_facing_input diode_nd2ps_06v0 pj=6360 area=540000
-D96 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D97 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D98 pin9 MG_ESD_protection_14/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D99 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D100 pin9 MG_ESD_protection_14/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D101 pin9 MG_ESD_protection_14/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D102 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D103 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D104 pin9 MG_ESD_protection_14/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D105 MG_ESD_protection_14/pin_facing_input MG_ESD_protection_14/Vdd diode_pd2nw_06v0 pj=6360 area=540000
-D106 pin9 MG_ESD_protection_14/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-X8 MG_ESD_protection_14/pin_facing_input pin9 pin9 ppolyf_u_1k_6p0 r_width=1000 r_length=2000
-D107 pin9 MG_ESD_protection_14/pin_facing_input diode_nd2ps_06v0 pj=6360 area=540000
-D108 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D109 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D110 pin9 MG_ESD_protection_4/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D111 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D112 pin9 MG_ESD_protection_4/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D113 pin9 MG_ESD_protection_4/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D114 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D115 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D116 pin9 MG_ESD_protection_4/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D117 MG_ESD_protection_4/pin_facing_input MG_ESD_protection_4/Vdd diode_pd2nw_06v0 pj=6360 area=540000
-D118 pin9 MG_ESD_protection_4/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-X9 MG_ESD_protection_4/pin_facing_input pin9 pin9 ppolyf_u_1k_6p0 r_width=1000 r_length=2000
-D119 pin9 MG_ESD_protection_4/pin_facing_input diode_nd2ps_06v0 pj=6360 area=540000
-D120 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D121 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D122 pin9 MG_ESD_protection_15/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D123 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D124 pin9 MG_ESD_protection_15/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D125 pin9 MG_ESD_protection_15/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D126 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D127 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D128 pin9 MG_ESD_protection_15/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D129 MG_ESD_protection_15/pin_facing_input MG_ESD_protection_15/Vdd diode_pd2nw_06v0 pj=6360 area=540000
-D130 pin9 MG_ESD_protection_15/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-X10 MG_ESD_protection_15/pin_facing_input pin9 pin9 ppolyf_u_1k_6p0 r_width=1000 r_length=2000
-D131 pin9 MG_ESD_protection_15/pin_facing_input diode_nd2ps_06v0 pj=6360 area=540000
-D132 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D133 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D134 pin9 MG_ESD_protection_6/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D135 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D136 pin9 MG_ESD_protection_6/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D137 pin9 MG_ESD_protection_6/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D138 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D139 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D140 pin9 MG_ESD_protection_6/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D141 MG_ESD_protection_6/pin_facing_input MG_ESD_protection_6/Vdd diode_pd2nw_06v0 pj=6360 area=540000
-D142 pin9 MG_ESD_protection_6/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-X11 MG_ESD_protection_6/pin_facing_input pin9 pin9 ppolyf_u_1k_6p0 r_width=1000 r_length=2000
-D143 pin9 MG_ESD_protection_6/pin_facing_input diode_nd2ps_06v0 pj=6360 area=540000
-D144 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D145 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D146 pin9 MG_ESD_protection_5/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D147 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D148 pin9 MG_ESD_protection_5/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D149 pin9 MG_ESD_protection_5/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D150 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D151 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D152 pin9 MG_ESD_protection_5/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D153 MG_ESD_protection_5/pin_facing_input MG_ESD_protection_5/Vdd diode_pd2nw_06v0 pj=6360 area=540000
-D154 pin9 MG_ESD_protection_5/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-X12 MG_ESD_protection_5/pin_facing_input pin9 pin9 ppolyf_u_1k_6p0 r_width=1000 r_length=2000
-D155 pin9 MG_ESD_protection_5/pin_facing_input diode_nd2ps_06v0 pj=6360 area=540000
-D156 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D157 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D158 pin9 MG_ESD_protection_16/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D159 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D160 pin9 MG_ESD_protection_16/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D161 pin9 MG_ESD_protection_16/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D162 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D163 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D164 pin9 MG_ESD_protection_16/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D165 MG_ESD_protection_16/pin_facing_input MG_ESD_protection_16/Vdd diode_pd2nw_06v0 pj=6360 area=540000
-D166 pin9 MG_ESD_protection_16/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-X13 MG_ESD_protection_16/pin_facing_input pin9 pin9 ppolyf_u_1k_6p0 r_width=1000 r_length=2000
-D167 pin9 MG_ESD_protection_16/pin_facing_input diode_nd2ps_06v0 pj=6360 area=540000
-D168 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D169 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D170 pin9 MG_ESD_protection_7/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D171 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D172 pin9 MG_ESD_protection_7/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D173 pin9 MG_ESD_protection_7/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D174 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D175 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D176 pin9 MG_ESD_protection_7/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D177 MG_ESD_protection_7/pin_facing_input MG_ESD_protection_7/Vdd diode_pd2nw_06v0 pj=6360 area=540000
-D178 pin9 MG_ESD_protection_7/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-X14 MG_ESD_protection_7/pin_facing_input pin9 pin9 ppolyf_u_1k_6p0 r_width=1000 r_length=2000
-D179 pin9 MG_ESD_protection_7/pin_facing_input diode_nd2ps_06v0 pj=6360 area=540000
-D180 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D181 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D182 pin9 MG_ESD_protection_17/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D183 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D184 pin9 MG_ESD_protection_17/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D185 pin9 MG_ESD_protection_17/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D186 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D187 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D188 pin9 MG_ESD_protection_17/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D189 MG_ESD_protection_17/pin_facing_input MG_ESD_protection_17/Vdd diode_pd2nw_06v0 pj=6360 area=540000
-D190 pin9 MG_ESD_protection_17/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-X15 MG_ESD_protection_17/pin_facing_input pin9 pin9 ppolyf_u_1k_6p0 r_width=1000 r_length=2000
-D191 pin9 MG_ESD_protection_17/pin_facing_input diode_nd2ps_06v0 pj=6360 area=540000
-D192 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D193 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D194 pin9 MG_ESD_protection_8/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D195 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D196 pin9 MG_ESD_protection_8/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D197 pin9 MG_ESD_protection_8/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D198 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D199 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D200 pin9 MG_ESD_protection_8/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D201 MG_ESD_protection_8/pin_facing_input MG_ESD_protection_8/Vdd diode_pd2nw_06v0 pj=6360 area=540000
-D202 pin9 MG_ESD_protection_8/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-X16 MG_ESD_protection_8/pin_facing_input pin9 pin9 ppolyf_u_1k_6p0 r_width=1000 r_length=2000
-D203 pin9 MG_ESD_protection_8/pin_facing_input diode_nd2ps_06v0 pj=6360 area=540000
-D204 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D205 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D206 pin9 MG_ESD_protection_18/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D207 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D208 pin9 MG_ESD_protection_18/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D209 pin9 MG_ESD_protection_18/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D210 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D211 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D212 pin9 MG_ESD_protection_18/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D213 MG_ESD_protection_18/pin_facing_input MG_ESD_protection_18/Vdd diode_pd2nw_06v0 pj=6360 area=540000
-D214 pin9 MG_ESD_protection_18/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-X17 MG_ESD_protection_18/pin_facing_input pin9 pin9 ppolyf_u_1k_6p0 r_width=1000 r_length=2000
-D215 pin9 MG_ESD_protection_18/pin_facing_input diode_nd2ps_06v0 pj=6360 area=540000
-D216 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D217 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D218 pin9 MG_ESD_protection_9/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D219 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D220 pin9 MG_ESD_protection_9/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D221 pin9 MG_ESD_protection_9/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D222 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D223 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D224 pin9 MG_ESD_protection_9/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D225 MG_ESD_protection_9/pin_facing_input MG_ESD_protection_9/Vdd diode_pd2nw_06v0 pj=6360 area=540000
-D226 pin9 MG_ESD_protection_9/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-X18 MG_ESD_protection_9/pin_facing_input pin9 pin9 ppolyf_u_1k_6p0 r_width=1000 r_length=2000
-D227 pin9 MG_ESD_protection_9/pin_facing_input diode_nd2ps_06v0 pj=6360 area=540000
-D228 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D229 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D230 pin9 MG_ESD_protection_19/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D231 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D232 pin9 MG_ESD_protection_19/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D233 pin9 MG_ESD_protection_19/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D234 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D235 pin9 pin9 diode_nd2ps_06v0 pj=10360 area=900000
-D236 pin9 MG_ESD_protection_19/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-D237 MG_ESD_protection_19/pin_facing_input MG_ESD_protection_19/Vdd diode_pd2nw_06v0 pj=6360 area=540000
-D238 pin9 MG_ESD_protection_19/Vdd diode_pd2nw_06v0 pj=10360 area=900000
-X19 MG_ESD_protection_19/pin_facing_input pin9 pin9 ppolyf_u_1k_6p0 r_width=1000 r_length=2000
-D239 pin9 MG_ESD_protection_19/pin_facing_input diode_nd2ps_06v0 pj=6360 area=540000
-C0 MG_ESD_protection_15/Vdd MG_ESD_protection_15/pin_facing_input 5.34268f
-C1 MG_ESD_protection_0/Vdd MG_ESD_protection_0/pin_facing_input 5.34268f
-C2 MG_ESD_protection_10/Vdd MG_ESD_protection_10/pin_facing_input 5.34268f
-C3 MG_ESD_protection_12/pin_facing_input MG_ESD_protection_12/Vdd 5.34268f
-C4 MG_ESD_protection_8/pin_facing_input MG_ESD_protection_8/Vdd 5.34268f
-C5 MG_ESD_protection_9/pin_facing_input MG_ESD_protection_9/Vdd 5.34268f
-C6 MG_ESD_protection_16/pin_facing_input MG_ESD_protection_16/Vdd 5.34268f
-C7 MG_ESD_protection_14/Vdd MG_ESD_protection_14/pin_facing_input 5.34268f
-C8 MG_ESD_protection_11/Vdd MG_ESD_protection_11/pin_facing_input 5.34268f
-C9 MG_ESD_protection_5/Vdd pin14 4.55015f
-C10 MG_ESD_protection_3/pin_facing_input MG_ESD_protection_3/Vdd 5.34268f
-C11 MG_ESD_protection_1/pin_facing_input pin14 2.05844f
-C12 MG_ESD_protection_19/pin_facing_input MG_ESD_protection_19/Vdd 5.34268f
-C13 pin14 MG_ESD_protection_12/Vdd 8.27961f
-C14 MG_ESD_protection_2/Vdd MG_ESD_protection_2/pin_facing_input 5.34268f
-C15 MG_ESD_protection_18/Vdd MG_ESD_protection_18/pin_facing_input 5.34268f
-C16 MG_ESD_protection_4/Vdd MG_ESD_protection_4/pin_facing_input 5.34268f
-C17 MG_ESD_protection_16/pin_facing_input pin14 5.37509f
-C18 MG_ESD_protection_17/Vdd MG_ESD_protection_17/pin_facing_input 5.34268f
-C19 MG_ESD_protection_9/pin_facing_input pin14 5.37509f
-C20 MG_ESD_protection_13/pin_facing_input MG_ESD_protection_13/Vdd 5.34268f
-C21 MG_ESD_protection_8/pin_facing_input pin14 2.05844f
-C22 MG_ESD_protection_6/pin_facing_input MG_ESD_protection_6/Vdd 5.34268f
-C23 MG_ESD_protection_1/pin_facing_input MG_ESD_protection_1/Vdd 5.34268f
-C24 MG_ESD_protection_7/pin_facing_input MG_ESD_protection_7/Vdd 5.34268f
-C25 MG_ESD_protection_5/Vdd MG_ESD_protection_5/pin_facing_input 5.34268f
-C26 pin14 pin9 6.14722p
-C27 MG_ESD_protection_19/pin_facing_input pin9 14.74299f
-C28 MG_ESD_protection_19/Vdd pin9 0.14473p
-C29 MG_ESD_protection_9/pin_facing_input pin9 14.73519f
-C30 MG_ESD_protection_9/Vdd pin9 0.14503p
-C31 MG_ESD_protection_18/pin_facing_input pin9 14.71801f
-C32 MG_ESD_protection_18/Vdd pin9 0.14473p
-C33 MG_ESD_protection_8/pin_facing_input pin9 14.73519f
-C34 MG_ESD_protection_8/Vdd pin9 0.14484p
-C35 MG_ESD_protection_17/pin_facing_input pin9 18.17917f
-C36 MG_ESD_protection_17/Vdd pin9 0.14473p
-C37 MG_ESD_protection_7/pin_facing_input pin9 14.71801f
-C38 MG_ESD_protection_7/Vdd pin9 0.14473p
-C39 MG_ESD_protection_16/pin_facing_input pin9 14.71801f
-C40 MG_ESD_protection_16/Vdd pin9 0.14473p
-C41 MG_ESD_protection_5/pin_facing_input pin9 14.71801f
-C42 MG_ESD_protection_5/Vdd pin9 0.14473p
-C43 MG_ESD_protection_6/pin_facing_input pin9 14.72124f
-C44 MG_ESD_protection_6/Vdd pin9 0.14776p
-C45 MG_ESD_protection_15/pin_facing_input pin9 18.77712f
-C46 MG_ESD_protection_15/Vdd pin9 0.14473p
-C47 MG_ESD_protection_4/pin_facing_input pin9 15.11064f
-C48 MG_ESD_protection_4/Vdd pin9 0.14762p
-C49 MG_ESD_protection_14/pin_facing_input pin9 14.71801f
-C50 MG_ESD_protection_14/Vdd pin9 0.14473p
-C51 MG_ESD_protection_3/pin_facing_input pin9 14.71801f
-C52 MG_ESD_protection_3/Vdd pin9 0.14473p
-C53 MG_ESD_protection_12/pin_facing_input pin9 14.71801f
-C54 MG_ESD_protection_12/Vdd pin9 0.14473p
-C55 MG_ESD_protection_13/pin_facing_input pin9 15.43846f
-C56 MG_ESD_protection_13/Vdd pin9 0.14961p
-C57 MG_ESD_protection_2/pin_facing_input pin9 16.4032f
-C58 MG_ESD_protection_2/Vdd pin9 0.14473p
-C59 MG_ESD_protection_11/pin_facing_input pin9 14.72042f
-C60 MG_ESD_protection_11/Vdd pin9 0.14908p
-C61 MG_ESD_protection_1/pin_facing_input pin9 14.71801f
-C62 MG_ESD_protection_1/Vdd pin9 0.14473p
-C63 MG_ESD_protection_10/pin_facing_input pin9 14.71801f
-C64 MG_ESD_protection_10/Vdd pin9 0.14473p
-C65 MG_ESD_protection_0/pin_facing_input pin9 16.06777f
-C66 MG_ESD_protection_0/Vdd pin9 0.14473p
+
+* expanding   symbol:  ../RN_Gm2/RN_gm2_ota.sym # of pins=5
+** sym_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/RN_Gm2/RN_gm2_ota.sym
+** sch_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/RN_Gm2/RN_gm2_ota.sch
+.subckt RN_gm2_ota VDD Vout Vin- Vin+ GND
+*.PININFO Vout:O Vin+:I Vin-:I VDD:I GND:I
+M1 Vout Vin- int2 GND nfet_05v0 L=1u W=20u nf=10
+M2 int1 Vin+ int2 GND nfet_05v0 L=1u W=20u nf=10
+M3 int2 net1 GND GND nfet_05v0 L=1.2u W=16u nf=8 m=3
+M4 Vout int1 VDD VDD pfet_05v0 L=1.2u W=20u nf=8 m=2
+M5 int1 int1 VDD VDD pfet_05v0 L=1.2u W=20u nf=8 m=2
+XR3 net1 net45 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=24e-6
+XR4 net46 net1 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=8e-6
+XC3 GND VDD cap_nmos_06v0_b c_width=30e-6 c_length=30e-6
+XR1 net11 VDD GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=320e-6
+XR2 net10 GND GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=480e-6
+XR25 net9 net10 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=480e-6
+XR26 net8 net9 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=480e-6
+XR27 net7 net8 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=480e-6
+XR28 net6 net7 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=480e-6
+XR29 net5 net6 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=480e-6
+XR30 net4 net5 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=480e-6
+XR31 net3 net4 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=480e-6
+XR32 net3 net2 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=480e-6
+XR33 net2 Vin+ GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=480e-6
+XR34 net11 net12 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=320e-6
+XR35 net13 net12 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=320e-6
+XR36 net13 net14 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=320e-6
+XR37 net15 net14 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=320e-6
+XR38 net15 net16 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=320e-6
+XR39 net17 net16 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=320e-6
+XR40 net17 net18 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=320e-6
+XR41 net19 net18 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=320e-6
+XR42 Vin+ net19 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=320e-6
+XR5 net29 VDD GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=320e-6
+XR6 net28 GND GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=480e-6
+XR43 net27 net28 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=480e-6
+XR44 net26 net27 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=480e-6
+XR45 net25 net26 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=480e-6
+XR46 net24 net25 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=480e-6
+XR47 net23 net24 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=480e-6
+XR48 net22 net23 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=480e-6
+XR49 net21 net22 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=480e-6
+XR50 net21 net20 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=480e-6
+XR51 net20 Vin- GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=480e-6
+XR52 net29 net30 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=320e-6
+XR53 net31 net30 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=320e-6
+XR54 net31 net32 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=320e-6
+XR55 net33 net32 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=320e-6
+XR56 net33 net34 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=320e-6
+XR57 net35 net34 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=320e-6
+XR58 net35 net36 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=320e-6
+XR59 net37 net36 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=320e-6
+XR60 Vin- net37 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=320e-6
+XR7 net47 net46 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=8e-6
+XR8 net38 net47 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=8e-6
+XR9 net38 net48 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=8e-6
+XR10 net48 net49 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=8e-6
+XR11 net49 net39 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=8e-6
+XR12 net50 net39 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=8e-6
+XR13 net51 net50 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=8e-6
+XR14 net40 net51 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=8e-6
+XR15 net40 GND GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=8e-6
+XR16 net45 net43 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=24e-6
+XR17 net43 net42 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=24e-6
+XR18 net42 net41 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=24e-6
+XR19 net41 net52 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=24e-6
+XR20 net52 net44 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=24e-6
+XR21 net53 net44 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=24e-6
+XR22 net54 net53 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=24e-6
+XR24 net55 net54 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=24e-6
+XR61 VDD net55 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=24e-6
+XC2 GND net1 cap_nmos_06v0_b c_width=30e-6 c_length=30e-6
+XRD1 net56 GND GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=20e-6
+XRD2 net57 GND GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=20e-6
+XRD3 net58 GND GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=20e-6
+XRD4 net59 GND GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=20e-6
+XRD5 GND GND GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XRD6 GND GND GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XRD7 GND GND GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XRD8 GND GND GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+* noconn #net56
+* noconn #net57
+* noconn #net58
+* noconn #net59
+.ends
+
+
+* expanding   symbol:  ../RN_Gm3/RN_gm3_ota.sym # of pins=5
+** sym_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/RN_Gm3/RN_gm3_ota.sym
+** sch_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/RN_Gm3/RN_gm3_ota.sch
+.subckt RN_gm3_ota Vdd Vout Vin+ Vin- GND
+*.PININFO Vout:O Vin+:I Vin-:I Vdd:I GND:I
+M3 net1 net3 GND GND nfet_05v0 L=1.2u W=16u nf=8 m=2
+M2 net2 Vin+ net1 GND nfet_05v0 L=1u W=7.52u nf=4 m=4
+M5 net2 net2 Vdd Vdd pfet_05v0 L=2u W=17u nf=10 m=2
+XC3 GND net3 cap_nmos_06v0_b c_width=30e-6 c_length=30e-6
+XC4 GND Vdd cap_nmos_06v0_b c_width=30e-6 c_length=30e-6
+M1 Vout Vin- net1 GND nfet_05v0 L=1u W=7.52u nf=4 m=4
+M4 Vout net2 Vdd Vdd pfet_05v0 L=2u W=17u nf=10 m=2
+XR2 GND net3 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=80e-6
+XR7 net3 Vdd GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=240e-6
+XR1 Vin+ Vdd GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=3200e-6
+XR3 GND Vin+ GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=4800e-6
+XR4 Vin- Vdd GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=3200e-6
+XR5 GND Vin- GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=4800e-6
+MD1 GND GND GND GND nfet_05v0 L=1u W=2u nf=1
+MD2 GND GND GND GND nfet_05v0 L=1u W=2u nf=1
+MD3 Vdd Vdd Vdd Vdd pfet_05v0 L=1u W=1.75u nf=1
+MD4 Vdd Vdd Vdd Vdd pfet_05v0 L=1u W=1.75u nf=1
+XRD1 net4 GND GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=20e-6
+XRD2 net5 GND GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=20e-6
+XRD3 net6 GND GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=20e-6
+XRD4 net7 GND GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=20e-6
+XRD5 GND GND GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XRD6 GND GND GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XRD7 GND GND GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XRD8 GND GND GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+* noconn #net4
+* noconn #net5
+* noconn #net6
+* noconn #net7
+.ends
+
+
+* expanding   symbol:  ../TG_gm_ff/TG_gm_ff.sym # of pins=6
+** sym_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/TG_gm_ff/TG_gm_ff.sym
+** sch_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/TG_gm_ff/TG_gm_ff.sch
+.subckt TG_gm_ff VDD Vout Vin- Vin+ ext_bias GND
+*.PININFO ext_bias:I Vin+:I Vin-:I GND:I VDD:I Vout:O
+XC3 ext_bias GND cap_nmos_06v0_b c_width=30e-6 c_length=30e-6 m=4
+XC1 VDD GND cap_nmos_06v0_b c_width=30e-6 c_length=30e-6 m=4
+M7 net2 ext_bias GND GND nfet_05v0 L=1.2u W=16u nf=8 m=2
+M8 Vout Vin- net2 GND nfet_05v0 L=1u W=7.52u nf=4 m=4
+M9 net1 net1 VDD VDD pfet_05v0 L=2u W=17u nf=10 m=2
+M5 ext_bias ext_bias GND GND nfet_05v0 L=1.2u W=16u nf=8 m=2
+M1 net1 Vin+ net2 GND nfet_05v0 L=1u W=7.52u nf=4 m=4
+M2 Vout net1 VDD VDD pfet_05v0 L=2u W=17u nf=10 m=2
+MD1 GND GND GND GND nfet_05v0 L=1.25u W=2u nf=1
+MD2 GND GND GND GND nfet_05v0 L=1.25u W=2u nf=1
+MD3 GND GND GND GND nfet_05v0 L=1.25u W=2u nf=1
+MD4 VDD VDD VDD VDD pfet_05v0 L=1.25u W=2u nf=1
+MD5 VDD VDD VDD VDD pfet_05v0 L=1.25u W=2u nf=1
+.ends
+
+
+* expanding   symbol:  ../RN_buffer/RN_buffer.sym # of pins=4
+** sym_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/RN_buffer/RN_buffer.sym
+** sch_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/RN_buffer/RN_buffer.sch
+.subckt RN_buffer Vdd Vout Vin GND
+*.PININFO Vdd:I GND:I Vin:B Vout:B
+M1 GND Vin Vout Vout pfet_05v0 L=1u W=30u nf=10
+M2 Vout net3 Vdd Vdd pfet_05v0 L=0.7u W=8u nf=4
+M3 GND Vin Vout Vout pfet_05v0 L=1u W=30u nf=10
+M4 Vout net3 Vdd Vdd pfet_05v0 L=0.7u W=8u nf=4
+XR11 net10 Vdd GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XR12 net10 net11 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XR13 net12 net11 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XR14 net12 net13 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XR15 Vin net13 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XR16 GND net17 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XR17 net16 net17 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XR18 net16 net15 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XR19 net14 net15 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XR20 net14 Vin GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XR1 net3 net1 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XR2 net2 net1 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XR3 net2 Vdd GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XR4 net4 net3 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XR5 net4 net5 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XR6 net6 net5 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XR7 net6 net7 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XR8 net8 net7 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XR9 net8 net9 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XR10 GND net9 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XC1 GND Vdd cap_nmos_06v0_b c_width=30e-6 c_length=30e-6
+XC2 GND net3 cap_nmos_06v0_b c_width=30e-6 c_length=30e-6
+XRD1 GND GND GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XRD2 GND GND GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XRD3 GND GND GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XRD4 GND GND GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XRD5 GND GND GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+XRD6 dmy_open2 dmy_open1 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+MD1 Vdd Vdd Vdd Vdd pfet_05v0 L=0.7u W=2u nf=1
+MD2 Vdd Vdd Vdd Vdd pfet_05v0 L=0.7u W=2u nf=1
+MD3 Vout Vout Vout Vout pfet_05v0 L=1u W=3u nf=1
+MD4 Vout Vout Vout Vout pfet_05v0 L=1u W=3u nf=1
+* noconn dmy_open1
+* noconn dmy_open2
+.ends
+
+
+* expanding   symbol:  ../MG_switch/cmos_switch.sym # of pins=5
+** sym_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_switch/cmos_switch.sym
+** sch_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_switch/cmos_switch.sch
+.subckt cmos_switch Vdd in Vin GND out
+*.PININFO Vdd:I Vin:I in:I out:I GND:I
+M1 in Vin out GND nfet_05v0 L=0.7u W=2u nf=2
+M2 out net1 in Vdd pfet_05v0 L=0.7u W=6u nf=6
+M3 net1 Vin GND GND nfet_05v0 L=0.7u W=1u nf=1
+M4 net1 Vin Vdd Vdd pfet_05v0 L=0.7u W=2.2u nf=2
+.ends
+
+
+* expanding   symbol:  ../MG_switch/cmos_neg_switch.sym # of pins=5
+** sym_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_switch/cmos_neg_switch.sym
+** sch_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_switch/cmos_neg_switch.sch
+.subckt cmos_neg_switch Vdd in Vin GND out
+*.PININFO Vdd:I Vin:I in:I out:I GND:I
+M1 in net1 out GND nfet_05v0 L=0.7u W=2u nf=2
+M2 out Vin in Vdd pfet_05v0 L=0.7u W=6u nf=6
+M3 net1 Vin GND GND nfet_05v0 L=0.7u W=1u nf=1
+M4 net1 Vin Vdd Vdd pfet_05v0 L=0.7u W=2.2u nf=1
+.ends
+
+
+* expanding   symbol:  ../MG_switch/cmos_cross_switch.sym # of pins=7
+** sym_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_switch/cmos_cross_switch.sym
+** sch_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_switch/cmos_cross_switch.sch
+.subckt cmos_cross_switch Vin Vdd GND Vin_C Vin_D Vin_A Vin_B
+*.PININFO Vin_A:B Vin_B:B Vin_C:B Vin_D:B Vdd:I GND:I Vin:I
+x1 Vdd Vin_A Vin GND Vin_D cmos_neg_switch
+x2 Vdd Vin_B Vin GND Vin_C cmos_neg_switch
+x3 Vdd Vin_A Vin GND Vin_C cmos_switch
+x4 Vdd Vin_B Vin GND Vin_D cmos_switch
+.ends
+
+
+* expanding   symbol:  ../MG_ESD_protection/MG_ESD_protection.sym # of pins=4
+** sym_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_ESD_protection/MG_ESD_protection.sym
+** sch_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_ESD_protection/MG_ESD_protection.sch
+.subckt MG_ESD_protection Vdd external_input_pin pin_facing_input GND
+*.PININFO external_input_pin:I Vdd:I GND:I pin_facing_input:O
+D2 external_input_pin Vdd diode_pd2nw_06v0 area='25u * 0.9u ' pj='2*25u + 2*0.9u '
+XR2 pin_facing_input external_input_pin GND ppolyf_u_1k_6p0 r_width=5e-6 r_length=10e-6
+D1 GND external_input_pin diode_nd2ps_06v0 area='25u * 0.9u ' pj='2*25u + 2*0.9u '
+D3 GND pin_facing_input diode_nd2ps_06v0 area='15u * 0.9u ' pj='2*15u + 2*0.9u '
+D4 pin_facing_input Vdd diode_pd2nw_06v0 area='15u * 0.9u ' pj='2*15u + 2*0.9u '
+D5 external_input_pin Vdd diode_pd2nw_06v0 area='25u * 0.9u ' pj='2*25u + 2*0.9u '
+D6 GND external_input_pin diode_nd2ps_06v0 area='25u * 0.9u ' pj='2*25u + 2*0.9u '
+D11 external_input_pin Vdd diode_pd2nw_06v0 area='25u * 0.9u ' pj='2*25u + 2*0.9u '
+D12 GND external_input_pin diode_nd2ps_06v0 area='25u * 0.9u ' pj='2*25u + 2*0.9u '
+D7 external_input_pin Vdd diode_pd2nw_06v0 area='25u * 0.9u ' pj='2*25u + 2*0.9u '
+D8 GND external_input_pin diode_nd2ps_06v0 area='25u * 0.9u ' pj='2*25u + 2*0.9u '
+D9 external_input_pin Vdd diode_pd2nw_06v0 area='25u * 0.9u ' pj='2*25u + 2*0.9u '
+D10 GND external_input_pin diode_nd2ps_06v0 area='25u * 0.9u ' pj='2*25u + 2*0.9u '
+.ends
+
+
+* expanding   symbol:  ../MG_ESD_protection/MG_power_clamp_ESD.sym # of pins=2
+** sym_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_ESD_protection/MG_power_clamp_ESD.sym
+** sch_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_ESD_protection/MG_power_clamp_ESD.sch
+.subckt MG_power_clamp_ESD Vdd GND
+*.PININFO Vdd:I GND:I
+XC1 net1 GND cap_nmos_06v0 c_width=50e-6 c_length=50e-6
+MM_clamp3 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+MM_clamp1 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+MM_clamp2 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+MM_clamp4 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+MM_clamp5 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+MM_clamp6 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+MM_clamp7 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+MM_clamp8 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+MM_clamp9 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+MM_clamp10 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+MM_clamp11 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+MM_clamp12 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+XR5 net2 net3 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=6e-5
+MM_clamp13 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+MM_clamp14 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+MM_clamp15 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+MM_clamp16 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+MM_clamp17 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+MM_clamp18 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+MM_clamp19 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+MM_clamp20 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+MM_clamp21 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+MM_clamp22 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+MM_clamp23 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+MM_clamp24 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+MM_p2 clamp net1 Vdd Vdd pfet_05v0 L=0.9u W=60u nf=10
+MM_n2 clamp net1 GND GND nfet_05v0 L=0.9u W=24u nf=4
+XR1 net4 net1 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=6e-5
+XR2 net5 net4 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=6e-5
+XR3 net6 net5 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=6e-5
+XR4 net3 net6 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=6e-5
+XR6 net7 net2 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=6e-5
+XR7 net8 net7 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=6e-5
+XR8 Vdd net8 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=6e-5
+MM_clamp25 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+MM_clamp26 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
+.ends
+
+
+* expanding   symbol:  /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_decoder/MG_decoder.sym # of pins=36
+** sym_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_decoder/MG_decoder.sym
+** sch_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_decoder/MG_decoder.sch
+.subckt MG_decoder P15 S5 S4 GND P16 Vdd_INV13 Vdd_INV14 S1 Vdd_INV15 Vdd_INV16 Vdd_OR_S4 P17 Vdd_AND1 Vdd_AND2 S2 Vdd_AND3
++ Vdd_AND6 Vdd_AND_S5 P18 Vdd_OR1 Vdd_OR2 S3 Vdd_AND4 Vdd_AND5 Vdd_AND7 P19 Vdd_AND_S7 Vdd_AND_S1 Vdd_AND_S2 Vdd_AND_S3 Vdd_OR_S6 P20
++ Vdd_AND_S9 S9 S6 S7
+*.PININFO P15:I P16:I P17:I P18:I P19:I P20:I S4:O S5:O S7:O S1:O S2:O S3:O S6:O S9:O GND:I Vdd_INV13:I Vdd_INV14:I Vdd_INV15:I
+*+ Vdd_INV16:I Vdd_OR_S4:I Vdd_AND1:I Vdd_AND2:I Vdd_AND3:I Vdd_AND6:I Vdd_AND_S5:I Vdd_OR1:I Vdd_OR2:I Vdd_AND4:I Vdd_AND5:I Vdd_AND7:I
+*+ Vdd_AND_S7:I Vdd_AND_S1:I Vdd_AND_S2:I Vdd_AND_S3:I Vdd_OR_S6:I Vdd_AND_S9:I
+xINV13 Vdd_INV13 P15 net1 GND MG_not_gate
+xINV14 Vdd_INV14 P16 net2 GND MG_not_gate
+xOR_S4 Vdd_OR_S4 net1 S4 net2 GND MG_or_gate
+xAND_S5 Vdd_AND_S5 P17 S4 S5 GND MG_and_gate
+xINV1 Vdd_INV15 P17 net3 GND MG_not_gate
+xINV2 Vdd_INV16 P18 net4 GND MG_not_gate
+xOR_S1 Vdd_OR1 net2 net9 net5 GND MG_or_gate
+xOR_S2 Vdd_OR2 net1 net10 net6 GND MG_or_gate
+xOR_S3 Vdd_OR_S6 net12 S6 net13 GND MG_or_gate
+xAND_S1 Vdd_AND_S1 P15 net9 S1 GND MG_and_gate
+xAND_S2 Vdd_AND_S2 P16 net10 S2 GND MG_and_gate
+xAND_S3 Vdd_AND_S3 P18 net11 S3 GND MG_and_gate
+xAND_S4 Vdd_AND_S9 S6 P20 S9 GND MG_and_gate
+xAND_S6 Vdd_AND7 P19 net8 net13 GND MG_and_gate
+xAND_S7 Vdd_AND5 S4 P18 net12 GND MG_and_gate
+xAND_S8 Vdd_AND4 net7 P17 net11 GND MG_and_gate
+xOR_S5 Vdd_AND1 net3 P18 net5 GND MG_and_gate
+xOR_S6 Vdd_AND2 P17 net4 net6 GND MG_and_gate
+xOR_S7 Vdd_AND3 P15 P16 net7 GND MG_and_gate
+xOR_S8 Vdd_AND6 P16 P15 net8 GND MG_and_gate
+xOR_S9 Vdd_AND_S7 S4 P19 S7 GND MG_and_gate
+.ends
+
+
+* expanding   symbol:  /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_decoder/MG_not_gate.sym # of pins=4
+** sym_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_decoder/MG_not_gate.sym
+** sch_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_decoder/MG_not_gate.sch
+.subckt MG_not_gate Vdd Vin Vout GND
+*.PININFO Vdd:I GND:I Vin:I Vout:O
+M1 Vout Vin Vdd Vdd pfet_05v0 L=0.7u W=2.2u nf=2
+M2 Vout Vin GND GND nfet_05v0 L=0.7u W=1u nf=1
+.ends
+
+
+* expanding   symbol:  /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_decoder/MG_or_gate.sym # of pins=5
+** sym_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_decoder/MG_or_gate.sym
+** sch_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_decoder/MG_or_gate.sch
+.subckt MG_or_gate Vdd Vin_A Vout Vin_B GND
+*.PININFO Vdd:I GND:I Vin_A:I Vout:O Vin_B:I
+M1 Vout net1 Vdd Vdd pfet_05v0 L=0.7u W=2.2u nf=2
+M2 Vout net1 GND GND nfet_05v0 L=0.7u W=1u nf=1
+M3 net1 Vin_B net2 Vdd pfet_05v0 L=0.7u W=2.2u nf=2
+M4 net2 Vin_A Vdd Vdd pfet_05v0 L=0.7u W=2.2u nf=2
+M5 net1 Vin_A GND GND nfet_05v0 L=0.7u W=2u nf=1
+M6 net1 Vin_B GND GND nfet_05v0 L=0.7u W=2u nf=1
+.ends
+
+
+* expanding   symbol:  /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_decoder/MG_and_gate.sym # of pins=5
+** sym_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_decoder/MG_and_gate.sym
+** sch_path: /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_decoder/MG_and_gate.sch
+.subckt MG_and_gate Vdd Vin_A Vin_B Vout GND
+*.PININFO Vdd:I GND:I Vin_A:I Vout:O Vin_B:I
+M1 Vout net1 Vdd Vdd pfet_05v0 L=0.7u W=2.2u nf=2
+M2 Vout net1 GND GND nfet_05v0 L=0.7u W=1u nf=1
+M3 net1 Vin_B Vdd Vdd pfet_05v0 L=0.7u W=2.2u nf=2
+M4 net1 Vin_A Vdd Vdd pfet_05v0 L=0.7u W=2.2u nf=2
+M5 net1 Vin_B net2 GND nfet_05v0 L=0.7u W=2u nf=1
+M6 net2 Vin_A GND GND nfet_05v0 L=0.7u W=2u nf=1
+.ends
+

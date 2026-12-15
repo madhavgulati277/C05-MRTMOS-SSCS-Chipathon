@@ -108,7 +108,7 @@ Vin_D                                      |Vin_D
 Vin_C                                      |Vin_C                                      
 Vdd                                        |Vdd                                        
 Vin                                        |Vin                                        
-GND                                        |gnd                                        
+GND                                        |GND                                        
 ---------------------------------------------------------------------------------------
 Cell pin lists are equivalent.
 Device classes cmos_cross_switch and cmos_cross_switch are equivalent.

@@ -707,3 +707,7 @@ m=1}
 C {lab_pin.sym} 660 550 0 0 {name=l18 sig_type=std_logic lab=GND}
 C {lab_pin.sym} 660 610 0 0 {name=l19 sig_type=std_logic lab=GND}
 C {lab_pin.sym} 640 580 0 0 {name=l20 sig_type=std_logic lab=GND}
+C {noconn.sym} 300 480 0 0 {name=lNC1}
+C {noconn.sym} 420 480 0 0 {name=lNC2}
+C {noconn.sym} 540 480 0 0 {name=lNC3}
+C {noconn.sym} 660 480 0 0 {name=lNC4}

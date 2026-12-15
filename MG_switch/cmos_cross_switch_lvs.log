@@ -7,9 +7,9 @@ Creating placeholder cell definition.
 Call to undefined subcircuit nfet_05v0
 Creating placeholder cell definition.
 Reading netlist file cmos_cross_switch.spice for cmos_cross_switch.spice cmos_cross_switch
-Call to undefined subcircuit cmos_switch
-Creating placeholder cell definition.
 Call to undefined subcircuit cmos_neg_switch
+Creating placeholder cell definition.
+Call to undefined subcircuit cmos_switch
 Creating placeholder cell definition.
 Call to undefined subcircuit nfet_05v0
 Creating placeholder cell definition.

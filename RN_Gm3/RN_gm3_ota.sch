@@ -345,3 +345,7 @@ m=1}
 C {lab_pin.sym} -340 550 0 0 {name=l34 sig_type=std_logic lab=GND}
 C {lab_pin.sym} -340 610 0 0 {name=l35 sig_type=std_logic lab=GND}
 C {lab_pin.sym} -360 580 0 0 {name=l36 sig_type=std_logic lab=GND}
+C {noconn.sym} -700 480 0 0 {name=lNC1}
+C {noconn.sym} -580 480 0 0 {name=lNC2}
+C {noconn.sym} -460 480 0 0 {name=lNC3}
+C {noconn.sym} -340 480 0 0 {name=lNC4}

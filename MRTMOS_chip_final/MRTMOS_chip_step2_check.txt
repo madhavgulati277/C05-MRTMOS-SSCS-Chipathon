@@ -1,0 +1,281 @@
+
+==================================================================
+STEP 2 CHECK LOG  -  chip schematic connections (team C05 MRTMOS)
+==================================================================
+date (UTC)      : 2026-12-14 10:43
+xschem (sandbox): XSCHEM V3.4.4   (your machine: 3.4.8RC)
+input           : your uploaded MRTMOS_chip_final.sch  sha256 03cdfe6d3987bed1...
+golden netlist  : chip_final_pin_connections.xlsx (made from chip_final.svg)
+script          : connect_MRTMOS_chip_final.tcl
+
+==================================================================
+1. RUN THE SCRIPT ON YOUR FILE (decoder symbol here = my 36-pin stand-in)
+==================================================================
+$ MRTMOS_IN=<your file> MRTMOS_OUT=<new file> xschem -q -x --script connect_MRTMOS_chip_final.tcl
+READ : in/MRTMOS_chip_final.sch  (215 instances, 27 wires)
+EDIT : dropped 13 old records (3 ideal caps, 8 wires, 2 old labels), relabelled 82, retagged 9 wires, 40 labels to add
+CHECK: 232 pins on 62 nets, 0 problems so far
+UNCHANGED: 43 of 43 block instances identical to the input
+PORTS: GND P1 P10 P11 P12 P13 P14 P15 P16 P17 P18 P19 P2 P20 P3 P4 P5 P6 P7 P8 P9 Vdd
+CHECK: 232 pins on 62 nets, 0 problems
+SAVED: run/MRTMOS_chip_final_connected.sch
+
+
+==================================================================
+2. WHAT CHANGED COMPARED WITH YOUR FILE (record by record)
+==================================================================
+== blocks (everything except net labels / ports)
+  removed: ['C1', 'C2', 'C3']
+  added  : ['C12', 'C23', 'CBUF', 'x43']
+  changed: []  unchanged: 43
+== wires (geometry only; the lab=#netN text of a wire is rewritten by xschem on every save and is not used for net names)
+  removed: 8
+    - ('-1270', '50', '-1220', '50') 
+    - ('-1420', '50', '-1330', '50') 
+    - ('-1510', '320', '-1390', '330') 
+    - ('-1510', '380', '-1390', '350') 
+    - ('-370', '50', '-260', '50') 
+    - ('-520', '50', '-430', '50') 
+    - ('-920', '110', '-820', '80') 
+    - ('-920', '50', '-820', '40') 
+  added  : 4
+    + ('-1510', '320', '-1390', '350') 
+    + ('-1510', '380', '-1390', '330') 
+    + ('-920', '110', '-820', '40') 
+    + ('-920', '50', '-820', '80') 
+  kept   : 19
+== labels / ports (grouped by position)
+  old labels: 169  new labels: 217  identical at the same place: 83
+  moved/rotated (same place, same net, different rot/flip): 0
+  relabelled at the same place: 82
+    old placeholder name -> number of places that got their real net name:
+      P1        43
+      Vin       13
+      in         9
+      out        9
+      GND        2
+      Vin+       1
+      Vin-       1
+      Vout       1
+      ffVin-     1
+      ffVin+     1
+      ext_bias   1
+  old labels with nothing at that place now: [(('480', '130'), [('lab_pin', 'GND', '2', '1')]), (('550', '200'), [('ipin', 'Vout', '0', '1')])]
+  new labels at places that had none: 50
+== other records: old 8 new 7  same: False
+(the version line and the F record differ only because this sandbox saves with xschem 3.4.4; on your machine xschem 3.4.8RC writes the file)
+
+==================================================================
+3. NETLIST OF THE NEW SCHEMATIC vs THE EXCEL NETLIST
+==================================================================
+$ xschem -n -s -q -x --tcl 'set lvs_netlist 1'  MRTMOS_chip_final_connected.sch
+netlist file: MRTMOS_chip_final_connected.spice  (47 instance lines)
+Method: both netlists become a graph (instance = cell type, net = node, edge = pin names).  Names of instances and nets are ignored,
+so 'net1' = 'GM3_P' is fine; cell types, pin names, port names and the MiM size must agree.  The Excel side gets one ESD cell per pad.
+schematic netlist : 47 instances, 62 nets, 22 ports
+Excel + ESD       : 47 instances, 62 nets, 22 ports
+cells schematic   : {'MG_6T_OTA': 1, 'MG_ESD_protection': 22, 'MG_decoder': 1, 'MG_power_clamp_ESD': 3, 'RN_buffer': 1, 'RN_gm2_ota': 1, 'RN_gm3_ota': 1, 'TG_gm_ff': 1, 'cap_mim_2f0fF': 3, 'cmos_cross_switch': 3, 'cmos_neg_switch': 3, 'cmos_switch': 7}
+cells Excel + ESD : {'MG_6T_OTA': 1, 'MG_ESD_protection': 22, 'MG_decoder': 1, 'MG_power_clamp_ESD': 3, 'RN_buffer': 1, 'RN_gm2_ota': 1, 'RN_gm3_ota': 1, 'TG_gm_ff': 1, 'cap_mim_2f0fF': 3, 'cmos_cross_switch': 3, 'cmos_neg_switch': 3, 'cmos_switch': 7}
+ISOMORPHIC (cell types, pin names, port names, MiM size all equal): True
+6 equivalent mappings; only these objects are interchangeable: ['x4', 'x6', 'x7']  (identical cells on identical nets)
+
+instance in your schematic  =  block of the Excel / drawing
+  XC12  cap_mim_2f0fF      = C12
+  XC23  cap_mim_2f0fF      = C23
+  XCBUF cap_mim_2f0fF      = CBUF
+  x1    RN_gm2_ota         = Gm2
+  x10   cmos_switch        = S6
+  x11   cmos_switch        = S1
+  x12   cmos_switch        = S2
+  x13   cmos_neg_switch    = S4A_N
+  x14   cmos_switch        = S3
+  x15   cmos_switch        = S4A
+  x16   cmos_switch        = S4B
+  x17   cmos_switch        = S5
+  x18   cmos_neg_switch    = S4B_N
+  x19   cmos_neg_switch    = S5_N
+  x2    RN_gm3_ota         = Gm3
+  x20   cmos_cross_switch  = S9
+  x3    MG_6T_OTA          = Gm1
+  x41   MG_decoder         = DEC
+  x43   RN_buffer          = BUF
+  x5    TG_gm_ff           = Gmff
+  x8    cmos_cross_switch  = S8
+  x9    cmos_cross_switch  = S7
+  ESD cells (pad ipin -> cell):
+    x42  pad net P1   -> core net GM1_P     = ESD_P1
+    x33  pad net P2   -> core net GM1_N     = ESD_P2
+    x34  pad net P3   -> core net GM1_OUT   = ESD_P3
+    x29  pad net P4   -> core net COMP_P4   = ESD_P4
+    x30  pad net P5   -> core net BUF_OUT   = ESD_P5
+    x44  pad net P6   -> core net GM1_OUT   = ESD_P6
+    x35  pad net P7   -> core net GM2_OUT   = ESD_P7
+    x36  pad net P8   -> core net S7_B      = ESD_P8
+    x31  pad net P9   -> core net S8_B      = ESD_P9
+    x24  pad net GND  -> core net GND       = ESD_GNDpad
+    x32  pad net P10  -> core net GM3_OUT   = ESD_P10
+    x37  pad net P11  -> core net S9_A      = ESD_P11
+    x38  pad net P12  -> core net S9_B      = ESD_P12
+    x25  pad net P13  -> core net GMFF_AUX  = ESD_P13
+    x26  pad net P14  -> core net CTRL_S8   = ESD_P14
+    x21  pad net P15  -> core net DEC_15    = ESD_P15
+    x22  pad net P16  -> core net DEC_16    = ESD_P16
+    x39  pad net P17  -> core net DEC_17    = ESD_P17
+    x40  pad net P18  -> core net DEC_18    = ESD_P18
+    x27  pad net P19  -> core net DEC_19    = ESD_P19
+    x28  pad net P20  -> core net DEC_20    = ESD_P20
+    x23  pad net Vdd  -> core net Vdd       = ESD_VDDpad
+
+net in your schematic  =  node of the Excel (only the nets whose names differ are listed)
+  net1       = GM3_P
+  net2       = GM3_N
+  net3       = GMFF_OUT
+  net4       = GM2_P
+  net5       = GM2_N
+  net6       = GMFF_P
+  net7       = GMFF_N
+  (55 nets carry the same name in both)
+
+block.terminal (Excel) | Excel node | your schematic: instance.pin | net there | same net as the node?
+  Gm1  .Vout      | GM1_OUT   | x3   .Vout      | GM1_OUT   | yes
+  Gm1  .Vin-      | GM1_N     | x3   .Vin-      | GM1_N     | yes
+  Gm1  .Vin+      | GM1_P     | x3   .Vin+      | GM1_P     | yes
+  Gm2  .Vout      | GM2_OUT   | x1   .Vout      | GM2_OUT   | yes
+  Gm2  .Vin-      | GM2_N     | x1   .Vin-      | net5      | yes
+  Gm2  .Vin+      | GM2_P     | x1   .Vin+      | net4      | yes
+  Gm3  .Vout      | GM3_OUT   | x2   .Vout      | GM3_OUT   | yes
+  Gm3  .Vin+      | GM3_P     | x2   .Vin+      | net1      | yes
+  Gm3  .Vin-      | GM3_N     | x2   .Vin-      | net2      | yes
+  Gmff .Vout      | GMFF_OUT  | x5   .Vout      | net3      | yes
+  Gmff .Vin-      | GMFF_N    | x5   .Vin-      | net7      | yes
+  Gmff .Vin+      | GMFF_P    | x5   .Vin+      | net6      | yes
+  Gmff .ext_bias  | GMFF_AUX  | x5   .ext_bias  | GMFF_AUX  | yes
+  BUF  .Vout      | BUF_OUT   | x43  .Vout      | BUF_OUT   | yes
+  BUF  .Vin       | BUF_IN    | x43  .Vin       | BUF_IN    | yes
+  C12  .G         | GM1_OUT   | XC12 .G         | GM1_OUT   | yes
+  C12  .B         | CAP12_R   | XC12 .B         | CAP12_R   | yes
+  C23  .G         | CAP23_L   | XC23 .G         | CAP23_L   | yes
+  C23  .B         | SIG3      | XC23 .B         | SIG3      | yes
+  CBUF .G         | BUF_IN    | XCBUF.G         | BUF_IN    | yes
+  CBUF .B         | CBUF_R    | XCBUF.B         | CBUF_R    | yes
+  S1   .in        | CBUF_R    | x11  .in        | CBUF_R    | yes
+  S1   .Vin       | CTRL_S1   | x11  .Vin       | CTRL_S1   | yes
+  S1   .out       | GM3_OUT   | x11  .out       | GM3_OUT   | yes
+  S2   .in        | BUF_OUT   | x12  .in        | BUF_OUT   | yes
+  S2   .Vin       | CTRL_S2   | x12  .Vin       | CTRL_S2   | yes
+  S2   .out       | GM3_OUT   | x12  .out       | GM3_OUT   | yes
+  S3   .in        | GM1_OUT   | x14  .in        | GM1_OUT   | yes
+  S3   .Vin       | CTRL_S3   | x14  .Vin       | CTRL_S3   | yes
+  S3   .out       | GM2_OUT   | x14  .out       | GM2_OUT   | yes
+  S4A  .in        | CAP12_R   | x15  .in        | CAP12_R   | yes
+  S4A  .Vin       | CTRL_S4   | x15  .Vin       | CTRL_S4   | yes
+  S4A  .out       | SIG2      | x15  .out       | SIG2      | yes
+  S4B  .in        | GM2_OUT   | x16  .in        | GM2_OUT   | yes
+  S4B  .Vin       | CTRL_S4   | x16  .Vin       | CTRL_S4   | yes
+  S4B  .out       | CAP23_L   | x16  .out       | CAP23_L   | yes
+  S5   .in        | GM1_OUT   | x17  .in        | GM1_OUT   | yes
+  S5   .Vin       | CTRL_S5   | x17  .Vin       | CTRL_S5   | yes
+  S5   .out       | COMP_P4   | x17  .out       | COMP_P4   | yes
+  S6   .in        | GMFF_OUT  | x10  .in        | net3      | yes
+  S6   .Vin       | CTRL_S6   | x10  .Vin       | CTRL_S6   | yes
+  S6   .out       | GM3_OUT   | x10  .out       | GM3_OUT   | yes
+  S4A_N.in        | GM1_OUT   | x13  .in        | GM1_OUT   | yes
+  S4A_N.Vin       | CTRL_S4   | x13  .Vin       | CTRL_S4   | yes
+  S4A_N.out       | SIG2      | x13  .out       | SIG2      | yes
+  S4B_N.in        | SIG3      | x18  .in        | SIG3      | yes
+  S4B_N.Vin       | CTRL_S4   | x18  .Vin       | CTRL_S4   | yes
+  S4B_N.out       | COMP_P4   | x18  .out       | COMP_P4   | yes
+  S5_N .in        | COMP_P4   | x19  .in        | COMP_P4   | yes
+  S5_N .Vin       | CTRL_S5   | x19  .Vin       | CTRL_S5   | yes
+  S5_N .out       | GM3_OUT   | x19  .out       | GM3_OUT   | yes
+  S7   .Vin_A     | SIG2      | x9   .Vin_A     | SIG2      | yes
+  S7   .Vin_C     | GM2_P     | x9   .Vin_C     | net4      | yes
+  S7   .Vin       | CTRL_S7   | x9   .Vin       | CTRL_S7   | yes
+  S7   .Vin_D     | GM2_N     | x9   .Vin_D     | net5      | yes
+  S7   .Vin_B     | S7_B      | x9   .Vin_B     | S7_B      | yes
+  S8   .Vin_A     | SIG3      | x8   .Vin_A     | SIG3      | yes
+  S8   .Vin_C     | GM3_P     | x8   .Vin_C     | net1      | yes
+  S8   .Vin       | CTRL_S8   | x8   .Vin       | CTRL_S8   | yes
+  S8   .Vin_D     | GM3_N     | x8   .Vin_D     | net2      | yes
+  S8   .Vin_B     | S8_B      | x8   .Vin_B     | S8_B      | yes
+  S9   .Vin_A     | S9_A      | x20  .Vin_A     | S9_A      | yes
+  S9   .Vin_C     | GMFF_P    | x20  .Vin_C     | net6      | yes
+  S9   .Vin       | CTRL_S9   | x20  .Vin       | CTRL_S9   | yes
+  S9   .Vin_D     | GMFF_N    | x20  .Vin_D     | net7      | yes
+  S9   .Vin_B     | S9_B      | x20  .Vin_B     | S9_B      | yes
+  DEC  .P15       | DEC_15    | x41  .P15       | DEC_15    | yes
+  DEC  .S5        | CTRL_S5   | x41  .S5        | CTRL_S5   | yes
+  DEC  .S4        | CTRL_S4   | x41  .S4        | CTRL_S4   | yes
+  DEC  .P16       | DEC_16    | x41  .P16       | DEC_16    | yes
+  DEC  .S1        | CTRL_S1   | x41  .S1        | CTRL_S1   | yes
+  DEC  .P17       | DEC_17    | x41  .P17       | DEC_17    | yes
+  DEC  .S2        | CTRL_S2   | x41  .S2        | CTRL_S2   | yes
+  DEC  .P18       | DEC_18    | x41  .P18       | DEC_18    | yes
+  DEC  .S3        | CTRL_S3   | x41  .S3        | CTRL_S3   | yes
+  DEC  .P19       | DEC_19    | x41  .P19       | DEC_19    | yes
+  DEC  .P20       | DEC_20    | x41  .P20       | DEC_20    | yes
+  DEC  .S9        | CTRL_S9   | x41  .S9        | CTRL_S9   | yes
+  DEC  .S6        | CTRL_S6   | x41  .S6        | CTRL_S6   | yes
+  DEC  .S7        | CTRL_S7   | x41  .S7        | CTRL_S7   | yes
+  80 signal terminals compared, 0 differ
+  supply pins in your schematic (all blocks): {('GND', 'GND'): 44, ('Vdd', 'Vdd'): 64} -> every Vdd pin on net Vdd, every GND pin on net GND
+exit code of the comparison: 0  (0 = identical)
+
+==================================================================
+4. NEGATIVE TESTS (the checks must FAIL when something is wrong)
+==================================================================
+4a. two pins swapped in the new netlist (Vin_C <-> Vin_D of one cross switch):
+ISOMORPHIC (cell types, pin names, port names, MiM size all equal): False
+  only in schematic: (None, (('RN_gm3_ota', ('Vin+',)), ('cmos_cross_switch', ('Vin_D',)))) 1
+  only in schematic: (None, (('RN_gm3_ota', ('Vin-',)), ('cmos_cross_switch', ('Vin_C',)))) 1
+  only in Excel+ESD: (None, (('RN_gm3_ota', ('Vin-',)), ('cmos_cross_switch', ('Vin_D',)))) 1
+  only in Excel+ESD: (None, (('RN_gm3_ota', ('Vin+',)), ('cmos_cross_switch', ('Vin_C',)))) 1
+
+4b. one wrong net name in the table of the script (S7_B typed S7_X), script still 'passes' itself, the comparison with the Excel must catch it:
+CHECK: 232 pins on 63 nets, 0 problems so far
+CHECK: 232 pins on 63 nets, 0 problems
+SAVED: neg/typo.sch
+ISOMORPHIC (cell types, pin names, port names, MiM size all equal): False
+  only in schematic: (None, (('MG_ESD_protection', ('pin_facing_input',)),)) 1
+  only in schematic: (None, (('cmos_cross_switch', ('Vin_B',)),)) 1
+  only in Excel+ESD: (None, (('MG_ESD_protection', ('pin_facing_input',)), ('cmos_cross_switch', ('Vin_B',)))) 1
+
+4c. a wrong wire in the script (S7 Vin_C wired to Gm2 Vin- instead of Vin+): the script's own check must stop it:
+ERROR: net GM2_P is split: net4 net7
+ERROR: two different nets share the name net4
+CHECK: 232 pins on 62 nets, 2 problems so far
+STOP: 2 error(s) above. Nothing was saved.
+output file written? no
+
+==================================================================
+5. SAFETY OF THE SCRIPT
+==================================================================
+5a. run it again when the output file already exists:
+STOP: run/MRTMOS_chip_final_connected.sch already exists. Move it to ./stray first; nothing was changed.
+5b. run it on the already connected file (wrong input):
+STOP: x43 already exists in the input
+output file written? no
+5c. default paths: run from the folder that holds the schematic, without any variable:
+SAVED: cwd/MRTMOS_chip_final/MRTMOS_chip_final_connected.sch
+same file as in section 1? yes
+5d. your input file after all runs: sha256 03cdfe6d3987bed1...  (before: 03cdfe6d3987bed1...)  uploaded original: 03cdfe6d3987bed1...
+
+==================================================================
+6. SAME RUN WITH A 16-PIN DECODER SYMBOL (pins as in your LVS-clean decoder netlist: P15 Vdd S4 S5 GND P16 S1 P17 S2 P18 S3 P19 P20 S9 S6 S7)
+==================================================================
+wrote v16/dec16.sym 16 pins: ['P15', 'Vdd', 'S4', 'S5', 'GND', 'P16', 'S1', 'P17', 'S2', 'P18', 'S3', 'P19', 'P20', 'S9', 'S6', 'S7']
+READ : in/MRTMOS_chip_final.sch  (215 instances, 27 wires)
+EDIT : dropped 13 old records (3 ideal caps, 8 wires, 2 old labels), relabelled 82, retagged 9 wires, 20 labels to add
+CHECK: 212 pins on 62 nets, 0 problems so far
+UNCHANGED: 43 of 43 block instances identical to the input
+PORTS: GND P1 P10 P11 P12 P13 P14 P15 P16 P17 P18 P19 P2 P20 P3 P4 P5 P6 P7 P8 P9 Vdd
+CHECK: 212 pins on 62 nets, 0 problems
+SAVED: v16/MRTMOS_chip_final_connected.sch
+
+ISOMORPHIC (cell types, pin names, port names, MiM size all equal): True
+6 equivalent mappings; only these objects are interchangeable: ['x4', 'x6', 'x7']  (identical cells on identical nets)
+decoder stand-in restored: sha256 dac2325d23010c94... (expected dac2325d23010c94...)
+
+==================================================================
+END
+==================================================================
