@@ -141,6 +141,7 @@ No property par1 found for device diode_pd2nw_06v0
 No property par1 found for device cap_mim_2f0_m4m5_noshield
 Comparison output logged to file MRTMOS_chip_final_lvs.out
 Logging to file "MRTMOS_chip_final_lvs.out" enabled
+Circuit cap_nmos_06v0 contains no devices.
 Circuit ppolyf_u_1k_6p0 contains no devices.
 
 Contents of circuit 1:  Circuit: 'pfet_05v0'
@@ -160,7 +161,6 @@ Circuit nfet_05v0 contains 0 device instances.
 Circuit contains 0 nets, and 4 disconnected pins.
 
 Circuit nfet_05v0 contains no devices.
-Circuit cap_nmos_06v0 contains no devices.
 
 Contents of circuit 1:  Circuit: 'MRTMOS_chip_final'
 Circuit MRTMOS_chip_final contains 1454 device instances.
@@ -172,7 +172,7 @@ Circuit MRTMOS_chip_final contains 1454 device instances.
   Class: diode_pd2nw_06v0      instances: 120
   Class: diode_nd2ps_06v0      instances: 120
   Class: nfet_05v0             instances: 406
-Circuit contains 4067 nets.
+Circuit contains 3972 nets.
 Contents of circuit 2:  Circuit: 'MRTMOS_chip_final'
 Circuit MRTMOS_chip_final contains 110 device instances.
   Class: pfet_05v0             instances:   8
@@ -189,16 +189,16 @@ Circuit was modified by parallel/series device merging.
 New circuit summary:
 
 Contents of circuit 1:  Circuit: 'MRTMOS_chip_final'
-Circuit MRTMOS_chip_final contains 376 device instances.
-  Class: cap_nmos_06v0_b       instances:  11
-  Class: pfet_05v0             instances: 116
+Circuit MRTMOS_chip_final contains 371 device instances.
+  Class: cap_nmos_06v0_b       instances:   8
+  Class: pfet_05v0             instances: 114
   Class: cap_nmos_06v0         instances:   3
   Class: ppolyf_u_1k_6p0       instances:  45
-  Class: cap_mim_2f0_m4m5_noshield instances:   1
-  Class: diode_pd2nw_06v0      instances:  40
-  Class: diode_nd2ps_06v0      instances:  40
+  Class: cap_mim_2f0_m4m5_noshield instances:   3
+  Class: diode_pd2nw_06v0      instances:  39
+  Class: diode_nd2ps_06v0      instances:  39
   Class: nfet_05v0             instances: 120
-Circuit contains 3848 nets.
+Circuit contains 3753 nets.
 Contents of circuit 2:  Circuit: 'MRTMOS_chip_final'
 Circuit MRTMOS_chip_final contains 108 device instances.
   Class: pfet_05v0             instances:   8
@@ -211,8 +211,8 @@ Circuit MRTMOS_chip_final contains 108 device instances.
   Class: nfet_05v0             instances:  14
 Circuit contains 171 nets.
 
-Circuit 1 contains 376 devices, Circuit 2 contains 108 devices. *** MISMATCH ***
-Circuit 1 contains 1193 nets,    Circuit 2 contains 171 nets. *** MISMATCH ***
+Circuit 1 contains 371 devices, Circuit 2 contains 108 devices. *** MISMATCH ***
+Circuit 1 contains 1090 nets,    Circuit 2 contains 171 nets. *** MISMATCH ***
 
 
 Final result: 
