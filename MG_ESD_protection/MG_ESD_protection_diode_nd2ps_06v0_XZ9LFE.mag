@@ -1,51 +1,50 @@
 magic
 tech gf180mcuD
-magscale 1 10
 timestamp 1792181836
 << pwell >>
-rect -2676 -266 2676 266
+rect -267 -26 267 26
 << mvpsubdiff >>
-rect -2652 229 2652 242
-rect -2652 183 -2536 229
-rect 2536 183 2652 229
-rect -2652 170 2652 183
-rect -2652 126 -2580 170
-rect -2652 -126 -2639 126
-rect -2593 -126 -2580 126
-rect 2580 126 2652 170
-rect -2652 -170 -2580 -126
-rect 2580 -126 2593 126
-rect 2639 -126 2652 126
-rect 2580 -170 2652 -126
-rect -2652 -183 2652 -170
-rect -2652 -229 -2536 -183
-rect 2536 -229 2652 -183
-rect -2652 -242 2652 -229
+rect -265 22 265 24
+rect -265 18 -253 22
+rect 253 18 265 22
+rect -265 17 265 18
+rect -265 12 -258 17
+rect -265 -12 -263 12
+rect -259 -12 -258 12
+rect 258 12 265 17
+rect -265 -17 -258 -12
+rect 258 -12 259 12
+rect 263 -12 265 12
+rect 258 -17 265 -12
+rect -265 -18 265 -17
+rect -265 -22 -253 -18
+rect 253 -22 265 -18
+rect -265 -24 265 -22
 << mvpsubdiffcont >>
-rect -2536 183 2536 229
-rect -2639 -126 -2593 126
-rect 2593 -126 2639 126
-rect -2536 -229 2536 -183
+rect -253 18 253 22
+rect -263 -12 -259 12
+rect 259 -12 263 12
+rect -253 -22 253 -18
 << mvndiode >>
-rect -2500 77 2500 90
-rect -2500 -77 -2487 77
-rect 2487 -77 2500 77
-rect -2500 -90 2500 -77
+rect -250 7 250 9
+rect -250 -7 -248 7
+rect 248 -7 250 7
+rect -250 -9 250 -7
 << mvndiodec >>
-rect -2487 -77 2487 77
+rect -248 -7 248 7
 << metal1 >>
-rect -2639 183 -2536 229
-rect 2536 183 2639 229
-rect -2639 126 -2593 183
-rect 2593 126 2639 183
-rect -2498 -77 -2487 77
-rect 2487 -77 2498 77
-rect -2639 -183 -2593 -126
-rect 2593 -183 2639 -126
-rect -2639 -229 -2536 -183
-rect 2536 -229 2639 -183
+rect -263 18 -253 22
+rect 253 18 263 22
+rect -263 12 -259 18
+rect 259 12 263 18
+rect -249 -7 -248 7
+rect 248 -7 249 7
+rect -263 -18 -259 -12
+rect 259 -18 263 -12
+rect -263 -22 -253 -18
+rect 253 -22 263 -18
 << properties >>
-string FIXED_BBOX -2616 -206 2616 206
+string FIXED_BBOX -261 -20 261 20
 string gencell diode_nd2ps_06v0
 string library gf180mcu
 string parameters w 25 l 0.9 area 22.5 peri 51.8 nx 1 ny 1 dummy 0 lmin 0.45 wmin 0.45 class diode elc 1 erc 1 etc 1 ebc 1 doverlap 0 full_metal 1 compatible {diode_nd2ps_03v3 diode_nd2ps_06v0}

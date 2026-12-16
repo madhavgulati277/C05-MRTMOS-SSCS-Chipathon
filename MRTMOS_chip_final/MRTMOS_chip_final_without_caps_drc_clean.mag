@@ -1,7 +1,7 @@
 magic
 tech gf180mcuD
 magscale 1 10
-timestamp 1797339740
+timestamp 1797355844
 << nwell >>
 rect 3900 216900 221600 218100
 rect 3900 40350 5100 216900
@@ -1885,6 +1885,10 @@ box -2381 -726 1110 2729
 use cmos_switch  cmos_switch_5
 timestamp 1788111427
 transform 1 0 51851 0 1 178226
+box -2381 -726 1110 2729
+use cmos_switch  cmos_switch_6
+timestamp 1788111427
+transform 1 0 102721 0 1 179296
 box -2381 -726 1110 2729
 use MG_6T_OTA_Layout  MG_6T_OTA_Layout_0 /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_6T_OTA
 timestamp 1797095424

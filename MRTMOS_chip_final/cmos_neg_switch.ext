@@ -20,92 +20,92 @@ node "in" 5 1501.21 -1510 1673 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
 node "Vin" 168 2433.41 -287 826 m2 0 0 0 0 0 0 0 0 0 0 0 0 47880 2172 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 373082 5894 662322 5258 0 0 0 0 0 0
 node "Vdd" 60 1697.51 50 1670 m1 0 0 0 0 0 0 0 0 119164 2348 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1061574 6806 0 0 0 0 0 0 0 0
 substrate "GND" 0 0 55 210 m1 0 0 0 0 0 0 0 0 0 0 93236 1980 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 899885 8242 0 0 0 0 0 0 0 0
-cap "Vin" "m1_n2205_529#" 294.633
 cap "out" "m1_n2205_529#" 124.37
-cap "Vdd" "m1_n2205_529#" 136.633
-cap "Vin" "out" 250.158
-cap "m1_n2205_529#" "in" 41.2426
-cap "Vin" "Vdd" 622.485
-cap "out" "Vdd" 147.864
-cap "Vin" "in" 57.6695
-cap "out" "in" 1145.11
-cap "Vdd" "in" 146.781
-cap "m1_650_1060#" "m1_n2205_529#" 350.805
+cap "in" "m1_n2205_529#" 41.2426
+cap "Vdd" "out" 147.864
+cap "in" "Vdd" 146.781
+cap "in" "out" 1145.11
 cap "Vin" "m1_650_1060#" 21.3022
-cap "Vdd" "m1_650_1060#" 88.5651
-cap "nfet_05v0_ZE6K9W_0/a_52_n192#" "nfet_05v0_ZE6K9W_0/a_192_n100#" 43.8186
-cap "nfet_05v0_ZZNR9W_0/a_70_n100#" "nfet_05v0_ZE6K9W_0/a_n52_n100#" -2.6112
-cap "nfet_05v0_ZZNR9W_0/a_n70_n192#" "nfet_05v0_ZE6K9W_0/a_n52_n100#" 9.75922
-cap "nfet_05v0_ZZNR9W_0/a_n70_n192#" "nfet_05v0_ZE6K9W_0/a_192_n100#" 31.623
-cap "nfet_05v0_ZZNR9W_0/a_70_n100#" "nfet_05v0_ZE6K9W_0/a_192_n100#" 122.958
-cap "nfet_05v0_ZE6K9W_0/a_n52_n100#" "nfet_05v0_ZE6K9W_0/a_192_n100#" 12.0107
-cap "pfet_05v0_M2W5S5_0/w_n1061_n278#" "nfet_05v0_ZE6K9W_0/a_52_n192#" 8.24974
-cap "pfet_05v0_M2W5S5_0/w_n1061_n278#" "nfet_05v0_ZZNR9W_0/a_70_n100#" 16.026
-cap "pfet_05v0_M2W5S5_0/w_n1061_n278#" "nfet_05v0_ZE6K9W_0/a_n52_n100#" 34.1909
-cap "nfet_05v0_ZE6K9W_0/a_52_n192#" "nfet_05v0_ZZNR9W_0/a_70_n100#" 22.1278
-cap "nfet_05v0_ZZNR9W_0/a_n70_n192#" "nfet_05v0_ZE6K9W_0/a_52_n192#" 1.70521
+cap "Vin" "m1_n2205_529#" 294.633
+cap "Vin" "Vdd" 622.485
+cap "Vin" "out" 250.158
+cap "Vin" "in" 57.6695
+cap "m1_650_1060#" "m1_n2205_529#" 350.805
+cap "m1_650_1060#" "Vdd" 88.5651
+cap "Vdd" "m1_n2205_529#" 136.633
+cap "pfet_05v0_M2W5S5_0/a_540_n192#" "nfet_05v0_ZE6K9W_0/a_192_n100#" 31.3227
 cap "pfet_05v0_M2W5S5_0/w_n1061_n278#" "nfet_05v0_ZE6K9W_0/a_192_n100#" 46.6938
+cap "nfet_05v0_ZE6K9W_0/a_n52_n100#" "nfet_05v0_ZE6K9W_0/a_192_n100#" 12.0107
+cap "nfet_05v0_ZE6K9W_0/a_52_n192#" "nfet_05v0_ZZNR9W_0/a_70_n100#" 22.1278
+cap "nfet_05v0_ZE6K9W_0/a_52_n192#" "pfet_05v0_M2W5S5_0/a_540_n192#" 1.70521
+cap "nfet_05v0_ZE6K9W_0/a_52_n192#" "pfet_05v0_M2W5S5_0/w_n1061_n278#" 8.24974
 cap "nfet_05v0_ZE6K9W_0/a_52_n192#" "nfet_05v0_ZE6K9W_0/a_n52_n100#" 67.5762
-cap "nfet_05v0_ZZNR9W_0/a_70_n100#" "nfet_05v0_ZE6K9W_0/a_192_n100#" -22.2577
-cap "pfet_05v0_M2W5S5_0/w_n1061_n278#" "nfet_05v0_ZE6K9W_0/a_192_n100#" 3.48522
-cap "nfet_05v0_ZZNR9W_0/a_70_n100#" "nfet_05v0_ZZNR9W_0/a_n70_n192#" 47.7336
-cap "pfet_05v0_M2W5S5_0/w_n1061_n278#" "nfet_05v0_ZZNR9W_0/a_n70_n192#" 46.7741
-cap "nfet_05v0_ZE6K9W_0/a_192_n100#" "nfet_05v0_ZZNR9W_0/a_n70_n192#" 32.8064
-cap "nfet_05v0_ZE6K9W_0/a_52_n192#" "pfet_05v0_M2W5S5_0/w_n1061_n278#" 11.4192
-cap "nfet_05v0_ZE6K9W_0/a_52_n192#" "nfet_05v0_ZZNR9W_0/a_70_n100#" -2.84217e-14
-cap "nfet_05v0_ZE6K9W_0/a_52_n192#" "nfet_05v0_ZE6K9W_0/a_192_n100#" 1.29262
-cap "nfet_05v0_ZE6K9W_0/a_52_n192#" "nfet_05v0_ZZNR9W_0/a_n70_n192#" 9.77768
+cap "nfet_05v0_ZE6K9W_0/a_52_n192#" "nfet_05v0_ZE6K9W_0/a_192_n100#" 43.818
+cap "nfet_05v0_ZZNR9W_0/a_n70_n190#" "nfet_05v0_ZE6K9W_0/a_192_n100#" 0.316056
+cap "nfet_05v0_ZZNR9W_0/a_70_n100#" "pfet_05v0_M2W5S5_0/w_n1061_n278#" 16.026
+cap "nfet_05v0_ZZNR9W_0/a_70_n100#" "nfet_05v0_ZE6K9W_0/a_n52_n100#" -2.6112
+cap "pfet_05v0_M2W5S5_0/a_540_n192#" "nfet_05v0_ZE6K9W_0/a_n52_n100#" 9.75922
+cap "pfet_05v0_M2W5S5_0/w_n1061_n278#" "nfet_05v0_ZE6K9W_0/a_n52_n100#" 34.1909
+cap "nfet_05v0_ZZNR9W_0/a_70_n100#" "nfet_05v0_ZE6K9W_0/a_192_n100#" 122.957
+cap "nfet_05v0_ZE6K9W_0/a_192_n100#" "nfet_05v0_ZE6K9W_0/a_52_n192#" 1.29262
+cap "nfet_05v0_ZE6K9W_0/a_n52_n100#" "nfet_05v0_ZE6K9W_0/a_52_n192#" 3.04647
+cap "nfet_05v0_ZE6K9W_0/a_192_n100#" "nfet_05v0_ZZNR9W_0/a_70_n100#" -22.2577
 cap "nfet_05v0_ZE6K9W_0/a_n52_n100#" "nfet_05v0_ZZNR9W_0/a_70_n100#" 72.9163
-cap "nfet_05v0_ZE6K9W_0/a_n52_n100#" "pfet_05v0_M2W5S5_0/w_n1061_n278#" 0.712364
+cap "nfet_05v0_ZZNR9W_0/a_n70_n190#" "nfet_05v0_ZE6K9W_0/a_52_n192#" 11.0699
+cap "nfet_05v0_ZZNR9W_0/a_n70_n190#" "nfet_05v0_ZZNR9W_0/a_70_n100#" 35.7529
+cap "pfet_05v0_M2W5S5_0/w_n1061_n278#" "nfet_05v0_ZE6K9W_0/a_192_n100#" 3.48522
+cap "pfet_05v0_M2W5S5_0/w_n1061_n278#" "nfet_05v0_ZE6K9W_0/a_n52_n100#" 0.712364
+cap "pfet_05v0_M2W5S5_0/w_n1061_n278#" "nfet_05v0_ZZNR9W_0/a_n70_n190#" 46.6778
 cap "nfet_05v0_ZE6K9W_0/a_n52_n100#" "nfet_05v0_ZE6K9W_0/a_192_n100#" -2.46193
-cap "nfet_05v0_ZE6K9W_0/a_n52_n100#" "nfet_05v0_ZZNR9W_0/a_n70_n192#" 47.875
-cap "nfet_05v0_ZE6K9W_0/a_52_n192#" "nfet_05v0_ZE6K9W_0/a_n52_n100#" 3.04647
-cap "nfet_05v0_ZZNR9W_0/a_70_n100#" "pfet_05v0_M2W5S5_0/w_n1061_n278#" 81.1491
-cap "nfet_05v0_ZZNR9W_0/a_n158_n100#" "nfet_05v0_ZZNR9W_0/a_n70_n192#" 37.8515
-cap "nfet_05v0_ZZNR9W_0/a_n158_n100#" "pfet_05v0_M2W5S5_0/a_680_n100#" 0.416021
-cap "pfet_05v0_M2W5S5_0/w_n1061_n278#" "nfet_05v0_ZZNR9W_0/a_70_n100#" 1.14129
-cap "pfet_05v0_M2W5S5_0/a_436_n100#" "nfet_05v0_ZZNR9W_0/a_n158_n100#" 0.382621
-cap "nfet_05v0_ZZNR9W_0/a_n158_n100#" "pfet_05v0_M2W5S5_0/w_n1061_n278#" 5.04481
-cap "pfet_05v0_M2W5S5_0/a_192_n100#" "nfet_05v0_ZZNR9W_0/a_n158_n100#" 0.516978
-cap "pfet_05v0_M2W5S5_0/w_n1061_n278#" "nfet_05v0_ZZNR9W_0/a_n70_n192#" 0.521899
-cap "nfet_05v0_ZZNR9W_0/a_n158_n100#" "nfet_05v0_ZZNR9W_0/a_70_n100#" -33.489
-cap "nfet_05v0_ZZNR9W_0/a_70_n100#" "nfet_05v0_ZZNR9W_0/a_n70_n192#" 66.1326
-cap "nfet_05v0_ZE6K9W_0/a_52_n192#" "nfet_05v0_ZZNR9W_0/a_n70_n192#" 0.192432
-cap "nfet_05v0_ZE6K9W_0/a_n52_n100#" "pfet_05v0_M2W5S5_0/w_n1061_n278#" 39.0774
-cap "nfet_05v0_ZE6K9W_0/a_192_n100#" "nfet_05v0_ZZNR9W_0/a_n70_n192#" 38.7972
-cap "nfet_05v0_ZE6K9W_0/a_n52_n100#" "nfet_05v0_ZE6K9W_0/a_52_n192#" 4.32431
-cap "nfet_05v0_ZE6K9W_0/a_n52_n100#" "nfet_05v0_ZE6K9W_0/a_192_n100#" 9.18859
+cap "nfet_05v0_ZE6K9W_0/a_192_n100#" "nfet_05v0_ZZNR9W_0/a_n70_n190#" 32.8058
+cap "nfet_05v0_ZE6K9W_0/a_n52_n100#" "nfet_05v0_ZZNR9W_0/a_n70_n190#" 47.8741
+cap "pfet_05v0_M2W5S5_0/w_n1061_n278#" "nfet_05v0_ZE6K9W_0/a_52_n192#" 11.4192
+cap "pfet_05v0_M2W5S5_0/w_n1061_n278#" "nfet_05v0_ZZNR9W_0/a_70_n100#" 81.1673
+cap "nfet_05v0_ZZNR9W_0/a_n70_n190#" "pfet_05v0_M2W5S5_0/w_n1061_n278#" 0.538078
+cap "nfet_05v0_ZZNR9W_0/a_70_n100#" "nfet_05v0_ZZNR9W_0/a_n150_n100#" -29.1794
+cap "pfet_05v0_M2W5S5_0/a_192_n100#" "nfet_05v0_ZZNR9W_0/a_n150_n100#" 0.516978
+cap "nfet_05v0_ZZNR9W_0/a_n70_n190#" "nfet_05v0_ZZNR9W_0/a_n150_n100#" 44.0302
+cap "pfet_05v0_M2W5S5_0/a_680_n100#" "nfet_05v0_ZZNR9W_0/a_n150_n100#" 0.416021
+cap "nfet_05v0_ZZNR9W_0/a_n150_n100#" "pfet_05v0_M2W5S5_0/w_n1061_n278#" 5.04481
+cap "nfet_05v0_ZZNR9W_0/a_n150_n100#" "pfet_05v0_M2W5S5_0/a_436_n100#" 0.382621
+cap "nfet_05v0_ZZNR9W_0/a_70_n100#" "nfet_05v0_ZZNR9W_0/a_n70_n190#" 57.6651
+cap "nfet_05v0_ZZNR9W_0/a_70_n100#" "pfet_05v0_M2W5S5_0/w_n1061_n278#" 1.12571
+cap "nfet_05v0_ZE6K9W_0/a_52_n192#" "nfet_05v0_ZE6K9W_0/a_n52_n100#" 4.32431
+cap "pfet_05v0_M2W5S5_0/a_540_n192#" "nfet_05v0_ZE6K9W_0/a_n52_n100#" 9.84876
 cap "nfet_05v0_ZE6K9W_0/a_52_n192#" "pfet_05v0_M2W5S5_0/w_n1061_n278#" 0.430735
-cap "nfet_05v0_ZE6K9W_0/a_n52_n100#" "nfet_05v0_ZZNR9W_0/a_n70_n192#" 9.84876
-cap "nfet_05v0_ZE6K9W_0/a_192_n100#" "pfet_05v0_M2W5S5_0/w_n1061_n278#" 55.8914
+cap "nfet_05v0_ZE6K9W_0/a_n52_n100#" "nfet_05v0_ZE6K9W_0/a_192_n100#" 9.18859
+cap "pfet_05v0_M2W5S5_0/w_n1061_n278#" "nfet_05v0_ZE6K9W_0/a_192_n100#" 55.8914
+cap "pfet_05v0_M2W5S5_0/w_n1061_n278#" "nfet_05v0_ZE6K9W_0/a_n52_n100#" 39.0774
+cap "pfet_05v0_M2W5S5_0/a_540_n192#" "nfet_05v0_ZE6K9W_0/a_52_n192#" 0.192432
 cap "nfet_05v0_ZE6K9W_0/a_52_n192#" "nfet_05v0_ZE6K9W_0/a_192_n100#" 17.8994
-cap "nfet_05v0_ZZNR9W_0/a_n70_n192#" "nfet_05v0_ZE6K9W_0/a_n52_n100#" 52.0738
-cap "pfet_05v0_M2W5S5_0/w_n1061_n278#" "nfet_05v0_ZE6K9W_0/a_52_n192#" -19.0295
-cap "nfet_05v0_ZZNR9W_0/a_n70_n192#" "nfet_05v0_ZZNR9W_0/a_70_n100#" -1.08757
-cap "pfet_05v0_M2W5S5_0/w_n1061_n278#" "nfet_05v0_ZE6K9W_0/a_192_n100#" -19.4774
-cap "nfet_05v0_ZZNR9W_0/a_n70_n192#" "nfet_05v0_ZE6K9W_0/a_52_n192#" 0.674119
-cap "nfet_05v0_ZZNR9W_0/a_n70_n192#" "pfet_05v0_M2W5S5_0/w_n1061_n278#" 159.302
-cap "nfet_05v0_ZZNR9W_0/a_n70_n192#" "nfet_05v0_ZE6K9W_0/a_192_n100#" 33.557
-cap "pfet_05v0_M2W5S5_0/w_n1061_n278#" "nfet_05v0_ZE6K9W_0/a_n52_n100#" 85.6396
+cap "pfet_05v0_M2W5S5_0/a_540_n192#" "nfet_05v0_ZE6K9W_0/a_192_n100#" 38.7972
+cap "nfet_05v0_ZZNR9W_0/a_70_n100#" "nfet_05v0_ZZNR9W_0/a_n70_n190#" -0.849664
+cap "nfet_05v0_ZE6K9W_0/a_192_n100#" "nfet_05v0_ZZNR9W_0/a_n70_n190#" 33.557
+cap "nfet_05v0_ZZNR9W_0/a_n70_n190#" "nfet_05v0_ZE6K9W_0/a_52_n192#" 0.674119
+cap "nfet_05v0_ZE6K9W_0/a_192_n100#" "pfet_05v0_M2W5S5_0/w_n1061_n278#" -19.4774
 cap "nfet_05v0_ZE6K9W_0/a_192_n100#" "nfet_05v0_ZE6K9W_0/a_n52_n100#" 0.123945
-cap "nfet_05v0_ZZNR9W_0/a_n70_n192#" "pfet_05v0_M2W5S5_0/w_n1061_n278#" 85.3847
-cap "pfet_05v0_M2W5S5_0/w_n1061_n278#" "nfet_05v0_ZZNR9W_0/a_n158_n100#" -72.9388
-cap "nfet_05v0_ZZNR9W_0/a_n70_n192#" "nfet_05v0_ZZNR9W_0/a_70_n100#" -0.170878
-cap "nfet_05v0_ZZNR9W_0/a_n70_n192#" "nfet_05v0_ZZNR9W_0/a_n158_n100#" 59.7288
-merge "nfet_05v0_ZE6K9W_0/a_52_n192#" "nfet_05v0_ZE6K9W_0/a_n192_n192#" -399.978 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -18952 -1552 0 0 0 0 0 0 0 0
-merge "nfet_05v0_ZE6K9W_0/a_n192_n192#" "nfet_05v0_ZZNR9W_0/a_n158_n100#"
-merge "nfet_05v0_ZZNR9W_0/a_n158_n100#" "XM1/a_n52_n110#"
+cap "pfet_05v0_M2W5S5_0/w_n1061_n278#" "nfet_05v0_ZE6K9W_0/a_52_n192#" -19.0295
+cap "pfet_05v0_M2W5S5_0/w_n1061_n278#" "nfet_05v0_ZZNR9W_0/a_n70_n190#" 159.302
+cap "nfet_05v0_ZE6K9W_0/a_n52_n100#" "nfet_05v0_ZZNR9W_0/a_n70_n190#" 52.0738
+cap "nfet_05v0_ZE6K9W_0/a_n52_n100#" "pfet_05v0_M2W5S5_0/w_n1061_n278#" 85.6396
+cap "nfet_05v0_ZZNR9W_0/a_70_n100#" "nfet_05v0_ZZNR9W_0/a_n70_n190#" -0.319118
+cap "nfet_05v0_ZZNR9W_0/a_n150_n100#" "pfet_05v0_M2W5S5_0/w_n1061_n278#" -72.9388
+cap "pfet_05v0_M2W5S5_0/w_n1061_n278#" "nfet_05v0_ZZNR9W_0/a_n70_n190#" 85.3847
+cap "nfet_05v0_ZZNR9W_0/a_n150_n100#" "nfet_05v0_ZZNR9W_0/a_n70_n190#" 59.7517
+merge "nfet_05v0_ZE6K9W_0/a_52_n192#" "nfet_05v0_ZE6K9W_0/a_n192_n192#" -396.588 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -17316 -1510 0 0 0 0 0 0 0 0
+merge "nfet_05v0_ZE6K9W_0/a_n192_n192#" "nfet_05v0_ZZNR9W_0/a_n150_n100#"
+merge "nfet_05v0_ZZNR9W_0/a_n150_n100#" "XM1/a_n52_n110#"
 merge "XM1/a_n52_n110#" "m1_n2205_529#"
 merge "XM1/a_192_n110#" "pfet_05v0_M2W5S5_0/w_n1061_n278#" -560.487 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -9936 -956 0 0 0 0 0 0 0 0
 merge "pfet_05v0_M2W5S5_0/w_n1061_n278#" "XM1/a_n280_n110#"
 merge "XM1/a_n280_n110#" "XM1/w_n406_n308#"
 merge "XM1/w_n406_n308#" "Vdd"
-merge "nfet_05v0_ZE6K9W_0/a_192_n100#" "nfet_05v0_ZE6K9W_0/a_n280_n100#" -536.206 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -27048 -1636 0 0 0 0 0 0 0 0
+merge "nfet_05v0_ZE6K9W_0/a_192_n100#" "nfet_05v0_ZE6K9W_0/a_n280_n100#" -536.205 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -27048 -1636 0 0 0 0 0 0 0 0
 merge "nfet_05v0_ZE6K9W_0/a_n280_n100#" "pfet_05v0_M2W5S5_0/a_436_n100#"
 merge "pfet_05v0_M2W5S5_0/a_436_n100#" "pfet_05v0_M2W5S5_0/a_n52_n100#"
 merge "pfet_05v0_M2W5S5_0/a_n52_n100#" "pfet_05v0_M2W5S5_0/a_n540_n100#"
 merge "pfet_05v0_M2W5S5_0/a_n540_n100#" "out"
-merge "nfet_05v0_ZE6K9W_0/VSUBS" "nfet_05v0_ZZNR9W_0/VSUBS" -241.936 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -6076 -454 0 0 0 0 0 0 0 0
+merge "nfet_05v0_ZE6K9W_0/VSUBS" "nfet_05v0_ZZNR9W_0/VSUBS" -236.072 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -4680 -412 0 0 0 0 0 0 0 0
 merge "nfet_05v0_ZZNR9W_0/VSUBS" "nfet_05v0_ZZNR9W_0/a_70_n100#"
 merge "nfet_05v0_ZZNR9W_0/a_70_n100#" "pfet_05v0_M2W5S5_0/VSUBS"
 merge "pfet_05v0_M2W5S5_0/VSUBS" "XM1/VSUBS"
@@ -115,9 +115,9 @@ merge "pfet_05v0_M2W5S5_0/a_680_n100#" "pfet_05v0_M2W5S5_0/a_192_n100#"
 merge "pfet_05v0_M2W5S5_0/a_192_n100#" "pfet_05v0_M2W5S5_0/a_n296_n100#"
 merge "pfet_05v0_M2W5S5_0/a_n296_n100#" "pfet_05v0_M2W5S5_0/a_n768_n100#"
 merge "pfet_05v0_M2W5S5_0/a_n768_n100#" "in"
-merge "nfet_05v0_ZZNR9W_0/a_n70_n192#" "m1_650_1060#" -1173.5 0 0 0 0 0 0 0 0 0 0 0 0 -47880 -2172 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -14636 -1224 0 0 0 0 0 0 0 0
-merge "m1_650_1060#" "pfet_05v0_M2W5S5_0/a_540_n192#"
-merge "pfet_05v0_M2W5S5_0/a_540_n192#" "pfet_05v0_M2W5S5_0/a_296_n192#"
+merge "nfet_05v0_ZZNR9W_0/a_n70_n190#" "pfet_05v0_M2W5S5_0/a_540_n192#" -1161.78 0 0 0 0 0 0 0 0 0 0 0 0 -47880 -2172 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -13410 -838 0 0 0 0 0 0 0 0
+merge "pfet_05v0_M2W5S5_0/a_540_n192#" "m1_650_1060#"
+merge "m1_650_1060#" "pfet_05v0_M2W5S5_0/a_296_n192#"
 merge "pfet_05v0_M2W5S5_0/a_296_n192#" "pfet_05v0_M2W5S5_0/a_52_n192#"
 merge "pfet_05v0_M2W5S5_0/a_52_n192#" "pfet_05v0_M2W5S5_0/a_n192_n192#"
 merge "pfet_05v0_M2W5S5_0/a_n192_n192#" "pfet_05v0_M2W5S5_0/a_n436_n192#"

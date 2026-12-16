@@ -914,6 +914,8 @@ Xcmos_switch_4 cmos_switch_4/Vdd pin15 cmos_switch_4/Vin cmos_switch_4/out cmos_
 Xcmos_switch_5 cmos_switch_5/Vdd pin15 cmos_switch_5/Vin cmos_switch_5/out cmos_switch_5/in
 + cmos_switch
 XMG_power_clamp_ESD_0 MG_power_clamp_ESD_0/Vdd pin15 MG_power_clamp_ESD
+Xcmos_switch_6 cmos_switch_6/Vdd pin15 cmos_switch_6/Vin cmos_switch_6/out cmos_switch_6/in
++ cmos_switch
 XMG_power_clamp_ESD_1 MG_power_clamp_ESD_1/Vdd pin15 MG_power_clamp_ESD
 XMG_power_clamp_ESD_2 MG_power_clamp_ESD_2/Vdd pin15 MG_power_clamp_ESD
 Xcmos_neg_switch_0 cmos_neg_switch_0/Vdd pin15 cmos_neg_switch_0/Vin cmos_neg_switch_0/in
