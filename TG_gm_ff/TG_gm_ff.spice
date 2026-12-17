@@ -9,9 +9,9 @@ XM9 net1 net1 VDD VDD pfet_05v0 L=2u W=17u nf=10 m=2
 XM5 ext_bias ext_bias GND GND nfet_05v0 L=1.2u W=16u nf=8 m=2
 XM1 net1 Vin+ net2 GND nfet_05v0 L=1u W=7.52u nf=4 m=4
 XM2 Vout net1 VDD VDD pfet_05v0 L=2u W=17u nf=10 m=2
-MD1 GND GND GND GND nfet_05v0 L=1.25u W=2u nf=1
-MD2 GND GND GND GND nfet_05v0 L=1.25u W=2u nf=1
-MD3 GND GND GND GND nfet_05v0 L=1.25u W=2u nf=1
-MD4 VDD VDD VDD VDD pfet_05v0 L=1.25u W=2u nf=1
-MD5 VDD VDD VDD VDD pfet_05v0 L=1.25u W=2u nf=1
+XMD1 GND GND GND GND nfet_05v0 L=1.25u W=2u nf=1
+XMD2 GND GND GND GND nfet_05v0 L=1.25u W=2u nf=1
+XMD3 GND GND GND GND nfet_05v0 L=1.25u W=2u nf=1
+XMD4 VDD VDD VDD VDD pfet_05v0 L=1.25u W=2u nf=1
+XMD5 VDD VDD VDD VDD pfet_05v0 L=1.25u W=2u nf=1
 .ends

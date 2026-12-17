@@ -14,10 +14,10 @@ XC1 Vdd GND cap_nmos_06v0_b c_width=37e-6 c_length=37e-6
 XC2 net4 GND cap_nmos_06v0_b c_width=37e-6 c_length=37e-6
 XC3 net5 GND cap_nmos_06v0_b c_width=37e-6 c_length=37e-6
 XRD1 GND GND GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=80e-6
-MD1 GND GND GND GND nfet_05v0 L=1.25u W=2u nf=1
-MD2 GND GND GND GND nfet_05v0 L=1.25u W=2u nf=1
-MD3 GND GND GND GND nfet_05v0 L=1.25u W=2u nf=1
-MD4 GND GND GND GND nfet_05v0 L=1.25u W=2u nf=1
-MD5 GND GND GND GND nfet_05v0 L=1.25u W=2u nf=1
-MD6 GND GND GND GND nfet_05v0 L=1.25u W=2u nf=1
+XMD1 GND GND GND GND nfet_05v0 L=1.25u W=2u nf=1
+XMD2 GND GND GND GND nfet_05v0 L=1.25u W=2u nf=1
+XMD3 GND GND GND GND nfet_05v0 L=1.25u W=2u nf=1
+XMD4 GND GND GND GND nfet_05v0 L=1.25u W=2u nf=1
+XMD5 GND GND GND GND nfet_05v0 L=1.25u W=2u nf=1
+XMD6 GND GND GND GND nfet_05v0 L=1.25u W=2u nf=1
 .ends

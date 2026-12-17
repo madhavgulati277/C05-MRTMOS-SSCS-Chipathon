@@ -37,4 +37,6 @@ XMD1 Vdd Vdd Vdd Vdd pfet_05v0 L=0.7u W=2u nf=1
 XMD2 Vdd Vdd Vdd Vdd pfet_05v0 L=0.7u W=2u nf=1
 XMD3 Vout Vout Vout Vout pfet_05v0 L=1u W=3u nf=1
 XMD4 Vout Vout Vout Vout pfet_05v0 L=1u W=3u nf=1
+* noconn dmy_open1
+* noconn dmy_open2
 .ends

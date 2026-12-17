@@ -28,7 +28,7 @@ XMM_clamp22 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
 XMM_clamp23 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
 XMM_clamp24 Vdd clamp GND GND nfet_05v0 L=0.9u W=25u nf=1
 XMM_p2 clamp net1 Vdd Vdd pfet_05v0 L=0.9u W=60u nf=10
-XMM_n2 clamp net1 GND GND nfet_05v0 L=0.9u W=24u nf=4
+xMM_n2 clamp net1 GND GND nfet_05v0 L=0.9u W=24u nf=4
 XR1 net4 net1 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=6e-5
 XR2 net5 net4 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=6e-5
 XR3 net6 net5 GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=6e-5

@@ -26,4 +26,8 @@ XRD5 GND GND GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
 XRD6 GND GND GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
 XRD7 GND GND GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
 XRD8 GND GND GND ppolyf_u_1k_6p0 r_width=2e-6 r_length=200e-6
+* noconn #net4
+* noconn #net5
+* noconn #net6
+* noconn #net7
 .ends
