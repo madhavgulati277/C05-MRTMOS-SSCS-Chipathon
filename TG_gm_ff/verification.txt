@@ -1,0 +1,81 @@
+TG_Gm_ff_Layout   |   Magic verification
+
+Open TG_Gm_ff_Layout.mag in a fresh Magic session with all eight child
+files in the same directory. Use the supplied gf180mcuD process setup.
+Older child files have rounded device coordinates and will reintroduce errors.
+
+Changes
+-------
+Six device cells use the 0.005 um grid to restore device dimensions,
+poly extensions, contact widths and local metal enclosures. Two PFET cells
+have additional N-well enclosure for independent DF.7 checks. One local
+well label preserves the original internal SPICE node name.
+The two resistor cell files are unchanged.
+
+All 822 original top-cell rectangles, 32 instance placements and six
+port definitions are unchanged. The top file updates timestamps and PFET
+bounding boxes only. All top-level wiring, vias and contacts are unchanged.
+
+Full DRC
+--------
+Magic 8.3.715, gf180mcuD 1.0.575-2-g7b70722, Euclidean DRC on.
+The supplied technology file was used without changing any rule.
+The startup file's external device generator was unavailable and was
+omitted. Magic read the device geometry directly from the cell files.
+
+drc style drc(full)
+select top cell
+drc check
+drc catchup
+drc count
+drc why
+drc find
+puts [drc listall why]
+
+DRC style is now "drc(full)"
+Loading DRC CIF style.
+Total DRC errors found: 0
+No errors found.
+There are no errors in TG_Gm_ff_Layout.
+No errors found.
+
+---- Full-cell verification ----
+Hierarchical error count = 0
+Cells with errors = {}
+No errors found.
+Rules with errors = {}
+
+Independent full DRC on each child cell
+0   TG_gm_ff_nfet_05v0_37MYH2
+0   TG_gm_ff_nfet_05v0_4EKCKL
+0   TG_gm_ff_nfet_05v0_SF24D3
+0   TG_gm_ff_nmoscap_6p0_3UAEB3
+0   TG_gm_ff_pfet_05v0_63BLP2
+0   TG_gm_ff_pfet_05v0_B5NW4X
+0   TG_gm_ff_ppolyf_u_1k_6p0_MVF2LK
+0   TG_gm_ff_ppolyf_u_1k_V44B55
+
+Master netlist check
+--------------------
+extract all
+ext2spice lvs
+ext2spice -o result.spice
+
+The extracted hierarchy and the supplied TG_Gm_ff_Layout.spice are
+byte-identical. Both are 7595 bytes with SHA-256
+9b268c11f3a6ea3b43421bff56fadbc12ccd2a99877733db82a51fa93d336e0d.
+
+Netgen 1.5.337 compared both netlists using default settings.
+Final result: Circuits match uniquely.
+
+Layout file checksums (SHA-256)
+-------------------------------
+179a44627f7945515dff5d2388a3de2ee439dfe80e9c8afb8c49b22ed499500c  TG_Gm_ff_Layout.mag
+aed9fb7e384e51e2bd5a0185a47b16f0a76f1949dc1da82a38fc4369cefaf365  TG_gm_ff_nfet_05v0_37MYH2.mag
+0da64388fe2372d72f404c0a3ec4bc30356f77e040560c975b8549a8a161e3a4  TG_gm_ff_nfet_05v0_4EKCKL.mag
+4121756b370bd505dd17e575b6c3c06a22870df1120e4c15acf803e2bf919033  TG_gm_ff_nfet_05v0_SF24D3.mag
+b276c536ef554326a80f1293216b60640e040e394b404665f2796f1d5537e4c6  TG_gm_ff_nmoscap_6p0_3UAEB3.mag
+873ce1f2c482292b07f7f9eba16d78156262566d7317379b650b93cc534bf7a9  TG_gm_ff_pfet_05v0_63BLP2.mag
+a7b7a6e65ed6285874b2ee3cfd2301a95a5efb7ad2a75dff6fa25625e8bacb27  TG_gm_ff_pfet_05v0_B5NW4X.mag
+f3aa657dc3940cb0ba55e0e06a2890e8a3e3d50d9635e46c4760cf9ddd6700a0  TG_gm_ff_ppolyf_u_1k_6p0_MVF2LK.mag
+0fd2c9284afe24c96110ac9c486bc80eaa620471c4d5f305ee1ebec754783198  TG_gm_ff_ppolyf_u_1k_V44B55.mag

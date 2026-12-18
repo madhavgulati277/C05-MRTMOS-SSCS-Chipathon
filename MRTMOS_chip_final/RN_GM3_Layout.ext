@@ -1,4 +1,4 @@
-timestamp 1788368914
+timestamp 1797619657
 version 8.3
 tech gf180mcuD
 style ngspice()
@@ -46,1060 +46,805 @@ node "VDD" 56 46431.7 21780 2840 m1 0 0 0 0 0 0 0 0 208800 2680 0 0 0 0 0 0 0 0 
 node "w_33480_2838#" 2809 2141.08 33480 2838 nw 713692 3840 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 node "w_10980_1480#" 2028 3182.7 10980 1480 nw 1060900 4380 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 substrate "GND" 0 0 23500 -2290 m1 0 0 0 0 0 0 0 0 0 0 5989894 37082 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 12737091 63454 456872 4376 0 0 0 0 0 0
-cap "Vin-" "a_17520_n2180#" 1591.3
-cap "a_12320_1819#" "Vin+" 4052.2
-cap "Vout" "Vin+" 2118.97
+cap "m1_16820_n1480#" "Vin-" 2929.88
+cap "Vin-" "Vout" 4232.52
+cap "Vin-" "a_12320_1819#" 1273.37
 cap "Vin-" "Vin+" 672.842
-cap "Vin-" "m1_16810_n1608#" 1.7966
-cap "a_12320_1819#" "m1_29820_2220#" 11.3353
-cap "w_33480_2838#" "a_12320_1819#" 6.21915
-cap "Vin+" "VDD" 873.531
-cap "m1_16820_n1480#" "a_17520_n2180#" 4.12296
+cap "Vout" "VDD" 1021.94
+cap "VDD" "a_12320_1819#" 19311.9
+cap "VDD" "Vin+" 873.531
+cap "m1_16820_n1480#" "Vout" 1721.56
+cap "m1_16820_n1480#" "a_12320_1819#" 1079.32
 cap "Vout" "a_12320_1819#" 2463.05
 cap "m1_16820_n1480#" "Vin+" 6232.12
-cap "m1_16820_n1480#" "m1_16810_n1608#" 202.121
-cap "Vin-" "a_12320_1819#" 1273.37
-cap "Vout" "Vin-" 4232.52
-cap "VDD" "m1_29820_2220#" 19.5361
+cap "Vout" "Vin+" 2118.97
+cap "a_12320_1819#" "Vin+" 4052.2
+cap "Vin-" "a_17520_n2180#" 1591.3
+cap "Vin-" "m1_16810_n1608#" 1.7966
 cap "w_33480_2838#" "VDD" 541.88
-cap "a_12320_1819#" "VDD" 19311.9
-cap "Vout" "VDD" 1021.94
+cap "w_33480_2838#" "a_12320_1819#" 6.21915
+cap "m1_29820_2220#" "VDD" 19.5361
+cap "m1_16820_n1480#" "a_17520_n2180#" 4.12296
+cap "m1_16820_n1480#" "m1_16810_n1608#" 202.121
 cap "Vin+" "a_17520_n2180#" 11.4511
+cap "m1_16810_n1608#" "Vin+" 0.0880625
+cap "m1_29820_2220#" "a_12320_1819#" 11.3353
+cap "VDD" "m1_3920_n12084#" 2030.57
+cap "VDD" "w_10980_1480#" 719.804
+cap "a_12320_1819#" "w_10980_1480#" 0.897417
 cap "Vin-" "VDD" 35.2466
-cap "w_10980_1480#" "a_12320_1819#" 0.897417
-cap "m1_16820_n1480#" "a_12320_1819#" 1079.32
-cap "Vout" "m1_16820_n1480#" 1721.56
-cap "Vin+" "m1_16810_n1608#" 0.0880625
-cap "Vin-" "m1_16820_n1480#" 2929.88
-cap "w_10980_1480#" "VDD" 719.804
-cap "m1_3920_n12084#" "VDD" 2030.57
-cap "resistive_divider_3v0_1/resistor_100k_27/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -4.96045
-cap "resistive_divider_3v0_1/resistor_100k_27/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 3.15962
+cap "resistive_divider_3v0_1/resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_27/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -4.96045
+cap "resistive_divider_3v0_1/resistor_100k_29/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_27/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -0.835294
+cap "resistive_divider_3v0_1/resistor_100k_27/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 2.40576
 cap "resistive_divider_3v0_1/resistor_100k_29/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 4.96324
-cap "resistive_divider_3v0_1/resistor_100k_29/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_27/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -1.03217
-cap "resistive_divider_3v0_1/resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_15/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 0.0144499
+cap "resistive_divider_3v0_1/resistor_100k_15/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 0.0144499
 cap "resistive_divider_3v0_1/resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_15/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 0.158728
-cap "resistive_divider_3v0_1/resistor_100k_13/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 0.406894
-cap "Vin-" "resistive_divider_3v0_1/resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 0.371182
-cap "resistive_divider_3v0_1/resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistive_divider_3v0_1/resistor_100k_10/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 3.12356
-cap "resistive_divider_3v0_1/resistor_100k_8/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_10/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 11.3616
-cap "resistive_divider_3v0_1/resistor_100k_6/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_8/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 3.10048
-cap "resistive_divider_3v0_1/resistor_100k_8/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_8/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 0.0312921
-cap "resistive_divider_3v0_1/resistor_100k_4/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_7/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 1.53331
-cap "resistive_divider_1v25_0/resistor_10k_9/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" "resistive_divider_3v0_1/resistor_100k_6/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 0.249351
-cap "resistive_divider_3v0_1/resistor_100k_6/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_7/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 3.03098
-cap "resistive_divider_3v0_1/resistor_100k_6/a_310_n30#" "resistive_divider_3v0_1/resistor_100k_4/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 8.53549
-cap "resistive_divider_3v0_1/resistor_100k_4/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistive_divider_3v0_1/resistor_100k_2/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 3.31973
-cap "resistive_divider_3v0_1/resistor_100k_2/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_3/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 3.05137
-cap "resistive_divider_3v0_1/resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_27/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -55.9337
-cap "resistive_divider_3v0_1/resistor_100k_27/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_29/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -0.606698
+cap "resistive_divider_3v0_1/resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_13/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 0.406894
+cap "resistive_divider_3v0_1/resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "Vin-" 0.371182
+cap "resistive_divider_3v0_1/resistor_100k_10/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 3.13812
+cap "resistive_divider_3v0_1/resistor_100k_10/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistive_divider_3v0_1/resistor_100k_8/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 11.3717
+cap "resistive_divider_3v0_1/resistor_100k_8/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_8/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 0.0314496
+cap "resistive_divider_3v0_1/resistor_100k_8/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistive_divider_3v0_1/resistor_100k_6/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 3.11134
+cap "resistive_divider_1v25_0/resistor_10k_9/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" "resistive_divider_3v0_1/resistor_100k_6/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 0.256795
+cap "resistive_divider_3v0_1/resistor_100k_4/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_7/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 1.54103
+cap "resistive_divider_3v0_1/resistor_100k_7/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistive_divider_3v0_1/resistor_100k_6/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 3.03098
+cap "resistive_divider_3v0_1/resistor_100k_4/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_6/a_310_n30#" 8.54352
+cap "resistive_divider_3v0_1/resistor_100k_4/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistive_divider_3v0_1/resistor_100k_2/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 3.33469
+cap "resistive_divider_3v0_1/resistor_100k_2/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_3/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 3.05435
+cap "resistive_divider_3v0_1/resistor_100k_27/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -55.9337
+cap "resistive_divider_3v0_1/resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_27/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -59.0923
+cap "resistive_divider_3v0_1/resistor_100k_27/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_29/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -0.490975
 cap "resistive_divider_3v0_1/resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_29/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 2.62623
-cap "resistive_divider_3v0_1/resistor_100k_27/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -59.4167
-cap "resistive_divider_3v0_1/m1_n1660_13170#" "resistive_divider_3v0_1/resistor_100k_18/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 0.0407747
-cap "resistive_divider_3v0_1/m1_n1660_13170#" "resistive_divider_3v0_1/resistor_100k_17/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 5.2211
-cap "resistive_divider_3v0_1/m1_n1660_13170#" "resistive_divider_3v0_1/resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 2.98189
-cap "resistive_divider_3v0_1/m1_n1660_13170#" "resistive_divider_3v0_1/resistor_100k_15/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 5.64647
+cap "resistive_divider_3v0_1/resistor_100k_18/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistive_divider_3v0_1/m1_n1660_13170#" 0.0407747
+cap "resistive_divider_3v0_1/resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/m1_n1660_13170#" 2.98189
+cap "resistive_divider_3v0_1/resistor_100k_17/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistive_divider_3v0_1/m1_n1660_13170#" 4.89684
 cap "resistive_divider_3v0_1/m1_n1660_13170#" "resistive_divider_3v0_1/resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 1.52525
-cap "resistive_divider_3v0_1/m1_n1660_13170#" "resistive_divider_3v0_1/resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 1.38403
+cap "resistive_divider_3v0_1/resistor_100k_15/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistive_divider_3v0_1/m1_n1660_13170#" 5.26037
+cap "resistive_divider_3v0_1/resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistive_divider_3v0_1/m1_n1660_13170#" 1.35938
 cap "resistive_divider_3v0_1/resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/m1_n1660_13170#" 12.3692
-cap "resistive_divider_3v0_1/resistor_100k_13/a_310_n30#" "resistive_divider_3v0_1/resistor_100k_10/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 11.125
-cap "Vin-" "resistive_divider_3v0_1/resistor_100k_10/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 0.408181
+cap "resistive_divider_3v0_1/resistor_100k_10/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_13/a_310_n30#" 11.1608
+cap "Vin-" "resistive_divider_3v0_1/resistor_100k_13/a_310_n30#" 12.2507
+cap "resistive_divider_3v0_1/resistor_100k_10/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "Vin-" 0.408181
 cap "resistive_divider_3v0_1/resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "Vin-" 2.93962
-cap "resistive_divider_3v0_1/resistor_100k_13/a_310_n30#" "Vin-" 12.5859
 cap "resistive_divider_3v0_1/resistor_100k_10/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 117.66
-cap "resistive_divider_3v0_1/resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistive_divider_3v0_1/resistor_100k_8/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 16.3067
-cap "resistive_divider_3v0_1/resistor_100k_8/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_10/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 178.049
-cap "resistive_divider_3v0_1/resistor_100k_8/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistive_divider_3v0_1/resistor_100k_8/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 8.70819
-cap "resistive_divider_3v0_1/resistor_100k_6/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_8/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 98.3541
-cap "resistive_divider_3v0_1/resistor_100k_4/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_7/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 41.3461
+cap "resistive_divider_3v0_1/resistor_100k_8/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 16.3067
+cap "resistive_divider_3v0_1/resistor_100k_10/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistive_divider_3v0_1/resistor_100k_8/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 178.049
+cap "resistive_divider_3v0_1/resistor_100k_8/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistive_divider_3v0_1/resistor_100k_6/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 98.3541
+cap "resistive_divider_3v0_1/resistor_100k_8/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_8/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 8.70819
+cap "resistive_divider_3v0_1/resistor_100k_7/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistive_divider_3v0_1/resistor_100k_4/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 41.3461
 cap "resistive_divider_3v0_1/resistor_100k_6/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_7/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 81.3616
-cap "resistive_divider_3v0_1/resistor_100k_4/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_6/a_310_n30#" 149.805
+cap "resistive_divider_3v0_1/resistor_100k_6/a_310_n30#" "resistive_divider_3v0_1/resistor_100k_4/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 149.805
 cap "resistive_divider_3v0_1/resistor_100k_2/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_4/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 133.906
-cap "resistive_divider_3v0_1/resistor_100k_2/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_3/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 61.7498
+cap "resistive_divider_3v0_1/resistor_100k_3/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistive_divider_3v0_1/resistor_100k_2/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 61.7498
 cap "resistive_divider_3v0_1/resistor_100k_27/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -16.4605
 cap "resistive_divider_3v0_1/resistor_100k_27/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -16.4605
-cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" "resistive_divider_3v0_1/m1_n1660_13170#" 0.363395
-cap "resistive_divider_3v0_1/m1_n1660_13170#" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" 0.57582
-cap "resistive_divider_3v0_1/m1_n1660_13170#" "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" 6.9203
-cap "resistive_divider_3v0_1/m1_n1660_13170#" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" 18.6282
-cap "resistive_divider_3v0_1/m1_n1660_13170#" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" 26.8957
-cap "resistive_divider_3v0_1/m1_n1660_13170#" "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" 19.8761
-cap "resistive_divider_3v0_1/m1_n1660_13170#" "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" 19.7971
-cap "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" "resistive_divider_3v0_1/m1_n1660_13170#" 6.71771
-cap "resistive_divider_1v25_0/resistor_10k_23/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" "Vin-" 82.9358
-cap "resistive_divider_3v0_1/resistor_100k_10/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_13/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 0.0631853
-cap "resistive_divider_3v0_1/resistor_100k_13/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "Vin-" 34.5836
+cap "resistive_divider_3v0_1/m1_n1660_13170#" "resistive_divider_3v0_1/resistor_100k_18/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 0.363395
+cap "resistive_divider_3v0_1/m1_n1660_13170#" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" 0.575532
+cap "resistive_divider_3v0_1/m1_n1660_13170#" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" 18.4101
+cap "resistive_divider_3v0_1/m1_n1660_13170#" "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#" 6.9203
+cap "resistive_divider_3v0_1/m1_n1660_13170#" "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#" 19.8761
+cap "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" "resistive_divider_3v0_1/m1_n1660_13170#" 26.875
+cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#" "resistive_divider_3v0_1/m1_n1660_13170#" 19.9235
+cap "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" "resistive_divider_3v0_1/m1_n1660_13170#" 6.6779
+cap "Vin-" "resistive_divider_3v0_1/resistor_100k_13/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 35.0631
+cap "resistive_divider_3v0_1/resistor_100k_10/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_13/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 0.0651912
+cap "Vin-" "resistive_divider_1v25_0/resistor_10k_23/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" 82.9447
 cap "resistive_divider_3v0_1/resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistive_divider_3v0_1/resistor_100k_10/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 0.0571677
-cap "resistive_divider_3v0_1/resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "Vin-" 0.379149
-cap "resistive_divider_1v25_0/resistor_10k_10/ppolyf_u_1k_6p0_45EQGM_0/a_n200_2000#" "resistive_divider_3v0_1/resistor_100k_6/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 0.0923141
-cap "resistive_divider_3v0_1/resistor_100k_6/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_1v25_0/resistor_10k_9/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" 0.311468
-cap "resistive_divider_3v0_1/resistor_100k_2/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/resistor_100k_3/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 0.0434905
-cap "GND" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" 53.3901
-cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" -1.19676
-cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" "GND" -285.877
-cap "resistive_divider_3v0_1/m1_n1660_13170#" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" 0.45201
-cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" 1657.82
-cap "resistive_divider_3v0_1/m1_n1660_13170#" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" 9.52648
-cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" 478.751
-cap "resistive_divider_3v0_1/m1_n1660_13170#" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" 21.102
-cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" "resistive_divider_1v25_0/resistor_10k_22/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" 0.561172
-cap "resistive_divider_1v25_0/resistor_10k_10/ppolyf_u_1k_6p0_45EQGM_0/a_n410_n2330#" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" 0.0136131
-cap "resistive_divider_1v25_0/resistor_10k_23/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" 0.735309
-cap "resistive_divider_3v0_1/m1_n1660_13170#" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" 8.31238
-cap "resistive_divider_3v0_1/m1_n1660_13170#" "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" 11.2968
-cap "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" "resistive_divider_1v25_0/resistor_10k_23/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" 1.47323
-cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" "resistive_divider_1v25_0/resistor_10k_22/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" 3.0105
-cap "Vin-" "resistive_divider_1v25_0/resistor_10k_10/ppolyf_u_1k_6p0_45EQGM_0/a_n410_n2330#" 20.6898
-cap "resistive_divider_1v25_0/resistor_10k_23/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" "Vin-" 20.9852
-cap "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" "resistive_divider_1v25_0/resistor_10k_22/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" 0.742121
-cap "Vin-" "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" 75.8387
-cap "Vin-" "resistive_divider_1v25_0/resistor_10k_22/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" 22.2205
-cap "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" "Vin-" 12.0351
-cap "Vin-" "resistive_divider_1v25_0/resistor_10k_10/ppolyf_u_1k_6p0_45EQGM_0/a_n410_n2330#" 0.379149
-cap "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" -22.9891
-cap "GND" "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" -11222.5
-cap "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" "GND" 41.0256
-cap "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" 2033.51
-cap "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" 1136.93
-cap "Vin-" "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" 10.3223
-cap "resistive_divider_1v25_0/resistor_10k_22/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" 0.49129
-cap "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" 643.157
-cap "resistive_divider_1v25_0/resistor_10k_19/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" 0.0371632
-cap "Vin-" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" 5.12875
-cap "Vin-" "resistive_divider_1v25_0/resistor_10k_19/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" 0.271028
-cap "resistive_divider_1v25_0/resistor_10k_22/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" 0.663218
-cap "resistive_divider_1v25_0/resistor_10k_19/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" 0.515748
-cap "Vin-" "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" 70.2431
-cap "resistive_divider_1v25_0/resistor_10k_19/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" "resistive_divider_1v25_0/resistor_10k_23/ppolyf_u_1k_6p0_45EQGM_0/a_n410_n2330#" 0.462248
-cap "Vin-" "resistive_divider_1v25_0/resistor_10k_23/ppolyf_u_1k_6p0_45EQGM_0/a_n410_n2330#" 20.2705
-cap "resistive_divider_1v25_0/resistor_10k_22/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" "resistive_divider_1v25_0/resistor_10k_19/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" 1.09477
-cap "Vin-" "resistive_divider_1v25_0/resistor_10k_22/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" 19.8578
-cap "resistive_divider_1v25_0/resistor_10k_22/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" 2.82313
-cap "resistive_divider_1v25_0/resistor_10k_23/ppolyf_u_1k_6p0_45EQGM_0/a_n410_n2330#" "resistive_divider_1v25_0/resistor_10k_19/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" 2.61394
-cap "resistive_divider_1v25_0/resistor_10k_23/ppolyf_u_1k_6p0_45EQGM_0/a_n410_n2330#" "resistive_divider_1v25_0/resistor_10k_22/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" -0.0274656
-cap "resistive_divider_1v25_0/resistor_10k_23/ppolyf_u_1k_6p0_45EQGM_0/a_n410_n2330#" "Vin-" 0.379149
-cap "resistive_divider_1v25_0/resistor_10k_22/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" "resistive_divider_1v25_0/resistor_10k_19/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" 0.778125
-cap "nmoscap_6p0_3UAEB3_0/w_n3120_n3100#" "nmoscap_6p0_3UAEB3_0/a_n3000_n3060#" 219.38
-cap "nmoscap_6p0_3UAEB3_0/a_n3000_n3060#" "nmoscap_6p0_3UAEB3_0/w_n3120_n3100#" 96.4217
-cap "GND" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" 41.0256
-cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" "GND" -11222.5
-cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" -22.9891
-cap "a_17520_n2180#" "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" 2033.51
-cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" "resistive_divider_1v25_0/m1_8789_4393#" 2658.19
-cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" "Vin-" 4.82001
-cap "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" "resistive_divider_1v25_0/resistor_10k_19/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" 45.0727
-cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" "resistive_divider_1v25_0/resistor_10k_19/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" 2466.45
-cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" "resistive_divider_1v25_0/resistor_10k_19/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" 2.49592
-cap "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" "Vin-" 0.412908
-cap "resistive_divider_1v25_0/resistor_10k_22/ppolyf_u_1k_6p0_45EQGM_0/a_n410_n2330#" "resistive_divider_1v25_0/resistor_10k_19/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" -0.152001
-cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" "Vin-" 5.65517
-cap "resistive_divider_1v25_0/resistor_10k_19/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" "resistive_divider_1v25_0/resistor_10k_18/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" 0.038686
-cap "Vin-" "resistive_divider_1v25_0/resistor_10k_19/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" 1.37917
-cap "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" "resistive_divider_1v25_0/resistor_10k_19/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" 0.179848
-cap "resistive_divider_1v25_0/resistor_10k_22/ppolyf_u_1k_6p0_45EQGM_0/a_n410_n2330#" "Vin-" 11.8823
-cap "resistive_divider_1v25_0/resistor_10k_18/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" "resistive_divider_1v25_0/resistor_10k_19/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" 0.223802
-cap "resistive_divider_1v25_0/resistor_10k_19/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" "resistive_divider_1v25_0/resistor_10k_22/ppolyf_u_1k_6p0_45EQGM_0/a_n410_n2330#" 1.85621
-cap "Vin-" "resistive_divider_1v25_0/resistor_10k_22/ppolyf_u_1k_6p0_45EQGM_0/a_n410_n2330#" 0.379149
-cap "nmoscap_6p0_3UAEB3_0/a_n3000_n3060#" "nmoscap_6p0_3UAEB3_0/w_n3120_n3100#" 1243.22
-cap "nmoscap_6p0_3UAEB3_0/a_n3000_n3060#" "nmoscap_6p0_3UAEB3_0/w_n3120_n3100#" 420.538
-cap "nmoscap_6p0_3UAEB3_0/w_n3120_n3100#" "nmoscap_6p0_3UAEB3_0/a_n3000_n3060#" -9.25938
-cap "nmoscap_6p0_3UAEB3_0/w_n3120_n3100#" "NMOS/a_n1410_n200#" 24.123
-cap "nmoscap_6p0_3UAEB3_0/a_n3000_n3060#" "NMOS/a_n1410_n200#" -4530.66
-cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" "NMOS/a_1320_n200#" -5639.52
-cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" -11.9031
-cap "NMOS/a_1320_n200#" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" 49.6807
-cap "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" 2033.51
-cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" "nfet_05v0_4EKCKL_0/a_1080_n240#" 557.352
-cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" "Vin-" 12.2469
-cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" "resistive_divider_1v25_0/resistor_10k_18/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" 0.67739
-cap "nfet_05v0_4EKCKL_0/a_1080_n240#" "resistive_divider_1v25_0/resistor_10k_18/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" 0.873591
-cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" "Vin-" 83.3393
-cap "resistive_divider_1v25_0/resistor_10k_18/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" "Vin-" 26.9225
-cap "nfet_05v0_4EKCKL_0/a_1320_n200#" "Vin-" 24.4079
-cap "resistive_divider_1v25_0/resistor_10k_19/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" "resistive_divider_1v25_0/resistor_10k_18/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" 0.0486258
-cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" "resistive_divider_1v25_0/resistor_10k_18/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" 3.43864
-cap "nfet_05v0_4EKCKL_0/a_1080_n240#" "Vin-" 6.08495
-cap "resistive_divider_1v25_0/resistor_10k_20/ppolyf_u_1k_6p0_45EQGM_0/a_n410_n2330#" "Vin-" 0.379149
-cap "resistive_divider_1v25_0/resistor_10k_18/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" "resistive_divider_1v25_0/resistor_10k_19/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" 0.141228
-cap "resistive_divider_1v25_0/resistor_10k_18/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" "resistive_divider_1v25_0/resistor_10k_20/ppolyf_u_1k_6p0_45EQGM_0/a_n410_n2330#" -0.0189278
-cap "nmoscap_6p0_3UAEB3_0/a_n3000_n3060#" "VDD" 1243.22
-cap "VDD" "nmoscap_6p0_3UAEB3_0/a_n3000_n3060#" 420.538
-cap "NMOS/a_n1410_n200#" "nmoscap_6p0_3UAEB3_0/a_n3000_n3060#" -11222.8
-cap "NMOS/a_n1410_n200#" "nmoscap_6p0_3UAEB3_0/w_n3120_n3100#" 41.0256
-cap "nmoscap_6p0_3UAEB3_0/w_n3120_n3100#" "nmoscap_6p0_3UAEB3_0/a_n3000_n3060#" -22.9891
-cap "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" "NMOS/a_n1410_n200#" 46.1747
-cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" 8.84741
-cap "NMOS/a_1080_n240#" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" 2.48649
-cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" "nfet_05v0_SF24D3_4/a_550_n180#" 0.00819214
-cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" "NMOS/a_n1410_n200#" 144.264
-cap "NMOS/a_1080_n240#" "NMOS/a_n1410_n200#" 6.9492
-cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" "NMOS/a_1080_n240#" 0.291416
-cap "nfet_05v0_4EKCKL_0/a_n740_n200#" "nfet_05v0_4EKCKL_0/a_n290_n240#" 4.92141
-cap "nfet_05v0_4EKCKL_0/a_n740_n200#" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" 14.6917
-cap "nfet_05v0_4EKCKL_0/a_n290_n240#" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" 4.97297
-cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" 19.1916
-cap "nfet_05v0_4EKCKL_0/a_630_n200#" "nfet_05v0_4EKCKL_0/a_1080_n240#" 3.69106
-cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" 577.352
-cap "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" "nfet_05v0_4EKCKL_0/a_630_n200#" 14.6917
-cap "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" "nfet_05v0_4EKCKL_0/a_1080_n240#" 4.57398
-cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" "nfet_05v0_4EKCKL_0/a_1080_n240#" 198.21
-cap "nfet_05v0_4EKCKL_0/a_1080_n240#" "nfet_05v0_4EKCKL_0/a_1320_n200#" 19.6131
-cap "nfet_05v0_4EKCKL_0/a_1320_n200#" "nfet_05v0_4EKCKL_0/a_1080_n240#" 15.4359
-cap "Vin-" "nfet_05v0_4EKCKL_0/a_1080_n240#" -0.0156964
-cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" "nfet_05v0_4EKCKL_0/a_1320_n200#" 2.82164
-cap "Vin-" "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" 4.60132
-cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" "nfet_05v0_4EKCKL_0/a_1080_n240#" 93.0095
-cap "resistive_divider_1v25_0/resistor_10k_18/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" "nfet_05v0_4EKCKL_0/a_1080_n240#" 0.235374
-cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" "resistive_divider_1v25_0/resistor_10k_18/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" 0.376646
-cap "Vin-" "nfet_05v0_4EKCKL_0/a_1320_n200#" 13.8672
-cap "Vin-" "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" 31.3118
-cap "Vin-" "nfet_05v0_4EKCKL_0/a_1080_n240#" 3.38843
-cap "resistive_divider_1v25_0/resistor_10k_18/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" "nfet_05v0_4EKCKL_0/a_1320_n200#" 3.33667
-cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" "resistive_divider_1v25_0/resistor_10k_18/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" 2.58052
-cap "Vin-" "resistive_divider_1v25_0/resistor_10k_18/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" 17.0413
-cap "resistive_divider_1v25_0/resistor_10k_18/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" "nfet_05v0_4EKCKL_0/a_1080_n240#" 0.802219
-cap "resistive_divider_1v25_0/resistor_10k_16/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" "resistive_divider_1v25_0/resistor_10k_18/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" 1.70524
-cap "resistive_divider_1v25_0/resistor_10k_16/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" "Vin-" 0.255926
-cap "nmoscap_6p0_3UAEB3_0/a_n3000_n3060#" "nmoscap_6p0_3UAEB3_0/w_n3120_n3100#" 1243.22
-cap "nmoscap_6p0_3UAEB3_0/w_n3120_n3100#" "nmoscap_6p0_3UAEB3_0/a_n3000_n3060#" 420.538
-cap "nmoscap_6p0_3UAEB3_0/a_n3000_n3060#" "Vin-" 2.36787
-cap "NMOS/a_n1410_n200#" "nmoscap_6p0_3UAEB3_0/w_n3120_n3100#" 41.0256
-cap "nmoscap_6p0_3UAEB3_0/a_n3000_n3060#" "NMOS/a_n1410_n200#" -11227.2
-cap "nfet_05v0_SF24D3_0/a_n640_n180#" "nmoscap_6p0_3UAEB3_0/a_n3000_n3060#" 0.555945
-cap "nmoscap_6p0_3UAEB3_0/a_n3000_n3060#" "nmoscap_6p0_3UAEB3_0/w_n3120_n3100#" -22.9891
-cap "NMOS/a_n1410_n200#" "NMOS/a_n1080_n200#" 0.00895897
-cap "nmoscap_6p0_3UAEB3_0/a_n3000_n3060#" "NMOS/a_n1410_n200#" 0.477398
-cap "NMOS/a_n1410_n200#" "nfet_05v0_SF24D3_4/a_350_n230#" 9.60563
-cap "NMOS/a_n1410_n200#" "NMOS/a_n390_n200#" 0.00211855
-cap "NMOS/a_n1410_n200#" "nmoscap_6p0_3UAEB3_0/w_n3120_n3100#" 0.0335552
-cap "nfet_05v0_SF24D3_0/a_550_n180#" "nfet_05v0_SF24D3_4/a_350_n230#" 1.95729
-cap "nmoscap_6p0_3UAEB3_0/a_n3000_n3060#" "nfet_05v0_SF24D3_4/a_350_n230#" 11.9664
-cap "NMOS/a_n1410_n200#" "NMOS/a_50_n240#" 3.72661
-cap "nfet_05v0_SF24D3_0/a_550_n180#" "NMOS/a_n1410_n200#" 20.5932
-cap "NMOS/a_n1410_n200#" "nfet_05v0_SF24D3_0/a_550_n180#" 51.7438
-cap "nfet_05v0_SF24D3_4/a_350_n230#" "NMOS/a_n1080_n200#" 2.12103
-cap "NMOS/a_n390_n200#" "NMOS/a_n1410_n200#" 42.4363
-cap "nfet_05v0_SF24D3_4/a_250_n180#" "NMOS/a_1080_n240#" 0.807283
-cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" "NMOS/a_1080_n240#" 0.181125
-cap "NMOS/a_1080_n240#" "nfet_05v0_SF24D3_0/a_550_n180#" 221.572
-cap "NMOS/a_1080_n240#" "NMOS/a_n390_n200#" 1.42109e-14
-cap "nfet_05v0_SF24D3_4/a_250_n180#" "nfet_05v0_SF24D3_4/a_350_n230#" 3.76369
-cap "nfet_05v0_SF24D3_4/a_350_n230#" "nfet_05v0_SF24D3_0/a_550_n180#" 318.018
-cap "NMOS/a_n1080_n200#" "nfet_05v0_SF24D3_0/a_550_n180#" -217.434
-cap "nfet_05v0_SF24D3_5/a_250_n180#" "NMOS/a_1080_n240#" 0.00961263
-cap "nfet_05v0_SF24D3_4/a_350_n230#" "NMOS/a_n390_n200#" 0.326863
-cap "nfet_05v0_SF24D3_4/a_250_n180#" "nfet_05v0_SF24D3_0/a_550_n180#" 33.2445
-cap "NMOS/a_1080_n240#" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" 2.00151
-cap "nfet_05v0_SF24D3_5/a_250_n180#" "nfet_05v0_SF24D3_4/a_350_n230#" -0.0496091
-cap "NMOS/a_1080_n240#" "NMOS/a_n1410_n200#" 301.976
-cap "nfet_05v0_SF24D3_4/a_350_n230#" "nfet_05v0_SF24D3_0/a_n350_n180#" 0.383649
-cap "NMOS/a_n390_n200#" "nfet_05v0_SF24D3_0/a_550_n180#" -171.362
-cap "nfet_05v0_SF24D3_0/a_350_n230#" "NMOS/a_n1410_n200#" 1.04006
-cap "NMOS/a_n1080_n200#" "NMOS/a_n1410_n200#" 48.0346
-cap "nfet_05v0_SF24D3_4/a_350_n230#" "NMOS/a_n1410_n200#" 3.25382
-cap "NMOS/a_1080_n240#" "nfet_05v0_SF24D3_0/a_350_n230#" 3.91689
-cap "NMOS/a_1080_n240#" "NMOS/a_n1080_n200#" 1.42109e-14
-cap "NMOS/a_1080_n240#" "nfet_05v0_SF24D3_4/a_350_n230#" 21.5774
-cap "NMOS/a_290_n200#" "nfet_05v0_SF24D3_0/a_550_n180#" 0.00450647
-cap "nfet_05v0_SF24D3_0/a_350_n230#" "nfet_05v0_SF24D3_4/a_350_n230#" 6.02901
-cap "nfet_05v0_4EKCKL_0/a_n740_n200#" "nfet_05v0_SF24D3_0/a_350_n230#" 7.38304
-cap "NMOS/a_290_n200#" "nfet_05v0_SF24D3_0/a_350_n230#" 3.32663
-cap "nfet_05v0_4EKCKL_0/a_n740_n200#" "NMOS/a_290_n200#" 40.9274
-cap "nfet_05v0_4EKCKL_0/a_n290_n240#" "nfet_05v0_4EKCKL_0/a_n740_n200#" 293.474
-cap "nfet_05v0_4EKCKL_0/a_n290_n240#" "nfet_05v0_SF24D3_0/a_350_n230#" 54.7827
-cap "nfet_05v0_4EKCKL_0/a_n290_n240#" "NMOS/a_290_n200#" 1.42109e-14
-cap "nfet_05v0_SF24D3_0/a_350_n230#" "nfet_05v0_SF24D3_1/a_350_n230#" 0.046823
-cap "nfet_05v0_SF24D3_4/a_350_n230#" "nfet_05v0_SF24D3_0/a_350_n230#" 2.4099
-cap "nfet_05v0_4EKCKL_0/a_n740_n200#" "NMOS/a_980_n200#" 48.0661
-cap "nfet_05v0_SF24D3_4/a_550_n180#" "NMOS/a_n390_n200#" 0.010636
-cap "NMOS/a_980_n200#" "nfet_05v0_SF24D3_0/a_350_n230#" 2.99684
-cap "nfet_05v0_SF24D3_4/a_550_n180#" "nfet_05v0_SF24D3_5/a_250_n180#" 33.691
-cap "nfet_05v0_4EKCKL_0/a_n290_n240#" "NMOS/a_980_n200#" 1.42109e-14
-cap "nfet_05v0_SF24D3_0/a_550_n180#" "nfet_05v0_SF24D3_0/a_350_n230#" 0.573588
-cap "nfet_05v0_SF24D3_4/a_250_n180#" "nfet_05v0_SF24D3_0/a_350_n230#" -0.731352
-cap "nfet_05v0_SF24D3_1/a_250_n180#" "nfet_05v0_SF24D3_0/a_350_n230#" 0.0934095
-cap "nfet_05v0_SF24D3_4/a_250_n180#" "nfet_05v0_4EKCKL_0/a_n290_n240#" 0.331957
-cap "nfet_05v0_SF24D3_4/a_550_n180#" "nfet_05v0_4EKCKL_0/a_n740_n200#" 63.3243
-cap "nfet_05v0_SF24D3_4/a_550_n180#" "nfet_05v0_SF24D3_0/a_350_n230#" 322.43
-cap "nfet_05v0_SF24D3_4/a_550_n180#" "NMOS/a_290_n200#" -171.121
-cap "nfet_05v0_SF24D3_0/a_350_n230#" "nfet_05v0_SF24D3_1/a_n250_n230#" 0.399904
-cap "nfet_05v0_SF24D3_4/a_550_n180#" "nfet_05v0_4EKCKL_0/a_n290_n240#" 221.694
-cap "nfet_05v0_SF24D3_5/a_250_n180#" "nfet_05v0_SF24D3_0/a_350_n230#" 9.07832
-cap "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" "nfet_05v0_4EKCKL_0/a_n290_n240#" 4.38939
-cap "nfet_05v0_SF24D3_4/a_550_n180#" "NMOS/a_980_n200#" -217.437
-cap "nfet_05v0_SF24D3_5/a_250_n180#" "nfet_05v0_4EKCKL_0/a_n290_n240#" 0.718258
-cap "nfet_05v0_SF24D3_0/a_350_n230#" "nfet_05v0_SF24D3_1/a_50_n230#" 2.61254
-cap "nfet_05v0_SF24D3_7/a_250_n180#" "nfet_05v0_SF24D3_3/a_350_n230#" -0.53719
-cap "nfet_05v0_SF24D3_4/a_550_n180#" "NMOS/a_980_n200#" 0.00119344
-cap "nfet_05v0_SF24D3_7/a_250_n180#" "nfet_05v0_4EKCKL_0/a_1080_n240#" 0.129133
-cap "nfet_05v0_4EKCKL_0/a_n1080_n200#" "nfet_05v0_SF24D3_3/a_350_n230#" 2.89851
-cap "nfet_05v0_SF24D3_3/a_350_n230#" "nfet_05v0_4EKCKL_0/a_630_n200#" 7.00967
-cap "nfet_05v0_SF24D3_3/a_350_n230#" "nfet_05v0_4EKCKL_0/a_n390_n200#" 0.34498
-cap "nfet_05v0_4EKCKL_0/a_1080_n240#" "nfet_05v0_SF24D3_3/a_350_n230#" 42.6812
-cap "nfet_05v0_SF24D3_4/a_550_n180#" "nfet_05v0_SF24D3_3/a_350_n230#" 257.371
-cap "nfet_05v0_4EKCKL_0/a_n1080_n200#" "nfet_05v0_4EKCKL_0/a_630_n200#" 48.3049
-cap "nfet_05v0_4EKCKL_0/a_n390_n200#" "nfet_05v0_4EKCKL_0/a_630_n200#" 1.50687
-cap "nfet_05v0_4EKCKL_0/a_1080_n240#" "nfet_05v0_4EKCKL_0/a_630_n200#" 221.149
-cap "nfet_05v0_SF24D3_3/a_350_n230#" "nfet_05v0_SF24D3_0/a_550_n180#" 0.76769
-cap "nfet_05v0_4EKCKL_0/a_1080_n240#" "nfet_05v0_4EKCKL_0/a_n1080_n200#" -0.0232615
-cap "nfet_05v0_SF24D3_4/a_550_n180#" "nfet_05v0_4EKCKL_0/a_630_n200#" 57.8882
-cap "nfet_05v0_SF24D3_2/a_50_n230#" "nfet_05v0_SF24D3_3/a_350_n230#" 1.46092
-cap "nfet_05v0_SF24D3_4/a_550_n180#" "nfet_05v0_4EKCKL_0/a_n1080_n200#" -217.434
-cap "nfet_05v0_SF24D3_4/a_550_n180#" "nfet_05v0_4EKCKL_0/a_n390_n200#" 1.28032
-cap "nfet_05v0_SF24D3_4/a_550_n180#" "nfet_05v0_4EKCKL_0/a_1080_n240#" 162.473
-cap "nfet_05v0_4EKCKL_0/a_1080_n240#" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" 4.91411
-cap "nfet_05v0_SF24D3_5/a_250_n180#" "nfet_05v0_SF24D3_3/a_350_n230#" 10.1971
-cap "nfet_05v0_SF24D3_2/a_n550_n230#" "nfet_05v0_SF24D3_3/a_350_n230#" 2.71847
-cap "nfet_05v0_SF24D3_5/a_250_n180#" "nfet_05v0_4EKCKL_0/a_1080_n240#" 0.58534
-cap "nfet_05v0_SF24D3_4/a_550_n180#" "nfet_05v0_SF24D3_5/a_250_n180#" 33.2275
-cap "nfet_05v0_4EKCKL_0/a_n390_n200#" "nfet_05v0_SF24D3_3/a_350_n230#" 2.98075
-cap "nfet_05v0_SF24D3_7/a_350_n230#" "nfet_05v0_SF24D3_6/a_250_n180#" -0.107133
-cap "nfet_05v0_4EKCKL_0/a_n390_n200#" "nfet_05v0_4EKCKL_0/a_1080_n240#" 1.42109e-14
-cap "nfet_05v0_SF24D3_6/a_250_n180#" "nfet_05v0_SF24D3_3/a_350_n230#" -0.45262
-cap "nfet_05v0_SF24D3_7/a_350_n230#" "nfet_05v0_4EKCKL_0/a_1320_n200#" 0.132374
-cap "nfet_05v0_4EKCKL_0/a_n390_n200#" "nfet_05v0_SF24D3_5/a_550_n180#" -172.389
-cap "nfet_05v0_SF24D3_5/a_550_n180#" "nfet_05v0_4EKCKL_0/a_980_n200#" -86.9191
-cap "nfet_05v0_SF24D3_6/a_250_n180#" "nfet_05v0_4EKCKL_0/a_1080_n240#" 0.0943252
-cap "nfet_05v0_4EKCKL_0/a_1320_n200#" "nfet_05v0_SF24D3_3/a_350_n230#" 3.00892
-cap "nfet_05v0_SF24D3_7/a_250_n180#" "nfet_05v0_SF24D3_7/a_350_n230#" -0.572539
-cap "nfet_05v0_4EKCKL_0/a_1320_n200#" "nfet_05v0_4EKCKL_0/a_1080_n240#" 292.994
-cap "nfet_05v0_SF24D3_7/a_250_n180#" "nfet_05v0_SF24D3_3/a_350_n230#" -0.109942
-cap "nfet_05v0_SF24D3_5/a_550_n180#" "nfet_05v0_4EKCKL_0/a_1320_n200#" 89.0857
-cap "nfet_05v0_SF24D3_7/a_250_n180#" "nfet_05v0_4EKCKL_0/a_1080_n240#" 0.595112
-cap "nfet_05v0_SF24D3_7/a_350_n230#" "nfet_05v0_SF24D3_3/a_350_n230#" 8.43916
-cap "nfet_05v0_SF24D3_7/a_250_n180#" "nfet_05v0_SF24D3_5/a_550_n180#" 16.6116
-cap "nfet_05v0_SF24D3_7/a_350_n230#" "nfet_05v0_4EKCKL_0/a_1080_n240#" 10.014
-cap "nfet_05v0_4EKCKL_0/a_n390_n200#" "nfet_05v0_4EKCKL_0/a_1320_n200#" 39.5733
-cap "nfet_05v0_4EKCKL_0/a_1320_n200#" "nfet_05v0_4EKCKL_0/a_980_n200#" 19.4179
-cap "nfet_05v0_4EKCKL_0/a_1080_n240#" "nfet_05v0_SF24D3_3/a_350_n230#" 21.6957
-cap "nfet_05v0_SF24D3_7/a_350_n230#" "nfet_05v0_SF24D3_5/a_550_n180#" 235.065
-cap "nfet_05v0_SF24D3_7/a_350_n230#" "nfet_05v0_SF24D3_1/a_550_n180#" -0.0318326
-cap "nfet_05v0_SF24D3_5/a_550_n180#" "nfet_05v0_SF24D3_3/a_350_n230#" 74.5274
-cap "nfet_05v0_4EKCKL_0/a_n1080_n200#" "nfet_05v0_SF24D3_5/a_550_n180#" 0.00193174
-cap "nfet_05v0_SF24D3_3/a_350_n230#" "nfet_05v0_SF24D3_1/a_550_n180#" -0.0318326
-cap "nfet_05v0_SF24D3_7/a_350_n230#" "nfet_05v0_4EKCKL_0/a_980_n200#" 1.15768
-cap "nfet_05v0_SF24D3_5/a_550_n180#" "nfet_05v0_4EKCKL_0/a_1080_n240#" 228.395
-cap "nfet_05v0_SF24D3_7/a_250_n180#" "nfet_05v0_SF24D3_7/a_350_n230#" 4.42001
-cap "nfet_05v0_SF24D3_6/a_550_n180#" "nfet_05v0_4EKCKL_0/a_1080_n240#" 11.1387
-cap "nfet_05v0_4EKCKL_0/a_1320_n200#" "nfet_05v0_4EKCKL_0/a_1080_n240#" 104.738
-cap "nfet_05v0_SF24D3_7/a_350_n230#" "nfet_05v0_SF24D3_6/a_550_n180#" 76.2562
-cap "nfet_05v0_4EKCKL_0/a_980_n200#" "nfet_05v0_SF24D3_6/a_550_n180#" -130.51
-cap "nfet_05v0_SF24D3_7/a_350_n230#" "nfet_05v0_4EKCKL_0/a_1320_n200#" 20.994
-cap "nfet_05v0_4EKCKL_0/a_980_n200#" "nfet_05v0_4EKCKL_0/a_1320_n200#" 30.7784
-cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3060#" "nfet_05v0_4EKCKL_0/a_1320_n200#" 0.370156
-cap "nfet_05v0_SF24D3_7/a_350_n230#" "nfet_05v0_4EKCKL_0/a_1080_n240#" 21.9862
-cap "nfet_05v0_SF24D3_7/a_250_n180#" "nfet_05v0_SF24D3_6/a_550_n180#" 16.6329
-cap "nfet_05v0_SF24D3_7/a_250_n180#" "nfet_05v0_4EKCKL_0/a_1320_n200#" 0.228983
-cap "nfet_05v0_4EKCKL_0/a_980_n200#" "nfet_05v0_SF24D3_7/a_350_n230#" 1.74083
-cap "nfet_05v0_SF24D3_6/a_550_n180#" "nfet_05v0_4EKCKL_0/a_1320_n200#" 0.48895
-cap "nfet_05v0_SF24D3_3/a_350_n230#" "nfet_05v0_4EKCKL_0/a_1080_n240#" 0.00636141
-cap "nfet_05v0_SF24D3_7/a_350_n230#" "nfet_05v0_SF24D3_2/a_550_n180#" 0.310186
-cap "nfet_05v0_SF24D3_3/a_350_n230#" "nfet_05v0_SF24D3_7/a_350_n230#" 1.38242
-cap "nfet_05v0_SF24D3_7/a_250_n180#" "nfet_05v0_4EKCKL_0/a_1080_n240#" 0.139056
-cap "nfet_05v0_SF24D3_7/a_250_n180#" "nfet_05v0_4EKCKL_0/a_1320_n200#" -1.93334
-cap "nfet_05v0_4EKCKL_0/a_1080_n240#" "nfet_05v0_SF24D3_7/a_350_n230#" 1.14831
-cap "nfet_05v0_SF24D3_7/a_350_n230#" "nfet_05v0_4EKCKL_0/a_1320_n200#" 45.8221
-cap "resistive_divider_1v25_0/resistor_10k_16/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" "Vout" -0.738745
-cap "resistive_divider_1v25_0/resistor_10k_16/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" "Vout" 8.61886
-cap "Vout" "resistive_divider_1v25_0/resistor_10k_17/ppolyf_u_1k_6p0_45EQGM_0/a_n410_n2330#" 12.9451
-cap "resistive_divider_1v25_0/resistor_10k_6/ppolyf_u_1k_6p0_45EQGM_0/a_n410_n2330#" "resistive_divider_1v25_0/m1_n1090_8367#" 94.1082
-cap "pfet_05v0_RM65KH_0/a_n100_n200#" "nmoscap_6p0_3UAEB3_0/a_n3000_n3060#" 1243.22
-cap "pfet_05v0_RM65KH_0/a_n100_n200#" "nmoscap_6p0_3UAEB3_0/a_n3000_n3060#" 420.538
-cap "nmoscap_6p0_3UAEB3_0/a_n3000_n3060#" "Vin+" 148.747
-cap "nfet_05v0_SF24D3_0/a_n550_n230#" "nmoscap_6p0_3UAEB3_0/w_n3120_n3100#" 15.4447
-cap "nfet_05v0_SF24D3_0/a_n550_n230#" "nmoscap_6p0_3UAEB3_0/a_n3000_n3060#" 240.978
-cap "PMOS1/a_2060_n210#" "nmoscap_6p0_3UAEB3_0/a_n3000_n3060#" 0.770484
-cap "nmoscap_6p0_3UAEB3_0/w_n3120_n3100#" "nmoscap_6p0_3UAEB3_0/a_n3000_n3060#" -3.84051
-cap "nmoscap_6p0_3UAEB3_0/w_n3120_n3100#" "NMOS/a_n1410_n200#" 14.4526
-cap "nmoscap_6p0_3UAEB3_0/a_n3000_n3060#" "NMOS/a_n1410_n200#" -1883.97
-cap "nfet_05v0_SF24D3_0/a_n640_n180#" "nmoscap_6p0_3UAEB3_0/a_n3000_n3060#" 0.794813
-cap "Vin-" "nmoscap_6p0_3UAEB3_0/a_n3000_n3060#" 7.78169
-cap "nfet_05v0_SF24D3_0/a_n550_n230#" "pfet_05v0_B5NW4X_0/w_n2880_n620#" 3.16879
-cap "nfet_05v0_SF24D3_4/a_250_n180#" "nfet_05v0_SF24D3_0/a_550_n180#" 0.235208
-cap "nmoscap_6p0_3UAEB3_0/a_n3000_n3060#" "nfet_05v0_SF24D3_4/a_350_n230#" 44.9354
-cap "nmoscap_6p0_3UAEB3_0/w_n3120_n3100#" "nfet_05v0_SF24D3_4/a_350_n230#" 5.82689
-cap "nfet_05v0_SF24D3_0/a_350_n230#" "NMOS/a_n1410_n200#" 0.208055
-cap "nfet_05v0_SF24D3_0/a_350_n230#" "nfet_05v0_SF24D3_4/a_350_n230#" 6.62342
-cap "nfet_05v0_SF24D3_0/a_250_n180#" "nfet_05v0_SF24D3_4/a_350_n230#" 0.761151
-cap "nfet_05v0_SF24D3_0/a_350_n230#" "pfet_05v0_B5NW4X_0/w_n2880_n620#" 12.1206
-cap "nmoscap_6p0_3UAEB3_0/w_n3120_n3100#" "nfet_05v0_SF24D3_0/a_550_n180#" 1.42872
-cap "nfet_05v0_SF24D3_0/a_550_n180#" "nmoscap_6p0_3UAEB3_0/a_n3000_n3060#" 1.60609
-cap "nfet_05v0_SF24D3_4/a_250_n180#" "nfet_05v0_SF24D3_4/a_350_n230#" 1.20273
-cap "nfet_05v0_SF24D3_0/a_350_n230#" "nfet_05v0_SF24D3_0/a_550_n180#" 2.3539
-cap "nfet_05v0_SF24D3_0/a_250_n180#" "nfet_05v0_SF24D3_0/a_550_n180#" -0.225307
-cap "nfet_05v0_SF24D3_0/a_550_n180#" "nfet_05v0_SF24D3_4/a_350_n230#" 10.0918
-cap "NMOS/a_n1410_n200#" "nfet_05v0_SF24D3_1/a_350_n230#" 0.0979746
-cap "nfet_05v0_SF24D3_0/a_350_n230#" "NMOS/a_1080_n240#" 3.68361
-cap "nfet_05v0_SF24D3_1/a_350_n230#" "pfet_05v0_B5NW4X_0/a_n50_n170#" 383.761
-cap "nfet_05v0_SF24D3_0/a_350_n230#" "nfet_05v0_SF24D3_0/a_550_n180#" 373.183
-cap "pfet_05v0_B5NW4X_0/w_n2880_n620#" "nfet_05v0_SF24D3_0/a_550_n180#" 0.504377
-cap "nfet_05v0_SF24D3_0/a_550_n180#" "nfet_05v0_SF24D3_0/a_250_n180#" 91.3006
-cap "nfet_05v0_SF24D3_0/a_350_n230#" "pfet_05v0_B5NW4X_0/w_n2880_n620#" 3.21127
-cap "nfet_05v0_SF24D3_0/a_350_n230#" "NMOS/a_n1080_n200#" 0.099199
-cap "nfet_05v0_SF24D3_0/a_550_n180#" "pfet_05v0_B5NW4X_0/a_n50_n170#" 125.205
-cap "nfet_05v0_SF24D3_0/a_350_n230#" "nfet_05v0_SF24D3_0/a_250_n180#" 64.3931
-cap "nfet_05v0_SF24D3_0/a_350_n230#" "NMOS/a_n1410_n200#" 0.4455
-cap "nfet_05v0_SF24D3_0/a_350_n230#" "pfet_05v0_B5NW4X_0/a_n50_n170#" 24.6572
-cap "NMOS/a_1080_n240#" "nfet_05v0_SF24D3_1/a_350_n230#" 1.72484
-cap "nfet_05v0_SF24D3_1/a_350_n230#" "nfet_05v0_SF24D3_0/a_550_n180#" 55.5855
-cap "nfet_05v0_SF24D3_0/a_250_n180#" "pfet_05v0_B5NW4X_0/a_n50_n170#" 1.59143
-cap "nfet_05v0_SF24D3_0/a_350_n230#" "NMOS/a_n390_n200#" 0.355055
-cap "nfet_05v0_SF24D3_0/a_350_n230#" "nfet_05v0_SF24D3_1/a_350_n230#" 236.017
-cap "NMOS/a_n1080_n200#" "nfet_05v0_SF24D3_1/a_350_n230#" 0.155143
-cap "nfet_05v0_SF24D3_1/a_350_n230#" "nfet_05v0_SF24D3_0/a_250_n180#" 18.1662
-cap "pfet_05v0_B5NW4X_0/a_950_n170#" "nfet_05v0_SF24D3_0/a_550_n180#" 78.2909
-cap "nfet_05v0_SF24D3_0/a_350_n230#" "nfet_05v0_SF24D3_0/a_550_n180#" 1.12657
-cap "NMOS/a_980_n200#" "nfet_05v0_SF24D3_0/a_350_n230#" 0.155448
-cap "nfet_05v0_SF24D3_4/a_550_n180#" "nfet_05v0_SF24D3_0/a_350_n230#" 95.1522
-cap "nfet_05v0_SF24D3_1/a_350_n230#" "nfet_05v0_SF24D3_0/a_550_n180#" 329.981
-cap "nfet_05v0_SF24D3_4/a_550_n180#" "nfet_05v0_SF24D3_1/a_350_n230#" 0.103368
-cap "pfet_05v0_B5NW4X_0/a_950_n170#" "nfet_05v0_SF24D3_0/a_250_n180#" 8.35666
-cap "nfet_05v0_SF24D3_0/a_350_n230#" "nfet_05v0_SF24D3_0/a_250_n180#" 358.987
-cap "nfet_05v0_4EKCKL_0/a_n290_n240#" "nfet_05v0_SF24D3_0/a_350_n230#" 1.59442
-cap "nfet_05v0_SF24D3_1/a_350_n230#" "nfet_05v0_SF24D3_0/a_250_n180#" 47.7203
-cap "nfet_05v0_SF24D3_4/a_350_n230#" "nfet_05v0_SF24D3_0/a_250_n180#" 0.526144
-cap "pfet_05v0_B5NW4X_0/a_950_n170#" "nfet_05v0_SF24D3_0/a_350_n230#" 131.929
-cap "nfet_05v0_4EKCKL_0/a_n740_n200#" "nfet_05v0_SF24D3_0/a_350_n230#" 0.110885
-cap "pfet_05v0_B5NW4X_0/a_950_n170#" "nfet_05v0_SF24D3_1/a_350_n230#" 147.933
-cap "nfet_05v0_SF24D3_0/a_350_n230#" "nfet_05v0_SF24D3_1/a_350_n230#" 66.8819
-cap "nfet_05v0_SF24D3_0/a_550_n180#" "nfet_05v0_SF24D3_0/a_250_n180#" 5.45397
-cap "nfet_05v0_SF24D3_4/a_350_n230#" "nfet_05v0_SF24D3_0/a_350_n230#" 3.90544
-cap "nfet_05v0_SF24D3_4/a_550_n180#" "nfet_05v0_SF24D3_0/a_250_n180#" 94.5055
-cap "nfet_05v0_SF24D3_3/a_350_n230#" "nfet_05v0_4EKCKL_0/a_630_n200#" 0.0608188
-cap "nfet_05v0_SF24D3_3/a_350_n230#" "pfet_05v0_B5NW4X_0/a_1960_n170#" 69.8626
-cap "nfet_05v0_SF24D3_1/a_350_n230#" "nfet_05v0_SF24D3_3/a_350_n230#" 50.2077
-cap "nfet_05v0_SF24D3_3/a_250_n180#" "nfet_05v0_SF24D3_3/a_350_n230#" 292.995
-cap "nfet_05v0_SF24D3_3/a_250_n180#" "nfet_05v0_SF24D3_7/a_350_n230#" 0.545507
-cap "nfet_05v0_4EKCKL_0/a_n1080_n200#" "nfet_05v0_SF24D3_3/a_350_n230#" 0.155143
-cap "nfet_05v0_SF24D3_3/a_350_n230#" "nfet_05v0_4EKCKL_0/a_1080_n240#" 1.50723
-cap "nfet_05v0_SF24D3_0/a_550_n180#" "pfet_05v0_B5NW4X_0/a_1960_n170#" 83.6198
-cap "nfet_05v0_SF24D3_4/a_550_n180#" "pfet_05v0_B5NW4X_0/a_1960_n170#" 1.38251
-cap "nfet_05v0_SF24D3_1/a_350_n230#" "nfet_05v0_SF24D3_0/a_550_n180#" 261.475
-cap "nfet_05v0_SF24D3_4/a_550_n180#" "nfet_05v0_SF24D3_1/a_350_n230#" 0.103368
-cap "nfet_05v0_SF24D3_3/a_250_n180#" "nfet_05v0_SF24D3_4/a_550_n180#" 123.276
-cap "nfet_05v0_SF24D3_3/a_350_n230#" "nfet_05v0_SF24D3_0/a_550_n180#" 4.76301
-cap "nfet_05v0_SF24D3_4/a_550_n180#" "nfet_05v0_SF24D3_3/a_350_n230#" 38.3783
-cap "nfet_05v0_SF24D3_1/a_350_n230#" "pfet_05v0_B5NW4X_0/a_1960_n170#" 156.571
-cap "nfet_05v0_SF24D3_3/a_250_n180#" "pfet_05v0_B5NW4X_0/a_1960_n170#" 8.16421
-cap "nfet_05v0_SF24D3_3/a_250_n180#" "nfet_05v0_SF24D3_1/a_350_n230#" 20.6695
-cap "nfet_05v0_SF24D3_1/a_350_n230#" "nfet_05v0_SF24D3_1/a_550_n180#" 59.1303
-cap "pfet_05v0_B5NW4X_0/a_1960_n170#" "nfet_05v0_SF24D3_3/a_250_n180#" 1.09849
-cap "pfet_05v0_B5NW4X_1/w_n2880_n620#" "nfet_05v0_SF24D3_1/a_550_n180#" 0.696109
-cap "pfet_05v0_B5NW4X_0/a_1960_n170#" "nfet_05v0_SF24D3_5/a_550_n180#" 79.2717
-cap "nfet_05v0_SF24D3_3/a_350_n230#" "nfet_05v0_SF24D3_1/a_550_n180#" 221.534
-cap "nfet_05v0_SF24D3_3/a_250_n180#" "nfet_05v0_SF24D3_5/a_550_n180#" 39.0142
-cap "nfet_05v0_SF24D3_1/a_350_n230#" "pfet_05v0_B5NW4X_0/a_1960_n170#" 327.765
-cap "nfet_05v0_SF24D3_1/a_350_n230#" "nfet_05v0_SF24D3_3/a_250_n180#" 26.6365
-cap "nfet_05v0_SF24D3_1/a_350_n230#" "nfet_05v0_SF24D3_5/a_550_n180#" 36.9702
-cap "pfet_05v0_B5NW4X_0/a_1960_n170#" "nfet_05v0_SF24D3_3/a_350_n230#" 46.9275
-cap "nfet_05v0_SF24D3_3/a_350_n230#" "nfet_05v0_SF24D3_3/a_250_n180#" 153.468
-cap "nfet_05v0_4EKCKL_0/a_980_n200#" "nfet_05v0_SF24D3_1/a_350_n230#" 0.0816543
-cap "nfet_05v0_4EKCKL_0/a_1320_n200#" "nfet_05v0_SF24D3_1/a_350_n230#" 0.172147
-cap "nfet_05v0_SF24D3_3/a_350_n230#" "nfet_05v0_SF24D3_5/a_550_n180#" 139.264
-cap "nfet_05v0_SF24D3_1/a_350_n230#" "nfet_05v0_SF24D3_3/a_350_n230#" 207.837
-cap "nfet_05v0_SF24D3_1/a_350_n230#" "nfet_05v0_4EKCKL_0/a_1080_n240#" 1.14393
-cap "pfet_05v0_B5NW4X_0/a_1960_n170#" "nfet_05v0_SF24D3_1/a_550_n180#" -2.66841
-cap "nfet_05v0_4EKCKL_0/a_1320_n200#" "nfet_05v0_SF24D3_3/a_350_n230#" 0.494544
-cap "nfet_05v0_SF24D3_1/a_550_n180#" "nfet_05v0_SF24D3_3/a_250_n180#" 74.1613
-cap "nfet_05v0_SF24D3_3/a_350_n230#" "nfet_05v0_4EKCKL_0/a_1080_n240#" 3.50025
-cap "nfet_05v0_SF24D3_6/a_550_n180#" "nfet_05v0_4EKCKL_0/a_1320_n200#" 234.451
-cap "nfet_05v0_SF24D3_2/a_550_n180#" "nfet_05v0_SF24D3_3/a_250_n180#" 22.0161
-cap "nfet_05v0_SF24D3_3/a_350_n230#" "nfet_05v0_SF24D3_7/a_350_n230#" 35.7368
-cap "nfet_05v0_SF24D3_3/a_350_n230#" "nfet_05v0_SF24D3_7/a_250_n180#" 9.10981
-cap "nfet_05v0_SF24D3_2/a_550_n180#" "nfet_05v0_4EKCKL_0/a_1320_n200#" 57.9285
-cap "nfet_05v0_4EKCKL_0/a_980_n200#" "nfet_05v0_SF24D3_7/a_350_n230#" 0.00408271
-cap "nfet_05v0_SF24D3_3/a_250_n180#" "nfet_05v0_SF24D3_7/a_350_n230#" 0.85405
-cap "pfet_05v0_B5NW4X_1/a_n1460_n210#" "nfet_05v0_SF24D3_7/a_350_n230#" 0.570451
-cap "nfet_05v0_4EKCKL_0/a_1320_n200#" "nfet_05v0_SF24D3_7/a_350_n230#" 31.5592
-cap "nfet_05v0_SF24D3_7/a_250_n180#" "nfet_05v0_4EKCKL_0/a_1320_n200#" 2.55198
-cap "nfet_05v0_SF24D3_3/a_350_n230#" "nfet_05v0_SF24D3_3/a_250_n180#" 4.04804
-cap "nfet_05v0_SF24D3_3/a_350_n230#" "nfet_05v0_4EKCKL_0/a_1320_n200#" 10.5017
-cap "nfet_05v0_SF24D3_6/a_550_n180#" "nfet_05v0_SF24D3_7/a_350_n230#" 13.2141
-cap "nfet_05v0_SF24D3_6/a_550_n180#" "nfet_05v0_SF24D3_7/a_250_n180#" 55.4817
-cap "nfet_05v0_4EKCKL_0/a_1080_n240#" "nfet_05v0_SF24D3_7/a_350_n230#" 0.574576
-cap "nfet_05v0_4EKCKL_0/a_1320_n200#" "nfet_05v0_SF24D3_3/a_250_n180#" -1.08824
-cap "nfet_05v0_SF24D3_2/a_550_n180#" "nfet_05v0_SF24D3_7/a_350_n230#" 1.89388
-cap "nfet_05v0_SF24D3_3/a_350_n230#" "nfet_05v0_SF24D3_6/a_550_n180#" -0.0764819
-cap "nfet_05v0_SF24D3_3/a_350_n230#" "pfet_05v0_B5NW4X_0/a_1960_n170#" -0.0218677
-cap "nfet_05v0_SF24D3_7/a_250_n180#" "nfet_05v0_SF24D3_7/a_350_n230#" 136.743
-cap "nfet_05v0_SF24D3_3/a_350_n230#" "nfet_05v0_SF24D3_2/a_550_n180#" 70.4251
-cap "pfet_05v0_B5NW4X_1/w_n2880_n620#" "nfet_05v0_SF24D3_7/a_350_n230#" 1.2835
-cap "pfet_05v0_B5NW4X_1/w_n2880_n620#" "nfet_05v0_SF24D3_7/a_350_n230#" 7.64233
-cap "nfet_05v0_SF24D3_7/a_350_n230#" "pfet_05v0_B5NW4X_1/a_n1460_n210#" 0.180913
-cap "nfet_05v0_SF24D3_7/a_250_n180#" "nfet_05v0_4EKCKL_0/a_1320_n200#" 12.76
-cap "pfet_05v0_B5NW4X_1/a_n450_n210#" "nfet_05v0_SF24D3_7/a_350_n230#" 0.477852
-cap "pfet_05v0_B5NW4X_1/a_950_n170#" "nfet_05v0_SF24D3_7/a_350_n230#" 0.199915
-cap "nfet_05v0_SF24D3_7/a_350_n230#" "pfet_05v0_B5NW4X_1/a_n950_n210#" 1.67301
-cap "nfet_05v0_4EKCKL_0/a_1320_n200#" "nfet_05v0_SF24D3_7/a_350_n230#" 0.100054
-cap "pfet_05v0_B5NW4X_1/a_n550_n170#" "nfet_05v0_SF24D3_7/a_350_n230#" 0.213714
-cap "resistive_divider_1v25_0/ppolyf_u_1k_6p0_45EQGM_1/a_n200_n2120#" "Vout" 135.047
-cap "resistive_divider_1v25_0/ppolyf_u_1k_6p0_45EQGM_1/a_n200_n2120#" "Vout" 163.472
-cap "Vout" "resistive_divider_1v25_0/resistor_10k_16/ppolyf_u_1k_6p0_45EQGM_0/a_n410_n2330#" 13.6998
-cap "resistive_divider_1v25_0/resistor_10k_7/ppolyf_u_1k_6p0_45EQGM_0/a_n410_n2330#" "resistive_divider_1v25_0/m1_n1090_8367#" 4.68734
-cap "PMOS1/a_n1460_n210#" "pfet_05v0_RM65KH_0/a_n100_n200#" 1.25158
-cap "nmoscap_6p0_3UAEB3_0/a_n3000_n3060#" "pfet_05v0_RM65KH_0/a_n100_n200#" -73.6662
-cap "PMOS1/w_n2880_n620#" "pfet_05v0_RM65KH_0/a_n100_n200#" -119.253
-cap "pfet_05v0_RM65KH_0/a_n100_n200#" "PMOS1/a_n450_n210#" 46.3142
-cap "PMOS1/a_n2550_n170#" "PMOS1/w_n2880_n620#" -6.01471
-cap "PMOS1/a_n2550_n170#" "PMOS1/a_n450_n210#" 46.1413
-cap "PMOS1/a_n2550_n170#" "pfet_05v0_RM65KH_0/a_n100_n200#" 18.4407
-cap "nmoscap_6p0_3UAEB3_0/a_n3000_n3060#" "pfet_05v0_RM65KH_0/a_n100_n200#" -2.70509
-cap "PMOS1/a_n450_n210#" "PMOS1/w_n2880_n620#" 199.252
-cap "PMOS1/a_n1560_n170#" "PMOS1/w_n2880_n620#" -3.09957
-cap "pfet_05v0_RM65KH_0/a_n100_n200#" "PMOS1/w_n2880_n620#" 113.557
-cap "PMOS1/a_n1560_n170#" "PMOS1/a_n450_n210#" 30.0751
-cap "Vin+" "PMOS1/a_1060_n210#" 10.1432
-cap "pfet_05v0_RM65KH_0/a_100_n150#" "PMOS1/a_1060_n210#" 143.263
-cap "Vin+" "PMOS1/a_n1560_n170#" 0.53834
-cap "PMOS1/a_n550_n170#" "Vin+" 5.54358
-cap "PMOS1/a_1060_n210#" "nmoscap_6p0_3UAEB3_0/a_n3000_n3060#" 15.1802
-cap "PMOS1/w_n2880_n620#" "Vin+" 27.5875
-cap "PMOS1/w_n2880_n620#" "pfet_05v0_RM65KH_0/a_100_n150#" 15.4733
-cap "PMOS1/a_n550_n170#" "PMOS1/a_1060_n210#" 46.401
-cap "PMOS1/a_1060_n210#" "PMOS1/a_n1560_n170#" 17.6984
-cap "Vin+" "pfet_05v0_RM65KH_0/a_100_n150#" 46.7504
-cap "PMOS1/w_n2880_n620#" "PMOS1/a_1060_n210#" 328.409
-cap "Vin+" "nmoscap_6p0_3UAEB3_0/a_n3000_n3060#" 6.60847
-cap "PMOS1/a_n550_n170#" "PMOS1/w_n2880_n620#" -3.88127
-cap "PMOS1/w_n2880_n620#" "PMOS1/a_n1560_n170#" -1.76945
-cap "PMOS1/a_2060_n210#" "nmoscap_6p0_3UAEB3_0/w_n3120_n3100#" 358.438
-cap "nmoscap_6p0_3UAEB3_0/a_n3000_n3060#" "Vin-" 0.192942
-cap "Vin-" "nmoscap_6p0_3UAEB3_0/w_n3120_n3100#" 0.36958
-cap "nmoscap_6p0_3UAEB3_0/a_n3000_n3060#" "pfet_05v0_B5NW4X_0/w_n2880_n620#" 0.32324
-cap "PMOS1/a_2060_n210#" "nfet_05v0_SF24D3_0/a_n550_n230#" -12.1578
-cap "PMOS1/a_450_n170#" "nfet_05v0_SF24D3_0/a_n550_n230#" 4.98948
-cap "PMOS1/a_450_n170#" "PMOS1/a_2060_n210#" 81.117
-cap "nfet_05v0_SF24D3_0/a_n550_n230#" "pfet_05v0_B5NW4X_0/w_n2880_n620#" 14.9524
-cap "PMOS1/a_2060_n210#" "VDD" -10.9496
-cap "PMOS1/a_2060_n210#" "pfet_05v0_B5NW4X_0/w_n2880_n620#" 420.163
-cap "PMOS1/a_1460_n170#" "nfet_05v0_SF24D3_0/a_n550_n230#" 0.661938
-cap "nmoscap_6p0_3UAEB3_0/a_n3000_n3060#" "nfet_05v0_SF24D3_0/a_n550_n230#" 7.19855
-cap "PMOS1/a_450_n170#" "pfet_05v0_B5NW4X_0/w_n2880_n620#" -3.91236
-cap "nfet_05v0_SF24D3_0/a_n550_n230#" "nmoscap_6p0_3UAEB3_0/w_n3120_n3100#" 74.5737
-cap "PMOS1/a_1460_n170#" "PMOS1/a_2060_n210#" 1.05986
-cap "PMOS1/a_n550_n170#" "PMOS1/a_2060_n210#" 0.183955
-cap "nmoscap_6p0_3UAEB3_0/a_n3000_n3060#" "PMOS1/a_2060_n210#" 88.9518
-cap "VDD" "pfet_05v0_B5NW4X_0/a_n1460_n210#" -10.1367
-cap "PMOS1/a_1460_n170#" "pfet_05v0_B5NW4X_0/a_n1460_n210#" 47.2259
-cap "pfet_05v0_B5NW4X_0/a_n1460_n210#" "pfet_05v0_B5NW4X_0/a_n2060_n170#" -0.100652
-cap "PMOS1/a_1460_n170#" "Vin-" 1.82413
-cap "PMOS1/a_2460_n170#" "pfet_05v0_B5NW4X_0/w_n2880_n620#" 2.60373
-cap "nmoscap_6p0_3UAEB3_0/a_n3000_n3060#" "Vin-" 1.1212
-cap "Vin-" "nfet_05v0_SF24D3_0/a_550_n180#" 1.28573
-cap "pfet_05v0_B5NW4X_0/w_n2880_n620#" "Vin-" 54.6589
-cap "pfet_05v0_B5NW4X_0/a_n1460_n210#" "nfet_05v0_SF24D3_0/a_550_n180#" 1.1771
-cap "pfet_05v0_B5NW4X_0/a_n1460_n210#" "pfet_05v0_B5NW4X_0/w_n2880_n620#" 269.085
-cap "PMOS1/a_2460_n170#" "pfet_05v0_B5NW4X_0/a_n1460_n210#" 46.1542
-cap "PMOS1/a_2460_n170#" "Vin-" 2.0538
-cap "pfet_05v0_B5NW4X_0/a_n1460_n210#" "Vin-" 39.058
-cap "nmoscap_6p0_3UAEB3_0/w_n3120_n3100#" "Vin-" 4.03214
-cap "PMOS1/a_2460_n170#" "pfet_05v0_B5NW4X_0/a_n2550_n170#" 8.3272
-cap "pfet_05v0_B5NW4X_0/a_n1460_n210#" "pfet_05v0_B5NW4X_0/a_n2550_n170#" 0.0410841
-cap "PMOS1/a_1460_n170#" "pfet_05v0_B5NW4X_0/w_n2880_n620#" -4.86884
-cap "pfet_05v0_B5NW4X_0/w_n2880_n620#" "pfet_05v0_B5NW4X_0/a_n2060_n170#" 12.1126
-cap "Vin-" "nfet_05v0_SF24D3_0/a_350_n230#" 6.47078
-cap "pfet_05v0_B5NW4X_0/a_n1460_n210#" "nfet_05v0_SF24D3_0/a_350_n230#" 0.0447221
-cap "pfet_05v0_B5NW4X_0/a_n2550_n170#" "pfet_05v0_B5NW4X_0/a_n50_n170#" 33.9027
-cap "nfet_05v0_SF24D3_1/a_350_n230#" "nfet_05v0_SF24D3_0/a_250_n180#" 19.34
-cap "pfet_05v0_B5NW4X_0/w_n2880_n620#" "pfet_05v0_B5NW4X_0/a_n1560_n170#" -4.51608
-cap "PMOS1/a_2060_n210#" "pfet_05v0_B5NW4X_0/a_n50_n170#" 0.241711
-cap "pfet_05v0_B5NW4X_0/a_n50_n170#" "pfet_05v0_B5NW4X_0/a_n1560_n170#" 34.8821
-cap "pfet_05v0_B5NW4X_0/w_n2880_n620#" "nfet_05v0_SF24D3_0/a_250_n180#" 27.8566
-cap "nfet_05v0_SF24D3_0/a_350_n230#" "nfet_05v0_SF24D3_1/a_350_n230#" 62.4504
-cap "pfet_05v0_B5NW4X_0/a_n50_n170#" "nfet_05v0_SF24D3_0/a_250_n180#" 1.12515
-cap "pfet_05v0_B5NW4X_0/a_50_n210#" "nfet_05v0_SF24D3_1/a_350_n230#" 44.5993
-cap "pfet_05v0_B5NW4X_0/w_n2880_n620#" "nfet_05v0_SF24D3_0/a_350_n230#" 14.7991
-cap "nfet_05v0_SF24D3_0/a_350_n230#" "pfet_05v0_B5NW4X_0/a_n50_n170#" 16.8187
-cap "pfet_05v0_B5NW4X_0/w_n2880_n620#" "pfet_05v0_B5NW4X_0/a_50_n210#" 0.727143
-cap "nfet_05v0_SF24D3_1/a_350_n230#" "nfet_05v0_SF24D3_4/a_n550_n230#" 1.40429
-cap "nfet_05v0_SF24D3_0/a_550_n180#" "nfet_05v0_SF24D3_0/a_250_n180#" 127.583
-cap "pfet_05v0_B5NW4X_0/a_50_n210#" "pfet_05v0_B5NW4X_0/a_n50_n170#" 300.295
-cap "nfet_05v0_SF24D3_0/a_350_n230#" "nfet_05v0_SF24D3_0/a_550_n180#" -0.0543545
-cap "pfet_05v0_B5NW4X_0/a_50_n210#" "nfet_05v0_SF24D3_0/a_550_n180#" 0.350238
-cap "pfet_05v0_B5NW4X_0/a_n2550_n170#" "nfet_05v0_SF24D3_0/a_350_n230#" 0.188462
-cap "pfet_05v0_B5NW4X_0/w_n2880_n620#" "nfet_05v0_SF24D3_1/a_350_n230#" 65.3367
-cap "pfet_05v0_B5NW4X_0/a_n2550_n170#" "pfet_05v0_B5NW4X_0/a_50_n210#" -0.0165428
-cap "nfet_05v0_SF24D3_1/a_350_n230#" "pfet_05v0_B5NW4X_0/a_n50_n170#" 2.35891
-cap "nfet_05v0_SF24D3_0/a_350_n230#" "pfet_05v0_B5NW4X_0/a_n1560_n170#" 0.0227731
-cap "PMOS1/a_2060_n210#" "pfet_05v0_B5NW4X_0/a_50_n210#" 2.04531
-cap "nfet_05v0_SF24D3_1/a_350_n230#" "nfet_05v0_SF24D3_4/a_n250_n230#" 0.0537933
-cap "pfet_05v0_B5NW4X_0/a_50_n210#" "pfet_05v0_B5NW4X_0/a_n1560_n170#" -0.0172024
-cap "PMOS1/a_2460_n170#" "pfet_05v0_B5NW4X_0/a_n50_n170#" 0.0418105
-cap "pfet_05v0_B5NW4X_0/w_n2880_n620#" "pfet_05v0_B5NW4X_0/a_n50_n170#" 271.882
-cap "nfet_05v0_SF24D3_0/a_350_n230#" "nfet_05v0_SF24D3_0/a_250_n180#" 384.269
-cap "nfet_05v0_SF24D3_1/a_350_n230#" "nfet_05v0_SF24D3_0/a_550_n180#" 7.44887
-cap "pfet_05v0_B5NW4X_0/a_50_n210#" "nfet_05v0_SF24D3_0/a_250_n180#" 1.57285
-cap "pfet_05v0_B5NW4X_0/a_n2550_n170#" "nfet_05v0_SF24D3_1/a_350_n230#" 2.04711
-cap "pfet_05v0_B5NW4X_0/a_50_n210#" "nfet_05v0_SF24D3_0/a_350_n230#" 8.26224
-cap "nfet_05v0_SF24D3_1/a_350_n230#" "pfet_05v0_B5NW4X_0/a_n1560_n170#" 2.32305
-cap "nfet_05v0_SF24D3_1/a_350_n230#" "nfet_05v0_SF24D3_4/a_50_n230#" 0.106173
-cap "PMOS1/a_2460_n170#" "pfet_05v0_B5NW4X_0/a_n2550_n170#" 8.3272
-cap "pfet_05v0_B5NW4X_0/a_n2550_n170#" "pfet_05v0_B5NW4X_0/w_n2880_n620#" -4.87641
-cap "nfet_05v0_SF24D3_1/a_350_n230#" "nfet_05v0_SF24D3_0/a_550_n180#" 7.36282
-cap "nfet_05v0_SF24D3_5/a_50_n230#" "nfet_05v0_SF24D3_1/a_350_n230#" 1.24193
-cap "VDD" "pfet_05v0_B5NW4X_0/a_950_n170#" -7.24766
-cap "pfet_05v0_B5NW4X_0/a_950_n170#" "pfet_05v0_B5NW4X_0/w_n2880_n620#" 282.797
-cap "pfet_05v0_B5NW4X_0/a_950_n170#" "nfet_05v0_SF24D3_0/a_550_n180#" 73.6921
-cap "nfet_05v0_SF24D3_1/a_350_n230#" "nfet_05v0_SF24D3_0/a_250_n180#" 0.489064
-cap "nfet_05v0_SF24D3_1/a_350_n230#" "pfet_05v0_B5NW4X_0/a_1060_n210#" 58.8228
-cap "nfet_05v0_SF24D3_5/a_350_n230#" "nfet_05v0_SF24D3_1/a_350_n230#" 0.0992351
-cap "pfet_05v0_B5NW4X_0/a_n550_n170#" "nfet_05v0_SF24D3_1/a_350_n230#" 2.41656
-cap "nfet_05v0_SF24D3_0/a_350_n230#" "nfet_05v0_SF24D3_1/a_350_n230#" 3.46758
-cap "pfet_05v0_B5NW4X_0/a_950_n170#" "pfet_05v0_B5NW4X_0/a_n1560_n170#" 0.22874
-cap "pfet_05v0_B5NW4X_0/a_950_n170#" "nfet_05v0_SF24D3_0/a_250_n180#" -0.137812
-cap "pfet_05v0_B5NW4X_0/a_950_n170#" "pfet_05v0_B5NW4X_0/a_1060_n210#" 380.049
-cap "pfet_05v0_B5NW4X_0/w_n2880_n620#" "pfet_05v0_B5NW4X_0/a_1060_n210#" 1.13687e-13
-cap "nfet_05v0_SF24D3_0/a_550_n180#" "nfet_05v0_SF24D3_0/a_250_n180#" 1.15357
-cap "nfet_05v0_SF24D3_0/a_550_n180#" "pfet_05v0_B5NW4X_0/a_1060_n210#" 0.413919
-cap "pfet_05v0_B5NW4X_0/a_950_n170#" "nfet_05v0_SF24D3_0/a_350_n230#" 0.672029
-cap "pfet_05v0_B5NW4X_0/a_n550_n170#" "pfet_05v0_B5NW4X_0/a_950_n170#" 30.1026
-cap "nfet_05v0_SF24D3_4/a_550_n180#" "nfet_05v0_SF24D3_1/a_350_n230#" 0.261166
-cap "pfet_05v0_B5NW4X_0/a_n550_n170#" "pfet_05v0_B5NW4X_0/w_n2880_n620#" -3.56005
-cap "nfet_05v0_SF24D3_5/a_n250_n230#" "nfet_05v0_SF24D3_1/a_350_n230#" 0.360558
-cap "pfet_05v0_B5NW4X_0/a_450_n170#" "pfet_05v0_B5NW4X_0/a_950_n170#" 0.138256
-cap "pfet_05v0_B5NW4X_0/a_950_n170#" "nfet_05v0_SF24D3_1/a_350_n230#" 375.835
-cap "VDD" "nfet_05v0_SF24D3_1/a_350_n230#" -0.0577558
-cap "nfet_05v0_SF24D3_1/a_350_n230#" "pfet_05v0_B5NW4X_0/w_n2880_n620#" 110.364
-cap "nfet_05v0_SF24D3_1/a_350_n230#" "nfet_05v0_SF24D3_0/a_550_n180#" 6.07112
-cap "nfet_05v0_SF24D3_0/a_550_n180#" "pfet_05v0_B5NW4X_0/a_1960_n170#" 94.3762
-cap "nfet_05v0_SF24D3_3/a_250_n180#" "pfet_05v0_B5NW4X_0/a_2060_n210#" 0.00101799
-cap "pfet_05v0_B5NW4X_0/a_450_n170#" "nfet_05v0_SF24D3_1/a_350_n230#" 2.40987
-cap "nfet_05v0_SF24D3_1/a_350_n230#" "pfet_05v0_B5NW4X_0/a_2060_n210#" 63.6218
-cap "nfet_05v0_SF24D3_1/a_350_n230#" "nfet_05v0_SF24D3_4/a_550_n180#" 0.453191
-cap "pfet_05v0_B5NW4X_0/a_1460_n170#" "pfet_05v0_B5NW4X_0/a_2060_n210#" -3.55271e-15
-cap "pfet_05v0_B5NW4X_0/a_450_n170#" "pfet_05v0_B5NW4X_0/a_1960_n170#" 29.9337
-cap "pfet_05v0_B5NW4X_0/a_2060_n210#" "pfet_05v0_B5NW4X_0/a_1960_n170#" 350.875
-cap "nfet_05v0_SF24D3_1/a_350_n230#" "nfet_05v0_SF24D3_3/a_250_n180#" -0.188824
-cap "nfet_05v0_SF24D3_3/a_250_n180#" "pfet_05v0_B5NW4X_0/a_1960_n170#" -0.118483
-cap "pfet_05v0_B5NW4X_0/a_1460_n170#" "nfet_05v0_SF24D3_1/a_350_n230#" 0.958129
-cap "nfet_05v0_SF24D3_6/a_50_n230#" "nfet_05v0_SF24D3_1/a_350_n230#" 0.716514
-cap "nfet_05v0_SF24D3_1/a_350_n230#" "pfet_05v0_B5NW4X_0/a_1960_n170#" 325.719
-cap "pfet_05v0_B5NW4X_0/a_1460_n170#" "pfet_05v0_B5NW4X_0/a_1960_n170#" 12.8269
-cap "pfet_05v0_B5NW4X_0/a_450_n170#" "pfet_05v0_B5NW4X_1/w_n2880_n620#" -3.53954
-cap "pfet_05v0_B5NW4X_1/w_n2880_n620#" "pfet_05v0_B5NW4X_0/a_2060_n210#" 5.68434e-14
-cap "VDD" "nfet_05v0_SF24D3_1/a_350_n230#" -0.00501937
-cap "nfet_05v0_SF24D3_3/a_350_n230#" "pfet_05v0_B5NW4X_0/a_1960_n170#" 0.715348
-cap "nfet_05v0_SF24D3_0/a_550_n180#" "pfet_05v0_B5NW4X_0/a_2060_n210#" 0.555701
-cap "VDD" "pfet_05v0_B5NW4X_0/a_1960_n170#" -5.79485
-cap "nfet_05v0_SF24D3_6/a_n550_n230#" "nfet_05v0_SF24D3_1/a_350_n230#" 1.44465
-cap "nfet_05v0_SF24D3_1/a_350_n230#" "pfet_05v0_B5NW4X_1/w_n2880_n620#" 126.061
-cap "pfet_05v0_B5NW4X_0/a_1460_n170#" "pfet_05v0_B5NW4X_1/w_n2880_n620#" -1.59279
-cap "pfet_05v0_B5NW4X_0/a_450_n170#" "pfet_05v0_B5NW4X_0/a_2060_n210#" -0.000523127
-cap "pfet_05v0_B5NW4X_1/w_n2880_n620#" "pfet_05v0_B5NW4X_0/a_1960_n170#" 212.711
-cap "pfet_05v0_B5NW4X_1/a_n2550_n170#" "pfet_05v0_B5NW4X_1/w_n2880_n620#" -3.40617
-cap "nfet_05v0_SF24D3_1/a_350_n230#" "pfet_05v0_B5NW4X_0/a_2460_n170#" 2.05157
-cap "nfet_05v0_SF24D3_3/a_350_n230#" "nfet_05v0_SF24D3_1/a_550_n180#" -0.00776494
-cap "pfet_05v0_B5NW4X_0/a_2060_n210#" "pfet_05v0_B5NW4X_0/a_2460_n170#" -0.00186719
-cap "pfet_05v0_B5NW4X_0/a_1960_n170#" "nfet_05v0_SF24D3_3/a_250_n180#" 0.817505
-cap "nfet_05v0_SF24D3_1/a_350_n230#" "nfet_05v0_SF24D3_1/a_550_n180#" 9.83099
-cap "nfet_05v0_SF24D3_3/a_250_n180#" "pfet_05v0_B5NW4X_1/w_n2880_n620#" 19.1793
-cap "nfet_05v0_SF24D3_1/a_550_n180#" "pfet_05v0_B5NW4X_0/a_2060_n210#" 0.380945
-cap "pfet_05v0_B5NW4X_1/a_n2550_n170#" "nfet_05v0_SF24D3_3/a_350_n230#" 0.036437
-cap "VDD" "nfet_05v0_SF24D3_3/a_350_n230#" 0.1764
-cap "pfet_05v0_B5NW4X_1/a_n2550_n170#" "nfet_05v0_SF24D3_1/a_350_n230#" 0.915148
-cap "pfet_05v0_B5NW4X_0/a_1960_n170#" "pfet_05v0_B5NW4X_1/w_n2880_n620#" 374.159
-cap "VDD" "nfet_05v0_SF24D3_1/a_350_n230#" 0.00892431
-cap "nfet_05v0_SF24D3_3/a_350_n230#" "nfet_05v0_SF24D3_3/a_250_n180#" 305.404
-cap "pfet_05v0_B5NW4X_0/a_1960_n170#" "pfet_05v0_B5NW4X_0/a_1460_n170#" 22.1391
-cap "pfet_05v0_B5NW4X_1/a_n2550_n170#" "pfet_05v0_B5NW4X_0/a_2460_n170#" 16.6544
-cap "pfet_05v0_B5NW4X_1/w_n2880_n620#" "pfet_05v0_B5NW4X_0/a_1460_n170#" -2.83163
-cap "nfet_05v0_SF24D3_1/a_350_n230#" "nfet_05v0_SF24D3_3/a_250_n180#" 9.55699
-cap "pfet_05v0_B5NW4X_0/a_1960_n170#" "nfet_05v0_SF24D3_3/a_350_n230#" 14.9493
-cap "nfet_05v0_SF24D3_3/a_250_n180#" "pfet_05v0_B5NW4X_0/a_2060_n210#" 1.11428
-cap "nfet_05v0_SF24D3_3/a_350_n230#" "pfet_05v0_B5NW4X_1/w_n2880_n620#" 12.3214
-cap "pfet_05v0_B5NW4X_0/a_1960_n170#" "nfet_05v0_SF24D3_1/a_350_n230#" 52.8552
-cap "pfet_05v0_B5NW4X_0/a_1960_n170#" "pfet_05v0_B5NW4X_0/a_2060_n210#" 267.243
-cap "nfet_05v0_SF24D3_1/a_350_n230#" "pfet_05v0_B5NW4X_1/w_n2880_n620#" 76.013
-cap "nfet_05v0_SF24D3_1/a_550_n180#" "nfet_05v0_SF24D3_3/a_250_n180#" 61.6593
-cap "pfet_05v0_B5NW4X_1/w_n2880_n620#" "pfet_05v0_B5NW4X_0/a_2060_n210#" 5.18801
-cap "pfet_05v0_B5NW4X_0/a_1960_n170#" "pfet_05v0_B5NW4X_0/a_2460_n170#" 33.8323
-cap "nfet_05v0_SF24D3_1/a_350_n230#" "pfet_05v0_B5NW4X_0/a_1460_n170#" 1.55338
-cap "pfet_05v0_B5NW4X_1/w_n2880_n620#" "pfet_05v0_B5NW4X_0/a_2460_n170#" 2.99884
-cap "pfet_05v0_B5NW4X_0/a_1960_n170#" "nfet_05v0_SF24D3_1/a_550_n180#" 26.0551
-cap "nfet_05v0_SF24D3_1/a_350_n230#" "nfet_05v0_SF24D3_3/a_350_n230#" 40.8604
-cap "nfet_05v0_SF24D3_1/a_550_n180#" "pfet_05v0_B5NW4X_1/w_n2880_n620#" 0.476685
-cap "nfet_05v0_SF24D3_3/a_350_n230#" "pfet_05v0_B5NW4X_0/a_2060_n210#" 4.29484
-cap "pfet_05v0_B5NW4X_0/a_1960_n170#" "pfet_05v0_B5NW4X_1/a_n2550_n170#" 21.1929
-cap "pfet_05v0_B5NW4X_0/a_1960_n170#" "VDD" -8.2508
-cap "nfet_05v0_SF24D3_3/a_350_n230#" "pfet_05v0_B5NW4X_0/a_2460_n170#" 0.188462
-cap "nfet_05v0_SF24D3_1/a_350_n230#" "pfet_05v0_B5NW4X_0/a_2060_n210#" 36.2528
-cap "nfet_05v0_SF24D3_6/a_550_n180#" "Vin-" 0.171357
-cap "nfet_05v0_SF24D3_3/a_350_n230#" "nfet_05v0_SF24D3_2/a_550_n180#" -0.0184944
-cap "pfet_05v0_B5NW4X_0/a_2060_n210#" "pfet_05v0_B5NW4X_0/a_1960_n170#" 354.632
-cap "pfet_05v0_B5NW4X_1/w_n2880_n620#" "pfet_05v0_B5NW4X_0/a_2060_n210#" 0.727143
-cap "VDD" "pfet_05v0_B5NW4X_0/a_1960_n170#" -5.65387
-cap "nfet_05v0_SF24D3_2/a_550_n180#" "Vin-" 4.94286
-cap "pfet_05v0_B5NW4X_1/w_n2880_n620#" "nfet_05v0_SF24D3_3/a_250_n180#" 32.2289
-cap "pfet_05v0_B5NW4X_1/w_n2880_n620#" "pfet_05v0_B5NW4X_1/a_n2550_n170#" -1.41582
-cap "pfet_05v0_B5NW4X_1/a_n2550_n170#" "pfet_05v0_B5NW4X_0/a_1960_n170#" 12.6736
-cap "nfet_05v0_SF24D3_3/a_350_n230#" "pfet_05v0_B5NW4X_0/a_2060_n210#" 2.99034
-cap "pfet_05v0_B5NW4X_1/w_n2880_n620#" "pfet_05v0_B5NW4X_1/a_n1560_n170#" -4.42443
-cap "pfet_05v0_B5NW4X_0/a_1960_n170#" "pfet_05v0_B5NW4X_1/a_n1560_n170#" 34.8412
-cap "nfet_05v0_SF24D3_3/a_350_n230#" "nfet_05v0_SF24D3_3/a_250_n180#" 90.4415
-cap "pfet_05v0_B5NW4X_0/a_2060_n210#" "Vin-" 49.4856
-cap "pfet_05v0_B5NW4X_1/w_n2880_n620#" "pfet_05v0_B5NW4X_0/a_1960_n170#" 213.349
-cap "pfet_05v0_B5NW4X_1/a_n2550_n170#" "Vin-" 1.13419
-cap "nfet_05v0_SF24D3_3/a_250_n180#" "Vin-" 3.34236
-cap "Vin-" "pfet_05v0_B5NW4X_1/a_n1560_n170#" 2.32528
-cap "nfet_05v0_SF24D3_3/a_350_n230#" "pfet_05v0_B5NW4X_1/w_n2880_n620#" 2.98089
-cap "pfet_05v0_B5NW4X_0/a_2060_n210#" "nfet_05v0_SF24D3_2/a_550_n180#" 0.237811
-cap "GND" "nfet_05v0_SF24D3_2/a_550_n180#" 2.28289
-cap "nfet_05v0_SF24D3_3/a_350_n230#" "pfet_05v0_B5NW4X_0/a_1960_n170#" 1.3417
-cap "pfet_05v0_B5NW4X_1/w_n2880_n620#" "Vin-" 60.0165
-cap "nfet_05v0_SF24D3_2/a_550_n180#" "nfet_05v0_SF24D3_3/a_250_n180#" 22.876
-cap "Vin-" "pfet_05v0_B5NW4X_0/a_1960_n170#" 2.35715
-cap "GND" "pfet_05v0_B5NW4X_0/a_2060_n210#" 1.12622
-cap "Vin-" "nfet_05v0_SF24D3_7/a_350_n230#" 1.39284
-cap "pfet_05v0_B5NW4X_0/a_2060_n210#" "pfet_05v0_B5NW4X_1/a_n2550_n170#" -0.00132324
-cap "nfet_05v0_SF24D3_3/a_350_n230#" "Vin-" 24.6597
-cap "pfet_05v0_B5NW4X_0/a_2060_n210#" "nfet_05v0_SF24D3_3/a_250_n180#" 2.03434
-cap "GND" "nfet_05v0_SF24D3_3/a_250_n180#" -0.0428864
-cap "pfet_05v0_B5NW4X_0/a_2460_n170#" "pfet_05v0_B5NW4X_0/a_1960_n170#" 0.0421807
-cap "pfet_05v0_B5NW4X_1/a_1560_n210#" "pfet_05v0_B5NW4X_1/a_950_n170#" 364.835
-cap "VDD" "pfet_05v0_B5NW4X_1/a_950_n170#" -7.08589
-cap "pfet_05v0_B5NW4X_1/a_1560_n210#" "Vin-" 0.757014
-cap "pfet_05v0_B5NW4X_1/w_n2880_n620#" "nfet_05v0_SF24D3_3/a_250_n180#" 32.7157
-cap "pfet_05v0_B5NW4X_1/a_950_n170#" "pfet_05v0_B5NW4X_1/a_n1560_n170#" 0.130299
-cap "pfet_05v0_B5NW4X_1/w_n2880_n620#" "pfet_05v0_B5NW4X_1/a_n550_n170#" -3.53954
-cap "pfet_05v0_B5NW4X_1/a_1560_n210#" "nfet_05v0_SF24D3_3/a_250_n180#" 2.20903
-cap "pfet_05v0_B5NW4X_1/a_950_n170#" "pfet_05v0_B5NW4X_1/a_n550_n170#" 30.0658
-cap "pfet_05v0_B5NW4X_1/a_450_n170#" "pfet_05v0_B5NW4X_1/a_950_n170#" 0.135928
-cap "pfet_05v0_B5NW4X_1/a_950_n170#" "pfet_05v0_B5NW4X_1/w_n2880_n620#" 219.307
-cap "pfet_05v0_B5NW4X_1/a_1560_n210#" "pfet_05v0_B5NW4X_1/w_n2880_n620#" -5.68434e-14
-cap "pfet_05v0_B5NW4X_1/a_1960_n170#" "pfet_05v0_B5NW4X_2/w_n2880_n620#" 217.593
-cap "pfet_05v0_B5NW4X_2/w_n2880_n620#" "pfet_05v0_B5NW4X_1/a_450_n170#" -3.53954
-cap "pfet_05v0_B5NW4X_1/a_1460_n170#" "pfet_05v0_B5NW4X_2/w_n2880_n620#" -4.42443
-cap "pfet_05v0_B5NW4X_1/a_1960_n170#" "pfet_05v0_B5NW4X_2/a_n2460_n300#" 333.349
-cap "pfet_05v0_B5NW4X_1/a_1460_n170#" "pfet_05v0_B5NW4X_2/a_n2460_n300#" -0.00137616
-cap "pfet_05v0_B5NW4X_1/a_1960_n170#" "VDD" -7.45688
-cap "pfet_05v0_B5NW4X_2/w_n2880_n620#" "pfet_05v0_B5NW4X_2/a_n2460_n300#" 32.7157
-cap "pfet_05v0_B5NW4X_1/a_1960_n170#" "pfet_05v0_B5NW4X_1/a_450_n170#" 29.9194
-cap "pfet_05v0_B5NW4X_1/a_1460_n170#" "pfet_05v0_B5NW4X_1/a_1960_n170#" 34.8538
-cap "pfet_05v0_B5NW4X_1/a_1960_n170#" "pfet_05v0_B5NW4X_1/a_2460_n170#" 33.824
-cap "pfet_05v0_B5NW4X_2/w_n2880_n620#" "pfet_05v0_B5NW4X_2/a_n2060_n170#" 202.657
-cap "pfet_05v0_B5NW4X_2/a_n2550_n170#" "pfet_05v0_B5NW4X_2/a_n2060_n170#" 65.7955
-cap "pfet_05v0_B5NW4X_2/w_n2880_n620#" "pfet_05v0_B5NW4X_1/a_2460_n170#" 2.99884
-cap "pfet_05v0_B5NW4X_2/w_n2880_n620#" "pfet_05v0_B5NW4X_1/a_1960_n170#" 179.411
-cap "VDD" "pfet_05v0_B5NW4X_2/a_n2060_n170#" -3.08332
-cap "pfet_05v0_B5NW4X_2/a_n2550_n170#" "pfet_05v0_B5NW4X_1/a_2460_n170#" 16.6544
-cap "pfet_05v0_B5NW4X_1/a_1460_n170#" "pfet_05v0_B5NW4X_2/a_n2060_n170#" 0.275316
-cap "pfet_05v0_B5NW4X_2/a_n2550_n170#" "pfet_05v0_B5NW4X_1/a_1960_n170#" 0.0421807
-cap "VDD" "pfet_05v0_B5NW4X_1/a_1960_n170#" -4.82286
-cap "pfet_05v0_B5NW4X_1/a_1460_n170#" "pfet_05v0_B5NW4X_1/a_1960_n170#" 0.130291
-cap "pfet_05v0_B5NW4X_2/w_n2880_n620#" "pfet_05v0_B5NW4X_2/a_n2550_n170#" -5.17525
-cap "pfet_05v0_B5NW4X_2/a_n2060_n170#" "pfet_05v0_B5NW4X_1/a_2460_n170#" 1.47845
-cap "pfet_05v0_B5NW4X_1/a_1960_n170#" "pfet_05v0_B5NW4X_2/a_n2060_n170#" 215.308
-cap "pfet_05v0_B5NW4X_2/a_n50_n170#" "pfet_05v0_B5NW4X_2/a_n1560_n170#" 86.3026
-cap "pfet_05v0_B5NW4X_2/a_n50_n170#" "pfet_05v0_B5NW4X_1/a_1960_n170#" -0.0159496
-cap "VDD" "pfet_05v0_B5NW4X_2/a_n50_n170#" -8.0774
-cap "pfet_05v0_B5NW4X_2/w_n2880_n620#" "pfet_05v0_B5NW4X_2/a_n1560_n170#" -4.77769
-cap "pfet_05v0_B5NW4X_2/w_n2880_n620#" "pfet_05v0_B5NW4X_2/a_n50_n170#" 427.546
-cap "pfet_05v0_B5NW4X_2/a_n50_n170#" "pfet_05v0_B5NW4X_2/a_n550_n170#" 0.845891
-cap "pfet_05v0_B5NW4X_2/a_n2550_n170#" "pfet_05v0_B5NW4X_2/a_n50_n170#" 0.121387
-cap "pfet_05v0_B5NW4X_1/a_2460_n170#" "pfet_05v0_B5NW4X_2/a_n50_n170#" 0.0407278
-cap "pfet_05v0_B5NW4X_2/a_1960_n170#" "VDD" -7.88198
-cap "pfet_05v0_B5NW4X_2/w_n2880_n620#" "pfet_05v0_B5NW4X_2/a_n550_n170#" -3.82215
-cap "pfet_05v0_B5NW4X_2/a_450_n170#" "pfet_05v0_B5NW4X_2/a_1960_n170#" 11.7421
-cap "pfet_05v0_B5NW4X_2/a_450_n170#" "pfet_05v0_B5NW4X_2/w_n2880_n620#" -0.955539
-cap "pfet_05v0_B5NW4X_2/a_1960_n170#" "pfet_05v0_B5NW4X_2/a_n550_n170#" 39.942
-cap "pfet_05v0_B5NW4X_2/a_1960_n170#" "pfet_05v0_B5NW4X_2/w_n2880_n620#" 243.769
-cap "pfet_05v0_RM65KH_1/a_n100_n200#" "pfet_05v0_B5NW4X_2/a_1960_n170#" -10.6223
-cap "pfet_05v0_B5NW4X_2/a_1460_n170#" "pfet_05v0_RM65KH_1/w_n270_n320#" -4.77769
-cap "pfet_05v0_B5NW4X_2/a_1460_n170#" "pfet_05v0_B5NW4X_2/a_1960_n170#" 47.1769
-cap "pfet_05v0_B5NW4X_2/a_450_n170#" "pfet_05v0_RM65KH_1/w_n270_n320#" -2.86662
-cap "pfet_05v0_B5NW4X_2/a_450_n170#" "pfet_05v0_B5NW4X_2/a_1960_n170#" 28.3509
-cap "pfet_05v0_B5NW4X_2/a_1960_n170#" "pfet_05v0_RM65KH_1/w_n270_n320#" 241.72
-cap "pfet_05v0_B5NW4X_2/a_1460_n170#" "pfet_05v0_RM65KH_1/a_n100_n200#" 0.0140663
-cap "pfet_05v0_B5NW4X_2/a_2460_n170#" "pfet_05v0_B5NW4X_2/a_1960_n170#" 45.6522
-cap "pfet_05v0_RM65KH_1/a_n100_n200#" "pfet_05v0_B5NW4X_2/a_1960_n170#" 4.42703
-cap "pfet_05v0_RM65KH_1/w_n270_n320#" "pfet_05v0_B5NW4X_2/a_1960_n170#" 126.293
-cap "pfet_05v0_B5NW4X_2/a_2460_n170#" "pfet_05v0_RM65KH_1/a_n100_n200#" 32.0902
-cap "pfet_05v0_B5NW4X_2/a_2460_n170#" "pfet_05v0_RM65KH_1/w_n270_n320#" -1.77946
-cap "pfet_05v0_RM65KH_1/w_n270_n320#" "pfet_05v0_RM65KH_1/a_n100_n200#" -29.7401
-cap "pfet_05v0_B5NW4X_2/a_1460_n170#" "pfet_05v0_B5NW4X_2/a_1960_n170#" 0.121783
-cap "pfet_05v0_RM65KH_1/a_n100_n200#" "pfet_05v0_RM65KH_1/w_n270_n320#" 1.77636e-15
-cap "PMOS1/a_n1560_n170#" "pfet_05v0_RM65KH_0/a_n100_n200#" 0.0116303
-cap "PMOS1/a_n1460_n210#" "pfet_05v0_RM65KH_0/a_n100_n200#" 0.0202995
-cap "PMOS1/a_n2550_n170#" "pfet_05v0_RM65KH_0/a_n100_n200#" 0.0893315
-cap "pfet_05v0_RM65KH_0/a_n100_n200#" "PMOS1/w_n2880_n620#" -33.7403
-cap "pfet_05v0_RM65KH_0/a_n100_n200#" "PMOS1/w_n2880_n620#" 597.773
-cap "PMOS1/w_n2880_n620#" "PMOS1/a_n2550_n170#" -14.5883
-cap "PMOS1/a_n450_n210#" "PMOS1/w_n2880_n620#" -0.585845
-cap "PMOS1/a_n1560_n170#" "PMOS1/w_n2880_n620#" -4.05517
-cap "pfet_05v0_RM65KH_0/a_n100_n200#" "PMOS1/a_n2550_n170#" -145.193
-cap "pfet_05v0_RM65KH_0/a_n100_n200#" "PMOS1/a_n450_n210#" 358.45
-cap "PMOS1/a_n1560_n170#" "pfet_05v0_RM65KH_0/a_n100_n200#" -139.696
-cap "PMOS1/w_n2880_n620#" "PMOS1/a_n1560_n170#" -2.28103
-cap "PMOS1/a_n550_n170#" "PMOS1/w_n2880_n620#" -5.06896
-cap "PMOS1/a_1060_n210#" "PMOS1/a_n1560_n170#" 0.48863
-cap "PMOS1/a_1060_n210#" "PMOS1/a_n550_n170#" 9.85666
-cap "pfet_05v0_RM65KH_0/a_100_n150#" "PMOS1/a_450_n170#" 0.00280123
-cap "PMOS1/w_n2880_n620#" "Vin+" 0.739291
-cap "pfet_05v0_RM65KH_0/a_100_n150#" "PMOS1/w_n2880_n620#" 503.931
-cap "PMOS1/a_1060_n210#" "Vin+" 33.3718
-cap "pfet_05v0_RM65KH_0/a_100_n150#" "PMOS1/a_1060_n210#" 510.283
-cap "PMOS1/a_1060_n210#" "PMOS1/w_n2880_n620#" -4.51271
-cap "Vin+" "PMOS1/a_n1560_n170#" 0.778759
-cap "pfet_05v0_RM65KH_0/a_100_n150#" "PMOS1/a_n1560_n170#" -78.1949
-cap "PMOS1/a_n550_n170#" "Vin+" 8.62908
-cap "pfet_05v0_RM65KH_0/a_100_n150#" "PMOS1/a_n550_n170#" -171.808
-cap "PMOS1/a_2060_n210#" "Vin+" 36.7274
-cap "pfet_05v0_B5NW4X_0/w_n2880_n620#" "Vin+" 0.742171
-cap "PMOS1/a_450_n170#" "Vin+" 8.07029
-cap "PMOS1/a_1460_n170#" "Vin+" 0.959847
-cap "PMOS1/a_2060_n210#" "PMOS1/a_450_n170#" 61.206
-cap "PMOS1/a_2060_n210#" "pfet_05v0_B5NW4X_0/w_n2880_n620#" 0.412716
-cap "pfet_05v0_B5NW4X_0/w_n2880_n620#" "PMOS1/a_450_n170#" -5.06896
-cap "PMOS1/a_2060_n210#" "VDD" 499.805
-cap "VDD" "PMOS1/a_n550_n170#" 0.00421901
-cap "VDD" "pfet_05v0_B5NW4X_0/w_n2880_n620#" 506.417
-cap "VDD" "PMOS1/a_450_n170#" -171.736
-cap "PMOS1/a_2060_n210#" "PMOS1/a_1460_n170#" 1.22583
-cap "pfet_05v0_B5NW4X_0/a_n1460_n210#" "PMOS1/a_2460_n170#" 4.01426
-cap "VDD" "PMOS1/a_1460_n170#" -217.894
-cap "pfet_05v0_B5NW4X_0/a_n1460_n210#" "pfet_05v0_B5NW4X_0/w_n2880_n620#" 82.8398
-cap "pfet_05v0_B5NW4X_0/a_n2550_n170#" "PMOS1/a_2460_n170#" 12.9904
-cap "VDD" "PMOS1/a_2460_n170#" -219.527
-cap "Vin+" "pfet_05v0_B5NW4X_0/a_n1460_n210#" 1.20739
-cap "pfet_05v0_B5NW4X_0/w_n2880_n620#" "PMOS1/a_1460_n170#" -6.3362
-cap "VDD" "pfet_05v0_B5NW4X_0/w_n2880_n620#" 572.067
-cap "pfet_05v0_B5NW4X_0/a_n1460_n210#" "PMOS1/a_1460_n170#" 4.41131
-cap "VDD" "pfet_05v0_B5NW4X_0/a_n1460_n210#" 396.635
-cap "pfet_05v0_B5NW4X_0/w_n2880_n620#" "PMOS1/a_2460_n170#" 5.25509
-cap "pfet_05v0_B5NW4X_0/w_n2880_n620#" "pfet_05v0_B5NW4X_0/a_n50_n170#" 31.0351
-cap "pfet_05v0_B5NW4X_0/a_n2550_n170#" "pfet_05v0_B5NW4X_0/a_50_n210#" 3.99672
-cap "pfet_05v0_B5NW4X_0/w_n2880_n620#" "pfet_05v0_B5NW4X_0/a_50_n210#" 702.183
-cap "pfet_05v0_B5NW4X_0/w_n2880_n620#" "pfet_05v0_B5NW4X_0/a_n1560_n170#" -224.303
-cap "pfet_05v0_B5NW4X_0/a_n50_n170#" "pfet_05v0_B5NW4X_0/a_50_n210#" 3.76899
-cap "Vin+" "pfet_05v0_B5NW4X_0/a_50_n210#" 1.03023
-cap "PMOS1/a_2060_n210#" "pfet_05v0_B5NW4X_0/a_50_n210#" 2.07822
-cap "pfet_05v0_B5NW4X_0/a_n1560_n170#" "pfet_05v0_B5NW4X_0/a_50_n210#" -7.10543e-15
-cap "pfet_05v0_B5NW4X_0/a_n2550_n170#" "PMOS1/a_2460_n170#" 12.9904
-cap "pfet_05v0_B5NW4X_0/a_50_n210#" "nfet_05v0_SF24D3_1/a_350_n230#" -0.302896
-cap "pfet_05v0_B5NW4X_0/w_n2880_n620#" "pfet_05v0_B5NW4X_0/a_n2550_n170#" -226.258
-cap "nfet_05v0_SF24D3_0/a_250_n180#" "pfet_05v0_B5NW4X_0/a_50_n210#" -0.075424
-cap "pfet_05v0_B5NW4X_0/w_n2880_n620#" "pfet_05v0_B5NW4X_0/a_n550_n170#" -5.06896
-cap "VDD" "pfet_05v0_B5NW4X_0/w_n2880_n620#" 79.3789
-cap "resistive_divider_3v0_0/m1_n1660_13170#" "pfet_05v0_B5NW4X_0/a_1060_n210#" 1.09181
-cap "pfet_05v0_B5NW4X_0/a_1060_n210#" "nfet_05v0_SF24D3_1/a_350_n230#" -0.522804
-cap "pfet_05v0_B5NW4X_0/a_950_n170#" "pfet_05v0_B5NW4X_0/a_1060_n210#" -1.17059
-cap "VDD" "pfet_05v0_B5NW4X_0/a_1060_n210#" 270.295
-cap "VDD" "pfet_05v0_B5NW4X_0/a_950_n170#" 87.5658
-cap "VDD" "pfet_05v0_B5NW4X_0/a_n550_n170#" -171.881
-cap "pfet_05v0_B5NW4X_0/w_n2880_n620#" "pfet_05v0_B5NW4X_0/a_1060_n210#" 265.707
-cap "VDD" "pfet_05v0_B5NW4X_0/a_n1560_n170#" 0.00218412
-cap "pfet_05v0_B5NW4X_0/a_950_n170#" "pfet_05v0_B5NW4X_0/w_n2880_n620#" -9.93104
-cap "VDD" "pfet_05v0_B5NW4X_0/a_450_n170#" 0.00139494
-cap "pfet_05v0_B5NW4X_0/a_1960_n170#" "VDD" 46.4728
-cap "pfet_05v0_B5NW4X_1/w_n2880_n620#" "pfet_05v0_B5NW4X_0/a_1960_n170#" -5.51724
-cap "pfet_05v0_B5NW4X_1/w_n2880_n620#" "VDD" 79.2978
-cap "pfet_05v0_B5NW4X_0/a_2060_n210#" "pfet_05v0_B5NW4X_0/a_1960_n170#" -0.830165
-cap "pfet_05v0_B5NW4X_0/a_n550_n170#" "VDD" 0.00564841
-cap "pfet_05v0_B5NW4X_0/a_2060_n210#" "VDD" 298.555
-cap "pfet_05v0_B5NW4X_1/w_n2880_n620#" "pfet_05v0_B5NW4X_0/a_2060_n210#" 234.852
-cap "pfet_05v0_B5NW4X_0/a_2060_n210#" "resistive_divider_3v0_0/m1_n1660_13170#" 1.16313
-cap "pfet_05v0_B5NW4X_0/a_450_n170#" "VDD" -171.663
-cap "pfet_05v0_B5NW4X_0/a_450_n170#" "pfet_05v0_B5NW4X_1/w_n2880_n620#" -5.06896
-cap "pfet_05v0_B5NW4X_0/a_2060_n210#" "nfet_05v0_SF24D3_1/a_350_n230#" -0.727123
-cap "pfet_05v0_B5NW4X_0/a_1460_n170#" "VDD" -78.1593
-cap "pfet_05v0_B5NW4X_0/a_1460_n170#" "pfet_05v0_B5NW4X_1/w_n2880_n620#" -2.28103
-cap "VDD" "pfet_05v0_B5NW4X_0/a_1460_n170#" -139.806
-cap "VDD" "pfet_05v0_B5NW4X_1/w_n2880_n620#" 130.966
-cap "pfet_05v0_B5NW4X_0/a_2460_n170#" "pfet_05v0_B5NW4X_1/w_n2880_n620#" 5.25509
-cap "pfet_05v0_B5NW4X_0/a_1960_n170#" "pfet_05v0_B5NW4X_0/a_2060_n210#" -0.92575
-cap "pfet_05v0_B5NW4X_0/a_2060_n210#" "pfet_05v0_B5NW4X_1/w_n2880_n620#" 297.514
-cap "VDD" "pfet_05v0_B5NW4X_0/a_2460_n170#" -219.456
-cap "pfet_05v0_B5NW4X_1/a_n2550_n170#" "pfet_05v0_B5NW4X_1/w_n2880_n620#" -4.91782
-cap "VDD" "pfet_05v0_B5NW4X_0/a_2060_n210#" 204.858
-cap "VDD" "pfet_05v0_B5NW4X_1/a_n2550_n170#" -151.379
-cap "pfet_05v0_B5NW4X_0/a_2460_n170#" "pfet_05v0_B5NW4X_1/a_n2550_n170#" 25.9809
-cap "pfet_05v0_B5NW4X_0/a_1960_n170#" "pfet_05v0_B5NW4X_1/w_n2880_n620#" -4.4138
-cap "pfet_05v0_B5NW4X_0/a_2060_n210#" "nfet_05v0_SF24D3_3/a_250_n180#" -0.121949
-cap "pfet_05v0_B5NW4X_0/a_1460_n170#" "pfet_05v0_B5NW4X_1/w_n2880_n620#" -4.05517
-cap "pfet_05v0_B5NW4X_0/a_2060_n210#" "nfet_05v0_SF24D3_1/a_350_n230#" -0.293125
-cap "VDD" "pfet_05v0_B5NW4X_0/a_1960_n170#" 34.8201
-cap "resistive_divider_3v0_0/m1_n1660_13170#" "pfet_05v0_B5NW4X_0/a_2060_n210#" 0.803985
-cap "pfet_05v0_B5NW4X_1/a_n2550_n170#" "pfet_05v0_B5NW4X_1/w_n2880_n620#" -2.02758
-cap "pfet_05v0_B5NW4X_0/a_2060_n210#" "Vin-" -0.559364
-cap "pfet_05v0_B5NW4X_1/w_n2880_n620#" "pfet_05v0_B5NW4X_0/a_1960_n170#" -4.4138
-cap "pfet_05v0_B5NW4X_0/a_2060_n210#" "pfet_05v0_B5NW4X_0/a_1960_n170#" -0.650291
-cap "VDD" "pfet_05v0_B5NW4X_1/a_n2550_n170#" -68.0053
-cap "pfet_05v0_B5NW4X_1/a_n1560_n170#" "pfet_05v0_B5NW4X_1/w_n2880_n620#" -6.3362
-cap "pfet_05v0_B5NW4X_1/a_n1560_n170#" "pfet_05v0_B5NW4X_0/a_2060_n210#" -7.10543e-15
-cap "VDD" "pfet_05v0_B5NW4X_0/a_1960_n170#" 37.5424
-cap "pfet_05v0_B5NW4X_1/a_n1560_n170#" "VDD" -218.04
-cap "pfet_05v0_B5NW4X_0/a_2060_n210#" "pfet_05v0_B5NW4X_1/w_n2880_n620#" 278.368
-cap "VDD" "pfet_05v0_B5NW4X_1/w_n2880_n620#" 113.698
-cap "VDD" "pfet_05v0_B5NW4X_1/w_n2880_n620#" 78.8215
-cap "pfet_05v0_B5NW4X_0/a_2060_n210#" "nfet_05v0_SF24D3_3/a_250_n180#" -0.115539
-cap "pfet_05v0_B5NW4X_0/a_2060_n210#" "VDD" 300.196
-cap "pfet_05v0_B5NW4X_0/a_2060_n210#" "VDD" 5.67799
-cap "pfet_05v0_B5NW4X_1/w_n2880_n620#" "pfet_05v0_B5NW4X_1/a_n550_n170#" -5.06896
-cap "VDD" "pfet_05v0_B5NW4X_1/w_n2880_n620#" 113.698
-cap "pfet_05v0_B5NW4X_1/a_1560_n210#" "VDD" 276.654
-cap "VDD" "pfet_05v0_B5NW4X_1/a_1560_n210#" 5.31422
-cap "pfet_05v0_B5NW4X_1/a_1560_n210#" "pfet_05v0_B5NW4X_1/w_n2880_n620#" 277.827
-cap "nfet_05v0_SF24D3_3/a_250_n180#" "pfet_05v0_B5NW4X_1/a_1560_n210#" -0.127737
-cap "VDD" "pfet_05v0_B5NW4X_1/a_n1560_n170#" 0.00350868
-cap "pfet_05v0_B5NW4X_1/a_950_n170#" "VDD" 87.8648
-cap "pfet_05v0_B5NW4X_1/a_950_n170#" "pfet_05v0_B5NW4X_1/w_n2880_n620#" -9.93104
-cap "pfet_05v0_B5NW4X_1/a_950_n170#" "pfet_05v0_B5NW4X_1/a_1560_n210#" -0.650291
-cap "VDD" "pfet_05v0_B5NW4X_1/a_n550_n170#" -171.59
-cap "pfet_05v0_B5NW4X_1/w_n2880_n620#" "VDD" 78.0506
-cap "pfet_05v0_B5NW4X_1/a_1960_n170#" "pfet_05v0_B5NW4X_1/a_1460_n170#" 7.10543e-15
-cap "pfet_05v0_B5NW4X_1/a_1960_n170#" "pfet_05v0_B5NW4X_2/a_n2460_n300#" -0.433527
-cap "pfet_05v0_B5NW4X_1/a_1460_n170#" "VDD" -218.036
-cap "pfet_05v0_B5NW4X_2/a_n2460_n300#" "VDD" 285.179
-cap "pfet_05v0_B5NW4X_1/a_2460_n170#" "VDD" 0.00365532
-cap "pfet_05v0_B5NW4X_1/a_1960_n170#" "VDD" 44.9454
-cap "pfet_05v0_B5NW4X_1/a_450_n170#" "pfet_05v0_B5NW4X_2/w_n2880_n620#" -5.06896
-cap "pfet_05v0_B5NW4X_1/a_1460_n170#" "pfet_05v0_B5NW4X_2/w_n2880_n620#" -6.3362
-cap "pfet_05v0_B5NW4X_2/a_n2460_n300#" "pfet_05v0_B5NW4X_2/w_n2880_n620#" 344.909
-cap "pfet_05v0_B5NW4X_1/a_1960_n170#" "pfet_05v0_B5NW4X_2/w_n2880_n620#" -5.51724
-cap "pfet_05v0_B5NW4X_2/w_n2880_n620#" "VDD" 194.243
-cap "pfet_05v0_B5NW4X_1/a_450_n170#" "VDD" -171.59
-cap "pfet_05v0_B5NW4X_1/a_1460_n170#" "pfet_05v0_B5NW4X_2/a_n2460_n300#" 1.06676
-cap "pfet_05v0_B5NW4X_2/a_n2060_n170#" "pfet_05v0_B5NW4X_1/a_2460_n170#" 6.66324
-cap "pfet_05v0_B5NW4X_2/a_n2060_n170#" "pfet_05v0_B5NW4X_2/w_n2880_n620#" 390.33
-cap "pfet_05v0_B5NW4X_1/a_1960_n170#" "VDD" 38.1255
-cap "pfet_05v0_B5NW4X_2/a_n2550_n170#" "VDD" -219.461
-cap "pfet_05v0_B5NW4X_2/a_n1560_n170#" "VDD" 0.00209666
-cap "pfet_05v0_B5NW4X_2/a_n2550_n170#" "pfet_05v0_B5NW4X_1/a_2460_n170#" 25.9809
-cap "pfet_05v0_B5NW4X_2/w_n2880_n620#" "pfet_05v0_B5NW4X_1/a_1960_n170#" -4.4138
-cap "pfet_05v0_B5NW4X_1/a_2460_n170#" "VDD" -219.388
-cap "pfet_05v0_B5NW4X_2/w_n2880_n620#" "VDD" 382.578
-cap "pfet_05v0_B5NW4X_2/a_n2550_n170#" "pfet_05v0_B5NW4X_2/w_n2880_n620#" -6.9454
-cap "pfet_05v0_B5NW4X_2/a_n2060_n170#" "pfet_05v0_B5NW4X_1/a_1960_n170#" 5.36603
-cap "pfet_05v0_B5NW4X_2/a_n2060_n170#" "VDD" 223.442
-cap "pfet_05v0_B5NW4X_2/a_n2550_n170#" "pfet_05v0_B5NW4X_2/a_n2060_n170#" 35.0709
-cap "pfet_05v0_B5NW4X_2/a_n2060_n170#" "pfet_05v0_B5NW4X_1/a_1460_n170#" 0.392044
-cap "pfet_05v0_B5NW4X_1/a_2460_n170#" "pfet_05v0_B5NW4X_2/w_n2880_n620#" 5.25509
-cap "pfet_05v0_B5NW4X_2/a_n50_n170#" "pfet_05v0_B5NW4X_2/w_n2880_n620#" -7.04258
-cap "VDD" "pfet_05v0_B5NW4X_2/a_n2550_n170#" 0.00493225
-cap "pfet_05v0_B5NW4X_2/a_n50_n170#" "pfet_05v0_B5NW4X_2/a_n2550_n170#" 0.00142162
-cap "VDD" "pfet_05v0_B5NW4X_2/a_n1560_n170#" -217.967
-cap "pfet_05v0_B5NW4X_2/a_n550_n170#" "pfet_05v0_B5NW4X_2/a_n50_n170#" 1.07545
-cap "pfet_05v0_B5NW4X_2/a_n1560_n170#" "pfet_05v0_B5NW4X_2/w_n2880_n620#" -6.35133
-cap "pfet_05v0_B5NW4X_2/a_n50_n170#" "pfet_05v0_B5NW4X_2/a_n1560_n170#" 57.6152
-cap "pfet_05v0_B5NW4X_2/a_450_n170#" "pfet_05v0_B5NW4X_2/a_n50_n170#" 0.00157365
-cap "pfet_05v0_B5NW4X_2/a_n50_n170#" "pfet_05v0_B5NW4X_2/a_550_n210#" 0.000887005
-cap "VDD" "pfet_05v0_B5NW4X_2/w_n2880_n620#" 511.873
-cap "pfet_05v0_B5NW4X_2/a_n50_n170#" "VDD" 444.456
-cap "pfet_05v0_B5NW4X_2/a_n550_n170#" "VDD" -171.661
-cap "pfet_05v0_B5NW4X_2/a_1960_n170#" "pfet_05v0_B5NW4X_2/w_n2880_n620#" -2.87221
-cap "VDD" "pfet_05v0_B5NW4X_2/w_n2880_n620#" 510.708
-cap "pfet_05v0_B5NW4X_2/w_n2880_n620#" "pfet_05v0_B5NW4X_2/a_450_n170#" -1.26724
-cap "pfet_05v0_B5NW4X_2/a_n550_n170#" "pfet_05v0_B5NW4X_2/w_n2880_n620#" -5.09108
-cap "pfet_05v0_B5NW4X_2/a_1960_n170#" "VDD" 458.528
-cap "pfet_05v0_B5NW4X_2/a_1960_n170#" "pfet_05v0_B5NW4X_2/a_n550_n170#" -0.00616063
-cap "VDD" "pfet_05v0_B5NW4X_2/a_450_n170#" -41.1605
-cap "pfet_05v0_B5NW4X_2/a_1460_n170#" "pfet_05v0_RM65KH_1/w_n270_n320#" -6.3362
-cap "pfet_05v0_RM65KH_1/w_n270_n320#" "pfet_05v0_RM65KH_1/a_n100_n200#" 508.485
-cap "pfet_05v0_B5NW4X_2/a_2460_n170#" "pfet_05v0_RM65KH_1/a_n100_n200#" 0.00218412
-cap "pfet_05v0_RM65KH_1/a_n100_n200#" "pfet_05v0_B5NW4X_2/a_1960_n170#" 506.03
-cap "pfet_05v0_B5NW4X_2/a_450_n170#" "pfet_05v0_RM65KH_1/a_n100_n200#" -130.715
-cap "pfet_05v0_RM65KH_1/w_n270_n320#" "pfet_05v0_B5NW4X_2/a_1960_n170#" -5.51724
-cap "pfet_05v0_RM65KH_1/w_n270_n320#" "pfet_05v0_B5NW4X_2/a_450_n170#" -3.80172
-cap "pfet_05v0_B5NW4X_2/a_1460_n170#" "pfet_05v0_RM65KH_1/a_n100_n200#" -217.965
-cap "pfet_05v0_RM65KH_1/w_n270_n320#" "pfet_05v0_B5NW4X_2/a_1960_n170#" 3.51357
-cap "pfet_05v0_B5NW4X_2/a_2460_n170#" "pfet_05v0_RM65KH_1/a_n100_n200#" -152.593
-cap "pfet_05v0_RM65KH_1/w_n270_n320#" "pfet_05v0_B5NW4X_2/a_2460_n170#" -3.29906
-cap "pfet_05v0_B5NW4X_2/a_1460_n170#" "pfet_05v0_RM65KH_1/a_n100_n200#" 0.00255632
-cap "pfet_05v0_B5NW4X_2/a_1960_n170#" "pfet_05v0_RM65KH_1/a_n100_n200#" 261.063
-cap "pfet_05v0_RM65KH_1/w_n270_n320#" "pfet_05v0_RM65KH_1/a_n100_n200#" 195.615
-cap "pfet_05v0_RM65KH_1/w_n270_n320#" "pfet_05v0_RM65KH_1/a_n100_n200#" -7.10543e-15
-cap "resistive_divider_3v0_0/resistor_100k_27/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_0/resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -35.5179
-cap "resistive_divider_3v0_0/resistor_100k_27/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_0/resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -35.5179
-cap "PMOS1/a_950_n170#" "Vin+" 0.861592
-cap "Vin+" "resistive_divider_3v0_0/resistor_100k_25/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 2.35634
-cap "Vin+" "PMOS1/w_n2880_n620#" 0.0109477
-cap "resistive_divider_3v0_0/resistor_100k_21/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "Vin+" 8.64761
-cap "resistive_divider_3v0_0/resistor_100k_24/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "Vin+" 7.32317
-cap "resistive_divider_3v0_0/resistor_100k_21/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "Vin+" 27.5987
-cap "resistive_divider_3v0_0/resistor_100k_19/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "Vin+" 21.0556
-cap "Vin+" "resistive_divider_3v0_0/resistor_100k_21/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 4.49274
-cap "resistive_divider_3v0_0/resistor_100k_17/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_0/resistor_100k_15/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 9.64203
+cap "resistive_divider_3v0_1/resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "Vin-" 0.435333
+cap "resistive_divider_1v25_0/resistor_10k_10/ppolyf_u_1k_6p0_45EQGM_0/a_n200_2000#" "resistive_divider_3v0_1/resistor_100k_6/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 0.0938527
+cap "resistive_divider_1v25_0/resistor_10k_9/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" "resistive_divider_3v0_1/resistor_100k_6/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 0.319548
+cap "resistive_divider_3v0_1/resistor_100k_3/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistive_divider_3v0_1/resistor_100k_2/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 0.0434905
+cap "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" "GND" 50.8066
+cap "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" "resistive_divider_3v0_1/m1_n1660_13170#" 0.454295
+cap "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" "resistive_divider_3v0_1/m1_n1660_13170#" 9.66876
+cap "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#" 1664.34
+cap "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" "resistive_divider_3v0_1/m1_n1660_13170#" 21.2278
+cap "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#" 479.712
+cap "resistive_divider_3v0_1/m1_n1660_13170#" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" 8.33114
+cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" -5.68434e-14
+cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#" "resistive_divider_1v25_0/resistor_10k_22/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" 0.567041
+cap "resistive_divider_1v25_0/resistor_10k_23/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" 0.806732
+cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#" "resistive_divider_3v0_1/m1_n1660_13170#" 11.478
+cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#" "Vin-" 77.0809
+cap "Vin-" "resistive_divider_1v25_0/resistor_10k_22/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" 22.2311
+cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#" "resistive_divider_1v25_0/resistor_10k_22/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" 3.10761
+cap "resistive_divider_1v25_0/resistor_10k_23/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" 1.50091
+cap "resistive_divider_1v25_0/resistor_10k_23/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" "Vin-" 20.9868
+cap "resistive_divider_1v25_0/resistor_10k_10/ppolyf_u_1k_6p0_45EQGM_0/a_n412_n2334#" "Vin-" 21.2695
+cap "Vin-" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" 11.0529
+cap "resistive_divider_1v25_0/resistor_10k_22/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" 0.597073
+cap "resistive_divider_1v25_0/resistor_10k_10/ppolyf_u_1k_6p0_45EQGM_0/a_n412_n2334#" "Vin-" 0.435333
+cap "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" "GND" 9.78256
+cap "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#" 2033.51
+cap "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#" 1136.93
+cap "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#" 647.138
+cap "Vin-" "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#" 10.4762
+cap "resistive_divider_1v25_0/resistor_10k_22/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#" 0.496428
+cap "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" "resistive_divider_1v25_0/resistor_10k_19/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" 0.0299729
+cap "resistive_divider_1v25_0/resistor_10k_22/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" "Vin-" 19.8684
+cap "resistive_divider_1v25_0/resistor_10k_22/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" "resistive_divider_1v25_0/resistor_10k_19/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" 1.09874
+cap "Vin-" "resistive_divider_1v25_0/resistor_10k_19/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" 0.271028
+cap "Vin-" "resistive_divider_1v25_0/resistor_10k_23/ppolyf_u_1k_6p0_45EQGM_0/a_n412_n2334#" 20.8365
+cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#" "Vin-" 71.3936
+cap "resistive_divider_1v25_0/resistor_10k_22/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#" 2.90942
+cap "resistive_divider_1v25_0/resistor_10k_19/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" "resistive_divider_1v25_0/resistor_10k_23/ppolyf_u_1k_6p0_45EQGM_0/a_n412_n2334#" 0.502348
+cap "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" "Vin-" 4.12587
+cap "resistive_divider_1v25_0/resistor_10k_22/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" 0.533618
+cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#" "resistive_divider_1v25_0/resistor_10k_19/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" 0.519271
+cap "resistive_divider_1v25_0/resistor_10k_19/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" "resistive_divider_1v25_0/resistor_10k_22/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" 0.778125
+cap "resistive_divider_1v25_0/resistor_10k_19/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" "resistive_divider_1v25_0/resistor_10k_23/ppolyf_u_1k_6p0_45EQGM_0/a_n412_n2334#" 2.62621
+cap "resistive_divider_1v25_0/resistor_10k_22/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" "resistive_divider_1v25_0/resistor_10k_23/ppolyf_u_1k_6p0_45EQGM_0/a_n412_n2334#" -0.0282403
+cap "Vin-" "resistive_divider_1v25_0/resistor_10k_23/ppolyf_u_1k_6p0_45EQGM_0/a_n412_n2334#" 0.435333
+cap "nmoscap_6p0_3UAEB3_0/w_n3120_n3100#" "nmoscap_6p0_3UAEB3_0/a_n3000_n3068#" 222.921
+cap "nmoscap_6p0_3UAEB3_0/w_n3120_n3100#" "nmoscap_6p0_3UAEB3_0/a_n3000_n3068#" 96.8687
+cap "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#" 9.78256
+cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#" "a_17520_n2180#" 2033.51
+cap "resistive_divider_1v25_0/m1_8789_4393#" "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#" 2658.19
+cap "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" "resistive_divider_1v25_0/resistor_10k_19/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" 36.0582
+cap "resistive_divider_1v25_0/resistor_10k_19/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#" 2481.16
+cap "Vin-" "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#" 4.89183
+cap "Vin-" "resistive_divider_1v25_0/resistor_10k_19/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" 1.37917
+cap "Vin-" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" 0.332168
+cap "resistive_divider_1v25_0/resistor_10k_22/ppolyf_u_1k_6p0_45EQGM_0/a_n412_n2334#" "Vin-" 12.2039
+cap "Vin-" "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#" 5.74779
+cap "resistive_divider_1v25_0/resistor_10k_18/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" "resistive_divider_1v25_0/resistor_10k_19/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" 0.038686
+cap "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" "resistive_divider_1v25_0/resistor_10k_19/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" 0.145051
+cap "resistive_divider_1v25_0/resistor_10k_22/ppolyf_u_1k_6p0_45EQGM_0/a_n412_n2334#" "resistive_divider_1v25_0/resistor_10k_19/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" -0.142947
+cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#" "resistive_divider_1v25_0/resistor_10k_19/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" 2.51297
+cap "Vin-" "resistive_divider_1v25_0/resistor_10k_22/ppolyf_u_1k_6p0_45EQGM_0/a_n412_n2334#" 0.435333
+cap "resistive_divider_1v25_0/resistor_10k_22/ppolyf_u_1k_6p0_45EQGM_0/a_n412_n2334#" "resistive_divider_1v25_0/resistor_10k_19/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" 1.87724
+cap "resistive_divider_1v25_0/resistor_10k_19/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" "resistive_divider_1v25_0/resistor_10k_18/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" 0.223802
+cap "nmoscap_6p0_3UAEB3_0/a_n3000_n3068#" "nmoscap_6p0_3UAEB3_0/w_n3120_n3100#" 1243.22
+cap "nmoscap_6p0_3UAEB3_0/w_n3120_n3100#" "nmoscap_6p0_3UAEB3_0/a_n3000_n3068#" 420.538
+cap "nmoscap_6p0_3UAEB3_0/w_n3120_n3100#" "NMOS/a_n1412_n200#" 11.4517
+cap "NMOS/a_n1412_n200#" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" 32.899
+cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" 2033.51
+cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#" "nfet_05v0_4EKCKL_0/a_1084_n244#" 557.352
+cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#" "nfet_05v0_4EKCKL_0/a_1084_n244#" -2.84217e-14
+cap "resistive_divider_1v25_0/resistor_10k_18/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#" 0.684525
+cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#" "Vin-" 12.4293
+cap "resistive_divider_1v25_0/resistor_10k_19/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" "resistive_divider_1v25_0/resistor_10k_18/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" 0.0489413
+cap "resistive_divider_1v25_0/resistor_10k_18/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#" 3.55379
+cap "Vin-" "nfet_05v0_4EKCKL_0/a_1084_n244#" 4.89511
+cap "resistive_divider_1v25_0/resistor_10k_18/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" "nfet_05v0_4EKCKL_0/a_1084_n244#" 0.702825
+cap "Vin-" "nfet_05v0_4EKCKL_0/a_1324_n200#" 25.0799
+cap "Vin-" "resistive_divider_1v25_0/resistor_10k_18/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" 26.933
+cap "Vin-" "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#" 84.7043
+cap "resistive_divider_1v25_0/resistor_10k_18/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" "resistive_divider_1v25_0/resistor_10k_20/ppolyf_u_1k_6p0_45EQGM_0/a_n412_n2334#" -0.0194619
+cap "Vin-" "resistive_divider_1v25_0/resistor_10k_20/ppolyf_u_1k_6p0_45EQGM_0/a_n412_n2334#" 0.435333
+cap "resistive_divider_1v25_0/resistor_10k_19/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" "resistive_divider_1v25_0/resistor_10k_18/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" 0.141228
+cap "VDD" "nmoscap_6p0_3UAEB3_0/a_n3000_n3068#" 1243.22
+cap "VDD" "nmoscap_6p0_3UAEB3_0/a_n3000_n3068#" 420.538
+cap "NMOS/a_n1412_n200#" "nmoscap_6p0_3UAEB3_0/w_n3120_n3100#" 9.78256
+cap "NMOS/a_n1412_n200#" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" 57.7922
+cap "NMOS/a_n1412_n200#" "nfet_05v0_SF24D3_4/a_556_n188#" 0.00697849
+cap "NMOS/a_1084_n244#" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" 2.48649
+cap "NMOS/a_n1412_n200#" "NMOS/a_1084_n244#" 7.23398
+cap "nfet_05v0_4EKCKL_0/a_n292_n244#" "nfet_05v0_4EKCKL_0/a_n740_n200#" 4.92141
+cap "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" "nfet_05v0_4EKCKL_0/a_n740_n200#" 43.6589
+cap "nfet_05v0_4EKCKL_0/a_n292_n244#" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" 4.97297
+cap "nfet_05v0_4EKCKL_0/a_636_n200#" "nfet_05v0_4EKCKL_0/a_1084_n244#" 3.69106
+cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" 586.833
+cap "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" "nfet_05v0_4EKCKL_0/a_1084_n244#" 4.57398
+cap "nfet_05v0_4EKCKL_0/a_636_n200#" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" 14.9861
+cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#" "nfet_05v0_4EKCKL_0/a_1084_n244#" 207.692
+cap "nfet_05v0_4EKCKL_0/a_1084_n244#" "nfet_05v0_4EKCKL_0/a_1324_n200#" 19.9076
+cap "nfet_05v0_4EKCKL_0/a_1084_n244#" "nfet_05v0_4EKCKL_0/a_1324_n200#" 15.0706
+cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#" "resistive_divider_1v25_0/resistor_10k_18/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" 0.380613
+cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#" "Vin-" 4.66988
+cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#" "nfet_05v0_4EKCKL_0/a_1084_n244#" 100.768
+cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#" "nfet_05v0_4EKCKL_0/a_1324_n200#" 3.33052
+cap "nfet_05v0_4EKCKL_0/a_1084_n244#" "resistive_divider_1v25_0/resistor_10k_18/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" 0.235374
+cap "nfet_05v0_4EKCKL_0/a_1084_n244#" "Vin-" -0.0156964
+cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#" "Vin-" 31.8246
+cap "Vin-" "resistive_divider_1v25_0/resistor_10k_18/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" 17.0519
+cap "nfet_05v0_4EKCKL_0/a_1324_n200#" "Vin-" 14.2759
+cap "resistive_divider_1v25_0/resistor_10k_18/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" "nfet_05v0_4EKCKL_0/a_1084_n244#" 0.697823
+cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#" "resistive_divider_1v25_0/resistor_10k_18/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" 2.64912
+cap "nfet_05v0_4EKCKL_0/a_1324_n200#" "resistive_divider_1v25_0/resistor_10k_18/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" 3.34703
+cap "Vin-" "nfet_05v0_4EKCKL_0/a_1084_n244#" 2.9429
+cap "resistive_divider_1v25_0/resistor_10k_16/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" "resistive_divider_1v25_0/resistor_10k_18/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" 1.70524
+cap "resistive_divider_1v25_0/resistor_10k_16/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" "Vin-" 0.3265
+cap "nmoscap_6p0_3UAEB3_0/a_n3000_n3068#" "nmoscap_6p0_3UAEB3_0/w_n3120_n3100#" 1243.22
+cap "nmoscap_6p0_3UAEB3_0/a_n3000_n3068#" "nmoscap_6p0_3UAEB3_0/w_n3120_n3100#" 420.538
+cap "NMOS/a_n1412_n200#" "nmoscap_6p0_3UAEB3_0/w_n3120_n3100#" 9.78256
+cap "Vin-" "NMOS/a_n1412_n200#" 2.39838
+cap "nfet_05v0_SF24D3_0/a_n644_n188#" "NMOS/a_n1412_n200#" 0.587296
+cap "nfet_05v0_SF24D3_4/a_356_n232#" "NMOS/a_n1412_n200#" 22.4393
+cap "NMOS/a_52_n244#" "NMOS/a_n1412_n200#" 3.79612
+cap "nfet_05v0_SF24D3_0/a_556_n188#" "NMOS/a_n1412_n200#" 25.1108
+cap "nfet_05v0_SF24D3_4/a_356_n232#" "nfet_05v0_SF24D3_0/a_556_n188#" 2.12378
+cap "nmoscap_6p0_3UAEB3_0/w_n3120_n3100#" "NMOS/a_n1412_n200#" 0.0282282
+cap "nfet_05v0_SF24D3_0/a_356_n232#" "NMOS/a_n1412_n200#" 1.08193
+cap "nfet_05v0_SF24D3_4/a_252_n188#" "NMOS/a_1084_n244#" 0.860266
+cap "nfet_05v0_SF24D3_4/a_252_n188#" "nfet_05v0_SF24D3_0/a_556_n188#" 39.4664
+cap "nfet_05v0_SF24D3_0/a_356_n232#" "nfet_05v0_SF24D3_4/a_356_n232#" 6.00897
+cap "nfet_05v0_SF24D3_5/a_252_n188#" "nfet_05v0_SF24D3_4/a_356_n232#" -0.0496091
+cap "nfet_05v0_SF24D3_0/a_n356_n188#" "nfet_05v0_SF24D3_4/a_356_n232#" 0.40634
+cap "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" "NMOS/a_1084_n244#" 2.0164
+cap "NMOS/a_1084_n244#" "nfet_05v0_SF24D3_0/a_556_n188#" 223.647
+cap "NMOS/a_n1412_n200#" "nfet_05v0_SF24D3_0/a_556_n188#" 163.865
+cap "NMOS/a_n1412_n200#" "NMOS/a_1084_n244#" 299.145
+cap "nfet_05v0_SF24D3_4/a_252_n188#" "nfet_05v0_SF24D3_4/a_356_n232#" 4.09599
+cap "nfet_05v0_SF24D3_4/a_356_n232#" "NMOS/a_1084_n244#" 21.9953
+cap "nfet_05v0_SF24D3_4/a_356_n232#" "nfet_05v0_SF24D3_0/a_556_n188#" 321.385
+cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#" "NMOS/a_1084_n244#" 0.181844
+cap "nfet_05v0_SF24D3_0/a_356_n232#" "NMOS/a_1084_n244#" 3.87791
+cap "nfet_05v0_SF24D3_5/a_252_n188#" "NMOS/a_1084_n244#" 0.0129144
+cap "NMOS/a_n1412_n200#" "nfet_05v0_SF24D3_4/a_356_n232#" 3.07639
+cap "nfet_05v0_SF24D3_0/a_356_n232#" "nfet_05v0_4EKCKL_0/a_n740_n200#" 7.23276
+cap "nfet_05v0_SF24D3_0/a_356_n232#" "nfet_05v0_SF24D3_1/a_252_n188#" 0.0829872
+cap "nfet_05v0_4EKCKL_0/a_n292_n244#" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" 4.433
+cap "nfet_05v0_SF24D3_0/a_356_n232#" "nfet_05v0_SF24D3_1/a_n252_n232#" 0.390277
+cap "nfet_05v0_4EKCKL_0/a_n292_n244#" "nfet_05v0_SF24D3_4/a_252_n188#" 0.336832
+cap "nfet_05v0_SF24D3_4/a_556_n188#" "nfet_05v0_4EKCKL_0/a_n292_n244#" 223.873
+cap "nfet_05v0_SF24D3_0/a_556_n188#" "nfet_05v0_SF24D3_0/a_356_n232#" 0.55978
+cap "nfet_05v0_SF24D3_4/a_252_n188#" "nfet_05v0_SF24D3_0/a_356_n232#" -0.731352
+cap "nfet_05v0_SF24D3_4/a_556_n188#" "nfet_05v0_SF24D3_0/a_356_n232#" 342.111
+cap "nfet_05v0_SF24D3_4/a_556_n188#" "nfet_05v0_SF24D3_5/a_252_n188#" 40.0677
+cap "nfet_05v0_SF24D3_0/a_356_n232#" "nfet_05v0_SF24D3_4/a_356_n232#" 2.41079
+cap "nfet_05v0_4EKCKL_0/a_n292_n244#" "nfet_05v0_SF24D3_0/a_356_n232#" 57.1854
+cap "nfet_05v0_4EKCKL_0/a_n292_n244#" "nfet_05v0_SF24D3_5/a_252_n188#" 0.794266
+cap "nfet_05v0_SF24D3_4/a_556_n188#" "nfet_05v0_4EKCKL_0/a_n740_n200#" 173.498
+cap "nfet_05v0_SF24D3_1/a_52_n232#" "nfet_05v0_SF24D3_0/a_356_n232#" 2.61747
+cap "nfet_05v0_SF24D3_0/a_356_n232#" "nfet_05v0_SF24D3_5/a_252_n188#" 9.96574
+cap "nfet_05v0_4EKCKL_0/a_n292_n244#" "nfet_05v0_4EKCKL_0/a_n740_n200#" 292.97
+cap "nfet_05v0_SF24D3_1/a_356_n232#" "nfet_05v0_SF24D3_0/a_356_n232#" 0.0943849
+cap "nfet_05v0_SF24D3_2/a_52_n232#" "nfet_05v0_SF24D3_3/a_356_n232#" 1.44584
+cap "nfet_05v0_4EKCKL_0/a_1084_n244#" "nfet_05v0_SF24D3_3/a_356_n232#" 43.3202
+cap "nfet_05v0_4EKCKL_0/a_636_n200#" "nfet_05v0_SF24D3_3/a_356_n232#" 6.64219
+cap "nfet_05v0_SF24D3_4/a_556_n188#" "nfet_05v0_4EKCKL_0/a_1084_n244#" 164.798
+cap "nfet_05v0_4EKCKL_0/a_636_n200#" "nfet_05v0_SF24D3_4/a_556_n188#" 124.494
+cap "nfet_05v0_SF24D3_5/a_252_n188#" "nfet_05v0_SF24D3_3/a_356_n232#" 11.1825
+cap "nfet_05v0_SF24D3_0/a_556_n188#" "nfet_05v0_SF24D3_3/a_356_n232#" 0.792813
+cap "nfet_05v0_4EKCKL_0/a_636_n200#" "nfet_05v0_4EKCKL_0/a_1084_n244#" 220.908
+cap "nfet_05v0_SF24D3_4/a_556_n188#" "nfet_05v0_SF24D3_5/a_252_n188#" 39.4664
+cap "nfet_05v0_SF24D3_7/a_252_n188#" "nfet_05v0_SF24D3_3/a_356_n232#" -0.53719
+cap "nfet_05v0_SF24D3_5/a_252_n188#" "nfet_05v0_4EKCKL_0/a_1084_n244#" 0.639497
+cap "nfet_05v0_SF24D3_2/a_n556_n232#" "nfet_05v0_SF24D3_3/a_356_n232#" 2.77409
+cap "nfet_05v0_SF24D3_7/a_252_n188#" "nfet_05v0_4EKCKL_0/a_1084_n244#" 0.138376
+cap "nfet_05v0_4EKCKL_0/a_1084_n244#" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" 4.96422
+cap "nfet_05v0_SF24D3_4/a_556_n188#" "nfet_05v0_SF24D3_3/a_356_n232#" 261.341
+cap "nfet_05v0_SF24D3_7/a_252_n188#" "nfet_05v0_SF24D3_5/a_556_n188#" 19.7203
+cap "nfet_05v0_SF24D3_7/a_252_n188#" "nfet_05v0_SF24D3_3/a_356_n232#" -0.109942
+cap "nfet_05v0_4EKCKL_0/a_1324_n200#" "nfet_05v0_SF24D3_5/a_556_n188#" 171.63
+cap "nfet_05v0_4EKCKL_0/a_1084_n244#" "nfet_05v0_SF24D3_7/a_356_n232#" 10.2566
+cap "nfet_05v0_4EKCKL_0/a_1324_n200#" "nfet_05v0_SF24D3_3/a_356_n232#" 3.08115
+cap "nfet_05v0_4EKCKL_0/a_1084_n244#" "nfet_05v0_SF24D3_6/a_252_n188#" 0.0969614
+cap "nfet_05v0_SF24D3_6/a_252_n188#" "nfet_05v0_SF24D3_7/a_356_n232#" -0.107133
+cap "nfet_05v0_4EKCKL_0/a_1084_n244#" "nfet_05v0_SF24D3_5/a_556_n188#" 229.477
+cap "nfet_05v0_SF24D3_5/a_556_n188#" "nfet_05v0_SF24D3_7/a_356_n232#" 236.64
+cap "nfet_05v0_SF24D3_1/a_556_n188#" "nfet_05v0_SF24D3_7/a_356_n232#" -0.0318326
+cap "nfet_05v0_4EKCKL_0/a_1084_n244#" "nfet_05v0_SF24D3_3/a_356_n232#" 21.9522
+cap "nfet_05v0_SF24D3_3/a_356_n232#" "nfet_05v0_SF24D3_7/a_356_n232#" 8.43916
+cap "nfet_05v0_SF24D3_6/a_252_n188#" "nfet_05v0_SF24D3_3/a_356_n232#" -0.45262
+cap "nfet_05v0_SF24D3_7/a_252_n188#" "nfet_05v0_SF24D3_7/a_356_n232#" -0.572539
+cap "nfet_05v0_4EKCKL_0/a_1084_n244#" "nfet_05v0_4EKCKL_0/a_1324_n200#" 292.102
+cap "nfet_05v0_4EKCKL_0/a_1084_n244#" "nfet_05v0_SF24D3_7/a_252_n188#" 0.627497
+cap "nfet_05v0_SF24D3_5/a_556_n188#" "nfet_05v0_SF24D3_3/a_356_n232#" 78.3498
+cap "nfet_05v0_4EKCKL_0/a_1324_n200#" "nfet_05v0_SF24D3_7/a_356_n232#" 0.0809018
+cap "nfet_05v0_SF24D3_1/a_556_n188#" "nfet_05v0_SF24D3_3/a_356_n232#" -0.0318326
+cap "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#" "nfet_05v0_4EKCKL_0/a_1324_n200#" 0.370156
+cap "nfet_05v0_SF24D3_7/a_356_n232#" "nfet_05v0_4EKCKL_0/a_1324_n200#" 21.2283
+cap "nfet_05v0_SF24D3_6/a_556_n188#" "nfet_05v0_4EKCKL_0/a_1324_n200#" 40.033
+cap "nfet_05v0_SF24D3_3/a_356_n232#" "nfet_05v0_4EKCKL_0/a_1084_n244#" 0.0075787
+cap "nfet_05v0_4EKCKL_0/a_1084_n244#" "nfet_05v0_SF24D3_7/a_252_n188#" 0.157578
+cap "nfet_05v0_SF24D3_6/a_556_n188#" "nfet_05v0_SF24D3_7/a_356_n232#" 77.5736
+cap "nfet_05v0_SF24D3_2/a_556_n188#" "nfet_05v0_SF24D3_7/a_356_n232#" 0.310324
+cap "nfet_05v0_SF24D3_7/a_252_n188#" "nfet_05v0_4EKCKL_0/a_1324_n200#" 0.231756
+cap "nfet_05v0_4EKCKL_0/a_1084_n244#" "nfet_05v0_4EKCKL_0/a_1324_n200#" 104.955
+cap "nfet_05v0_SF24D3_7/a_252_n188#" "nfet_05v0_SF24D3_7/a_356_n232#" 4.78967
+cap "nfet_05v0_SF24D3_3/a_356_n232#" "nfet_05v0_SF24D3_7/a_356_n232#" 1.4251
+cap "nfet_05v0_4EKCKL_0/a_1084_n244#" "nfet_05v0_SF24D3_7/a_356_n232#" 22.4445
+cap "nfet_05v0_SF24D3_6/a_556_n188#" "nfet_05v0_SF24D3_7/a_252_n188#" 19.7493
+cap "nfet_05v0_4EKCKL_0/a_1084_n244#" "nfet_05v0_SF24D3_6/a_556_n188#" 10.1315
+cap "nfet_05v0_SF24D3_7/a_356_n232#" "nfet_05v0_4EKCKL_0/a_1084_n244#" 1.2012
+cap "nfet_05v0_4EKCKL_0/a_1324_n200#" "nfet_05v0_SF24D3_7/a_356_n232#" 46.5558
+cap "nfet_05v0_4EKCKL_0/a_1324_n200#" "nfet_05v0_SF24D3_7/a_252_n188#" -1.92852
+cap "resistive_divider_1v25_0/resistor_10k_16/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" "Vout" -0.738745
+cap "Vout" "resistive_divider_1v25_0/resistor_10k_16/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" 8.74923
+cap "Vout" "resistive_divider_1v25_0/resistor_10k_17/ppolyf_u_1k_6p0_45EQGM_0/a_n412_n2334#" 13.1409
+cap "resistive_divider_1v25_0/resistor_10k_6/ppolyf_u_1k_6p0_45EQGM_0/a_n412_n2334#" "resistive_divider_1v25_0/m1_n1090_8367#" 95.4334
+cap "nmoscap_6p0_3UAEB3_0/a_n3000_n3068#" "pfet_05v0_RM65KH_0/a_n100_n207#" 1243.22
+cap "pfet_05v0_RM65KH_0/a_n100_n207#" "nmoscap_6p0_3UAEB3_0/a_n3000_n3068#" 420.538
+cap "nmoscap_6p0_3UAEB3_0/a_n3000_n3068#" "Vin+" 148.747
+cap "NMOS/a_n1412_n200#" "nfet_05v0_SF24D3_0/a_n644_n188#" 0.816173
+cap "NMOS/a_n1412_n200#" "nfet_05v0_SF24D3_0/a_n556_n232#" 241.416
+cap "NMOS/a_n1412_n200#" "Vin-" 7.82166
+cap "nfet_05v0_SF24D3_0/a_n556_n232#" "pfet_05v0_B5NW4X_0/w_n2882_n620#" 3.16879
+cap "PMOS1/a_2068_n214#" "NMOS/a_n1412_n200#" 0.720405
+cap "NMOS/a_n1412_n200#" "nmoscap_6p0_3UAEB3_0/w_n3120_n3100#" 9.14579
+cap "nfet_05v0_SF24D3_0/a_n556_n232#" "nmoscap_6p0_3UAEB3_0/w_n3120_n3100#" 15.0612
+cap "nfet_05v0_SF24D3_4/a_356_n232#" "nfet_05v0_SF24D3_4/a_252_n188#" 1.2557
+cap "nfet_05v0_SF24D3_0/a_356_n232#" "NMOS/a_n1412_n200#" 0.267148
+cap "nfet_05v0_SF24D3_4/a_356_n232#" "nmoscap_6p0_3UAEB3_0/w_n3120_n3100#" 5.65863
+cap "nfet_05v0_SF24D3_0/a_356_n232#" "nfet_05v0_SF24D3_0/a_556_n188#" 2.95284
+cap "nfet_05v0_SF24D3_0/a_556_n188#" "nfet_05v0_SF24D3_0/a_252_n188#" -0.225307
+cap "nfet_05v0_SF24D3_4/a_356_n232#" "NMOS/a_n1412_n200#" 45.1273
+cap "nfet_05v0_SF24D3_4/a_356_n232#" "nfet_05v0_SF24D3_0/a_556_n188#" 10.0848
+cap "nfet_05v0_SF24D3_0/a_556_n188#" "nfet_05v0_SF24D3_4/a_252_n188#" 0.461441
+cap "nfet_05v0_SF24D3_0/a_356_n232#" "nfet_05v0_SF24D3_4/a_356_n232#" 6.66351
+cap "nfet_05v0_SF24D3_0/a_556_n188#" "nmoscap_6p0_3UAEB3_0/w_n3120_n3100#" 1.38831
+cap "nfet_05v0_SF24D3_4/a_356_n232#" "nfet_05v0_SF24D3_0/a_252_n188#" 0.805804
+cap "NMOS/a_n1412_n200#" "nfet_05v0_SF24D3_0/a_556_n188#" 1.63434
+cap "nfet_05v0_SF24D3_0/a_356_n232#" "pfet_05v0_B5NW4X_0/w_n2882_n620#" 12.1206
+cap "nfet_05v0_SF24D3_0/a_556_n188#" "nfet_05v0_SF24D3_0/a_356_n232#" 370.992
+cap "NMOS/a_1084_n244#" "nfet_05v0_SF24D3_0/a_356_n232#" 3.80628
+cap "nfet_05v0_SF24D3_0/a_556_n188#" "pfet_05v0_B5NW4X_0/w_n2882_n620#" 0.504377
+cap "nfet_05v0_SF24D3_1/a_356_n232#" "pfet_05v0_B5NW4X_0/a_n52_n170#" 380.63
+cap "pfet_05v0_B5NW4X_0/a_n52_n170#" "nfet_05v0_SF24D3_0/a_356_n232#" 25.5463
+cap "nfet_05v0_SF24D3_1/a_356_n232#" "nfet_05v0_SF24D3_0/a_356_n232#" 236.5
+cap "nfet_05v0_SF24D3_0/a_252_n188#" "nfet_05v0_SF24D3_0/a_556_n188#" 102.107
+cap "NMOS/a_n1412_n200#" "nfet_05v0_SF24D3_1/a_356_n232#" 0.033385
+cap "NMOS/a_n1412_n200#" "nfet_05v0_SF24D3_0/a_356_n232#" 0.417551
+cap "pfet_05v0_B5NW4X_0/w_n2882_n620#" "nfet_05v0_SF24D3_0/a_356_n232#" 3.21127
+cap "nfet_05v0_SF24D3_0/a_252_n188#" "pfet_05v0_B5NW4X_0/a_n52_n170#" 1.5735
+cap "nfet_05v0_SF24D3_0/a_252_n188#" "nfet_05v0_SF24D3_1/a_356_n232#" 18.337
+cap "nfet_05v0_SF24D3_0/a_252_n188#" "nfet_05v0_SF24D3_0/a_356_n232#" 65.4871
+cap "nfet_05v0_SF24D3_0/a_556_n188#" "pfet_05v0_B5NW4X_0/a_n52_n170#" 143.604
+cap "nfet_05v0_SF24D3_0/a_556_n188#" "nfet_05v0_SF24D3_1/a_356_n232#" 39.9411
+cap "nfet_05v0_SF24D3_1/a_356_n232#" "nfet_05v0_SF24D3_0/a_356_n232#" 66.848
+cap "nfet_05v0_SF24D3_0/a_252_n188#" "nfet_05v0_SF24D3_4/a_356_n232#" 0.497818
+cap "nfet_05v0_SF24D3_0/a_252_n188#" "pfet_05v0_B5NW4X_0/a_956_n170#" 8.81729
+cap "nfet_05v0_SF24D3_0/a_356_n232#" "nfet_05v0_SF24D3_0/a_252_n188#" 356.262
+cap "nfet_05v0_SF24D3_1/a_356_n232#" "nfet_05v0_SF24D3_0/a_252_n188#" 47.9199
+cap "nfet_05v0_SF24D3_0/a_556_n188#" "pfet_05v0_B5NW4X_0/a_956_n170#" 87.7239
+cap "nfet_05v0_SF24D3_0/a_356_n232#" "nfet_05v0_SF24D3_0/a_556_n188#" 1.14166
+cap "nfet_05v0_SF24D3_1/a_356_n232#" "nfet_05v0_SF24D3_0/a_556_n188#" 327.04
+cap "nfet_05v0_SF24D3_4/a_556_n188#" "nfet_05v0_SF24D3_0/a_356_n232#" 80.3649
+cap "nfet_05v0_SF24D3_1/a_356_n232#" "nfet_05v0_SF24D3_4/a_556_n188#" 0.107641
+cap "nfet_05v0_SF24D3_0/a_252_n188#" "nfet_05v0_SF24D3_0/a_556_n188#" 5.38944
+cap "nfet_05v0_SF24D3_0/a_356_n232#" "nfet_05v0_SF24D3_4/a_356_n232#" 3.75372
+cap "nfet_05v0_SF24D3_0/a_356_n232#" "pfet_05v0_B5NW4X_0/a_956_n170#" 131.729
+cap "nfet_05v0_SF24D3_4/a_556_n188#" "nfet_05v0_SF24D3_0/a_252_n188#" 111.513
+cap "nfet_05v0_SF24D3_1/a_356_n232#" "pfet_05v0_B5NW4X_0/a_956_n170#" 147.675
+cap "pfet_05v0_B5NW4X_0/a_1964_n170#" "nfet_05v0_SF24D3_0/a_556_n188#" 94.1076
+cap "pfet_05v0_B5NW4X_0/a_1964_n170#" "nfet_05v0_SF24D3_3/a_356_n232#" 69.4951
+cap "nfet_05v0_SF24D3_3/a_252_n188#" "nfet_05v0_SF24D3_1/a_356_n232#" 20.4223
+cap "nfet_05v0_SF24D3_4/a_556_n188#" "nfet_05v0_SF24D3_3/a_356_n232#" 24.1235
+cap "pfet_05v0_B5NW4X_0/a_1964_n170#" "nfet_05v0_SF24D3_3/a_252_n188#" 8.61526
+cap "nfet_05v0_SF24D3_0/a_556_n188#" "nfet_05v0_SF24D3_3/a_356_n232#" 4.75064
+cap "pfet_05v0_B5NW4X_0/a_1964_n170#" "nfet_05v0_SF24D3_1/a_356_n232#" 155.995
+cap "nfet_05v0_SF24D3_3/a_252_n188#" "nfet_05v0_SF24D3_4/a_556_n188#" 142.357
+cap "nfet_05v0_SF24D3_1/a_356_n232#" "nfet_05v0_SF24D3_4/a_556_n188#" 0.107641
+cap "nfet_05v0_SF24D3_0/a_556_n188#" "nfet_05v0_SF24D3_1/a_356_n232#" 258.112
+cap "pfet_05v0_B5NW4X_0/a_1964_n170#" "nfet_05v0_SF24D3_4/a_556_n188#" 1.50414
+cap "nfet_05v0_SF24D3_3/a_252_n188#" "nfet_05v0_SF24D3_3/a_356_n232#" 288.256
+cap "nfet_05v0_SF24D3_1/a_356_n232#" "nfet_05v0_SF24D3_3/a_356_n232#" 50.1457
+cap "nfet_05v0_SF24D3_3/a_252_n188#" "nfet_05v0_SF24D3_7/a_356_n232#" 0.512433
+cap "nfet_05v0_SF24D3_3/a_252_n188#" "nfet_05v0_SF24D3_5/a_556_n188#" 41.2005
+cap "nfet_05v0_SF24D3_3/a_252_n188#" "nfet_05v0_SF24D3_3/a_356_n232#" 155.571
+cap "nfet_05v0_SF24D3_1/a_556_n188#" "nfet_05v0_SF24D3_1/a_356_n232#" 59.6962
+cap "pfet_05v0_B5NW4X_0/a_1964_n170#" "nfet_05v0_SF24D3_1/a_356_n232#" 326.018
+cap "nfet_05v0_SF24D3_5/a_556_n188#" "nfet_05v0_SF24D3_3/a_356_n232#" 139.139
+cap "nfet_05v0_SF24D3_1/a_556_n188#" "pfet_05v0_B5NW4X_1/w_n2882_n620#" 0.688735
+cap "nfet_05v0_SF24D3_1/a_556_n188#" "pfet_05v0_B5NW4X_0/a_1964_n170#" -2.28757
+cap "nfet_05v0_SF24D3_1/a_356_n232#" "nfet_05v0_SF24D3_3/a_252_n188#" 27.0652
+cap "nfet_05v0_SF24D3_1/a_556_n188#" "nfet_05v0_SF24D3_3/a_252_n188#" 77.9188
+cap "pfet_05v0_B5NW4X_0/a_1964_n170#" "nfet_05v0_SF24D3_3/a_252_n188#" 1.05657
+cap "nfet_05v0_4EKCKL_0/a_1324_n200#" "nfet_05v0_SF24D3_3/a_356_n232#" 0.465694
+cap "nfet_05v0_SF24D3_1/a_356_n232#" "nfet_05v0_SF24D3_5/a_556_n188#" 25.3016
+cap "nfet_05v0_SF24D3_3/a_356_n232#" "nfet_05v0_4EKCKL_0/a_1084_n244#" 3.36555
+cap "nfet_05v0_SF24D3_1/a_356_n232#" "nfet_05v0_SF24D3_3/a_356_n232#" 207.702
+cap "pfet_05v0_B5NW4X_0/a_1964_n170#" "nfet_05v0_SF24D3_5/a_556_n188#" 93.0244
+cap "pfet_05v0_B5NW4X_0/a_1964_n170#" "nfet_05v0_SF24D3_3/a_356_n232#" 48.8035
+cap "nfet_05v0_SF24D3_1/a_556_n188#" "nfet_05v0_SF24D3_3/a_356_n232#" 219.304
+cap "nfet_05v0_SF24D3_7/a_356_n232#" "pfet_05v0_B5NW4X_1/w_n2882_n620#" 1.2835
+cap "nfet_05v0_SF24D3_2/a_556_n188#" "nfet_05v0_SF24D3_7/a_356_n232#" 1.9228
+cap "nfet_05v0_SF24D3_7/a_356_n232#" "nfet_05v0_SF24D3_6/a_556_n188#" 10.9082
+cap "nfet_05v0_SF24D3_7/a_252_n188#" "nfet_05v0_SF24D3_7/a_356_n232#" 135.48
+cap "nfet_05v0_SF24D3_7/a_356_n232#" "nfet_05v0_SF24D3_3/a_356_n232#" 35.519
+cap "nfet_05v0_SF24D3_3/a_252_n188#" "nfet_05v0_SF24D3_7/a_356_n232#" 0.907389
+cap "nfet_05v0_SF24D3_2/a_556_n188#" "nfet_05v0_SF24D3_3/a_356_n232#" 69.9167
+cap "nfet_05v0_SF24D3_7/a_252_n188#" "nfet_05v0_SF24D3_6/a_556_n188#" 62.5708
+cap "nfet_05v0_SF24D3_3/a_252_n188#" "nfet_05v0_SF24D3_2/a_556_n188#" 27.8049
+cap "nfet_05v0_SF24D3_3/a_356_n232#" "nfet_05v0_SF24D3_6/a_556_n188#" -0.07642
+cap "nfet_05v0_SF24D3_7/a_252_n188#" "nfet_05v0_SF24D3_3/a_356_n232#" 9.50827
+cap "nfet_05v0_SF24D3_3/a_252_n188#" "nfet_05v0_SF24D3_3/a_356_n232#" 4.54165
+cap "nfet_05v0_SF24D3_7/a_356_n232#" "nfet_05v0_4EKCKL_0/a_1324_n200#" 31.3412
+cap "nfet_05v0_SF24D3_2/a_556_n188#" "nfet_05v0_4EKCKL_0/a_1324_n200#" 58.5822
+cap "nfet_05v0_SF24D3_3/a_356_n232#" "nfet_05v0_4EKCKL_0/a_1324_n200#" 10.3444
+cap "nfet_05v0_SF24D3_3/a_356_n232#" "pfet_05v0_B5NW4X_0/a_1964_n170#" -0.0218677
+cap "nfet_05v0_SF24D3_6/a_556_n188#" "nfet_05v0_4EKCKL_0/a_1324_n200#" 239.323
+cap "nfet_05v0_SF24D3_7/a_252_n188#" "nfet_05v0_4EKCKL_0/a_1324_n200#" 2.55875
+cap "nfet_05v0_SF24D3_7/a_356_n232#" "pfet_05v0_B5NW4X_1/a_n1460_n214#" 0.570451
+cap "nfet_05v0_SF24D3_3/a_252_n188#" "nfet_05v0_4EKCKL_0/a_1324_n200#" -1.08824
+cap "nfet_05v0_SF24D3_7/a_252_n188#" "nfet_05v0_4EKCKL_0/a_1324_n200#" 12.8966
+cap "pfet_05v0_B5NW4X_1/a_n1460_n214#" "nfet_05v0_SF24D3_7/a_356_n232#" 0.182938
+cap "nfet_05v0_SF24D3_7/a_356_n232#" "pfet_05v0_B5NW4X_1/w_n2882_n620#" 7.63932
+cap "nfet_05v0_SF24D3_7/a_356_n232#" "nfet_05v0_4EKCKL_0/a_1324_n200#" 0.100054
+cap "nfet_05v0_SF24D3_7/a_356_n232#" "pfet_05v0_B5NW4X_1/a_956_n170#" 0.190853
+cap "nfet_05v0_SF24D3_7/a_356_n232#" "pfet_05v0_B5NW4X_1/a_n556_n170#" 0.211233
+cap "nfet_05v0_SF24D3_7/a_356_n232#" "pfet_05v0_B5NW4X_1/a_n452_n214#" 0.486091
+cap "nfet_05v0_SF24D3_7/a_356_n232#" "pfet_05v0_B5NW4X_1/a_n956_n214#" 1.66896
+cap "resistive_divider_1v25_0/ppolyf_u_1k_6p0_45EQGM_1/a_n200_n2122#" "Vout" 135.047
+cap "resistive_divider_1v25_0/ppolyf_u_1k_6p0_45EQGM_1/a_n200_n2122#" "Vout" 163.431
+cap "Vout" "resistive_divider_1v25_0/resistor_10k_16/ppolyf_u_1k_6p0_45EQGM_0/a_n412_n2334#" 13.6382
+cap "resistive_divider_1v25_0/resistor_10k_7/ppolyf_u_1k_6p0_45EQGM_0/a_n412_n2334#" "resistive_divider_1v25_0/m1_n1090_8367#" 4.68734
+cap "PMOS1/a_n1564_n170#" "nmoscap_6p0_3UAEB3_0/a_n3000_n3068#" -70.1244
+cap "PMOS1/a_n1564_n170#" "PMOS1/w_n2882_n620#" -135.458
+cap "PMOS1/a_n1564_n170#" "PMOS1/a_n1460_n214#" 1.29682
+cap "PMOS1/a_n556_n170#" "PMOS1/w_n2882_n620#" 104.267
+cap "PMOS1/a_n556_n170#" "nmoscap_6p0_3UAEB3_0/a_n3000_n3068#" -2.25812
+cap "PMOS1/a_n452_n214#" "PMOS1/w_n2882_n620#" 195.727
+cap "PMOS1/a_n556_n170#" "PMOS1/a_n452_n214#" 135.278
+cap "PMOS1/a_1060_n214#" "Vin+" 9.93387
+cap "PMOS1/a_1060_n214#" "nmoscap_6p0_3UAEB3_0/a_n3000_n3068#" 15.1802
+cap "PMOS1/a_1460_n170#" "Vin+" 52.8893
+cap "PMOS1/w_n2882_n620#" "Vin+" 27.5604
+cap "PMOS1/a_1460_n170#" "PMOS1/a_1060_n214#" 218.891
+cap "PMOS1/w_n2882_n620#" "PMOS1/a_1060_n214#" 326.318
+cap "nmoscap_6p0_3UAEB3_0/a_n3000_n3068#" "Vin+" 6.60847
+cap "PMOS1/a_1460_n170#" "PMOS1/w_n2882_n620#" 10.1017
+cap "nfet_05v0_SF24D3_0/a_n556_n232#" "pfet_05v0_B5NW4X_0/w_n2882_n620#" 14.9267
+cap "PMOS1/a_2068_n214#" "nmoscap_6p0_3UAEB3_0/a_n3000_n3068#" 88.7042
+cap "PMOS1/a_2068_n214#" "pfet_05v0_B5NW4X_0/a_n2556_n170#" 85.7207
+cap "PMOS1/a_2068_n214#" "nfet_05v0_SF24D3_0/a_n556_n232#" -12.5965
+cap "PMOS1/a_2068_n214#" "pfet_05v0_B5NW4X_0/w_n2882_n620#" 415.591
+cap "nfet_05v0_SF24D3_0/a_n556_n232#" "nmoscap_6p0_3UAEB3_0/w_n3120_n3100#" 73.9936
+cap "Vin-" "nmoscap_6p0_3UAEB3_0/a_n3000_n3068#" 0.193558
+cap "PMOS1/a_2068_n214#" "nmoscap_6p0_3UAEB3_0/w_n3120_n3100#" 373.985
+cap "nfet_05v0_SF24D3_0/a_n556_n232#" "nmoscap_6p0_3UAEB3_0/a_n3000_n3068#" 7.2066
+cap "pfet_05v0_B5NW4X_0/w_n2882_n620#" "nmoscap_6p0_3UAEB3_0/a_n3000_n3068#" 0.301691
+cap "nfet_05v0_SF24D3_0/a_n556_n232#" "pfet_05v0_B5NW4X_0/a_n2556_n170#" 5.91008
+cap "pfet_05v0_B5NW4X_0/a_n2556_n170#" "pfet_05v0_B5NW4X_0/w_n2882_n620#" -4.63205
+cap "Vin-" "nmoscap_6p0_3UAEB3_0/w_n3120_n3100#" 0.342622
+cap "pfet_05v0_B5NW4X_0/w_n2882_n620#" "pfet_05v0_B5NW4X_0/a_n1564_n170#" -2.8673
+cap "nmoscap_6p0_3UAEB3_0/w_n3120_n3100#" "Vin-" 4.07759
+cap "nmoscap_6p0_3UAEB3_0/a_n3000_n3068#" "Vin-" 1.12604
+cap "pfet_05v0_B5NW4X_0/w_n2882_n620#" "pfet_05v0_B5NW4X_0/a_n1460_n214#" 264.086
+cap "pfet_05v0_B5NW4X_0/w_n2882_n620#" "Vin-" 54.3489
+cap "pfet_05v0_B5NW4X_0/a_n2068_n170#" "pfet_05v0_B5NW4X_0/a_n1460_n214#" -0.228166
+cap "nfet_05v0_SF24D3_0/a_556_n188#" "pfet_05v0_B5NW4X_0/a_n1460_n214#" 1.63405
+cap "nfet_05v0_SF24D3_0/a_556_n188#" "Vin-" 1.51358
+cap "pfet_05v0_B5NW4X_0/a_n1564_n170#" "pfet_05v0_B5NW4X_0/a_n1460_n214#" 92.0485
+cap "pfet_05v0_B5NW4X_0/a_n1564_n170#" "Vin-" 3.98365
+cap "pfet_05v0_B5NW4X_0/w_n2882_n620#" "pfet_05v0_B5NW4X_0/a_n2068_n170#" 12.1126
+cap "pfet_05v0_B5NW4X_0/a_n1460_n214#" "Vin-" 39.2476
+cap "nfet_05v0_SF24D3_0/a_356_n232#" "pfet_05v0_B5NW4X_0/a_n1460_n214#" 0.0447221
+cap "nfet_05v0_SF24D3_0/a_356_n232#" "Vin-" 6.52166
+cap "nfet_05v0_SF24D3_1/a_356_n232#" "pfet_05v0_B5NW4X_0/a_n52_n170#" 2.39337
+cap "nfet_05v0_SF24D3_1/a_356_n232#" "pfet_05v0_B5NW4X_0/a_n556_n170#" 69.4303
+cap "nfet_05v0_SF24D3_0/a_356_n232#" "nfet_05v0_SF24D3_0/a_252_n188#" 381.512
+cap "pfet_05v0_B5NW4X_0/a_n52_n170#" "nfet_05v0_SF24D3_0/a_356_n232#" 16.8163
+cap "PMOS1/a_2068_n214#" "pfet_05v0_B5NW4X_0/a_52_n214#" 2.06609
+cap "nfet_05v0_SF24D3_1/a_356_n232#" "pfet_05v0_B5NW4X_0/a_52_n214#" 44.8517
+cap "pfet_05v0_B5NW4X_0/a_n556_n170#" "nfet_05v0_SF24D3_0/a_356_n232#" 15.0264
+cap "pfet_05v0_B5NW4X_0/a_52_n214#" "nfet_05v0_SF24D3_0/a_556_n188#" 0.344565
+cap "nfet_05v0_SF24D3_1/a_356_n232#" "nfet_05v0_SF24D3_0/a_556_n188#" 7.63739
+cap "nfet_05v0_SF24D3_0/a_356_n232#" "pfet_05v0_B5NW4X_0/a_52_n214#" 8.26002
+cap "nfet_05v0_SF24D3_1/a_356_n232#" "nfet_05v0_SF24D3_4/a_n252_n232#" 0.0623004
+cap "pfet_05v0_B5NW4X_0/a_n52_n170#" "nfet_05v0_SF24D3_0/a_252_n188#" 1.02018
+cap "nfet_05v0_SF24D3_1/a_356_n232#" "nfet_05v0_SF24D3_0/a_356_n232#" 62.2133
+cap "pfet_05v0_B5NW4X_0/a_n556_n170#" "nfet_05v0_SF24D3_0/a_252_n188#" 27.8566
+cap "nfet_05v0_SF24D3_0/a_356_n232#" "nfet_05v0_SF24D3_0/a_556_n188#" -0.0261486
+cap "pfet_05v0_B5NW4X_0/a_n556_n170#" "pfet_05v0_B5NW4X_0/a_n52_n170#" 339.867
+cap "pfet_05v0_B5NW4X_0/a_52_n214#" "nfet_05v0_SF24D3_0/a_252_n188#" 1.59843
+cap "nfet_05v0_SF24D3_1/a_356_n232#" "nfet_05v0_SF24D3_0/a_252_n188#" 19.7523
+cap "nfet_05v0_SF24D3_1/a_356_n232#" "nfet_05v0_SF24D3_4/a_n556_n232#" 1.39292
+cap "nfet_05v0_SF24D3_0/a_556_n188#" "nfet_05v0_SF24D3_0/a_252_n188#" 136
+cap "pfet_05v0_B5NW4X_0/a_n52_n170#" "pfet_05v0_B5NW4X_0/a_52_n214#" 297.993
+cap "nfet_05v0_SF24D3_1/a_356_n232#" "nfet_05v0_SF24D3_4/a_52_n232#" 0.106173
+cap "PMOS1/a_2068_n214#" "pfet_05v0_B5NW4X_0/a_n52_n170#" 0.0462164
+cap "pfet_05v0_B5NW4X_0/a_n556_n170#" "pfet_05v0_B5NW4X_0/a_52_n214#" 0.661258
+cap "pfet_05v0_B5NW4X_0/a_1060_n214#" "nfet_05v0_SF24D3_1/a_356_n232#" 58.9286
+cap "nfet_05v0_SF24D3_0/a_252_n188#" "nfet_05v0_SF24D3_1/a_356_n232#" 0.447478
+cap "pfet_05v0_B5NW4X_0/a_1060_n214#" "nfet_05v0_SF24D3_0/a_556_n188#" 0.398404
+cap "nfet_05v0_SF24D3_0/a_252_n188#" "nfet_05v0_SF24D3_0/a_556_n188#" 1.18933
+cap "pfet_05v0_B5NW4X_0/w_n2882_n620#" "nfet_05v0_SF24D3_1/a_356_n232#" 110.168
+cap "pfet_05v0_B5NW4X_0/a_956_n170#" "nfet_05v0_SF24D3_0/a_356_n232#" 0.630304
+cap "pfet_05v0_B5NW4X_0/a_1060_n214#" "pfet_05v0_B5NW4X_0/a_1460_n170#" 7.10543e-15
+cap "pfet_05v0_B5NW4X_0/a_956_n170#" "nfet_05v0_SF24D3_0/a_252_n188#" -0.343511
+cap "pfet_05v0_B5NW4X_0/w_n2882_n620#" "pfet_05v0_B5NW4X_0/a_1460_n170#" -4.19712
+cap "pfet_05v0_B5NW4X_0/a_956_n170#" "pfet_05v0_B5NW4X_0/a_1060_n214#" 375.42
+cap "nfet_05v0_SF24D3_0/a_556_n188#" "nfet_05v0_SF24D3_1/a_356_n232#" 7.49741
+cap "pfet_05v0_B5NW4X_0/a_956_n170#" "pfet_05v0_B5NW4X_0/w_n2882_n620#" 279.961
+cap "nfet_05v0_SF24D3_5/a_n252_n232#" "nfet_05v0_SF24D3_1/a_356_n232#" 0.354875
+cap "pfet_05v0_B5NW4X_0/a_1460_n170#" "nfet_05v0_SF24D3_1/a_356_n232#" 2.4095
+cap "nfet_05v0_SF24D3_4/a_556_n188#" "nfet_05v0_SF24D3_1/a_356_n232#" 0.266546
+cap "pfet_05v0_B5NW4X_0/a_956_n170#" "nfet_05v0_SF24D3_1/a_356_n232#" 372.584
+cap "pfet_05v0_B5NW4X_0/a_956_n170#" "nfet_05v0_SF24D3_0/a_556_n188#" 76.52
+cap "nfet_05v0_SF24D3_5/a_356_n232#" "nfet_05v0_SF24D3_1/a_356_n232#" 0.123778
+cap "pfet_05v0_B5NW4X_0/w_n2882_n620#" "pfet_05v0_B5NW4X_0/a_1060_n214#" 3.97904e-13
+cap "nfet_05v0_SF24D3_5/a_52_n232#" "nfet_05v0_SF24D3_1/a_356_n232#" 1.23799
+cap "nfet_05v0_SF24D3_0/a_356_n232#" "nfet_05v0_SF24D3_1/a_356_n232#" 3.3898
+cap "pfet_05v0_B5NW4X_0/a_956_n170#" "pfet_05v0_B5NW4X_0/a_1460_n170#" 29.2042
+cap "pfet_05v0_B5NW4X_0/a_1964_n170#" "nfet_05v0_SF24D3_1/a_356_n232#" 321.441
+cap "pfet_05v0_B5NW4X_0/a_1964_n170#" "nfet_05v0_SF24D3_3/a_252_n188#" -0.296207
+cap "pfet_05v0_B5NW4X_0/a_2068_n214#" "pfet_05v0_B5NW4X_0/a_2468_n170#" -0.00470809
+cap "nfet_05v0_SF24D3_1/a_356_n232#" "nfet_05v0_SF24D3_6/a_52_n232#" 0.710269
+cap "nfet_05v0_SF24D3_1/a_356_n232#" "nfet_05v0_SF24D3_3/a_252_n188#" -0.188824
+cap "pfet_05v0_B5NW4X_0/a_1964_n170#" "pfet_05v0_B5NW4X_0/a_2068_n214#" 349.721
+cap "pfet_05v0_B5NW4X_0/a_2068_n214#" "nfet_05v0_SF24D3_1/a_356_n232#" 63.8592
+cap "pfet_05v0_B5NW4X_0/a_1964_n170#" "nfet_05v0_SF24D3_0/a_556_n188#" 103.241
+cap "nfet_05v0_SF24D3_0/a_556_n188#" "nfet_05v0_SF24D3_1/a_356_n232#" 6.4686
+cap "pfet_05v0_B5NW4X_0/a_2468_n170#" "pfet_05v0_B5NW4X_1/w_n2882_n620#" -4.96314
+cap "pfet_05v0_B5NW4X_0/a_1964_n170#" "nfet_05v0_SF24D3_3/a_356_n232#" 0.684208
+cap "nfet_05v0_SF24D3_4/a_556_n188#" "nfet_05v0_SF24D3_1/a_356_n232#" 0.517981
+cap "pfet_05v0_B5NW4X_0/a_2068_n214#" "nfet_05v0_SF24D3_3/a_252_n188#" 0.00105871
+cap "pfet_05v0_B5NW4X_0/a_1964_n170#" "pfet_05v0_B5NW4X_1/w_n2882_n620#" 212.288
+cap "nfet_05v0_SF24D3_1/a_356_n232#" "pfet_05v0_B5NW4X_1/w_n2882_n620#" 125.767
+cap "nfet_05v0_SF24D3_6/a_n556_n232#" "nfet_05v0_SF24D3_1/a_356_n232#" 1.47079
+cap "nfet_05v0_SF24D3_0/a_556_n188#" "pfet_05v0_B5NW4X_0/a_2068_n214#" 0.586365
+cap "pfet_05v0_B5NW4X_0/a_1964_n170#" "pfet_05v0_B5NW4X_0/a_2468_n170#" 40.1308
+cap "pfet_05v0_B5NW4X_0/a_2068_n214#" "pfet_05v0_B5NW4X_1/w_n2882_n620#" 2.55795e-13
+cap "pfet_05v0_B5NW4X_0/a_2468_n170#" "nfet_05v0_SF24D3_1/a_356_n232#" 3.49056
+cap "nfet_05v0_SF24D3_1/a_356_n232#" "nfet_05v0_SF24D3_3/a_252_n188#" 9.52096
+cap "pfet_05v0_B5NW4X_0/a_2068_n214#" "nfet_05v0_SF24D3_1/a_356_n232#" 36.492
+cap "nfet_05v0_SF24D3_3/a_356_n232#" "pfet_05v0_B5NW4X_0/a_1964_n170#" 14.9493
+cap "nfet_05v0_SF24D3_3/a_356_n232#" "pfet_05v0_B5NW4X_0/a_2468_n170#" 0.397804
+cap "nfet_05v0_SF24D3_3/a_356_n232#" "nfet_05v0_SF24D3_3/a_252_n188#" 304.083
+cap "pfet_05v0_B5NW4X_0/a_2468_n170#" "pfet_05v0_B5NW4X_1/w_n2882_n620#" -5.10093
+cap "pfet_05v0_B5NW4X_0/a_1964_n170#" "pfet_05v0_B5NW4X_1/w_n2882_n620#" 371.621
+cap "nfet_05v0_SF24D3_3/a_356_n232#" "pfet_05v0_B5NW4X_0/a_2068_n214#" 4.43774
+cap "pfet_05v0_B5NW4X_1/w_n2882_n620#" "nfet_05v0_SF24D3_3/a_252_n188#" 19.1793
+cap "pfet_05v0_B5NW4X_0/a_2068_n214#" "pfet_05v0_B5NW4X_1/w_n2882_n620#" 4.02761
+cap "nfet_05v0_SF24D3_3/a_356_n232#" "nfet_05v0_SF24D3_1/a_356_n232#" 40.6694
+cap "pfet_05v0_B5NW4X_0/a_1964_n170#" "nfet_05v0_SF24D3_1/a_556_n188#" 26.4594
+cap "nfet_05v0_SF24D3_1/a_556_n188#" "nfet_05v0_SF24D3_3/a_252_n188#" 65.4744
+cap "nfet_05v0_SF24D3_1/a_356_n232#" "pfet_05v0_B5NW4X_1/w_n2882_n620#" 75.582
+cap "nfet_05v0_SF24D3_1/a_556_n188#" "pfet_05v0_B5NW4X_0/a_2068_n214#" 0.36158
+cap "nfet_05v0_SF24D3_3/a_356_n232#" "pfet_05v0_B5NW4X_1/w_n2882_n620#" 12.2375
+cap "nfet_05v0_SF24D3_1/a_556_n188#" "nfet_05v0_SF24D3_1/a_356_n232#" 10.4401
+cap "pfet_05v0_B5NW4X_0/a_1964_n170#" "pfet_05v0_B5NW4X_0/a_2468_n170#" 79.7147
+cap "pfet_05v0_B5NW4X_0/a_1964_n170#" "nfet_05v0_SF24D3_3/a_252_n188#" 0.712427
+cap "pfet_05v0_B5NW4X_0/a_1964_n170#" "pfet_05v0_B5NW4X_0/a_2068_n214#" 265.014
+cap "pfet_05v0_B5NW4X_0/a_2468_n170#" "pfet_05v0_B5NW4X_0/a_2068_n214#" -0.00711735
+cap "pfet_05v0_B5NW4X_0/a_2068_n214#" "nfet_05v0_SF24D3_3/a_252_n188#" 1.08927
+cap "nfet_05v0_SF24D3_3/a_356_n232#" "nfet_05v0_SF24D3_1/a_556_n188#" 3.55271e-15
+cap "nfet_05v0_SF24D3_1/a_556_n188#" "pfet_05v0_B5NW4X_1/w_n2882_n620#" 0.497092
+cap "pfet_05v0_B5NW4X_0/a_2468_n170#" "nfet_05v0_SF24D3_1/a_356_n232#" 4.71522
+cap "pfet_05v0_B5NW4X_0/a_1964_n170#" "nfet_05v0_SF24D3_1/a_356_n232#" 53.9291
+cap "Vin-" "nfet_05v0_SF24D3_2/a_556_n188#" 5.10632
+cap "pfet_05v0_B5NW4X_1/w_n2882_n620#" "pfet_05v0_B5NW4X_0/a_2468_n170#" -4.96314
+cap "pfet_05v0_B5NW4X_1/w_n2882_n620#" "nfet_05v0_SF24D3_3/a_356_n232#" 2.98418
+cap "nfet_05v0_SF24D3_7/a_356_n232#" "Vin-" 1.41954
+cap "pfet_05v0_B5NW4X_0/a_2068_n214#" "pfet_05v0_B5NW4X_0/a_1964_n170#" 352.397
+cap "nfet_05v0_SF24D3_3/a_252_n188#" "GND" -0.0428864
+cap "Vin-" "pfet_05v0_B5NW4X_0/a_1964_n170#" 2.39755
+cap "pfet_05v0_B5NW4X_0/a_2068_n214#" "GND" 1.12681
+cap "pfet_05v0_B5NW4X_0/a_2068_n214#" "pfet_05v0_B5NW4X_0/a_2468_n170#" -0.00235405
+cap "nfet_05v0_SF24D3_3/a_252_n188#" "nfet_05v0_SF24D3_3/a_356_n232#" 88.76
+cap "GND" "nfet_05v0_SF24D3_2/a_556_n188#" 2.30866
+cap "Vin-" "pfet_05v0_B5NW4X_0/a_2468_n170#" 3.43085
+cap "pfet_05v0_B5NW4X_0/a_2068_n214#" "nfet_05v0_SF24D3_3/a_356_n232#" 2.99295
+cap "Vin-" "nfet_05v0_SF24D3_3/a_356_n232#" 24.7748
+cap "nfet_05v0_SF24D3_2/a_556_n188#" "nfet_05v0_SF24D3_3/a_356_n232#" -0.0261486
+cap "nfet_05v0_SF24D3_3/a_252_n188#" "pfet_05v0_B5NW4X_1/w_n2882_n620#" 32.2289
+cap "pfet_05v0_B5NW4X_0/a_1964_n170#" "pfet_05v0_B5NW4X_0/a_2468_n170#" 40.1469
+cap "pfet_05v0_B5NW4X_0/a_2068_n214#" "pfet_05v0_B5NW4X_1/w_n2882_n620#" 0.684192
+cap "Vin-" "pfet_05v0_B5NW4X_1/w_n2882_n620#" 59.7814
+cap "nfet_05v0_SF24D3_3/a_356_n232#" "pfet_05v0_B5NW4X_0/a_1964_n170#" 1.34205
+cap "nfet_05v0_SF24D3_3/a_252_n188#" "pfet_05v0_B5NW4X_0/a_2068_n214#" 2.08315
+cap "nfet_05v0_SF24D3_3/a_252_n188#" "nfet_05v0_SF24D3_2/a_556_n188#" 22.5286
+cap "nfet_05v0_SF24D3_3/a_252_n188#" "Vin-" 3.5707
+cap "pfet_05v0_B5NW4X_1/w_n2882_n620#" "pfet_05v0_B5NW4X_0/a_1964_n170#" 211.73
+cap "nfet_05v0_SF24D3_6/a_556_n188#" "Vin-" 0.18612
+cap "pfet_05v0_B5NW4X_0/a_2068_n214#" "Vin-" 49.7425
+cap "pfet_05v0_B5NW4X_0/a_2068_n214#" "nfet_05v0_SF24D3_2/a_556_n188#" 0.232379
+cap "Vin-" "pfet_05v0_B5NW4X_1/a_1564_n214#" 0.76046
+cap "pfet_05v0_B5NW4X_1/w_n2882_n620#" "nfet_05v0_SF24D3_3/a_252_n188#" 32.7157
+cap "pfet_05v0_B5NW4X_1/w_n2882_n620#" "pfet_05v0_B5NW4X_1/a_1460_n170#" -4.15099
+cap "pfet_05v0_B5NW4X_1/a_956_n170#" "pfet_05v0_B5NW4X_1/a_1460_n170#" 29.2231
+cap "pfet_05v0_B5NW4X_1/w_n2882_n620#" "pfet_05v0_B5NW4X_1/a_956_n170#" 218.158
+cap "nfet_05v0_SF24D3_3/a_252_n188#" "pfet_05v0_B5NW4X_1/a_1564_n214#" 2.20728
+cap "pfet_05v0_B5NW4X_1/a_1460_n170#" "pfet_05v0_B5NW4X_1/a_1564_n214#" -0.00711735
+cap "pfet_05v0_B5NW4X_1/w_n2882_n620#" "pfet_05v0_B5NW4X_1/a_1564_n214#" 2.84217e-14
+cap "pfet_05v0_B5NW4X_1/a_956_n170#" "pfet_05v0_B5NW4X_1/a_1564_n214#" 360.25
+cap "pfet_05v0_B5NW4X_2/a_n2468_n214#" "pfet_05v0_B5NW4X_2/a_n2556_n170#" -0.0119556
+cap "pfet_05v0_B5NW4X_2/w_n2882_n620#" "pfet_05v0_B5NW4X_2/a_n2556_n170#" -8.30198
+cap "pfet_05v0_B5NW4X_1/a_1964_n170#" "pfet_05v0_B5NW4X_2/a_n2468_n214#" 331.374
+cap "pfet_05v0_B5NW4X_1/a_1964_n170#" "pfet_05v0_B5NW4X_2/w_n2882_n620#" 217.241
+cap "pfet_05v0_B5NW4X_1/a_1964_n170#" "pfet_05v0_B5NW4X_2/a_n2556_n170#" 65.7934
+cap "pfet_05v0_B5NW4X_2/a_n2468_n214#" "pfet_05v0_B5NW4X_2/w_n2882_n620#" 32.7157
+cap "pfet_05v0_B5NW4X_2/a_n2068_n170#" "pfet_05v0_B5NW4X_2/a_n1564_n170#" 68.7821
+cap "pfet_05v0_B5NW4X_2/w_n2882_n620#" "pfet_05v0_B5NW4X_2/a_n1564_n170#" -2.90205
+cap "pfet_05v0_B5NW4X_1/a_1964_n170#" "pfet_05v0_B5NW4X_2/a_n1564_n170#" 30.0411
+cap "pfet_05v0_B5NW4X_1/a_1964_n170#" "pfet_05v0_B5NW4X_2/a_n2068_n170#" 213.553
+cap "pfet_05v0_B5NW4X_2/a_n2068_n170#" "pfet_05v0_B5NW4X_2/w_n2882_n620#" 200.306
+cap "pfet_05v0_B5NW4X_1/a_1964_n170#" "pfet_05v0_B5NW4X_2/w_n2882_n620#" 177.385
+cap "pfet_05v0_B5NW4X_2/a_452_n170#" "pfet_05v0_B5NW4X_2/a_n52_n170#" 85.2425
+cap "pfet_05v0_B5NW4X_2/w_n2882_n620#" "pfet_05v0_B5NW4X_2/a_n52_n170#" 426.174
+cap "pfet_05v0_B5NW4X_2/a_452_n170#" "pfet_05v0_B5NW4X_2/w_n2882_n620#" -4.4788
+cap "pfet_05v0_B5NW4X_1/a_1964_n170#" "pfet_05v0_B5NW4X_2/a_n52_n170#" -0.143546
+cap "pfet_05v0_B5NW4X_2/w_n2882_n620#" "pfet_05v0_B5NW4X_2/a_1964_n170#" 242.275
+cap "pfet_05v0_B5NW4X_2/a_1964_n170#" "pfet_05v0_B5NW4X_2/a_1460_n170#" 55.5702
+cap "pfet_05v0_B5NW4X_2/w_n2882_n620#" "pfet_05v0_B5NW4X_2/a_1460_n170#" -5.35509
+cap "pfet_05v0_RM65KH_1/w_n308_n329#" "pfet_05v0_B5NW4X_2/a_1964_n170#" 241.409
+cap "pfet_05v0_RM65KH_1/a_n100_n207#" "pfet_05v0_B5NW4X_2/a_1964_n170#" 81.0934
+cap "pfet_05v0_RM65KH_1/w_n308_n329#" "pfet_05v0_RM65KH_1/a_n100_n207#" -8.08132
+cap "pfet_05v0_RM65KH_1/w_n308_n329#" "pfet_05v0_RM65KH_1/a_n100_n207#" -41.9009
+cap "pfet_05v0_B5NW4X_2/a_1964_n170#" "pfet_05v0_RM65KH_1/a_n100_n207#" 52.7523
+cap "pfet_05v0_RM65KH_1/w_n308_n329#" "pfet_05v0_B5NW4X_2/a_1964_n170#" 123.94
+cap "PMOS1/a_n1460_n214#" "PMOS1/a_n1564_n170#" 0.020779
+cap "PMOS1/a_n1564_n170#" "PMOS1/w_n2882_n620#" -43.9303
+cap "PMOS1/a_n452_n214#" "PMOS1/w_n2882_n620#" -1.29726
+cap "PMOS1/a_n452_n214#" "PMOS1/a_n556_n170#" 373.446
+cap "PMOS1/w_n2882_n620#" "PMOS1/a_n556_n170#" 575.987
+cap "PMOS1/a_1060_n214#" "Vin+" 33.5904
+cap "PMOS1/a_1060_n214#" "PMOS1/a_1460_n170#" 527.968
+cap "Vin+" "PMOS1/a_1460_n170#" 9.74503
+cap "PMOS1/w_n2882_n620#" "PMOS1/a_1060_n214#" -4.65963
+cap "PMOS1/w_n2882_n620#" "Vin+" 0.43689
+cap "PMOS1/w_n2882_n620#" "PMOS1/a_1460_n170#" 494.263
+cap "pfet_05v0_B5NW4X_0/a_n2556_n170#" "PMOS1/a_2068_n214#" 582.2
+cap "pfet_05v0_B5NW4X_0/w_n2882_n620#" "PMOS1/a_2068_n214#" -1.28943
+cap "pfet_05v0_B5NW4X_0/a_n2556_n170#" "Vin+" 9.25728
+cap "pfet_05v0_B5NW4X_0/w_n2882_n620#" "Vin+" 0.558466
+cap "pfet_05v0_B5NW4X_0/a_n2556_n170#" "pfet_05v0_B5NW4X_0/w_n2882_n620#" 498.444
+cap "Vin+" "PMOS1/a_2068_n214#" 37.3373
+cap "pfet_05v0_B5NW4X_0/a_n1460_n214#" "pfet_05v0_B5NW4X_0/a_n1564_n170#" 419.914
+cap "pfet_05v0_B5NW4X_0/w_n2882_n620#" "pfet_05v0_B5NW4X_0/a_n1564_n170#" 566.248
+cap "pfet_05v0_B5NW4X_0/a_n1460_n214#" "Vin+" 1.22313
+cap "pfet_05v0_B5NW4X_0/w_n2882_n620#" "pfet_05v0_B5NW4X_0/a_n1460_n214#" 80.0459
+cap "nfet_05v0_SF24D3_1/a_356_n232#" "pfet_05v0_B5NW4X_0/a_52_n214#" -0.302896
+cap "pfet_05v0_B5NW4X_0/a_n52_n170#" "pfet_05v0_B5NW4X_0/a_52_n214#" 3.99098
+cap "Vin+" "pfet_05v0_B5NW4X_0/a_52_n214#" 1.04507
+cap "nfet_05v0_SF24D3_0/a_252_n188#" "pfet_05v0_B5NW4X_0/a_52_n214#" -0.075424
+cap "PMOS1/a_2068_n214#" "pfet_05v0_B5NW4X_0/a_52_n214#" 2.11321
+cap "pfet_05v0_B5NW4X_0/a_n556_n170#" "pfet_05v0_B5NW4X_0/a_n52_n170#" 44.0925
+cap "pfet_05v0_B5NW4X_0/a_n556_n170#" "pfet_05v0_B5NW4X_0/a_52_n214#" 706.354
+cap "pfet_05v0_B5NW4X_0/a_1460_n170#" "pfet_05v0_B5NW4X_0/a_1060_n214#" 271.213
+cap "pfet_05v0_B5NW4X_0/a_956_n170#" "pfet_05v0_B5NW4X_0/a_1060_n214#" -1.17989
+cap "pfet_05v0_B5NW4X_0/a_1460_n170#" "pfet_05v0_B5NW4X_0/a_956_n170#" 105.874
+cap "pfet_05v0_B5NW4X_0/w_n2882_n620#" "pfet_05v0_B5NW4X_0/a_1060_n214#" 265.692
+cap "pfet_05v0_B5NW4X_0/a_1460_n170#" "pfet_05v0_B5NW4X_0/w_n2882_n620#" 71.3837
+cap "resistive_divider_3v0_0/m1_n1660_13170#" "pfet_05v0_B5NW4X_0/a_1060_n214#" 1.10688
+cap "nfet_05v0_SF24D3_1/a_356_n232#" "pfet_05v0_B5NW4X_0/a_1060_n214#" -0.522804
+cap "pfet_05v0_B5NW4X_0/a_956_n170#" "pfet_05v0_B5NW4X_0/w_n2882_n620#" -10.3462
+cap "pfet_05v0_B5NW4X_1/w_n2882_n620#" "pfet_05v0_B5NW4X_0/a_2068_n214#" 234.955
+cap "resistive_divider_3v0_0/m1_n1660_13170#" "pfet_05v0_B5NW4X_0/a_2068_n214#" 1.18264
+cap "pfet_05v0_B5NW4X_0/a_1964_n170#" "pfet_05v0_B5NW4X_0/a_2068_n214#" -0.835701
+cap "pfet_05v0_B5NW4X_0/a_2468_n170#" "pfet_05v0_B5NW4X_1/w_n2882_n620#" 69.6719
+cap "pfet_05v0_B5NW4X_0/a_2468_n170#" "pfet_05v0_B5NW4X_0/a_1964_n170#" 51.5382
+cap "pfet_05v0_B5NW4X_0/a_2468_n170#" "pfet_05v0_B5NW4X_0/a_2068_n214#" 299.856
+cap "nfet_05v0_SF24D3_1/a_356_n232#" "pfet_05v0_B5NW4X_0/a_2068_n214#" -0.727123
+cap "pfet_05v0_B5NW4X_0/a_1964_n170#" "pfet_05v0_B5NW4X_1/w_n2882_n620#" -5.17308
+cap "nfet_05v0_SF24D3_3/a_252_n188#" "pfet_05v0_B5NW4X_0/a_2068_n214#" -0.121949
+cap "pfet_05v0_B5NW4X_0/a_1964_n170#" "pfet_05v0_B5NW4X_0/a_2468_n170#" 48.0972
+cap "resistive_divider_3v0_0/m1_n1660_13170#" "pfet_05v0_B5NW4X_0/a_2068_n214#" 0.816402
+cap "pfet_05v0_B5NW4X_0/a_2068_n214#" "pfet_05v0_B5NW4X_0/a_2468_n170#" 205.825
+cap "pfet_05v0_B5NW4X_1/w_n2882_n620#" "pfet_05v0_B5NW4X_0/a_1964_n170#" -5.17308
+cap "pfet_05v0_B5NW4X_1/w_n2882_n620#" "pfet_05v0_B5NW4X_0/a_2068_n214#" 296.194
+cap "nfet_05v0_SF24D3_1/a_356_n232#" "pfet_05v0_B5NW4X_0/a_2068_n214#" -0.293125
+cap "pfet_05v0_B5NW4X_0/a_1964_n170#" "pfet_05v0_B5NW4X_0/a_2068_n214#" -0.92575
+cap "pfet_05v0_B5NW4X_1/w_n2882_n620#" "pfet_05v0_B5NW4X_0/a_2468_n170#" 119.958
+cap "pfet_05v0_B5NW4X_0/a_2068_n214#" "pfet_05v0_B5NW4X_0/a_1964_n170#" -0.655827
+cap "pfet_05v0_B5NW4X_1/w_n2882_n620#" "pfet_05v0_B5NW4X_0/a_1964_n170#" -5.17308
+cap "pfet_05v0_B5NW4X_1/w_n2882_n620#" "pfet_05v0_B5NW4X_0/a_2468_n170#" 69.2503
+cap "pfet_05v0_B5NW4X_0/a_2068_n214#" "pfet_05v0_B5NW4X_0/a_2468_n170#" 301.397
+cap "pfet_05v0_B5NW4X_1/w_n2882_n620#" "VDD" 113.698
+cap "pfet_05v0_B5NW4X_0/a_2068_n214#" "VDD" 5.7239
+cap "pfet_05v0_B5NW4X_0/a_2068_n214#" "pfet_05v0_B5NW4X_1/w_n2882_n620#" 278.275
+cap "nfet_05v0_SF24D3_3/a_252_n188#" "pfet_05v0_B5NW4X_0/a_2068_n214#" -0.115539
+cap "pfet_05v0_B5NW4X_0/a_2468_n170#" "pfet_05v0_B5NW4X_0/a_1964_n170#" 51.5304
+cap "pfet_05v0_B5NW4X_0/a_2068_n214#" "Vin-" -0.559364
+cap "pfet_05v0_B5NW4X_1/a_1564_n214#" "pfet_05v0_B5NW4X_1/a_956_n170#" -0.653953
+cap "VDD" "pfet_05v0_B5NW4X_1/a_1564_n214#" 5.34733
+cap "pfet_05v0_B5NW4X_1/a_1564_n214#" "nfet_05v0_SF24D3_3/a_252_n188#" -0.127737
+cap "pfet_05v0_B5NW4X_1/a_1564_n214#" "pfet_05v0_B5NW4X_1/a_1460_n170#" 277.439
+cap "pfet_05v0_B5NW4X_1/a_956_n170#" "pfet_05v0_B5NW4X_1/a_1460_n170#" 106.183
+cap "pfet_05v0_B5NW4X_1/a_1564_n214#" "pfet_05v0_B5NW4X_1/w_n2882_n620#" 277.783
+cap "pfet_05v0_B5NW4X_1/w_n2882_n620#" "pfet_05v0_B5NW4X_1/a_956_n170#" -10.3462
+cap "VDD" "pfet_05v0_B5NW4X_1/w_n2882_n620#" 113.698
+cap "pfet_05v0_B5NW4X_1/w_n2882_n620#" "pfet_05v0_B5NW4X_1/a_1460_n170#" 70.1287
+cap "pfet_05v0_B5NW4X_2/a_n2556_n170#" "pfet_05v0_B5NW4X_1/a_1964_n170#" 49.6713
+cap "pfet_05v0_B5NW4X_2/a_n2556_n170#" "pfet_05v0_B5NW4X_2/a_n2468_n214#" 286.509
+cap "pfet_05v0_B5NW4X_1/a_1964_n170#" "pfet_05v0_B5NW4X_2/w_n2882_n620#" -5.17308
+cap "pfet_05v0_B5NW4X_2/w_n2882_n620#" "pfet_05v0_B5NW4X_2/a_n2468_n214#" 344.848
+cap "pfet_05v0_B5NW4X_1/a_1964_n170#" "pfet_05v0_B5NW4X_2/a_n2468_n214#" -0.433527
+cap "pfet_05v0_B5NW4X_2/a_n2556_n170#" "pfet_05v0_B5NW4X_2/w_n2882_n620#" 179.471
+cap "pfet_05v0_B5NW4X_1/a_1964_n170#" "pfet_05v0_B5NW4X_2/a_n2068_n170#" 5.67164
+cap "pfet_05v0_B5NW4X_1/a_1964_n170#" "pfet_05v0_B5NW4X_2/a_n1564_n170#" 51.8973
+cap "pfet_05v0_B5NW4X_2/w_n2882_n620#" "pfet_05v0_B5NW4X_2/a_n2068_n170#" 387.233
+cap "pfet_05v0_B5NW4X_2/w_n2882_n620#" "pfet_05v0_B5NW4X_2/a_n1564_n170#" 374.882
+cap "pfet_05v0_B5NW4X_1/a_1964_n170#" "pfet_05v0_B5NW4X_2/w_n2882_n620#" -5.17308
+cap "pfet_05v0_B5NW4X_2/a_n1564_n170#" "pfet_05v0_B5NW4X_2/a_n2068_n170#" 267.652
+cap "pfet_05v0_B5NW4X_2/w_n2882_n620#" "pfet_05v0_B5NW4X_2/a_452_n170#" 503.986
+cap "pfet_05v0_B5NW4X_2/w_n2882_n620#" "pfet_05v0_B5NW4X_2/a_n52_n170#" -10.1109
+cap "pfet_05v0_B5NW4X_2/a_452_n170#" "pfet_05v0_B5NW4X_2/a_n52_n170#" 516.48
+cap "pfet_05v0_B5NW4X_2/a_1460_n170#" "pfet_05v0_B5NW4X_2/a_1964_n170#" 460.19
+cap "pfet_05v0_B5NW4X_2/a_1460_n170#" "pfet_05v0_B5NW4X_2/w_n2882_n620#" 501.098
+cap "pfet_05v0_B5NW4X_2/a_1964_n170#" "pfet_05v0_B5NW4X_2/w_n2882_n620#" -3.37681
+cap "pfet_05v0_B5NW4X_2/a_1964_n170#" "pfet_05v0_RM65KH_1/a_n100_n207#" 511.188
+cap "pfet_05v0_B5NW4X_2/a_1964_n170#" "pfet_05v0_RM65KH_1/w_n308_n329#" -5.17308
+cap "pfet_05v0_RM65KH_1/a_n100_n207#" "pfet_05v0_RM65KH_1/w_n308_n329#" 495.376
+cap "pfet_05v0_B5NW4X_2/a_1964_n170#" "pfet_05v0_RM65KH_1/a_n100_n207#" 278.285
+cap "pfet_05v0_RM65KH_1/w_n308_n329#" "pfet_05v0_RM65KH_1/a_n100_n207#" 174.288
+cap "pfet_05v0_RM65KH_1/w_n308_n329#" "pfet_05v0_B5NW4X_2/a_1964_n170#" 1.65705
+cap "pfet_05v0_RM65KH_1/a_n100_n207#" "pfet_05v0_RM65KH_1/w_n308_n329#" -7.10543e-15
+cap "resistive_divider_3v0_0/resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_0/resistor_100k_27/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -35.5179
+cap "resistive_divider_3v0_0/resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_0/resistor_100k_27/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -35.5179
+cap "resistive_divider_3v0_0/resistor_100k_25/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "Vin+" 2.35634
+cap "PMOS1/a_956_n170#" "Vin+" 0.869623
+cap "Vin+" "resistive_divider_3v0_0/resistor_100k_21/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 8.64761
+cap "Vin+" "w_10980_1480#" 0.00219477
+cap "Vin+" "resistive_divider_3v0_0/resistor_100k_21/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 27.5987
+cap "Vin+" "resistive_divider_3v0_0/resistor_100k_24/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 7.18629
+cap "Vin+" "resistive_divider_3v0_0/resistor_100k_19/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 21.0556
+cap "resistive_divider_3v0_0/resistor_100k_21/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "Vin+" 4.29519
+cap "resistive_divider_3v0_0/resistor_100k_15/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_0/resistor_100k_20/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 5.43699
 cap "resistive_divider_3v0_0/resistor_100k_15/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_0/resistor_100k_19/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 7.32059
-cap "resistive_divider_3v0_0/resistor_100k_20/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistive_divider_3v0_0/resistor_100k_15/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 5.70687
+cap "resistive_divider_3v0_0/resistor_100k_15/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_0/resistor_100k_17/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 9.64203
 cap "resistive_divider_3v0_0/resistor_100k_17/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_0/m1_n1660_13170#" 18.1247
-cap "resistive_divider_3v0_0/m1_n1660_13170#" "resistive_divider_3v0_0/resistor_100k_18/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 5.55994
+cap "resistive_divider_3v0_0/resistor_100k_18/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistive_divider_3v0_0/m1_n1660_13170#" 5.32618
+cap "resistive_divider_3v0_0/resistor_100k_17/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistive_divider_3v0_0/m1_n1660_13170#" 0.581442
 cap "resistive_divider_3v0_0/m1_n1660_13170#" "resistive_divider_3v0_0/resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 0.282119
-cap "resistive_divider_3v0_0/resistor_100k_17/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistive_divider_3v0_0/m1_n1660_13170#" 0.615588
-cap "resistive_divider_3v0_0/resistor_100k_15/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistive_divider_3v0_0/m1_n1660_13170#" 0.234305
+cap "resistive_divider_3v0_0/resistor_100k_15/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistive_divider_3v0_0/m1_n1660_13170#" 0.220263
 cap "resistive_divider_3v0_0/m1_n1660_13170#" "resistive_divider_3v0_0/resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 0.407438
 cap "resistive_divider_3v0_0/resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_0/resistor_100k_27/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -41.7219
-cap "resistive_divider_3v0_0/resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_0/resistor_100k_27/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -38.0825
-cap "resistive_divider_3v0_0/resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_0/resistor_100k_29/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 1.98258
-cap "resistive_divider_3v0_0/resistor_100k_29/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_0/resistor_100k_27/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -0.0602313
-cap "resistive_divider_3v0_0/resistor_100k_21/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "Vin+" 6.57578
+cap "resistive_divider_3v0_0/resistor_100k_27/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_0/resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -39.0975
+cap "resistive_divider_3v0_0/resistor_100k_29/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_0/resistor_100k_27/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -0.0539554
+cap "resistive_divider_3v0_0/resistor_100k_29/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_0/resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 1.98258
+cap "Vin+" "resistive_divider_3v0_0/resistor_100k_21/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 6.57578
 cap "Vin+" "resistive_divider_3v0_0/resistor_100k_21/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 22.525
 cap "resistive_divider_3v0_0/resistor_100k_19/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "Vin+" 21.9732
+cap "resistive_divider_3v0_0/resistor_100k_17/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_0/resistor_100k_15/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 10.3717
 cap "resistive_divider_3v0_0/resistor_100k_15/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_0/resistor_100k_19/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 7.8624
-cap "resistive_divider_3v0_0/resistor_100k_15/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_0/resistor_100k_17/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 10.3717
 cap "resistive_divider_3v0_0/resistor_100k_17/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_0/m1_n1660_13170#" 18.8544
-cap "resistive_divider_3v0_0/m1_n1660_13170#" "resistive_divider_3v0_0/resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 0.371868
+cap "resistive_divider_3v0_0/resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_0/m1_n1660_13170#" 0.371868
 cap "resistive_divider_3v0_0/m1_n1660_13170#" "resistive_divider_3v0_0/resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 0.43617
 cap "resistive_divider_3v0_0/resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_0/resistor_100k_27/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 0.68317
-merge "pfet_05v0_B5NW4X_1/a_2060_n210#" "pfet_05v0_B5NW4X_1/a_1560_n210#" -12503.8 0 0 0 0 0 0 0 0 0 0 0 0 -168000 -10400 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -10500 -2104 0 0 0 0 0 0 0 0
-merge "pfet_05v0_B5NW4X_1/a_1560_n210#" "pfet_05v0_B5NW4X_1/a_1060_n210#"
-merge "pfet_05v0_B5NW4X_1/a_1060_n210#" "pfet_05v0_B5NW4X_1/a_550_n210#"
-merge "pfet_05v0_B5NW4X_1/a_550_n210#" "pfet_05v0_B5NW4X_1/a_50_n210#"
-merge "pfet_05v0_B5NW4X_1/a_50_n210#" "pfet_05v0_B5NW4X_1/a_n450_n210#"
-merge "pfet_05v0_B5NW4X_1/a_n450_n210#" "pfet_05v0_B5NW4X_1/a_n950_n210#"
-merge "pfet_05v0_B5NW4X_1/a_n950_n210#" "pfet_05v0_B5NW4X_1/a_n1460_n210#"
-merge "pfet_05v0_B5NW4X_1/a_n1460_n210#" "pfet_05v0_B5NW4X_1/a_n1960_n300#"
-merge "pfet_05v0_B5NW4X_1/a_n1960_n300#" "pfet_05v0_B5NW4X_0/a_2060_n210#"
-merge "pfet_05v0_B5NW4X_0/a_2060_n210#" "pfet_05v0_B5NW4X_0/a_1560_n210#"
-merge "pfet_05v0_B5NW4X_0/a_1560_n210#" "pfet_05v0_B5NW4X_1/a_n2460_n300#"
-merge "pfet_05v0_B5NW4X_1/a_n2460_n300#" "pfet_05v0_B5NW4X_0/a_1060_n210#"
-merge "pfet_05v0_B5NW4X_0/a_1060_n210#" "pfet_05v0_B5NW4X_0/a_550_n210#"
-merge "pfet_05v0_B5NW4X_0/a_550_n210#" "pfet_05v0_B5NW4X_0/a_50_n210#"
-merge "pfet_05v0_B5NW4X_0/a_50_n210#" "pfet_05v0_B5NW4X_0/a_n450_n210#"
-merge "pfet_05v0_B5NW4X_0/a_n450_n210#" "pfet_05v0_B5NW4X_0/a_n950_n210#"
-merge "pfet_05v0_B5NW4X_0/a_n950_n210#" "pfet_05v0_B5NW4X_0/a_n1460_n210#"
-merge "pfet_05v0_B5NW4X_0/a_n1460_n210#" "pfet_05v0_B5NW4X_0/a_n1960_n300#"
-merge "pfet_05v0_B5NW4X_0/a_n1960_n300#" "pfet_05v0_B5NW4X_0/a_n2460_n300#"
-merge "pfet_05v0_B5NW4X_0/a_n2460_n300#" "pfet_05v0_B5NW4X_2/a_2060_n210#"
-merge "pfet_05v0_B5NW4X_2/a_2060_n210#" "pfet_05v0_B5NW4X_2/a_1960_n170#"
-merge "pfet_05v0_B5NW4X_2/a_1960_n170#" "pfet_05v0_B5NW4X_2/a_950_n170#"
-merge "pfet_05v0_B5NW4X_2/a_950_n170#" "pfet_05v0_B5NW4X_2/a_1560_n210#"
-merge "pfet_05v0_B5NW4X_2/a_1560_n210#" "pfet_05v0_B5NW4X_2/a_1060_n210#"
-merge "pfet_05v0_B5NW4X_2/a_1060_n210#" "pfet_05v0_B5NW4X_2/a_550_n210#"
-merge "pfet_05v0_B5NW4X_2/a_550_n210#" "pfet_05v0_B5NW4X_2/a_n50_n170#"
-merge "pfet_05v0_B5NW4X_2/a_n50_n170#" "pfet_05v0_B5NW4X_2/a_50_n210#"
-merge "pfet_05v0_B5NW4X_2/a_50_n210#" "pfet_05v0_B5NW4X_2/a_n450_n210#"
-merge "pfet_05v0_B5NW4X_2/a_n450_n210#" "pfet_05v0_B5NW4X_2/a_n1060_n170#"
+merge "pfet_05v0_B5NW4X_1/a_2068_n214#" "pfet_05v0_B5NW4X_1/a_1564_n214#" -12544.2 0 0 0 0 0 0 0 0 0 0 0 0 -168000 -10400 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -17388 -2504 0 0 0 0 0 0 0 0
+merge "pfet_05v0_B5NW4X_1/a_1564_n214#" "pfet_05v0_B5NW4X_1/a_1060_n214#"
+merge "pfet_05v0_B5NW4X_1/a_1060_n214#" "pfet_05v0_B5NW4X_1/a_556_n214#"
+merge "pfet_05v0_B5NW4X_1/a_556_n214#" "pfet_05v0_B5NW4X_1/a_52_n214#"
+merge "pfet_05v0_B5NW4X_1/a_52_n214#" "pfet_05v0_B5NW4X_1/a_n452_n214#"
+merge "pfet_05v0_B5NW4X_1/a_n452_n214#" "pfet_05v0_B5NW4X_1/a_n956_n214#"
+merge "pfet_05v0_B5NW4X_1/a_n956_n214#" "pfet_05v0_B5NW4X_1/a_n1460_n214#"
+merge "pfet_05v0_B5NW4X_1/a_n1460_n214#" "pfet_05v0_B5NW4X_1/a_n1964_n214#"
+merge "pfet_05v0_B5NW4X_1/a_n1964_n214#" "pfet_05v0_B5NW4X_0/a_2068_n214#"
+merge "pfet_05v0_B5NW4X_0/a_2068_n214#" "pfet_05v0_B5NW4X_0/a_1564_n214#"
+merge "pfet_05v0_B5NW4X_0/a_1564_n214#" "pfet_05v0_B5NW4X_1/a_n2468_n214#"
+merge "pfet_05v0_B5NW4X_1/a_n2468_n214#" "pfet_05v0_B5NW4X_0/a_1060_n214#"
+merge "pfet_05v0_B5NW4X_0/a_1060_n214#" "pfet_05v0_B5NW4X_0/a_556_n214#"
+merge "pfet_05v0_B5NW4X_0/a_556_n214#" "pfet_05v0_B5NW4X_0/a_52_n214#"
+merge "pfet_05v0_B5NW4X_0/a_52_n214#" "pfet_05v0_B5NW4X_0/a_n452_n214#"
+merge "pfet_05v0_B5NW4X_0/a_n452_n214#" "pfet_05v0_B5NW4X_0/a_n956_n214#"
+merge "pfet_05v0_B5NW4X_0/a_n956_n214#" "pfet_05v0_B5NW4X_0/a_n1460_n214#"
+merge "pfet_05v0_B5NW4X_0/a_n1460_n214#" "pfet_05v0_B5NW4X_0/a_n1964_n214#"
+merge "pfet_05v0_B5NW4X_0/a_n1964_n214#" "pfet_05v0_B5NW4X_0/a_n2468_n214#"
+merge "pfet_05v0_B5NW4X_0/a_n2468_n214#" "pfet_05v0_B5NW4X_2/a_2068_n214#"
+merge "pfet_05v0_B5NW4X_2/a_2068_n214#" "pfet_05v0_B5NW4X_2/a_1964_n170#"
+merge "pfet_05v0_B5NW4X_2/a_1964_n170#" "pfet_05v0_B5NW4X_2/a_956_n170#"
+merge "pfet_05v0_B5NW4X_2/a_956_n170#" "pfet_05v0_B5NW4X_2/a_1564_n214#"
+merge "pfet_05v0_B5NW4X_2/a_1564_n214#" "pfet_05v0_B5NW4X_2/a_1060_n214#"
+merge "pfet_05v0_B5NW4X_2/a_1060_n214#" "pfet_05v0_B5NW4X_2/a_556_n214#"
+merge "pfet_05v0_B5NW4X_2/a_556_n214#" "pfet_05v0_B5NW4X_2/a_n52_n170#"
+merge "pfet_05v0_B5NW4X_2/a_n52_n170#" "pfet_05v0_B5NW4X_2/a_52_n214#"
+merge "pfet_05v0_B5NW4X_2/a_52_n214#" "pfet_05v0_B5NW4X_2/a_n452_n214#"
+merge "pfet_05v0_B5NW4X_2/a_n452_n214#" "pfet_05v0_B5NW4X_2/a_n1060_n170#"
 merge "pfet_05v0_B5NW4X_2/a_n1060_n170#" "m1_29820_2220#"
-merge "m1_29820_2220#" "pfet_05v0_B5NW4X_2/a_n2060_n170#"
-merge "pfet_05v0_B5NW4X_2/a_n2060_n170#" "pfet_05v0_B5NW4X_2/a_n950_n210#"
-merge "pfet_05v0_B5NW4X_2/a_n950_n210#" "pfet_05v0_B5NW4X_2/a_n1460_n210#"
-merge "pfet_05v0_B5NW4X_2/a_n1460_n210#" "pfet_05v0_B5NW4X_2/a_n1960_n300#"
-merge "pfet_05v0_B5NW4X_2/a_n1960_n300#" "pfet_05v0_B5NW4X_2/a_n2460_n300#"
-merge "pfet_05v0_B5NW4X_2/a_n2460_n300#" "PMOS1/a_2060_n210#"
-merge "PMOS1/a_2060_n210#" "PMOS1/a_1560_n210#"
-merge "PMOS1/a_1560_n210#" "PMOS1/a_1960_n170#"
-merge "PMOS1/a_1960_n170#" "PMOS1/a_1060_n210#"
-merge "PMOS1/a_1060_n210#" "PMOS1/a_550_n210#"
-merge "PMOS1/a_550_n210#" "PMOS1/a_50_n210#"
-merge "PMOS1/a_50_n210#" "PMOS1/a_950_n170#"
-merge "PMOS1/a_950_n170#" "PMOS1/a_n450_n210#"
-merge "PMOS1/a_n450_n210#" "PMOS1/a_n950_n210#"
-merge "PMOS1/a_n950_n210#" "PMOS1/a_n50_n170#"
-merge "PMOS1/a_n50_n170#" "PMOS1/a_n1060_n170#"
-merge "PMOS1/a_n1060_n170#" "PMOS1/a_n1460_n210#"
-merge "PMOS1/a_n1460_n210#" "PMOS1/a_n1960_n300#"
-merge "PMOS1/a_n1960_n300#" "PMOS1/a_n2460_n300#"
-merge "PMOS1/a_n2460_n300#" "PMOS1/a_n2060_n170#"
-merge "PMOS1/a_n2060_n170#" "nfet_05v0_SF24D3_3/a_250_n180#"
-merge "nfet_05v0_SF24D3_3/a_250_n180#" "nfet_05v0_SF24D3_3/a_n350_n180#"
-merge "nfet_05v0_SF24D3_3/a_n350_n180#" "nfet_05v0_SF24D3_6/a_250_n180#"
-merge "nfet_05v0_SF24D3_6/a_250_n180#" "nfet_05v0_SF24D3_6/a_n350_n180#"
-merge "nfet_05v0_SF24D3_6/a_n350_n180#" "nfet_05v0_SF24D3_5/a_250_n180#"
-merge "nfet_05v0_SF24D3_5/a_250_n180#" "nfet_05v0_SF24D3_5/a_n350_n180#"
-merge "nfet_05v0_SF24D3_5/a_n350_n180#" "nfet_05v0_SF24D3_0/a_250_n180#"
-merge "nfet_05v0_SF24D3_0/a_250_n180#" "nfet_05v0_SF24D3_0/a_n350_n180#"
-merge "nfet_05v0_SF24D3_0/a_n350_n180#" "a_12320_1819#"
-merge "resistive_divider_3v0_0/VSUBS" "pfet_05v0_RM65KH_1/VSUBS" -9103.74 0 0 0 0 0 0 0 0 0 0 -1733372 -8090 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -3831456 -16380 0 0 0 0 0 0 0 0
+merge "m1_29820_2220#" "pfet_05v0_B5NW4X_2/a_n2068_n170#"
+merge "pfet_05v0_B5NW4X_2/a_n2068_n170#" "pfet_05v0_B5NW4X_2/a_n956_n214#"
+merge "pfet_05v0_B5NW4X_2/a_n956_n214#" "pfet_05v0_B5NW4X_2/a_n1460_n214#"
+merge "pfet_05v0_B5NW4X_2/a_n1460_n214#" "pfet_05v0_B5NW4X_2/a_n1964_n214#"
+merge "pfet_05v0_B5NW4X_2/a_n1964_n214#" "pfet_05v0_B5NW4X_2/a_n2468_n214#"
+merge "pfet_05v0_B5NW4X_2/a_n2468_n214#" "PMOS1/a_2068_n214#"
+merge "PMOS1/a_2068_n214#" "PMOS1/a_1564_n214#"
+merge "PMOS1/a_1564_n214#" "PMOS1/a_1964_n170#"
+merge "PMOS1/a_1964_n170#" "PMOS1/a_1060_n214#"
+merge "PMOS1/a_1060_n214#" "PMOS1/a_556_n214#"
+merge "PMOS1/a_556_n214#" "PMOS1/a_52_n214#"
+merge "PMOS1/a_52_n214#" "PMOS1/a_956_n170#"
+merge "PMOS1/a_956_n170#" "PMOS1/a_n452_n214#"
+merge "PMOS1/a_n452_n214#" "PMOS1/a_n956_n214#"
+merge "PMOS1/a_n956_n214#" "PMOS1/a_n52_n170#"
+merge "PMOS1/a_n52_n170#" "PMOS1/a_n1060_n170#"
+merge "PMOS1/a_n1060_n170#" "PMOS1/a_n1460_n214#"
+merge "PMOS1/a_n1460_n214#" "PMOS1/a_n1964_n214#"
+merge "PMOS1/a_n1964_n214#" "PMOS1/a_n2468_n214#"
+merge "PMOS1/a_n2468_n214#" "PMOS1/a_n2068_n170#"
+merge "PMOS1/a_n2068_n170#" "nfet_05v0_SF24D3_3/a_252_n188#"
+merge "nfet_05v0_SF24D3_3/a_252_n188#" "nfet_05v0_SF24D3_3/a_n356_n188#"
+merge "nfet_05v0_SF24D3_3/a_n356_n188#" "nfet_05v0_SF24D3_6/a_252_n188#"
+merge "nfet_05v0_SF24D3_6/a_252_n188#" "nfet_05v0_SF24D3_6/a_n356_n188#"
+merge "nfet_05v0_SF24D3_6/a_n356_n188#" "nfet_05v0_SF24D3_5/a_252_n188#"
+merge "nfet_05v0_SF24D3_5/a_252_n188#" "nfet_05v0_SF24D3_5/a_n356_n188#"
+merge "nfet_05v0_SF24D3_5/a_n356_n188#" "nfet_05v0_SF24D3_0/a_252_n188#"
+merge "nfet_05v0_SF24D3_0/a_252_n188#" "nfet_05v0_SF24D3_0/a_n356_n188#"
+merge "nfet_05v0_SF24D3_0/a_n356_n188#" "a_12320_1819#"
+merge "resistive_divider_3v0_0/VSUBS" "pfet_05v0_RM65KH_1/VSUBS" -9132.35 0 0 0 0 0 0 0 0 0 0 -1097772 -5290 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2712822 -25411 0 0 0 0 0 0 0 0
 merge "pfet_05v0_RM65KH_1/VSUBS" "pfet_05v0_B5NW4X_2/VSUBS"
 merge "pfet_05v0_B5NW4X_2/VSUBS" "pfet_05v0_B5NW4X_1/VSUBS"
 merge "pfet_05v0_B5NW4X_1/VSUBS" "pfet_05v0_B5NW4X_0/VSUBS"
@@ -1109,158 +854,191 @@ merge "pfet_05v0_RM65KH_0/VSUBS" "nfet_05v0_SF24D3_3/VSUBS"
 merge "nfet_05v0_SF24D3_3/VSUBS" "nfet_05v0_SF24D3_2/VSUBS"
 merge "nfet_05v0_SF24D3_2/VSUBS" "nfet_05v0_SF24D3_1/VSUBS"
 merge "nfet_05v0_SF24D3_1/VSUBS" "nfet_05v0_SF24D3_0/VSUBS"
-merge "nfet_05v0_SF24D3_0/VSUBS" "resistive_divider_1v25_0/ppolyf_u_1k_6p0_45EQGM_1/a_n200_n2120#"
-merge "resistive_divider_1v25_0/ppolyf_u_1k_6p0_45EQGM_1/a_n200_n2120#" "nfet_05v0_MN8BMK_1/a_100_n170#"
-merge "nfet_05v0_MN8BMK_1/a_100_n170#" "nfet_05v0_MN8BMK_1/a_n180_n170#"
-merge "nfet_05v0_MN8BMK_1/a_n180_n170#" "nfet_05v0_SF24D3_7/VSUBS"
+merge "nfet_05v0_SF24D3_0/VSUBS" "resistive_divider_1v25_0/ppolyf_u_1k_6p0_45EQGM_1/a_n200_n2122#"
+merge "resistive_divider_1v25_0/ppolyf_u_1k_6p0_45EQGM_1/a_n200_n2122#" "nfet_05v0_MN8BMK_1/a_100_n176#"
+merge "nfet_05v0_MN8BMK_1/a_100_n176#" "nfet_05v0_MN8BMK_1/a_n188_n176#"
+merge "nfet_05v0_MN8BMK_1/a_n188_n176#" "nfet_05v0_SF24D3_7/VSUBS"
 merge "nfet_05v0_SF24D3_7/VSUBS" "nfet_05v0_SF24D3_6/VSUBS"
 merge "nfet_05v0_SF24D3_6/VSUBS" "nfet_05v0_SF24D3_5/VSUBS"
 merge "nfet_05v0_SF24D3_5/VSUBS" "nfet_05v0_SF24D3_4/VSUBS"
-merge "nfet_05v0_SF24D3_4/VSUBS" "resistive_divider_1v25_0/resistor_10k_16/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#"
-merge "resistive_divider_1v25_0/resistor_10k_16/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" "m1_16810_n1608#"
-merge "m1_16810_n1608#" "nfet_05v0_4EKCKL_0/a_1320_n200#"
-merge "nfet_05v0_4EKCKL_0/a_1320_n200#" "nfet_05v0_MN8BMK_1/VSUBS"
-merge "nfet_05v0_MN8BMK_1/VSUBS" "nfet_05v0_MN8BMK_1/a_n100_n230#"
-merge "nfet_05v0_MN8BMK_1/a_n100_n230#" "nfet_05v0_4EKCKL_0/a_630_n200#"
-merge "nfet_05v0_4EKCKL_0/a_630_n200#" "nfet_05v0_4EKCKL_0/a_n50_n200#"
-merge "nfet_05v0_4EKCKL_0/a_n50_n200#" "nfet_05v0_4EKCKL_0/VSUBS"
+merge "nfet_05v0_SF24D3_4/VSUBS" "resistive_divider_1v25_0/resistor_10k_16/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#"
+merge "resistive_divider_1v25_0/resistor_10k_16/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" "m1_16810_n1608#"
+merge "m1_16810_n1608#" "nfet_05v0_4EKCKL_0/a_1324_n200#"
+merge "nfet_05v0_4EKCKL_0/a_1324_n200#" "nfet_05v0_MN8BMK_1/VSUBS"
+merge "nfet_05v0_MN8BMK_1/VSUBS" "nfet_05v0_MN8BMK_1/a_n100_n232#"
+merge "nfet_05v0_MN8BMK_1/a_n100_n232#" "nfet_05v0_4EKCKL_0/a_636_n200#"
+merge "nfet_05v0_4EKCKL_0/a_636_n200#" "nfet_05v0_4EKCKL_0/a_n52_n200#"
+merge "nfet_05v0_4EKCKL_0/a_n52_n200#" "nfet_05v0_4EKCKL_0/VSUBS"
 merge "nfet_05v0_4EKCKL_0/VSUBS" "nfet_05v0_4EKCKL_0/a_n740_n200#"
-merge "nfet_05v0_4EKCKL_0/a_n740_n200#" "nfet_05v0_4EKCKL_0/a_n1410_n200#"
-merge "nfet_05v0_4EKCKL_0/a_n1410_n200#" "NMOS/a_1320_n200#"
-merge "NMOS/a_1320_n200#" "NMOS/a_630_n200#"
-merge "NMOS/a_630_n200#" "NMOS/a_n50_n200#"
-merge "NMOS/a_n50_n200#" "NMOS/a_n740_n200#"
+merge "nfet_05v0_4EKCKL_0/a_n740_n200#" "nfet_05v0_4EKCKL_0/a_n1412_n200#"
+merge "nfet_05v0_4EKCKL_0/a_n1412_n200#" "NMOS/a_1324_n200#"
+merge "NMOS/a_1324_n200#" "NMOS/a_636_n200#"
+merge "NMOS/a_636_n200#" "NMOS/a_n52_n200#"
+merge "NMOS/a_n52_n200#" "NMOS/a_n740_n200#"
 merge "NMOS/a_n740_n200#" "NMOS/VSUBS"
-merge "NMOS/VSUBS" "NMOS/a_n1410_n200#"
-merge "NMOS/a_n1410_n200#" "nfet_05v0_MN8BMK_0/VSUBS"
-merge "nfet_05v0_MN8BMK_0/VSUBS" "nfet_05v0_MN8BMK_0/a_n100_n230#"
-merge "nfet_05v0_MN8BMK_0/a_n100_n230#" "nfet_05v0_MN8BMK_0/a_100_n170#"
-merge "nfet_05v0_MN8BMK_0/a_100_n170#" "nfet_05v0_MN8BMK_0/a_n180_n170#"
-merge "nfet_05v0_MN8BMK_0/a_n180_n170#" "nmoscap_6p0_3UAEB3_0/VSUBS"
-merge "nmoscap_6p0_3UAEB3_0/VSUBS" "nmoscap_6p0_3UAEB3_1/VSUBS"
+merge "NMOS/VSUBS" "NMOS/a_n1412_n200#"
+merge "NMOS/a_n1412_n200#" "nfet_05v0_MN8BMK_0/VSUBS"
+merge "nfet_05v0_MN8BMK_0/VSUBS" "nfet_05v0_MN8BMK_0/a_n100_n232#"
+merge "nfet_05v0_MN8BMK_0/a_n100_n232#" "nfet_05v0_MN8BMK_0/a_100_n176#"
+merge "nfet_05v0_MN8BMK_0/a_100_n176#" "nfet_05v0_MN8BMK_0/a_n188_n176#"
+merge "nfet_05v0_MN8BMK_0/a_n188_n176#" "nmoscap_6p0_3UAEB3_0/a_n3000_n3068#"
+merge "nmoscap_6p0_3UAEB3_0/a_n3000_n3068#" "nmoscap_6p0_3UAEB3_0/VSUBS"
+merge "nmoscap_6p0_3UAEB3_0/VSUBS" "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#"
+merge "nmoscap_6p0_3UAEB3_1/a_n3000_n3068#" "nmoscap_6p0_3UAEB3_1/VSUBS"
 merge "nmoscap_6p0_3UAEB3_1/VSUBS" "resistive_divider_1v25_0/VSUBS"
 merge "resistive_divider_1v25_0/VSUBS" "resistive_divider_3v0_1/VSUBS"
 merge "resistive_divider_3v0_1/VSUBS" "GND"
-merge "pfet_05v0_B5NW4X_1/a_1960_n170#" "pfet_05v0_B5NW4X_1/a_950_n170#" -6936.17 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -578760 -8324 0 0 0 0 0 0 0 0
-merge "pfet_05v0_B5NW4X_1/a_950_n170#" "pfet_05v0_B5NW4X_1/a_n50_n170#"
-merge "pfet_05v0_B5NW4X_1/a_n50_n170#" "pfet_05v0_B5NW4X_1/a_n1060_n170#"
-merge "pfet_05v0_B5NW4X_1/a_n1060_n170#" "pfet_05v0_B5NW4X_1/a_n2060_n170#"
-merge "pfet_05v0_B5NW4X_1/a_n2060_n170#" "pfet_05v0_B5NW4X_0/a_1960_n170#"
-merge "pfet_05v0_B5NW4X_0/a_1960_n170#" "pfet_05v0_B5NW4X_0/a_950_n170#"
-merge "pfet_05v0_B5NW4X_0/a_950_n170#" "pfet_05v0_B5NW4X_0/a_n50_n170#"
-merge "pfet_05v0_B5NW4X_0/a_n50_n170#" "pfet_05v0_B5NW4X_0/a_n1060_n170#"
-merge "pfet_05v0_B5NW4X_0/a_n1060_n170#" "pfet_05v0_B5NW4X_0/a_n2060_n170#"
-merge "pfet_05v0_B5NW4X_0/a_n2060_n170#" "nfet_05v0_SF24D3_7/a_250_n180#"
-merge "nfet_05v0_SF24D3_7/a_250_n180#" "nfet_05v0_SF24D3_7/a_n350_n180#"
-merge "nfet_05v0_SF24D3_7/a_n350_n180#" "nfet_05v0_SF24D3_2/a_250_n180#"
-merge "nfet_05v0_SF24D3_2/a_250_n180#" "nfet_05v0_SF24D3_2/a_n350_n180#"
-merge "nfet_05v0_SF24D3_2/a_n350_n180#" "nfet_05v0_SF24D3_1/a_250_n180#"
-merge "nfet_05v0_SF24D3_1/a_250_n180#" "nfet_05v0_SF24D3_1/a_n350_n180#"
-merge "nfet_05v0_SF24D3_1/a_n350_n180#" "nfet_05v0_SF24D3_4/a_250_n180#"
-merge "nfet_05v0_SF24D3_4/a_250_n180#" "nfet_05v0_SF24D3_4/a_n350_n180#"
-merge "nfet_05v0_SF24D3_4/a_n350_n180#" "Vout"
-merge "nfet_05v0_SF24D3_3/a_550_n180#" "nfet_05v0_SF24D3_3/a_n50_n180#" -3658.61 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -16460 -3028 0 0 0 0 0 0 0 0
-merge "nfet_05v0_SF24D3_3/a_n50_n180#" "nfet_05v0_SF24D3_3/a_n640_n180#"
-merge "nfet_05v0_SF24D3_3/a_n640_n180#" "nfet_05v0_SF24D3_2/a_550_n180#"
-merge "nfet_05v0_SF24D3_2/a_550_n180#" "nfet_05v0_SF24D3_2/a_n50_n180#"
-merge "nfet_05v0_SF24D3_2/a_n50_n180#" "nfet_05v0_SF24D3_2/a_n640_n180#"
-merge "nfet_05v0_SF24D3_2/a_n640_n180#" "nfet_05v0_SF24D3_1/a_550_n180#"
-merge "nfet_05v0_SF24D3_1/a_550_n180#" "nfet_05v0_SF24D3_1/a_n50_n180#"
-merge "nfet_05v0_SF24D3_1/a_n50_n180#" "nfet_05v0_SF24D3_0/a_550_n180#"
-merge "nfet_05v0_SF24D3_0/a_550_n180#" "nfet_05v0_SF24D3_0/a_n50_n180#"
-merge "nfet_05v0_SF24D3_0/a_n50_n180#" "nfet_05v0_SF24D3_1/a_n640_n180#"
-merge "nfet_05v0_SF24D3_1/a_n640_n180#" "nfet_05v0_SF24D3_0/a_n640_n180#"
-merge "nfet_05v0_SF24D3_0/a_n640_n180#" "nfet_05v0_SF24D3_7/a_550_n180#"
-merge "nfet_05v0_SF24D3_7/a_550_n180#" "nfet_05v0_SF24D3_7/a_n50_n180#"
-merge "nfet_05v0_SF24D3_7/a_n50_n180#" "nfet_05v0_SF24D3_7/a_n640_n180#"
-merge "nfet_05v0_SF24D3_7/a_n640_n180#" "nfet_05v0_4EKCKL_0/a_290_n200#"
-merge "nfet_05v0_4EKCKL_0/a_290_n200#" "nfet_05v0_SF24D3_6/a_550_n180#"
-merge "nfet_05v0_SF24D3_6/a_550_n180#" "nfet_05v0_SF24D3_6/a_n50_n180#"
-merge "nfet_05v0_SF24D3_6/a_n50_n180#" "nfet_05v0_SF24D3_6/a_n640_n180#"
-merge "nfet_05v0_SF24D3_6/a_n640_n180#" "nfet_05v0_SF24D3_5/a_550_n180#"
-merge "nfet_05v0_SF24D3_5/a_550_n180#" "nfet_05v0_SF24D3_5/a_n50_n180#"
-merge "nfet_05v0_SF24D3_5/a_n50_n180#" "nfet_05v0_SF24D3_5/a_n640_n180#"
-merge "nfet_05v0_SF24D3_5/a_n640_n180#" "nfet_05v0_SF24D3_4/a_550_n180#"
-merge "nfet_05v0_SF24D3_4/a_550_n180#" "nfet_05v0_SF24D3_4/a_n50_n180#"
-merge "nfet_05v0_SF24D3_4/a_n50_n180#" "nfet_05v0_SF24D3_4/a_n640_n180#"
-merge "nfet_05v0_SF24D3_4/a_n640_n180#" "m1_16820_n1480#"
-merge "resistive_divider_3v0_0/resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_0/m1_n1661_30377#" -27743.5 -859588 -12720 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -11227996 -76744 0 0 0 0 0 0 0 0
-merge "resistive_divider_3v0_0/m1_n1661_30377#" "pfet_05v0_RM65KH_1/w_n270_n320#"
-merge "pfet_05v0_RM65KH_1/w_n270_n320#" "pfet_05v0_B5NW4X_2/w_n2880_n620#"
-merge "pfet_05v0_B5NW4X_2/w_n2880_n620#" "w_33480_2838#"
-merge "w_33480_2838#" "pfet_05v0_B5NW4X_0/w_n2880_n620#"
-merge "pfet_05v0_B5NW4X_0/w_n2880_n620#" "pfet_05v0_B5NW4X_1/w_n2880_n620#"
-merge "pfet_05v0_B5NW4X_1/w_n2880_n620#" "PMOS1/w_n2880_n620#"
-merge "PMOS1/w_n2880_n620#" "pfet_05v0_RM65KH_0/w_n270_n320#"
-merge "pfet_05v0_RM65KH_0/w_n270_n320#" "w_10980_1480#"
-merge "w_10980_1480#" "pfet_05v0_RM65KH_1/a_n100_n200#"
-merge "pfet_05v0_RM65KH_1/a_n100_n200#" "pfet_05v0_RM65KH_1/a_100_n150#"
-merge "pfet_05v0_RM65KH_1/a_100_n150#" "pfet_05v0_RM65KH_1/a_n180_n150#"
-merge "pfet_05v0_RM65KH_1/a_n180_n150#" "pfet_05v0_RM65KH_0/a_n100_n200#"
-merge "pfet_05v0_RM65KH_0/a_n100_n200#" "pfet_05v0_RM65KH_0/a_100_n150#"
-merge "pfet_05v0_RM65KH_0/a_100_n150#" "pfet_05v0_RM65KH_0/a_n180_n150#"
-merge "pfet_05v0_RM65KH_0/a_n180_n150#" "resistive_divider_1v25_0/m1_n1090_8367#"
+merge "resistive_divider_3v0_0/resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_0/m1_n1661_30377#" -26568.2 -1138520 -15482 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -6297928 -39100 0 0 0 0 0 0 0 0
+merge "resistive_divider_3v0_0/m1_n1661_30377#" "pfet_05v0_RM65KH_1/w_n308_n329#"
+merge "pfet_05v0_RM65KH_1/w_n308_n329#" "pfet_05v0_B5NW4X_2/w_n2882_n620#"
+merge "pfet_05v0_B5NW4X_2/w_n2882_n620#" "w_33480_2838#"
+merge "w_33480_2838#" "pfet_05v0_B5NW4X_0/w_n2882_n620#"
+merge "pfet_05v0_B5NW4X_0/w_n2882_n620#" "pfet_05v0_B5NW4X_1/w_n2882_n620#"
+merge "pfet_05v0_B5NW4X_1/w_n2882_n620#" "PMOS1/w_n2882_n620#"
+merge "PMOS1/w_n2882_n620#" "pfet_05v0_RM65KH_0/w_n308_n329#"
+merge "pfet_05v0_RM65KH_0/w_n308_n329#" "w_10980_1480#"
+merge "w_10980_1480#" "pfet_05v0_RM65KH_1/a_n100_n207#"
+merge "pfet_05v0_RM65KH_1/a_n100_n207#" "pfet_05v0_RM65KH_1/a_100_n151#"
+merge "pfet_05v0_RM65KH_1/a_100_n151#" "pfet_05v0_RM65KH_1/a_n188_n151#"
+merge "pfet_05v0_RM65KH_1/a_n188_n151#" "pfet_05v0_B5NW4X_2/a_2468_n170#"
+merge "pfet_05v0_B5NW4X_2/a_2468_n170#" "pfet_05v0_B5NW4X_2/a_1460_n170#"
+merge "pfet_05v0_B5NW4X_2/a_1460_n170#" "pfet_05v0_B5NW4X_2/a_452_n170#"
+merge "pfet_05v0_B5NW4X_2/a_452_n170#" "pfet_05v0_B5NW4X_2/a_n556_n170#"
+merge "pfet_05v0_B5NW4X_2/a_n556_n170#" "pfet_05v0_B5NW4X_2/a_n1564_n170#"
+merge "pfet_05v0_B5NW4X_2/a_n1564_n170#" "pfet_05v0_B5NW4X_2/a_n2556_n170#"
+merge "pfet_05v0_B5NW4X_2/a_n2556_n170#" "pfet_05v0_B5NW4X_1/a_2468_n170#"
+merge "pfet_05v0_B5NW4X_1/a_2468_n170#" "pfet_05v0_B5NW4X_1/a_1460_n170#"
+merge "pfet_05v0_B5NW4X_1/a_1460_n170#" "pfet_05v0_B5NW4X_1/a_452_n170#"
+merge "pfet_05v0_B5NW4X_1/a_452_n170#" "pfet_05v0_B5NW4X_1/a_n556_n170#"
+merge "pfet_05v0_B5NW4X_1/a_n556_n170#" "pfet_05v0_B5NW4X_1/a_n1564_n170#"
+merge "pfet_05v0_B5NW4X_1/a_n1564_n170#" "pfet_05v0_B5NW4X_0/a_2468_n170#"
+merge "pfet_05v0_B5NW4X_0/a_2468_n170#" "pfet_05v0_B5NW4X_1/a_n2556_n170#"
+merge "pfet_05v0_B5NW4X_1/a_n2556_n170#" "pfet_05v0_B5NW4X_0/a_1460_n170#"
+merge "pfet_05v0_B5NW4X_0/a_1460_n170#" "pfet_05v0_B5NW4X_0/a_452_n170#"
+merge "pfet_05v0_B5NW4X_0/a_452_n170#" "pfet_05v0_B5NW4X_0/a_n556_n170#"
+merge "pfet_05v0_B5NW4X_0/a_n556_n170#" "pfet_05v0_B5NW4X_0/a_n1564_n170#"
+merge "pfet_05v0_B5NW4X_0/a_n1564_n170#" "pfet_05v0_B5NW4X_0/a_n2556_n170#"
+merge "pfet_05v0_B5NW4X_0/a_n2556_n170#" "PMOS1/a_2468_n170#"
+merge "PMOS1/a_2468_n170#" "PMOS1/a_1460_n170#"
+merge "PMOS1/a_1460_n170#" "PMOS1/a_452_n170#"
+merge "PMOS1/a_452_n170#" "PMOS1/a_n556_n170#"
+merge "PMOS1/a_n556_n170#" "PMOS1/a_n1564_n170#"
+merge "PMOS1/a_n1564_n170#" "PMOS1/a_n2556_n170#"
+merge "PMOS1/a_n2556_n170#" "pfet_05v0_RM65KH_0/a_n100_n207#"
+merge "pfet_05v0_RM65KH_0/a_n100_n207#" "pfet_05v0_RM65KH_0/a_100_n151#"
+merge "pfet_05v0_RM65KH_0/a_100_n151#" "pfet_05v0_RM65KH_0/a_n188_n151#"
+merge "pfet_05v0_RM65KH_0/a_n188_n151#" "resistive_divider_1v25_0/m1_n1090_8367#"
 merge "resistive_divider_1v25_0/m1_n1090_8367#" "nmoscap_6p0_3UAEB3_0/w_n3120_n3100#"
 merge "nmoscap_6p0_3UAEB3_0/w_n3120_n3100#" "resistive_divider_3v0_1/m1_n1661_30377#"
 merge "resistive_divider_3v0_1/m1_n1661_30377#" "resistive_divider_3v0_1/resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#"
 merge "resistive_divider_3v0_1/resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "VDD"
-merge "nfet_05v0_4EKCKL_0/a_1080_n240#" "nfet_05v0_4EKCKL_0/a_740_n240#" -18548.2 0 0 0 0 0 0 0 0 0 0 0 0 -57600 -3840 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -8274975 -27841 0 0 0 0 0 0 0 0
-merge "nfet_05v0_4EKCKL_0/a_740_n240#" "nfet_05v0_4EKCKL_0/a_390_n240#"
-merge "nfet_05v0_4EKCKL_0/a_390_n240#" "nfet_05v0_4EKCKL_0/a_50_n240#"
-merge "nfet_05v0_4EKCKL_0/a_50_n240#" "nfet_05v0_4EKCKL_0/a_n290_n240#"
-merge "nfet_05v0_4EKCKL_0/a_n290_n240#" "nfet_05v0_4EKCKL_0/a_n630_n240#"
-merge "nfet_05v0_4EKCKL_0/a_n630_n240#" "nfet_05v0_4EKCKL_0/a_n980_n240#"
-merge "nfet_05v0_4EKCKL_0/a_n980_n240#" "nfet_05v0_4EKCKL_0/a_n1320_n240#"
-merge "nfet_05v0_4EKCKL_0/a_n1320_n240#" "NMOS/a_1080_n240#"
-merge "NMOS/a_1080_n240#" "NMOS/a_740_n240#"
-merge "NMOS/a_740_n240#" "NMOS/a_390_n240#"
-merge "NMOS/a_390_n240#" "NMOS/a_50_n240#"
-merge "NMOS/a_50_n240#" "NMOS/a_n290_n240#"
-merge "NMOS/a_n290_n240#" "NMOS/a_n630_n240#"
-merge "NMOS/a_n630_n240#" "NMOS/a_n980_n240#"
-merge "NMOS/a_n980_n240#" "NMOS/a_n1320_n240#"
-merge "NMOS/a_n1320_n240#" "resistive_divider_1v25_0/resistor_10k_19/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#"
-merge "resistive_divider_1v25_0/resistor_10k_19/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" "resistive_divider_1v25_0/resistor_10k_20/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#"
-merge "resistive_divider_1v25_0/resistor_10k_20/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2120#" "resistive_divider_1v25_0/m1_8789_4393#"
+merge "nfet_05v0_SF24D3_3/a_556_n188#" "nfet_05v0_SF24D3_3/a_n52_n188#" -3864.03 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -25530 -4054 0 0 0 0 0 0 0 0
+merge "nfet_05v0_SF24D3_3/a_n52_n188#" "nfet_05v0_SF24D3_3/a_n644_n188#"
+merge "nfet_05v0_SF24D3_3/a_n644_n188#" "nfet_05v0_SF24D3_2/a_556_n188#"
+merge "nfet_05v0_SF24D3_2/a_556_n188#" "nfet_05v0_SF24D3_2/a_n52_n188#"
+merge "nfet_05v0_SF24D3_2/a_n52_n188#" "nfet_05v0_SF24D3_2/a_n644_n188#"
+merge "nfet_05v0_SF24D3_2/a_n644_n188#" "nfet_05v0_SF24D3_1/a_556_n188#"
+merge "nfet_05v0_SF24D3_1/a_556_n188#" "nfet_05v0_SF24D3_1/a_n52_n188#"
+merge "nfet_05v0_SF24D3_1/a_n52_n188#" "nfet_05v0_SF24D3_0/a_556_n188#"
+merge "nfet_05v0_SF24D3_0/a_556_n188#" "nfet_05v0_SF24D3_0/a_n52_n188#"
+merge "nfet_05v0_SF24D3_0/a_n52_n188#" "nfet_05v0_SF24D3_1/a_n644_n188#"
+merge "nfet_05v0_SF24D3_1/a_n644_n188#" "nfet_05v0_SF24D3_0/a_n644_n188#"
+merge "nfet_05v0_SF24D3_0/a_n644_n188#" "nfet_05v0_SF24D3_7/a_556_n188#"
+merge "nfet_05v0_SF24D3_7/a_556_n188#" "nfet_05v0_SF24D3_7/a_n52_n188#"
+merge "nfet_05v0_SF24D3_7/a_n52_n188#" "nfet_05v0_SF24D3_7/a_n644_n188#"
+merge "nfet_05v0_SF24D3_7/a_n644_n188#" "nfet_05v0_4EKCKL_0/a_980_n200#"
+merge "nfet_05v0_4EKCKL_0/a_980_n200#" "nfet_05v0_4EKCKL_0/a_292_n200#"
+merge "nfet_05v0_4EKCKL_0/a_292_n200#" "nfet_05v0_SF24D3_6/a_556_n188#"
+merge "nfet_05v0_SF24D3_6/a_556_n188#" "nfet_05v0_SF24D3_6/a_n52_n188#"
+merge "nfet_05v0_SF24D3_6/a_n52_n188#" "nfet_05v0_SF24D3_6/a_n644_n188#"
+merge "nfet_05v0_SF24D3_6/a_n644_n188#" "nfet_05v0_4EKCKL_0/a_n396_n200#"
+merge "nfet_05v0_4EKCKL_0/a_n396_n200#" "nfet_05v0_4EKCKL_0/a_n1084_n200#"
+merge "nfet_05v0_4EKCKL_0/a_n1084_n200#" "nfet_05v0_SF24D3_5/a_556_n188#"
+merge "nfet_05v0_SF24D3_5/a_556_n188#" "nfet_05v0_SF24D3_5/a_n52_n188#"
+merge "nfet_05v0_SF24D3_5/a_n52_n188#" "nfet_05v0_SF24D3_5/a_n644_n188#"
+merge "nfet_05v0_SF24D3_5/a_n644_n188#" "NMOS/a_980_n200#"
+merge "NMOS/a_980_n200#" "NMOS/a_292_n200#"
+merge "NMOS/a_292_n200#" "nfet_05v0_SF24D3_4/a_556_n188#"
+merge "nfet_05v0_SF24D3_4/a_556_n188#" "nfet_05v0_SF24D3_4/a_n52_n188#"
+merge "nfet_05v0_SF24D3_4/a_n52_n188#" "NMOS/a_n396_n200#"
+merge "NMOS/a_n396_n200#" "NMOS/a_n1084_n200#"
+merge "NMOS/a_n1084_n200#" "nfet_05v0_SF24D3_4/a_n644_n188#"
+merge "nfet_05v0_SF24D3_4/a_n644_n188#" "m1_16820_n1480#"
+merge "resistive_divider_3v0_0/m1_n1660_13170#" "nfet_05v0_SF24D3_3/a_356_n232#" -10969 0 0 0 0 0 0 0 0 0 0 0 0 -57600 -3840 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -5236020 -16181 -660660 -3278 -2574761 -7780 0 0 0 0
+merge "nfet_05v0_SF24D3_3/a_356_n232#" "nfet_05v0_SF24D3_3/a_52_n232#"
+merge "nfet_05v0_SF24D3_3/a_52_n232#" "nfet_05v0_SF24D3_3/a_n252_n232#"
+merge "nfet_05v0_SF24D3_3/a_n252_n232#" "nfet_05v0_SF24D3_3/a_n556_n232#"
+merge "nfet_05v0_SF24D3_3/a_n556_n232#" "nfet_05v0_SF24D3_0/a_356_n232#"
+merge "nfet_05v0_SF24D3_0/a_356_n232#" "nfet_05v0_SF24D3_0/a_52_n232#"
+merge "nfet_05v0_SF24D3_0/a_52_n232#" "nfet_05v0_SF24D3_0/a_n252_n232#"
+merge "nfet_05v0_SF24D3_0/a_n252_n232#" "nfet_05v0_SF24D3_0/a_n556_n232#"
+merge "nfet_05v0_SF24D3_0/a_n556_n232#" "nfet_05v0_SF24D3_6/a_356_n232#"
+merge "nfet_05v0_SF24D3_6/a_356_n232#" "nfet_05v0_SF24D3_6/a_52_n232#"
+merge "nfet_05v0_SF24D3_6/a_52_n232#" "nfet_05v0_SF24D3_6/a_n252_n232#"
+merge "nfet_05v0_SF24D3_6/a_n252_n232#" "nfet_05v0_SF24D3_6/a_n556_n232#"
+merge "nfet_05v0_SF24D3_6/a_n556_n232#" "nfet_05v0_SF24D3_5/a_356_n232#"
+merge "nfet_05v0_SF24D3_5/a_356_n232#" "nfet_05v0_SF24D3_5/a_52_n232#"
+merge "nfet_05v0_SF24D3_5/a_52_n232#" "nfet_05v0_SF24D3_5/a_n252_n232#"
+merge "nfet_05v0_SF24D3_5/a_n252_n232#" "nfet_05v0_SF24D3_5/a_n556_n232#"
+merge "nfet_05v0_SF24D3_5/a_n556_n232#" "Vin+"
+merge "pfet_05v0_B5NW4X_1/a_1964_n170#" "pfet_05v0_B5NW4X_1/a_956_n170#" -6982.11 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -585164 -8716 0 0 0 0 0 0 0 0
+merge "pfet_05v0_B5NW4X_1/a_956_n170#" "pfet_05v0_B5NW4X_1/a_n52_n170#"
+merge "pfet_05v0_B5NW4X_1/a_n52_n170#" "pfet_05v0_B5NW4X_1/a_n1060_n170#"
+merge "pfet_05v0_B5NW4X_1/a_n1060_n170#" "pfet_05v0_B5NW4X_1/a_n2068_n170#"
+merge "pfet_05v0_B5NW4X_1/a_n2068_n170#" "pfet_05v0_B5NW4X_0/a_1964_n170#"
+merge "pfet_05v0_B5NW4X_0/a_1964_n170#" "pfet_05v0_B5NW4X_0/a_956_n170#"
+merge "pfet_05v0_B5NW4X_0/a_956_n170#" "pfet_05v0_B5NW4X_0/a_n52_n170#"
+merge "pfet_05v0_B5NW4X_0/a_n52_n170#" "pfet_05v0_B5NW4X_0/a_n1060_n170#"
+merge "pfet_05v0_B5NW4X_0/a_n1060_n170#" "pfet_05v0_B5NW4X_0/a_n2068_n170#"
+merge "pfet_05v0_B5NW4X_0/a_n2068_n170#" "nfet_05v0_SF24D3_7/a_252_n188#"
+merge "nfet_05v0_SF24D3_7/a_252_n188#" "nfet_05v0_SF24D3_7/a_n356_n188#"
+merge "nfet_05v0_SF24D3_7/a_n356_n188#" "nfet_05v0_SF24D3_2/a_252_n188#"
+merge "nfet_05v0_SF24D3_2/a_252_n188#" "nfet_05v0_SF24D3_2/a_n356_n188#"
+merge "nfet_05v0_SF24D3_2/a_n356_n188#" "nfet_05v0_SF24D3_1/a_252_n188#"
+merge "nfet_05v0_SF24D3_1/a_252_n188#" "nfet_05v0_SF24D3_1/a_n356_n188#"
+merge "nfet_05v0_SF24D3_1/a_n356_n188#" "nfet_05v0_SF24D3_4/a_252_n188#"
+merge "nfet_05v0_SF24D3_4/a_252_n188#" "nfet_05v0_SF24D3_4/a_n356_n188#"
+merge "nfet_05v0_SF24D3_4/a_n356_n188#" "Vout"
+merge "nfet_05v0_SF24D3_2/a_356_n232#" "nfet_05v0_SF24D3_2/a_52_n232#" -9142.57 0 0 0 0 0 0 0 0 0 0 0 0 -62400 -4000 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -422550 -4206 -4966368 -24364 0 0 0 0 0 0
+merge "nfet_05v0_SF24D3_2/a_52_n232#" "nfet_05v0_SF24D3_2/a_n252_n232#"
+merge "nfet_05v0_SF24D3_2/a_n252_n232#" "nfet_05v0_SF24D3_2/a_n556_n232#"
+merge "nfet_05v0_SF24D3_2/a_n556_n232#" "nfet_05v0_SF24D3_1/a_356_n232#"
+merge "nfet_05v0_SF24D3_1/a_356_n232#" "nfet_05v0_SF24D3_1/a_52_n232#"
+merge "nfet_05v0_SF24D3_1/a_52_n232#" "nfet_05v0_SF24D3_1/a_n252_n232#"
+merge "nfet_05v0_SF24D3_1/a_n252_n232#" "nfet_05v0_SF24D3_1/a_n556_n232#"
+merge "nfet_05v0_SF24D3_1/a_n556_n232#" "nfet_05v0_SF24D3_7/a_356_n232#"
+merge "nfet_05v0_SF24D3_7/a_356_n232#" "nfet_05v0_SF24D3_7/a_52_n232#"
+merge "nfet_05v0_SF24D3_7/a_52_n232#" "nfet_05v0_SF24D3_7/a_n252_n232#"
+merge "nfet_05v0_SF24D3_7/a_n252_n232#" "nfet_05v0_SF24D3_7/a_n556_n232#"
+merge "nfet_05v0_SF24D3_7/a_n556_n232#" "nfet_05v0_SF24D3_4/a_356_n232#"
+merge "nfet_05v0_SF24D3_4/a_356_n232#" "nfet_05v0_SF24D3_4/a_52_n232#"
+merge "nfet_05v0_SF24D3_4/a_52_n232#" "nfet_05v0_SF24D3_4/a_n252_n232#"
+merge "nfet_05v0_SF24D3_4/a_n252_n232#" "nfet_05v0_SF24D3_4/a_n556_n232#"
+merge "nfet_05v0_SF24D3_4/a_n556_n232#" "resistive_divider_3v0_1/m1_n1660_13170#"
+merge "resistive_divider_3v0_1/m1_n1660_13170#" "Vin-"
+merge "nfet_05v0_4EKCKL_0/a_1084_n244#" "nfet_05v0_4EKCKL_0/a_740_n244#" -18564 0 0 0 0 0 0 0 0 0 0 0 0 -57600 -3840 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -8263337 -27832 0 0 0 0 0 0 0 0
+merge "nfet_05v0_4EKCKL_0/a_740_n244#" "nfet_05v0_4EKCKL_0/a_396_n244#"
+merge "nfet_05v0_4EKCKL_0/a_396_n244#" "nfet_05v0_4EKCKL_0/a_52_n244#"
+merge "nfet_05v0_4EKCKL_0/a_52_n244#" "nfet_05v0_4EKCKL_0/a_n292_n244#"
+merge "nfet_05v0_4EKCKL_0/a_n292_n244#" "nfet_05v0_4EKCKL_0/a_n636_n244#"
+merge "nfet_05v0_4EKCKL_0/a_n636_n244#" "nfet_05v0_4EKCKL_0/a_n980_n244#"
+merge "nfet_05v0_4EKCKL_0/a_n980_n244#" "nfet_05v0_4EKCKL_0/a_n1324_n244#"
+merge "nfet_05v0_4EKCKL_0/a_n1324_n244#" "NMOS/a_1084_n244#"
+merge "NMOS/a_1084_n244#" "NMOS/a_740_n244#"
+merge "NMOS/a_740_n244#" "NMOS/a_396_n244#"
+merge "NMOS/a_396_n244#" "NMOS/a_52_n244#"
+merge "NMOS/a_52_n244#" "NMOS/a_n292_n244#"
+merge "NMOS/a_n292_n244#" "NMOS/a_n636_n244#"
+merge "NMOS/a_n636_n244#" "NMOS/a_n980_n244#"
+merge "NMOS/a_n980_n244#" "NMOS/a_n1324_n244#"
+merge "NMOS/a_n1324_n244#" "resistive_divider_1v25_0/resistor_10k_19/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#"
+merge "resistive_divider_1v25_0/resistor_10k_19/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" "resistive_divider_1v25_0/resistor_10k_20/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#"
+merge "resistive_divider_1v25_0/resistor_10k_20/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#" "resistive_divider_1v25_0/m1_8789_4393#"
 merge "resistive_divider_1v25_0/m1_8789_4393#" "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#"
 merge "nmoscap_6p0_3UAEB3_1/w_n3120_n3100#" "a_17520_n2180#"
-merge "nfet_05v0_SF24D3_2/a_350_n230#" "nfet_05v0_SF24D3_2/a_50_n230#" -9147.05 0 0 0 0 0 0 0 0 0 0 0 0 -62400 -4000 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -422550 -4206 -4966368 -24364 0 0 0 0 0 0
-merge "nfet_05v0_SF24D3_2/a_50_n230#" "nfet_05v0_SF24D3_2/a_n250_n230#"
-merge "nfet_05v0_SF24D3_2/a_n250_n230#" "nfet_05v0_SF24D3_2/a_n550_n230#"
-merge "nfet_05v0_SF24D3_2/a_n550_n230#" "nfet_05v0_SF24D3_1/a_350_n230#"
-merge "nfet_05v0_SF24D3_1/a_350_n230#" "nfet_05v0_SF24D3_1/a_50_n230#"
-merge "nfet_05v0_SF24D3_1/a_50_n230#" "nfet_05v0_SF24D3_1/a_n250_n230#"
-merge "nfet_05v0_SF24D3_1/a_n250_n230#" "nfet_05v0_SF24D3_1/a_n550_n230#"
-merge "nfet_05v0_SF24D3_1/a_n550_n230#" "nfet_05v0_SF24D3_7/a_350_n230#"
-merge "nfet_05v0_SF24D3_7/a_350_n230#" "nfet_05v0_SF24D3_7/a_50_n230#"
-merge "nfet_05v0_SF24D3_7/a_50_n230#" "nfet_05v0_SF24D3_7/a_n250_n230#"
-merge "nfet_05v0_SF24D3_7/a_n250_n230#" "nfet_05v0_SF24D3_7/a_n550_n230#"
-merge "nfet_05v0_SF24D3_7/a_n550_n230#" "nfet_05v0_SF24D3_4/a_350_n230#"
-merge "nfet_05v0_SF24D3_4/a_350_n230#" "nfet_05v0_SF24D3_4/a_50_n230#"
-merge "nfet_05v0_SF24D3_4/a_50_n230#" "nfet_05v0_SF24D3_4/a_n250_n230#"
-merge "nfet_05v0_SF24D3_4/a_n250_n230#" "nfet_05v0_SF24D3_4/a_n550_n230#"
-merge "nfet_05v0_SF24D3_4/a_n550_n230#" "resistive_divider_3v0_1/m1_n1660_13170#"
-merge "resistive_divider_3v0_1/m1_n1660_13170#" "Vin-"
-merge "resistive_divider_3v0_0/m1_n1660_13170#" "nfet_05v0_SF24D3_3/a_350_n230#" -10965.4 0 0 0 0 0 0 0 0 0 0 0 0 -57600 -3840 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -5236020 -16181 -660660 -3278 -2574761 -7780 0 0 0 0
-merge "nfet_05v0_SF24D3_3/a_350_n230#" "nfet_05v0_SF24D3_3/a_50_n230#"
-merge "nfet_05v0_SF24D3_3/a_50_n230#" "nfet_05v0_SF24D3_3/a_n250_n230#"
-merge "nfet_05v0_SF24D3_3/a_n250_n230#" "nfet_05v0_SF24D3_3/a_n550_n230#"
-merge "nfet_05v0_SF24D3_3/a_n550_n230#" "nfet_05v0_SF24D3_0/a_350_n230#"
-merge "nfet_05v0_SF24D3_0/a_350_n230#" "nfet_05v0_SF24D3_0/a_50_n230#"
-merge "nfet_05v0_SF24D3_0/a_50_n230#" "nfet_05v0_SF24D3_0/a_n250_n230#"
-merge "nfet_05v0_SF24D3_0/a_n250_n230#" "nfet_05v0_SF24D3_0/a_n550_n230#"
-merge "nfet_05v0_SF24D3_0/a_n550_n230#" "nfet_05v0_SF24D3_6/a_350_n230#"
-merge "nfet_05v0_SF24D3_6/a_350_n230#" "nfet_05v0_SF24D3_6/a_50_n230#"
-merge "nfet_05v0_SF24D3_6/a_50_n230#" "nfet_05v0_SF24D3_6/a_n250_n230#"
-merge "nfet_05v0_SF24D3_6/a_n250_n230#" "nfet_05v0_SF24D3_6/a_n550_n230#"
-merge "nfet_05v0_SF24D3_6/a_n550_n230#" "nfet_05v0_SF24D3_5/a_350_n230#"
-merge "nfet_05v0_SF24D3_5/a_350_n230#" "nfet_05v0_SF24D3_5/a_50_n230#"
-merge "nfet_05v0_SF24D3_5/a_50_n230#" "nfet_05v0_SF24D3_5/a_n250_n230#"
-merge "nfet_05v0_SF24D3_5/a_n250_n230#" "nfet_05v0_SF24D3_5/a_n550_n230#"
-merge "nfet_05v0_SF24D3_5/a_n550_n230#" "Vin+"
-merge "resistive_divider_3v0_0/resistor_100k_27/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_0/m1_n1662_31384#" -3084.37 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1917370 -9786 0 0 0 0 0 0 0 0
+merge "resistive_divider_3v0_0/resistor_100k_27/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_0/m1_n1662_31384#" -3084.39 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1917370 -9786 0 0 0 0 0 0 0 0
 merge "resistive_divider_3v0_0/m1_n1662_31384#" "resistive_divider_3v0_1/m1_n1662_31384#"
 merge "resistive_divider_3v0_1/m1_n1662_31384#" "resistive_divider_3v0_1/resistor_100k_27/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#"
 merge "resistive_divider_3v0_1/resistor_100k_27/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "m1_3920_n12084#"
-merge "resistive_divider_3v0_0/resistor_100k_39/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/m1_n490_n10971#" -5665.92 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -3574424 -16756 0 0 0 0 0 0 0 0
+merge "resistive_divider_3v0_0/resistor_100k_39/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistive_divider_3v0_1/m1_n490_n10971#" -5669.2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -3574424 -16756 0 0 0 0 0 0 0 0
 merge "resistive_divider_3v0_1/m1_n490_n10971#" "m1_45434_n11958#"

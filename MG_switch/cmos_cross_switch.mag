@@ -1,7 +1,7 @@
 magic
 tech gf180mcuD
 magscale 1 10
-timestamp 1796821036
+timestamp 1797619836
 << metal1 >>
 rect -5683 4303 4744 4906
 rect -5683 -500 -4903 4303
@@ -91,19 +91,19 @@ rect -4771 -4135 2170 -3879
 rect 2437 -4135 2513 -3879
 rect -4771 -4162 2513 -4135
 use cmos_neg_switch  cmos_neg_switch_0
-timestamp 1788807713
+timestamp 1797619657
 transform 0 1 540 -1 0 1140
 box -2381 -540 1140 2729
 use cmos_neg_switch  cmos_neg_switch_1
-timestamp 1788807713
+timestamp 1797619657
 transform 0 -1 -1408 1 0 -1298
 box -2381 -540 1140 2729
 use cmos_switch  cmos_switch_0
-timestamp 1788111427
+timestamp 1797619657
 transform 1 0 -1723 0 1 726
 box -2381 -726 1110 2729
 use cmos_switch  cmos_switch_1
-timestamp 1788111427
+timestamp 1797619657
 transform -1 0 863 0 -1 -928
 box -2381 -726 1110 2729
 << labels >>

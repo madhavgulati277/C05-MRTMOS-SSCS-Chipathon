@@ -1,0 +1,34 @@
+
+Magic 8.3 revision 703 - Compiled on Sun Nov 15 19:08:57 UTC 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology gf180mcuD ...
+10 Magic internal units = 1 Lambda
+Input style import: scaleFactor=10, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    obsactive mvobsactive filldiff fillpoly m1hole obsm1 fillm1 obsv1 m2hole obsm2 fillm2 obsv2 m3hole obsm3 fillm3 m4hole obsm4 fillm4 m5hole obsm5 fillm5 glass fillblock lvstext obscomment 
+Scaled tech values by 10 / 1 to match internal grid scaling
+Loading gf180mcuD Device Generator Menu ...
+Loading "../finalcheck.tcl" from command line.
+Cell RN_Gm2_Layout_pre_drc_post_lvs read from current working directory
+Technology gf180mcuD with scale 1 10
+DRC style is now "drc(full)"
+Loading DRC CIF style.
+Total DRC errors found: 0
+No errors found.
+There are no errors in RN_Gm2_Layout_pre_drc_post_lvs.
+No errors found.
+
+Whole-cell box -45255 -25760 52251 28589
+Hierarchy error count 0
+No errors found.
+All locations 
+Expanded hierarchy error count 0
+No errors found.
+Expanded locations 

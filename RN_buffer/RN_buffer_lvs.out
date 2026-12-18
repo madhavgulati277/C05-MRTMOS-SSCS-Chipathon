@@ -40,12 +40,6 @@ Circuit 1: cap_nmos_06v0_b                 |Circuit 2: cap_nmos_06v0_b
 ---------------------------------------------------------------------------------------
 Cell pin lists are equivalent.
 Device classes cap_nmos_06v0_b and cap_nmos_06v0_b are equivalent.
-Flattening unmatched subcell RN_buffer_ppolyf_u_1k_6p0_XM9FDM in circuit RN_buffer (0)(26 instances)
-Flattening unmatched subcell RN_buffer_pfet_05v0_V5ACYY in circuit RN_buffer (0)(2 instances)
-Flattening unmatched subcell RN_buffer_pfet_05v0_FFMYWC in circuit RN_buffer (0)(2 instances)
-Flattening unmatched subcell RN_buffer_pfet_05v0_KAFUQX in circuit RN_buffer (0)(2 instances)
-Flattening unmatched subcell RN_buffer_pfet_05v0_Z5N35L in circuit RN_buffer (0)(2 instances)
-Flattening unmatched subcell RN_buffer_nmoscap_6p0_SBPANC in circuit RN_buffer (0)(2 instances)
 
 Class RN_buffer (0):  Merged 32 parallel devices.
 Class RN_buffer (0):  Merged 16 series devices.
@@ -68,10 +62,10 @@ Netlists match with 1 symmetry.
 Subcircuit pins:
 Circuit 1: RN_buffer                       |Circuit 2: RN_buffer                       
 -------------------------------------------|-------------------------------------------
-Vin                                        |Vin                                        
-Vout                                       |Vout                                       
 Vdd                                        |Vdd                                        
+Vout                                       |Vout                                       
 GND                                        |GND                                        
+Vin                                        |Vin                                        
 ---------------------------------------------------------------------------------------
 Cell pin lists are equivalent.
 Device classes RN_buffer and RN_buffer are equivalent.

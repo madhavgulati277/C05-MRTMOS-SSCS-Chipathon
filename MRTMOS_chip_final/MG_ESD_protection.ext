@@ -1,265 +1,34 @@
-timestamp 1795283515
+timestamp 1797619657
 version 8.3
 tech gf180mcuD
 style ngspice()
 scale 1000 1 0.5
 resistclasses 1000000 3250000 6300 7000 6300 7000 7300 1000000 60000 185000 60000 185000 6300 7000 6300 7000 6800 7300 350000 310000 1000000 90 90 90 90 40
-use MG_ESD_protection_diode_pd2nw_06v0_QD74SH diode_pd2nw_06v0_QD74SH_0 1 0 2716 0 1 -5403
-use MG_ESD_protection_diode_pd2nw_06v0_WSMRF6 diode_pd2nw_06v0_WSMRF6_4 -1 0 2658 0 1 -4289
-use MG_ESD_protection_diode_nd2ps_06v0_67PAP3 diode_nd2ps_06v0_67PAP3_0 1 0 9646 0 1 -5523
-use MG_ESD_protection_ppolyf_u_1k_6p0_84E4CZ ppolyf_u_1k_6p0_84E4CZ_0 0 1 7300 -1 0 -4428
-use MG_ESD_protection_diode_pd2nw_06v0_WSMRF6 diode_pd2nw_06v0_WSMRF6_3 -1 0 2638 0 1 -3153
-use MG_ESD_protection_diode_nd2ps_06v0_XZ9LFE diode_nd2ps_06v0_XZ9LFE_3 1 0 8576 0 1 -2361
-use MG_ESD_protection_diode_nd2ps_06v0_XZ9LFE diode_nd2ps_06v0_XZ9LFE_4 1 0 8584 0 1 -3224
-use MG_ESD_protection_diode_pd2nw_06v0_WSMRF6 diode_pd2nw_06v0_WSMRF6_1 -1 0 2623 0 1 -850
-use MG_ESD_protection_diode_pd2nw_06v0_WSMRF6 diode_pd2nw_06v0_WSMRF6_2 -1 0 2624 0 1 -1982
-use MG_ESD_protection_diode_nd2ps_06v0_XZ9LFE diode_nd2ps_06v0_XZ9LFE_2 1 0 8558 0 1 -1450
-use MG_ESD_protection_diode_pd2nw_06v0_WSMRF6 diode_pd2nw_06v0_WSMRF6_0 -1 0 2608 0 1 232
-use MG_ESD_protection_diode_nd2ps_06v0_XZ9LFE diode_nd2ps_06v0_XZ9LFE_0 1 0 8531 0 1 350
-use MG_ESD_protection_diode_nd2ps_06v0_XZ9LFE diode_nd2ps_06v0_XZ9LFE_1 1 0 8540 0 1 -574
+parameters ppolyf_u_1k_6p0 l=r_length w=r_width
+parameters diode_pd2nw_06v0 a=area p=pj
+parameters diode_nd2ps_06v0 a=area p=pj
 port "pin_facing_input" 5 11400 -5710 12270 -4890 m3
 port "external_input_pin" 6 3260 950 6340 1290 m2
 port "Vdd" 1 720 760 1560 930 m2
 port "GND" 4 5170 -6450 6600 -5710 m2
-node "pin_facing_input" 5 5022.64 11400 -5710 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 424900 6800 2746000 15480 2999900 12120 0 0 0 0
-node "m1_3300_n4580#" 1 700.642 3300 -4580 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 316800 4280 0 0 0 0 0 0 0 0
-node "m1_3300_n4160#" 1 579.189 3300 -4160 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 277200 4240 0 0 0 0 0 0 0 0
-node "m1_3280_n3420#" 1 586.771 3280 -3420 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 277200 4240 0 0 0 0 0 0 0 0
-node "m1_3280_n3020#" 2 589.971 3280 -3020 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 242400 4280 0 0 0 0 0 0 0 0
-node "m1_3240_n2240#" 2 586.306 3240 -2240 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 242400 4280 0 0 0 0 0 0 0 0
-node "m1_3240_n1840#" 2 578.694 3240 -1840 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 242400 4280 0 0 0 0 0 0 0 0
-node "m1_3300_n1120#" 1 580.129 3300 -1120 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 268800 4120 0 0 0 0 0 0 0 0
-node "m1_3320_n720#" 1 593.64 3320 -720 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 310400 4200 0 0 0 0 0 0 0 0
-node "m1_3260_n60#" 1 603.974 3260 -60 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 310400 4200 0 0 0 0 0 0 0 0
-node "external_input_pin" 20 15802.8 3260 950 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1844200 40740 26600100 22800 0 0 0 0 0 0
-node "m1_3260_360#" 1 732.549 3260 360 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 310400 4200 0 0 0 0 0 0 0 0
-node "Vdd" 24 12906.6 720 760 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2470600 50940 13384400 17840 0 0 0 0 0 0
-node "GND" 32 27468.7 5170 -6450 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 5465000 81540 21361400 68580 0 0 0 0 0 0
-substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-cap "GND" "external_input_pin" 1807.77
-cap "m1_3300_n4160#" "Vdd" 3.8145
-cap "GND" "m1_3240_n1840#" 4.72086
-cap "m1_3240_n1840#" "external_input_pin" 1552.79
-cap "GND" "Vdd" 3285.65
-cap "m1_3300_n4160#" "m1_3300_n4580#" 35.6506
-cap "m1_3280_n3020#" "m1_3280_n3420#" 35.6506
-cap "m1_3320_n720#" "m1_3300_n1120#" 22.6867
-cap "external_input_pin" "Vdd" 13.7632
-cap "m1_3320_n720#" "m1_3260_n60#" 155.434
-cap "m1_3240_n1840#" "Vdd" 3.92556
-cap "m1_3280_n3020#" "m1_3300_n4160#" 0.818424
-cap "GND" "m1_3300_n4580#" 15.0815
-cap "GND" "m1_3240_n2240#" 4.72086
-cap "m1_3300_n4580#" "external_input_pin" 1576.66
-cap "m1_3240_n2240#" "external_input_pin" 1556.84
-cap "GND" "m1_3280_n3020#" 3.39551
-cap "m1_3280_n3020#" "external_input_pin" 1565.69
-cap "m1_3240_n1840#" "m1_3240_n2240#" 39.0116
-cap "m1_3300_n4580#" "Vdd" 4.23907
-cap "m1_3240_n2240#" "Vdd" 3.97028
-cap "GND" "m1_3300_n1120#" 3.64593
-cap "GND" "m1_3260_n60#" 4.93398
-cap "external_input_pin" "m1_3300_n1120#" 1579.64
-cap "external_input_pin" "m1_3260_n60#" 1635.58
-cap "m1_3280_n3020#" "Vdd" 3.03802
-cap "m1_3240_n1840#" "m1_3300_n1120#" 131.836
-cap "GND" "m1_3260_360#" 4.93398
-cap "GND" "pin_facing_input" 4833.49
-cap "external_input_pin" "m1_3260_360#" 1867.31
-cap "pin_facing_input" "external_input_pin" 336.209
-cap "m1_3300_n1120#" "Vdd" 3.79565
-cap "m1_3260_n60#" "Vdd" 4.92079
-cap "m1_3280_n3020#" "m1_3240_n2240#" 123.406
-cap "m1_3260_360#" "Vdd" 4.92079
-cap "pin_facing_input" "Vdd" 5.01816
-cap "GND" "m1_3320_n720#" 3.846
-cap "m1_3280_n3420#" "m1_3300_n4160#" 134.582
-cap "m1_3320_n720#" "external_input_pin" 1854.8
-cap "pin_facing_input" "m1_3300_n4580#" 64.2203
-cap "m1_3240_n1840#" "m1_3320_n720#" 1.63685
-cap "GND" "m1_3280_n3420#" 3.96143
-cap "m1_3300_n1120#" "m1_3260_n60#" 0.890374
-cap "m1_3280_n3420#" "external_input_pin" 1813.73
-cap "m1_3320_n720#" "Vdd" 4.54968
-cap "GND" "m1_3300_n4160#" 3.64593
-cap "m1_3300_n4160#" "external_input_pin" 1820.83
-cap "m1_3260_n60#" "m1_3260_360#" 29.1686
-cap "m1_3280_n3420#" "Vdd" 3.93062
-cap "diode_pd2nw_06v0_WSMRF6_4/a_n2500_n90#" "diode_pd2nw_06v0_QD74SH_0/a_n1820_n410#" 0.0790746
-cap "diode_pd2nw_06v0_QD74SH_0/w_n1676_n266#" "diode_pd2nw_06v0_QD74SH_0/a_n1820_n410#" 11.9797
-cap "diode_pd2nw_06v0_QD74SH_0/a_n1500_n90#" "diode_pd2nw_06v0_QD74SH_0/a_n1820_n410#" 0.0207895
-cap "diode_pd2nw_06v0_WSMRF6_4/a_n2500_n90#" "diode_pd2nw_06v0_QD74SH_0/a_n1820_n410#" 0.107446
-cap "diode_pd2nw_06v0_QD74SH_0/a_n1500_n90#" "diode_pd2nw_06v0_QD74SH_0/a_n1820_n410#" 1.29686
-cap "diode_pd2nw_06v0_QD74SH_0/w_n1676_n266#" "diode_pd2nw_06v0_WSMRF6_4/a_n2500_n90#" 0.0757935
-cap "diode_pd2nw_06v0_QD74SH_0/w_n1676_n266#" "diode_pd2nw_06v0_QD74SH_0/a_n1820_n410#" 542.62
-cap "diode_pd2nw_06v0_QD74SH_0/a_n1500_n90#" "diode_pd2nw_06v0_QD74SH_0/w_n1676_n266#" 1533.98
-cap "diode_pd2nw_06v0_QD74SH_0/a_n1500_n90#" "diode_pd2nw_06v0_WSMRF6_3/a_n2820_n410#" 24.7781
-cap "diode_pd2nw_06v0_WSMRF6_4/w_n2670_n260#" "diode_pd2nw_06v0_WSMRF6_3/a_n2820_n410#" 415.945
-cap "diode_pd2nw_06v0_WSMRF6_4/a_n2500_n90#" "diode_pd2nw_06v0_WSMRF6_3/a_n2820_n410#" 0.696995
-cap "diode_pd2nw_06v0_QD74SH_0/a_n1500_n90#" "diode_pd2nw_06v0_WSMRF6_4/w_n2670_n260#" 336.924
-cap "diode_pd2nw_06v0_QD74SH_0/a_n1500_n90#" "diode_pd2nw_06v0_WSMRF6_4/a_n2500_n90#" -5.36888
-cap "ppolyf_u_1k_6p0_84E4CZ_0/a_n500_n1120#" "diode_pd2nw_06v0_WSMRF6_3/a_n2820_n410#" -0.597967
-cap "diode_pd2nw_06v0_QD74SH_0/a_n1500_n90#" "ppolyf_u_1k_6p0_84E4CZ_0/a_n500_n1120#" -1.91872
-cap "diode_pd2nw_06v0_QD74SH_0/a_n1500_n90#" "diode_pd2nw_06v0_WSMRF6_3/a_n2820_n410#" 85.3025
-cap "diode_pd2nw_06v0_WSMRF6_4/w_n2670_n260#" "diode_pd2nw_06v0_WSMRF6_3/a_n2820_n410#" 54.026
-cap "diode_pd2nw_06v0_QD74SH_0/a_n1500_n90#" "diode_pd2nw_06v0_WSMRF6_4/w_n2670_n260#" 219.287
-cap "diode_nd2ps_06v0_67PAP3_0/a_n1500_n90#" "ppolyf_u_1k_6p0_84E4CZ_0/a_n710_n1330#" 95.6239
-cap "ppolyf_u_1k_6p0_84E4CZ_0/a_n500_n1120#" "ppolyf_u_1k_6p0_84E4CZ_0/a_n710_n1330#" 11.8855
-cap "diode_nd2ps_06v0_67PAP3_0/a_n1500_n90#" "ppolyf_u_1k_6p0_84E4CZ_0/a_n500_n1120#" 3.42275
-cap "ppolyf_u_1k_6p0_84E4CZ_0/a_n500_1000#" "ppolyf_u_1k_6p0_84E4CZ_0/a_n710_n1330#" 334.93
-cap "ppolyf_u_1k_6p0_84E4CZ_0/a_n500_1000#" "diode_nd2ps_06v0_67PAP3_0/a_n1650_n240#" 408.676
-cap "ppolyf_u_1k_6p0_84E4CZ_0/a_n500_1000#" "pin_facing_input" 22.4063
-cap "ppolyf_u_1k_6p0_84E4CZ_0/a_n500_1000#" "diode_nd2ps_06v0_67PAP3_0/a_n1650_n240#" 1470.07
-cap "pin_facing_input" "diode_nd2ps_06v0_67PAP3_0/a_n1650_n240#" 2.05555
-cap "pin_facing_input" "diode_nd2ps_06v0_67PAP3_0/a_n1500_n90#" 2.51928
-cap "diode_nd2ps_06v0_67PAP3_0/a_n1650_n240#" "diode_nd2ps_06v0_67PAP3_0/a_n1500_n90#" 318.486
-cap "diode_pd2nw_06v0_QD74SH_0/w_n1676_n266#" "diode_pd2nw_06v0_WSMRF6_4/a_n2500_n90#" 304.63
-cap "diode_pd2nw_06v0_WSMRF6_4/a_n2500_n90#" "diode_pd2nw_06v0_WSMRF6_2/a_n2820_n410#" 1.28896
-cap "diode_pd2nw_06v0_QD74SH_0/w_n1676_n266#" "diode_pd2nw_06v0_WSMRF6_2/a_n2820_n410#" 1155.08
-cap "diode_pd2nw_06v0_QD74SH_0/a_n1500_n90#" "diode_pd2nw_06v0_QD74SH_0/w_n1676_n266#" 0.0423156
-cap "diode_pd2nw_06v0_WSMRF6_2/a_n2820_n410#" "diode_pd2nw_06v0_QD74SH_0/w_n1676_n266#" 1917.54
-cap "diode_pd2nw_06v0_WSMRF6_3/a_n2500_n90#" "diode_pd2nw_06v0_QD74SH_0/w_n1676_n266#" 449.184
-cap "diode_pd2nw_06v0_WSMRF6_2/w_n2670_n260#" "diode_pd2nw_06v0_QD74SH_0/a_n1500_n90#" -19.297
-cap "diode_pd2nw_06v0_WSMRF6_3/a_n2500_n90#" "diode_pd2nw_06v0_WSMRF6_2/w_n2670_n260#" -207.945
-cap "diode_pd2nw_06v0_WSMRF6_2/a_n2820_n410#" "diode_pd2nw_06v0_WSMRF6_3/a_n2500_n90#" 431.79
-cap "diode_pd2nw_06v0_WSMRF6_2/a_n2820_n410#" "diode_pd2nw_06v0_WSMRF6_2/w_n2670_n260#" 722.266
-cap "diode_pd2nw_06v0_WSMRF6_2/w_n2670_n260#" "diode_nd2ps_06v0_XZ9LFE_4/a_n2500_n90#" -519.279
-cap "diode_pd2nw_06v0_QD74SH_0/a_n1500_n90#" "diode_pd2nw_06v0_WSMRF6_2/w_n2670_n260#" -21.1562
-cap "diode_nd2ps_06v0_XZ9LFE_4/a_n2500_n90#" "diode_pd2nw_06v0_WSMRF6_2/a_n2820_n410#" 521.529
-cap "diode_pd2nw_06v0_WSMRF6_2/w_n2670_n260#" "diode_pd2nw_06v0_WSMRF6_2/a_n2820_n410#" 969.287
-cap "diode_pd2nw_06v0_QD74SH_0/a_n1500_n90#" "diode_pd2nw_06v0_WSMRF6_2/a_n2820_n410#" 10.6488
-cap "diode_pd2nw_06v0_WSMRF6_4/w_n2670_n260#" "diode_nd2ps_06v0_XZ9LFE_4/a_n2500_n90#" 6.10349
-cap "diode_nd2ps_06v0_67PAP3_0/a_n1500_n90#" "diode_nd2ps_06v0_XZ9LFE_4/a_n2500_n90#" -1.63183
-cap "diode_pd2nw_06v0_WSMRF6_4/w_n2670_n260#" "ppolyf_u_1k_6p0_84E4CZ_0/a_n710_n1330#" 6.65863
-cap "ppolyf_u_1k_6p0_84E4CZ_0/a_n710_n1330#" "diode_nd2ps_06v0_XZ9LFE_4/a_n2500_n90#" 945.651
-cap "ppolyf_u_1k_6p0_84E4CZ_0/a_n710_n1330#" "diode_nd2ps_06v0_67PAP3_0/a_n1500_n90#" 2.33245
-cap "diode_nd2ps_06v0_XZ9LFE_4/a_n2500_n90#" "diode_nd2ps_06v0_XZ9LFE_4/a_n2650_n240#" -0.44127
-cap "ppolyf_u_1k_6p0_84E4CZ_0/a_n500_1000#" "diode_nd2ps_06v0_XZ9LFE_4/a_n2650_n240#" -2.72598
-cap "diode_nd2ps_06v0_XZ9LFE_4/a_n2500_n90#" "ppolyf_u_1k_6p0_84E4CZ_0/a_n500_1000#" 0.588027
-cap "diode_nd2ps_06v0_67PAP3_0/a_n1650_n240#" "ppolyf_u_1k_6p0_84E4CZ_0/a_n500_1000#" 329.983
-cap "ppolyf_u_1k_6p0_84E4CZ_0/a_n500_1000#" "diode_nd2ps_06v0_67PAP3_0/a_n1650_n240#" 0.14249
-cap "diode_pd2nw_06v0_QD74SH_0/w_n1676_n266#" "diode_pd2nw_06v0_WSMRF6_3/a_n2500_n90#" 307.241
-cap "diode_pd2nw_06v0_WSMRF6_1/a_n2820_n410#" "diode_pd2nw_06v0_QD74SH_0/w_n1676_n266#" 2082.11
-cap "diode_pd2nw_06v0_WSMRF6_1/a_n2820_n410#" "diode_pd2nw_06v0_WSMRF6_3/a_n2500_n90#" 3.03429
-cap "diode_pd2nw_06v0_QD74SH_0/w_n1676_n266#" "diode_pd2nw_06v0_WSMRF6_1/a_n2820_n410#" 2688.65
-cap "diode_pd2nw_06v0_QD74SH_0/w_n1676_n266#" "diode_pd2nw_06v0_WSMRF6_1/a_n2500_n90#" 440.993
-cap "diode_pd2nw_06v0_WSMRF6_2/a_n2500_n90#" "diode_pd2nw_06v0_WSMRF6_2/w_n2670_n260#" -256.015
-cap "pin_facing_input" "diode_pd2nw_06v0_WSMRF6_2/a_n2820_n410#" -0.00273802
-cap "diode_pd2nw_06v0_WSMRF6_2/a_n2820_n410#" "diode_pd2nw_06v0_WSMRF6_2/w_n2670_n260#" 667.752
-cap "diode_pd2nw_06v0_WSMRF6_2/a_n2500_n90#" "diode_pd2nw_06v0_WSMRF6_2/a_n2820_n410#" 595.636
-cap "diode_pd2nw_06v0_WSMRF6_2/w_n2670_n260#" "diode_nd2ps_06v0_XZ9LFE_2/a_n2500_n90#" -530.877
-cap "diode_pd2nw_06v0_WSMRF6_2/a_n2820_n410#" "diode_nd2ps_06v0_XZ9LFE_2/a_n2500_n90#" 955.521
-cap "diode_pd2nw_06v0_WSMRF6_2/w_n2670_n260#" "diode_pd2nw_06v0_WSMRF6_2/a_n2820_n410#" 515.339
-cap "diode_pd2nw_06v0_WSMRF6_3/w_n2670_n260#" "ppolyf_u_1k_6p0_84E4CZ_0/a_n710_n1330#" 40.1215
-cap "diode_pd2nw_06v0_WSMRF6_3/w_n2670_n260#" "diode_nd2ps_06v0_XZ9LFE_2/a_n2500_n90#" -9.6548
-cap "ppolyf_u_1k_6p0_84E4CZ_0/a_n710_n1330#" "diode_nd2ps_06v0_XZ9LFE_2/a_n2500_n90#" 1065.47
-cap "diode_nd2ps_06v0_XZ9LFE_2/a_n2500_n90#" "diode_nd2ps_06v0_XZ9LFE_1/a_n2650_n240#" 782.789
-cap "diode_nd2ps_06v0_XZ9LFE_4/a_n2500_n90#" "ppolyf_u_1k_6p0_84E4CZ_0/a_n710_n1330#" 1256.25
-cap "diode_nd2ps_06v0_XZ9LFE_4/a_n2500_n90#" "ppolyf_u_1k_6p0_84E4CZ_0/a_n710_n1330#" 2627.54
-cap "diode_nd2ps_06v0_XZ9LFE_3/a_n2500_n90#" "diode_nd2ps_06v0_XZ9LFE_4/a_n2650_n240#" 105.47
-cap "diode_nd2ps_06v0_XZ9LFE_4/a_n2500_n90#" "diode_nd2ps_06v0_XZ9LFE_4/a_n2650_n240#" 145.595
-cap "diode_pd2nw_06v0_WSMRF6_1/a_n2500_n90#" "diode_pd2nw_06v0_WSMRF6_0/w_n2670_n260#" 154.567
-cap "diode_pd2nw_06v0_WSMRF6_0/a_n2820_n410#" "diode_pd2nw_06v0_WSMRF6_1/a_n2500_n90#" 2.23289
-cap "diode_pd2nw_06v0_WSMRF6_2/a_n2500_n90#" "diode_pd2nw_06v0_WSMRF6_0/w_n2670_n260#" 309.01
-cap "diode_pd2nw_06v0_WSMRF6_0/a_n2820_n410#" "diode_pd2nw_06v0_WSMRF6_2/a_n2500_n90#" 4.367
-cap "diode_pd2nw_06v0_WSMRF6_0/a_n2820_n410#" "diode_pd2nw_06v0_WSMRF6_0/w_n2670_n260#" 1123.34
-cap "diode_pd2nw_06v0_WSMRF6_0/w_n2670_n260#" "diode_pd2nw_06v0_WSMRF6_0/a_n2820_n410#" 1319.33
-cap "diode_pd2nw_06v0_WSMRF6_0/w_n2670_n260#" "diode_pd2nw_06v0_WSMRF6_0/a_n2500_n90#" 661.503
-cap "diode_pd2nw_06v0_WSMRF6_0/a_n2820_n410#" "diode_pd2nw_06v0_WSMRF6_0/w_n2670_n260#" 818.063
-cap "diode_pd2nw_06v0_WSMRF6_0/w_n2670_n260#" "diode_pd2nw_06v0_WSMRF6_0/a_n2500_n90#" -428.732
-cap "diode_pd2nw_06v0_WSMRF6_0/a_n2820_n410#" "diode_pd2nw_06v0_WSMRF6_0/a_n2500_n90#" 522.027
-cap "diode_pd2nw_06v0_WSMRF6_1/w_n2670_n260#" "diode_nd2ps_06v0_XZ9LFE_1/a_n2500_n90#" -207.202
-cap "diode_pd2nw_06v0_WSMRF6_0/w_n2670_n260#" "diode_pd2nw_06v0_WSMRF6_0/a_n2820_n410#" 351.542
-cap "diode_pd2nw_06v0_WSMRF6_0/w_n2670_n260#" "diode_nd2ps_06v0_XZ9LFE_1/a_n2500_n90#" -707.021
-cap "diode_pd2nw_06v0_WSMRF6_0/a_n2820_n410#" "diode_nd2ps_06v0_XZ9LFE_1/a_n2500_n90#" 623.862
-cap "diode_pd2nw_06v0_WSMRF6_1/w_n2670_n260#" "diode_pd2nw_06v0_WSMRF6_0/w_n2670_n260#" -92.1421
-cap "diode_pd2nw_06v0_WSMRF6_1/w_n2670_n260#" "diode_pd2nw_06v0_WSMRF6_0/a_n2820_n410#" 305.051
-cap "ppolyf_u_1k_6p0_84E4CZ_0/a_n710_n1330#" "diode_nd2ps_06v0_XZ9LFE_1/a_n2500_n90#" 1073.63
-cap "diode_pd2nw_06v0_WSMRF6_2/w_n2670_n260#" "diode_nd2ps_06v0_XZ9LFE_1/a_n2500_n90#" 0.780832
-cap "diode_pd2nw_06v0_WSMRF6_1/w_n2670_n260#" "diode_nd2ps_06v0_XZ9LFE_1/a_n2500_n90#" 0.292812
-cap "diode_pd2nw_06v0_WSMRF6_2/w_n2670_n260#" "ppolyf_u_1k_6p0_84E4CZ_0/a_n710_n1330#" 2.35445
-cap "ppolyf_u_1k_6p0_84E4CZ_0/a_n710_n1330#" "diode_pd2nw_06v0_WSMRF6_1/w_n2670_n260#" 0.861987
-cap "diode_nd2ps_06v0_XZ9LFE_1/a_n2500_n90#" "diode_nd2ps_06v0_XZ9LFE_1/a_n2650_n240#" 1016.08
-cap "diode_nd2ps_06v0_XZ9LFE_4/a_n2500_n90#" "ppolyf_u_1k_6p0_84E4CZ_0/a_n710_n1330#" 785.141
-cap "ppolyf_u_1k_6p0_84E4CZ_0/a_n710_n1330#" "diode_nd2ps_06v0_XZ9LFE_4/a_n2500_n90#" 1447.51
-cap "diode_nd2ps_06v0_XZ9LFE_2/a_n2500_n90#" "diode_nd2ps_06v0_XZ9LFE_4/a_n2650_n240#" 117.837
-cap "diode_nd2ps_06v0_XZ9LFE_4/a_n2650_n240#" "diode_nd2ps_06v0_XZ9LFE_3/a_n2500_n90#" 17.6074
-cap "diode_pd2nw_06v0_WSMRF6_1/a_n2500_n90#" "diode_pd2nw_06v0_WSMRF6_0/w_n2670_n260#" 154.598
-cap "diode_pd2nw_06v0_WSMRF6_0/a_n2820_n410#" "diode_pd2nw_06v0_WSMRF6_0/w_n2670_n260#" 1481.46
-cap "diode_pd2nw_06v0_WSMRF6_0/a_n2500_n90#" "diode_pd2nw_06v0_WSMRF6_0/a_n2820_n410#" 6.13745
-cap "diode_pd2nw_06v0_WSMRF6_0/a_n2500_n90#" "diode_pd2nw_06v0_WSMRF6_0/w_n2670_n260#" 318.403
-cap "diode_pd2nw_06v0_WSMRF6_1/a_n2500_n90#" "diode_pd2nw_06v0_WSMRF6_0/a_n2820_n410#" 2.23289
-cap "diode_pd2nw_06v0_WSMRF6_0/w_n2670_n260#" "diode_pd2nw_06v0_WSMRF6_0/a_n2500_n90#" 671.195
-cap "diode_pd2nw_06v0_WSMRF6_0/w_n2670_n260#" "diode_pd2nw_06v0_WSMRF6_0/a_n2820_n410#" 1839.04
-cap "diode_pd2nw_06v0_WSMRF6_0/a_n2820_n410#" "diode_pd2nw_06v0_WSMRF6_0/w_n2670_n260#" 1134.19
-cap "diode_pd2nw_06v0_WSMRF6_0/a_n2500_n90#" "diode_pd2nw_06v0_WSMRF6_0/a_n2820_n410#" 500.759
-cap "diode_pd2nw_06v0_WSMRF6_0/a_n2500_n90#" "diode_pd2nw_06v0_WSMRF6_0/w_n2670_n260#" -438.337
-cap "diode_nd2ps_06v0_XZ9LFE_1/a_n2500_n90#" "diode_pd2nw_06v0_WSMRF6_1/w_n2670_n260#" -376.621
-cap "diode_nd2ps_06v0_XZ9LFE_1/a_n2500_n90#" "diode_pd2nw_06v0_WSMRF6_0/a_n2820_n410#" 573.251
-cap "diode_nd2ps_06v0_XZ9LFE_1/a_n2500_n90#" "diode_pd2nw_06v0_WSMRF6_0/w_n2670_n260#" -567.211
-cap "diode_pd2nw_06v0_WSMRF6_0/a_n2820_n410#" "diode_pd2nw_06v0_WSMRF6_1/w_n2670_n260#" 639.755
-cap "diode_pd2nw_06v0_WSMRF6_0/w_n2670_n260#" "diode_pd2nw_06v0_WSMRF6_1/w_n2670_n260#" -109.126
-cap "diode_pd2nw_06v0_WSMRF6_0/w_n2670_n260#" "diode_pd2nw_06v0_WSMRF6_0/a_n2820_n410#" 950.158
-cap "diode_pd2nw_06v0_WSMRF6_1/w_n2670_n260#" "diode_nd2ps_06v0_XZ9LFE_1/a_n2500_n90#" -0.887149
-cap "diode_pd2nw_06v0_WSMRF6_2/a_n2820_n410#" "diode_pd2nw_06v0_WSMRF6_1/w_n2670_n260#" 6.58975
-cap "diode_pd2nw_06v0_WSMRF6_2/a_n2820_n410#" "diode_nd2ps_06v0_XZ9LFE_1/a_n2500_n90#" 1241.97
-cap "diode_pd2nw_06v0_WSMRF6_0/w_n2670_n260#" "diode_nd2ps_06v0_XZ9LFE_1/a_n2500_n90#" -0.757234
-cap "diode_pd2nw_06v0_WSMRF6_2/a_n2820_n410#" "diode_pd2nw_06v0_WSMRF6_0/w_n2670_n260#" 6.59024
-cap "diode_nd2ps_06v0_XZ9LFE_1/a_n2650_n240#" "diode_nd2ps_06v0_XZ9LFE_1/a_n2500_n90#" 1142.09
-cap "diode_nd2ps_06v0_XZ9LFE_3/a_n2500_n90#" "diode_nd2ps_06v0_XZ9LFE_3/a_n2650_n240#" 1170.03
-cap "diode_nd2ps_06v0_XZ9LFE_3/a_n2650_n240#" "diode_nd2ps_06v0_XZ9LFE_3/a_n2500_n90#" 2314.46
-cap "diode_nd2ps_06v0_XZ9LFE_3/a_n2650_n240#" "diode_nd2ps_06v0_XZ9LFE_1/a_n2500_n90#" 108.473
-cap "diode_nd2ps_06v0_XZ9LFE_0/a_n2500_n90#" "diode_nd2ps_06v0_XZ9LFE_3/a_n2650_n240#" 105.851
-cap "diode_pd2nw_06v0_WSMRF6_0/w_n2670_n260#" "diode_pd2nw_06v0_WSMRF6_0/a_n2820_n410#" 291.849
-cap "diode_pd2nw_06v0_WSMRF6_0/w_n2670_n260#" "diode_pd2nw_06v0_WSMRF6_0/a_n2820_n410#" 397.772
-cap "diode_pd2nw_06v0_WSMRF6_0/a_n2820_n410#" "diode_pd2nw_06v0_WSMRF6_0/a_n2500_n90#" 146.237
-cap "diode_pd2nw_06v0_WSMRF6_0/a_n2820_n410#" "diode_pd2nw_06v0_WSMRF6_0/w_n2670_n260#" 36.8119
-cap "diode_pd2nw_06v0_WSMRF6_0/w_n2670_n260#" "diode_pd2nw_06v0_WSMRF6_0/a_n2820_n410#" 266.013
-cap "diode_nd2ps_06v0_XZ9LFE_1/a_n2500_n90#" "diode_pd2nw_06v0_WSMRF6_0/a_n2820_n410#" 327.987
-cap "diode_pd2nw_06v0_WSMRF6_1/a_n2820_n410#" "diode_nd2ps_06v0_XZ9LFE_1/a_n2500_n90#" 139.967
-cap "diode_nd2ps_06v0_XZ9LFE_1/a_n2650_n240#" "diode_nd2ps_06v0_XZ9LFE_1/a_n2500_n90#" 52.091
-cap "diode_nd2ps_06v0_XZ9LFE_1/a_n2500_n90#" "diode_nd2ps_06v0_XZ9LFE_1/a_n2650_n240#" 13.0823
-merge "diode_pd2nw_06v0_WSMRF6_0/w_n2670_n260#" "m1_3260_n60#" -17308.7 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2597966 -88982 -6916300 -8580 0 0 0 0 0 0
-merge "m1_3260_n60#" "m1_3260_360#"
-merge "m1_3260_360#" "diode_pd2nw_06v0_WSMRF6_1/w_n2670_n260#"
-merge "diode_pd2nw_06v0_WSMRF6_1/w_n2670_n260#" "m1_3240_n1840#"
-merge "m1_3240_n1840#" "m1_3300_n1120#"
-merge "m1_3300_n1120#" "m1_3320_n720#"
-merge "m1_3320_n720#" "diode_pd2nw_06v0_WSMRF6_2/w_n2670_n260#"
-merge "diode_pd2nw_06v0_WSMRF6_2/w_n2670_n260#" "m1_3240_n2240#"
-merge "m1_3240_n2240#" "m1_3280_n3420#"
-merge "m1_3280_n3420#" "m1_3280_n3020#"
-merge "m1_3280_n3020#" "diode_pd2nw_06v0_WSMRF6_3/w_n2670_n260#"
-merge "diode_pd2nw_06v0_WSMRF6_3/w_n2670_n260#" "diode_pd2nw_06v0_WSMRF6_4/w_n2670_n260#"
-merge "diode_pd2nw_06v0_WSMRF6_4/w_n2670_n260#" "m1_3300_n4580#"
-merge "m1_3300_n4580#" "m1_3300_n4160#"
-merge "m1_3300_n4160#" "diode_pd2nw_06v0_QD74SH_0/w_n1676_n266#"
-merge "diode_pd2nw_06v0_QD74SH_0/w_n1676_n266#" "Vdd"
-merge "diode_nd2ps_06v0_XZ9LFE_0/a_n2650_n240#" "diode_pd2nw_06v0_WSMRF6_0/a_n2820_n410#" -26721.1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -3933554 -80464 -10712900 -20810 0 0 0 0 0 0
-merge "diode_pd2nw_06v0_WSMRF6_0/a_n2820_n410#" "diode_nd2ps_06v0_XZ9LFE_1/a_n2650_n240#"
-merge "diode_nd2ps_06v0_XZ9LFE_1/a_n2650_n240#" "diode_nd2ps_06v0_XZ9LFE_2/a_n2650_n240#"
-merge "diode_nd2ps_06v0_XZ9LFE_2/a_n2650_n240#" "diode_pd2nw_06v0_WSMRF6_1/a_n2820_n410#"
-merge "diode_pd2nw_06v0_WSMRF6_1/a_n2820_n410#" "diode_nd2ps_06v0_XZ9LFE_3/a_n2650_n240#"
-merge "diode_nd2ps_06v0_XZ9LFE_3/a_n2650_n240#" "diode_pd2nw_06v0_WSMRF6_2/a_n2820_n410#"
-merge "diode_pd2nw_06v0_WSMRF6_2/a_n2820_n410#" "diode_nd2ps_06v0_67PAP3_0/a_n1650_n240#"
-merge "diode_nd2ps_06v0_67PAP3_0/a_n1650_n240#" "diode_nd2ps_06v0_XZ9LFE_4/a_n2650_n240#"
-merge "diode_nd2ps_06v0_XZ9LFE_4/a_n2650_n240#" "ppolyf_u_1k_6p0_84E4CZ_0/a_n710_n1330#"
-merge "ppolyf_u_1k_6p0_84E4CZ_0/a_n710_n1330#" "diode_pd2nw_06v0_WSMRF6_3/a_n2820_n410#"
-merge "diode_pd2nw_06v0_WSMRF6_3/a_n2820_n410#" "diode_pd2nw_06v0_WSMRF6_4/a_n2820_n410#"
-merge "diode_pd2nw_06v0_WSMRF6_4/a_n2820_n410#" "diode_pd2nw_06v0_QD74SH_0/a_n1820_n410#"
-merge "diode_pd2nw_06v0_QD74SH_0/a_n1820_n410#" "VSUBS"
-merge "VSUBS" "GND"
-merge "diode_nd2ps_06v0_XZ9LFE_1/a_n2500_n90#" "diode_nd2ps_06v0_XZ9LFE_0/a_n2500_n90#" -8186.18 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1702880 -40324 -924600 -4480 0 0 0 0 0 0
-merge "diode_nd2ps_06v0_XZ9LFE_0/a_n2500_n90#" "diode_pd2nw_06v0_WSMRF6_0/a_n2500_n90#"
-merge "diode_pd2nw_06v0_WSMRF6_0/a_n2500_n90#" "diode_nd2ps_06v0_XZ9LFE_2/a_n2500_n90#"
-merge "diode_nd2ps_06v0_XZ9LFE_2/a_n2500_n90#" "diode_pd2nw_06v0_WSMRF6_2/a_n2500_n90#"
-merge "diode_pd2nw_06v0_WSMRF6_2/a_n2500_n90#" "diode_pd2nw_06v0_WSMRF6_1/a_n2500_n90#"
-merge "diode_pd2nw_06v0_WSMRF6_1/a_n2500_n90#" "diode_nd2ps_06v0_XZ9LFE_4/a_n2500_n90#"
-merge "diode_nd2ps_06v0_XZ9LFE_4/a_n2500_n90#" "diode_nd2ps_06v0_XZ9LFE_3/a_n2500_n90#"
-merge "diode_nd2ps_06v0_XZ9LFE_3/a_n2500_n90#" "diode_pd2nw_06v0_WSMRF6_3/a_n2500_n90#"
-merge "diode_pd2nw_06v0_WSMRF6_3/a_n2500_n90#" "ppolyf_u_1k_6p0_84E4CZ_0/a_n500_n1120#"
-merge "ppolyf_u_1k_6p0_84E4CZ_0/a_n500_n1120#" "diode_pd2nw_06v0_WSMRF6_4/a_n2500_n90#"
-merge "diode_pd2nw_06v0_WSMRF6_4/a_n2500_n90#" "external_input_pin"
-merge "ppolyf_u_1k_6p0_84E4CZ_0/a_n500_1000#" "diode_nd2ps_06v0_67PAP3_0/a_n1500_n90#" -3020.05 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -264600 -6360 -532000 -2800 -1725700 -6670 0 0 0 0
-merge "diode_nd2ps_06v0_67PAP3_0/a_n1500_n90#" "diode_pd2nw_06v0_QD74SH_0/a_n1500_n90#"
-merge "diode_pd2nw_06v0_QD74SH_0/a_n1500_n90#" "pin_facing_input"
+node "a_6300_n4928#" 2000 0 6300 -4928 mvhires 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2000000 6000 0 0 0 0 0 0 0 0 0 0
+node "pin_facing_input" 67 15611.2 11400 -5710 m3 0 0 0 0 0 0 0 0 0 0 0 0 122000 2244 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1122268 15080 2746000 15480 2999900 12120 0 0 0 0
+node "external_input_pin" 92 59593.1 3260 950 m2 0 0 0 0 0 0 0 0 0 0 0 0 122000 2244 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7876276 105472 26600100 22800 0 0 0 0 0 0
+node "Vdd" 72811 101477 720 760 m2 16019584 66608 0 0 0 0 0 0 4560768 126688 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 6456108 129532 13384400 17840 0 0 0 0 0 0
+substrate "GND" 0 0 5170 -6450 m2 0 0 0 0 0 0 0 0 0 0 10325952 286832 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 10388721 292722 21361400 68580 0 0 0 0 0 0
+cap "Vdd" "pin_facing_input" 5342.68
+cap "pin_facing_input" "external_input_pin" 331.475
+cap "Vdd" "external_input_pin" 44851.9
+device ndiode diode_nd2ps_06v0 8146 -5613 8147 -5612 a=540000 p=6360 "GND" "pin_facing_input" 308 0 "GND" 0 0
+device rsubckt ppolyf_u_1k_6p0 6300 -4928 6301 -4927 l=2000 w=1000 "GND" "a_6300_n4928#" 0 0 "external_input_pin" 1000 122000,2244 "pin_facing_input" 1000 122000,2244
+device pdiode diode_pd2nw_06v0 1216 -5493 1217 -5492 a=540000 p=6360 "Vdd" "pin_facing_input" 308 0 "Vdd" 0 1783264,7768
+device pdiode diode_pd2nw_06v0 158 -4379 159 -4378 a=900000 p=10360 "Vdd" "external_input_pin" 308 0 "Vdd" 0 2847264,11768
+device ndiode diode_nd2ps_06v0 6084 -3314 6085 -3313 a=900000 p=10360 "GND" "external_input_pin" 308 0 "GND" 0 0
+device pdiode diode_pd2nw_06v0 138 -3243 139 -3242 a=900000 p=10360 "Vdd" "external_input_pin" 308 0 "Vdd" 0 2847264,11768
+device ndiode diode_nd2ps_06v0 6076 -2451 6077 -2450 a=900000 p=10360 "GND" "external_input_pin" 308 0 "GND" 0 0
+device ndiode diode_nd2ps_06v0 6058 -1540 6059 -1539 a=900000 p=10360 "GND" "external_input_pin" 308 0 "GND" 0 0
+device pdiode diode_pd2nw_06v0 124 -2072 125 -2071 a=900000 p=10360 "Vdd" "external_input_pin" 308 0 "Vdd" 0 2847264,11768
+device ndiode diode_nd2ps_06v0 6040 -664 6041 -663 a=900000 p=10360 "GND" "external_input_pin" 308 0 "GND" 0 0
+device pdiode diode_pd2nw_06v0 123 -940 124 -939 a=900000 p=10360 "Vdd" "external_input_pin" 308 0 "Vdd" 0 2847264,11768
+device ndiode diode_nd2ps_06v0 6031 260 6032 261 a=900000 p=10360 "GND" "external_input_pin" 308 0 "GND" 0 0
+device pdiode diode_pd2nw_06v0 108 142 109 143 a=900000 p=10360 "Vdd" "external_input_pin" 308 0 "Vdd" 0 2847264,11768

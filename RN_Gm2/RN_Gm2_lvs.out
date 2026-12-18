@@ -13,21 +13,6 @@ Circuit 1: ppolyf_u_1k_6p0                 |Circuit 2: ppolyf_u_1k_6p0
 Cell pin lists are equivalent.
 Device classes ppolyf_u_1k_6p0 and ppolyf_u_1k_6p0 are equivalent.
 
-Circuit 1 cell pfet_05v0 and Circuit 2 cell pfet_05v0 are black boxes.
-Warning: Equate pins:  cell pfet_05v0 is a placeholder, treated as a black box.
-Warning: Equate pins:  cell pfet_05v0 is a placeholder, treated as a black box.
-
-Subcircuit pins:
-Circuit 1: pfet_05v0                       |Circuit 2: pfet_05v0                       
--------------------------------------------|-------------------------------------------
-1                                          |1                                          
-2                                          |2                                          
-3                                          |3                                          
-4                                          |4                                          
----------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
-Device classes pfet_05v0 and pfet_05v0 are equivalent.
-
 Circuit 1 cell nfet_05v0 and Circuit 2 cell nfet_05v0 are black boxes.
 Warning: Equate pins:  cell nfet_05v0 is a placeholder, treated as a black box.
 Warning: Equate pins:  cell nfet_05v0 is a placeholder, treated as a black box.
@@ -55,16 +40,21 @@ Circuit 1: cap_nmos_06v0_b                 |Circuit 2: cap_nmos_06v0_b
 ---------------------------------------------------------------------------------------
 Cell pin lists are equivalent.
 Device classes cap_nmos_06v0_b and cap_nmos_06v0_b are equivalent.
-Flattening unmatched subcell RN_Gm2_pfet_05v0_886J8L in circuit RN_Gm2_Layout (0)(4 instances)
-Flattening unmatched subcell RN_Gm2_nfet_05v0_6CDBVM in circuit RN_Gm2_Layout (0)(3 instances)
-Flattening unmatched subcell RN_Gm2_nfet_05v0_FBRZKH in circuit RN_Gm2_Layout (0)(2 instances)
-Flattening unmatched subcell RN_Gm2_resistive_divider_1v25 in circuit RN_Gm2_Layout (0)(1 instance)
-Flattening unmatched subcell RN_Gm2_resistor_10k in circuit RN_Gm2_Layout (0)(19 instances)
-Flattening unmatched subcell RN_Gm2_ppolyf_u_1k_6p0_45EQGM in circuit RN_Gm2_Layout (0)(20 instances)
-Flattening unmatched subcell RN_Gm2_resistive_divider_3v0 in circuit RN_Gm2_Layout (0)(2 instances)
-Flattening unmatched subcell RN_Gm2_resistor_100k in circuit RN_Gm2_Layout (0)(84 instances)
-Flattening unmatched subcell RN_Gm2_ppolyf_u_1k_6p0_XM9FDM in circuit RN_Gm2_Layout (0)(84 instances)
-Flattening unmatched subcell RN_Gm2_nmoscap_6p0_SBPANC in circuit RN_Gm2_Layout (0)(2 instances)
+
+Circuit 1 cell pfet_05v0 and Circuit 2 cell pfet_05v0 are black boxes.
+Warning: Equate pins:  cell pfet_05v0 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell pfet_05v0 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: pfet_05v0                       |Circuit 2: pfet_05v0                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes pfet_05v0 and pfet_05v0 are equivalent.
 
 Class RN_Gm2_Layout (0):  Merged 77 parallel devices.
 Class RN_Gm2_Layout (0):  Merged 90 series devices.
@@ -73,10 +63,10 @@ Class RN_gm2_ota (1):  Merged 54 series devices.
 Subcircuit summary:
 Circuit 1: RN_Gm2_Layout                   |Circuit 2: RN_gm2_ota                      
 -------------------------------------------|-------------------------------------------
-pfet_05v0 (32->2)                          |pfet_05v0 (4->2)                           
-nfet_05v0 (44->3)                          |nfet_05v0 (5->3)                           
 ppolyf_u_1k_6p0 (104->8)                   |ppolyf_u_1k_6p0 (68->8)                    
+nfet_05v0 (44->3)                          |nfet_05v0 (5->3)                           
 cap_nmos_06v0_b (2)                        |cap_nmos_06v0_b (2)                        
+pfet_05v0 (32->2)                          |pfet_05v0 (4->2)                           
 Number of devices: 15                      |Number of devices: 15                      
 Number of nets: 9                          |Number of nets: 9                          
 ---------------------------------------------------------------------------------------
@@ -85,11 +75,11 @@ Netlists match uniquely.
 Subcircuit pins:
 Circuit 1: RN_Gm2_Layout                   |Circuit 2: RN_gm2_ota                      
 -------------------------------------------|-------------------------------------------
+Vout                                       |Vout                                       
 Vin-                                       |Vin-                                       
 Vin+                                       |Vin+                                       
 GND                                        |GND                                        
 Vdd                                        |VDD                                        
-Vout                                       |Vout                                       
 ---------------------------------------------------------------------------------------
 Cell pin lists are equivalent.
 Device classes RN_Gm2_Layout and RN_gm2_ota are equivalent.

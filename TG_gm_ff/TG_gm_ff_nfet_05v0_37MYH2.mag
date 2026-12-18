@@ -1,47 +1,48 @@
 magic
 tech gf180mcuD
-timestamp 1787961841
+magscale 1 10
+timestamp 1797619657
 << pwell >>
-rect -24 -32 24 32
+rect -245 -324 245 324
 << mvnmos >>
-rect -12 -20 12 20
+rect -125 -200 125 200
 << mvndiff >>
-rect -21 18 -12 20
-rect -21 -18 -20 18
-rect -15 -18 -12 18
-rect -21 -20 -12 -18
-rect 12 18 21 20
-rect 12 -18 15 18
-rect 20 -18 21 18
-rect 12 -20 21 -18
+rect -213 187 -125 200
+rect -213 -187 -200 187
+rect -154 -187 -125 187
+rect -213 -200 -125 -187
+rect 125 187 213 200
+rect 125 -187 154 187
+rect 200 -187 213 187
+rect 125 -200 213 -187
 << mvndiffc >>
-rect -20 -18 -15 18
-rect 15 -18 20 18
+rect -200 -187 -154 187
+rect 154 -187 200 187
 << polysilicon >>
-rect -8 27 8 29
-rect -8 25 -6 27
-rect -12 23 -6 25
-rect 6 25 8 27
-rect 6 23 12 25
-rect -12 20 12 23
-rect -12 -23 12 -20
-rect -12 -25 -6 -23
-rect -8 -27 -6 -25
-rect 6 -25 12 -23
-rect 6 -27 8 -25
-rect -8 -29 8 -27
+rect -80 279 80 292
+rect -80 256 -67 279
+rect -125 233 -67 256
+rect 67 256 80 279
+rect 67 233 125 256
+rect -125 200 125 233
+rect -125 -233 125 -200
+rect -125 -256 -67 -233
+rect -80 -279 -67 -256
+rect 67 -256 125 -233
+rect 67 -279 80 -256
+rect -80 -292 80 -279
 << polycontact >>
-rect -6 23 6 27
-rect -6 -27 6 -23
+rect -67 233 67 279
+rect -67 -279 67 -233
 << metal1 >>
-rect -7 23 -6 27
-rect 6 23 7 27
-rect -20 18 -15 19
-rect -20 -19 -15 -18
-rect 15 18 20 19
-rect 15 -19 20 -18
-rect -7 -27 -6 -23
-rect 6 -27 7 -23
+rect -78 233 -67 279
+rect 67 233 78 279
+rect -200 187 -154 198
+rect -200 -198 -154 -187
+rect 154 187 200 198
+rect 154 -198 200 -187
+rect -78 -279 -67 -233
+rect 67 -279 78 -233
 << properties >>
 string gencell nfet_05v0
 string library gf180mcu

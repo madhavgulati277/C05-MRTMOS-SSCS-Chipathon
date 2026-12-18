@@ -1,51 +1,51 @@
-timestamp 1788359904
+timestamp 1797619657
 version 8.3
 tech gf180mcuD
 style ngspice()
 scale 1000 1 0.5
 resistclasses 1000000 3250000 6300 7000 6300 7000 7300 1000000 60000 185000 60000 185000 6300 7000 6300 7000 6800 7300 350000 310000 1000000 90 90 90 90 40
-use RN_Gm3_resistor_100k resistor_100k_39 1 0 70 0 1 -10099
+use RN_Gm3_resistor_100k resistor_100k_42 1 0 70 0 1 -3099
+use RN_Gm3_resistor_100k resistor_100k_41 1 0 70 0 1 -2099
 use RN_Gm3_resistor_100k resistor_100k_40 1 0 70 0 1 -11097
+use RN_Gm3_resistor_100k resistor_100k_39 1 0 70 0 1 -10099
 use RN_Gm3_resistor_100k resistor_100k_38 1 0 70 0 1 -9099
 use RN_Gm3_resistor_100k resistor_100k_37 1 0 70 0 1 -8099
 use RN_Gm3_resistor_100k resistor_100k_36 1 0 70 0 1 -7099
 use RN_Gm3_resistor_100k resistor_100k_35 1 0 70 0 1 -6099
 use RN_Gm3_resistor_100k resistor_100k_34 1 0 70 0 1 -5099
 use RN_Gm3_resistor_100k resistor_100k_33 1 0 70 0 1 -4099
-use RN_Gm3_resistor_100k resistor_100k_42 1 0 70 0 1 -3099
-use RN_Gm3_resistor_100k resistor_100k_41 1 0 70 0 1 -2099
-use RN_Gm3_resistor_100k resistor_100k_22 1 0 70 0 1 -928
-use RN_Gm3_resistor_100k resistor_100k_0 1 0 70 0 1 70
-use RN_Gm3_resistor_100k resistor_100k_1 1 0 70 0 1 1070
-use RN_Gm3_resistor_100k resistor_100k_2 1 0 70 0 1 2070
-use RN_Gm3_resistor_100k resistor_100k_3 1 0 70 0 1 3070
-use RN_Gm3_resistor_100k resistor_100k_4 1 0 70 0 1 4070
-use RN_Gm3_resistor_100k resistor_100k_5 1 0 70 0 1 5070
-use RN_Gm3_resistor_100k resistor_100k_6 1 0 70 0 1 6070
-use RN_Gm3_resistor_100k resistor_100k_7 1 0 70 0 1 7070
-use RN_Gm3_resistor_100k resistor_100k_8 1 0 70 0 1 8070
-use RN_Gm3_resistor_100k resistor_100k_9 1 0 70 0 1 9070
-use RN_Gm3_resistor_100k resistor_100k_10 1 0 70 0 1 10070
-use RN_Gm3_resistor_100k resistor_100k_11 1 0 70 0 1 11070
-use RN_Gm3_resistor_100k resistor_100k_13 1 0 70 0 1 13070
-use RN_Gm3_resistor_100k resistor_100k_14 1 0 70 0 1 14070
-use RN_Gm3_resistor_100k resistor_100k_15 1 0 70 0 1 15070
-use RN_Gm3_resistor_100k resistor_100k_16 1 0 70 0 1 16070
-use RN_Gm3_resistor_100k resistor_100k_17 1 0 70 0 1 17070
-use RN_Gm3_resistor_100k resistor_100k_18 1 0 70 0 1 18070
-use RN_Gm3_resistor_100k resistor_100k_19 1 0 70 0 1 19070
-use RN_Gm3_resistor_100k resistor_100k_20 1 0 70 0 1 20070
-use RN_Gm3_resistor_100k resistor_100k_21 1 0 70 0 1 21070
-use RN_Gm3_resistor_100k resistor_100k_24 1 0 70 0 1 22195
-use RN_Gm3_resistor_100k resistor_100k_23 1 0 70 0 1 23195
-use RN_Gm3_resistor_100k resistor_100k_25 1 0 70 0 1 24176
-use RN_Gm3_resistor_100k resistor_100k_26 1 0 70 0 1 25176
 use RN_Gm3_resistor_100k resistor_100k_32 1 0 70 0 1 26149
 use RN_Gm3_resistor_100k resistor_100k_31 1 0 70 0 1 27149
 use RN_Gm3_resistor_100k resistor_100k_30 1 0 70 0 1 28274
 use RN_Gm3_resistor_100k resistor_100k_29 1 0 70 0 1 29274
 use RN_Gm3_resistor_100k resistor_100k_28 1 0 70 0 1 30255
 use RN_Gm3_resistor_100k resistor_100k_27 1 0 70 0 1 31255
+use RN_Gm3_resistor_100k resistor_100k_26 1 0 70 0 1 25176
+use RN_Gm3_resistor_100k resistor_100k_25 1 0 70 0 1 24176
+use RN_Gm3_resistor_100k resistor_100k_24 1 0 70 0 1 22195
+use RN_Gm3_resistor_100k resistor_100k_23 1 0 70 0 1 23195
+use RN_Gm3_resistor_100k resistor_100k_22 1 0 70 0 1 -928
+use RN_Gm3_resistor_100k resistor_100k_21 1 0 70 0 1 21070
+use RN_Gm3_resistor_100k resistor_100k_20 1 0 70 0 1 20070
+use RN_Gm3_resistor_100k resistor_100k_19 1 0 70 0 1 19070
+use RN_Gm3_resistor_100k resistor_100k_18 1 0 70 0 1 18070
+use RN_Gm3_resistor_100k resistor_100k_17 1 0 70 0 1 17070
+use RN_Gm3_resistor_100k resistor_100k_16 1 0 70 0 1 16070
+use RN_Gm3_resistor_100k resistor_100k_15 1 0 70 0 1 15070
+use RN_Gm3_resistor_100k resistor_100k_14 1 0 70 0 1 14070
+use RN_Gm3_resistor_100k resistor_100k_13 1 0 70 0 1 13070
+use RN_Gm3_resistor_100k resistor_100k_11 1 0 70 0 1 11070
+use RN_Gm3_resistor_100k resistor_100k_10 1 0 70 0 1 10070
+use RN_Gm3_resistor_100k resistor_100k_9 1 0 70 0 1 9070
+use RN_Gm3_resistor_100k resistor_100k_8 1 0 70 0 1 8070
+use RN_Gm3_resistor_100k resistor_100k_7 1 0 70 0 1 7070
+use RN_Gm3_resistor_100k resistor_100k_6 1 0 70 0 1 6070
+use RN_Gm3_resistor_100k resistor_100k_5 1 0 70 0 1 5070
+use RN_Gm3_resistor_100k resistor_100k_4 1 0 70 0 1 4070
+use RN_Gm3_resistor_100k resistor_100k_3 1 0 70 0 1 3070
+use RN_Gm3_resistor_100k resistor_100k_2 1 0 70 0 1 2070
+use RN_Gm3_resistor_100k resistor_100k_1 1 0 70 0 1 1070
+use RN_Gm3_resistor_100k resistor_100k_0 1 0 70 0 1 70
 node "m1_39390_n11110#" 1 913.287 39390 -11110 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 276900 3640 0 0 0 0 0 0 0 0
 node "m1_40293_n10057#" 0 1190.72 40293 -10057 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 606860 3954 0 0 0 0 0 0 0 0
 node "m1_40332_n7974#" 0 1166.14 40332 -7974 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 606860 3954 0 0 0 0 0 0 0 0
@@ -92,271 +92,271 @@ node "m1_74_28332#" 0 1180.74 74 28332 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
 node "m1_n1661_30377#" 0 1507.75 -1661 30377 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 960400 4900 0 0 0 0 0 0 0 0
 node "m1_n1662_31384#" 1 2257.49 -1662 31384 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1206840 7924 0 0 0 0 0 0 0 0
 substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-cap "m1_55_26181#" "m1_64_24273#" 49.9334
-cap "m1_40244_23222#" "m1_40274_21198#" 34.5843
-cap "m1_64_20137#" "m1_74_18131#" 37.5675
-cap "m1_40293_n10057#" "m1_39390_n11110#" 7.69944
-cap "m1_n490_n10971#" "m1_113_n9006#" 34.3833
-cap "m1_40313_19076#" "m1_40361_17148#" 41.9003
-cap "m1_80_9130#" "m1_84_7181#" 44.5395
-cap "m1_40351_4105#" "m1_40332_6130#" 34.9876
-cap "m1_40313_25247#" "m1_40329_27281#" 35.3562
-cap "m1_74_n5025#" "m1_84_n7001#" 40.6218
+cap "m1_40293_10130#" "m1_40322_8164#" 39.6092
 cap "m1_40351_4105#" "m1_40332_2139#" 40.7377
-cap "m1_123_5127#" "m1_103_3200#" 45.576
-cap "m1_113_n9006#" "m1_84_n7001#" 35.7279
-cap "m1_123_5127#" "m1_84_7181#" 30.9051
-cap "m1_40283_n2027#" "m1_40313_105#" 34.9925
-cap "m1_40313_15104#" "m1_40322_13099#" 37.7637
-cap "m1_74_n5025#" "m1_123_n3010#" 32.8664
-cap "m1_55_26181#" "m1_74_28332#" 26.8839
-cap "m1_94_1146#" "m1_55_n839#" 36.5465
-cap "m1_40235_29286#" "m1_39530_31230#" 10.3197
-cap "m1_103_16097#" "m1_40_11140#" 5.22155
-cap "m1_40_11140#" "m1_80_9130#" 34.1789
-cap "m1_n1662_31384#" "m1_n1661_30377#" 156.591
-cap "m1_40322_8164#" "m1_40293_10130#" 39.6092
-cap "m1_94_1146#" "m1_103_3200#" 33.6241
 cap "m1_40244_23222#" "m1_40313_25247#" 30.1417
-cap "m1_103_16097#" "m1_74_18131#" 33.5043
-cap "m1_40235_29286#" "m1_40329_27281#" 28.3967
-cap "m1_40332_2139#" "m1_40313_105#" 34.2502
-cap "m1_40342_n5959#" "m1_40332_n7974#" 36.7388
-cap "m1_40313_19076#" "m1_40274_21198#" 26.8245
-cap "m1_103_16097#" "m1_n1660_13170#" 19.5444
-cap "m1_123_n3010#" "m1_55_n839#" 22.4109
-cap "m1_40_11140#" "m1_n1660_13170#" 647.328
-cap "m1_40322_n3983#" "m1_40342_n5959#" 39.5239
-cap "m1_64_24273#" "m1_55_22268#" 37.7637
-cap "m1_40293_n10057#" "m1_40332_n7974#" 29.0223
-cap "m1_74_28332#" "m1_n1661_30377#" 20.811
-cap "m1_40332_6130#" "m1_40322_8164#" 35.1041
-cap "m1_40361_17148#" "m1_40313_15104#" 30.778
-cap "m1_40322_13099#" "m1_40293_10130#" 37.6183
-cap "m1_64_20137#" "m1_55_22268#" 28.6831
+cap "m1_74_28332#" "m1_55_26181#" 26.8839
+cap "m1_n1660_13170#" "m1_40_11140#" 647.328
+cap "m1_39530_31230#" "m1_40235_29286#" 10.3197
+cap "m1_55_n839#" "m1_94_1146#" 36.5465
+cap "m1_55_22268#" "m1_64_20137#" 28.6831
 cap "m1_40283_n2027#" "m1_40322_n3983#" 43.7632
+cap "m1_113_n9006#" "m1_n490_n10971#" 34.3833
+cap "m1_74_18131#" "m1_64_20137#" 37.5675
+cap "m1_74_n5025#" "m1_84_n7001#" 40.6218
+cap "m1_n1662_31384#" "m1_n1661_30377#" 156.591
+cap "m1_113_n9006#" "m1_84_n7001#" 35.7279
+cap "m1_84_7181#" "m1_80_9130#" 44.5395
+cap "m1_55_22268#" "m1_64_24273#" 37.7637
+cap "m1_103_16097#" "m1_n1660_13170#" 19.5444
+cap "m1_103_16097#" "m1_40_11140#" 5.22155
+cap "m1_39390_n11110#" "m1_40293_n10057#" 7.69944
+cap "m1_40293_10130#" "m1_40322_13099#" 37.6183
+cap "m1_40_11140#" "m1_80_9130#" 34.1789
+cap "m1_40293_n10057#" "m1_40332_n7974#" 29.0223
+cap "m1_40313_19076#" "m1_40274_21198#" 26.8245
+cap "m1_74_28332#" "m1_n1661_30377#" 20.811
+cap "m1_40332_2139#" "m1_40313_105#" 34.2502
+cap "m1_123_n3010#" "m1_55_n839#" 22.4109
+cap "m1_40329_27281#" "m1_40235_29286#" 28.3967
+cap "m1_40274_21198#" "m1_40244_23222#" 34.5843
+cap "m1_55_26181#" "m1_64_24273#" 49.9334
+cap "m1_40313_15104#" "m1_40361_17148#" 30.778
+cap "m1_40329_27281#" "m1_40313_25247#" 35.3562
+cap "m1_123_5127#" "m1_103_3200#" 45.576
+cap "m1_40313_105#" "m1_40283_n2027#" 34.9925
+cap "m1_84_7181#" "m1_123_5127#" 30.9051
+cap "m1_103_16097#" "m1_74_18131#" 33.5043
+cap "m1_40351_4105#" "m1_40332_6130#" 34.9876
+cap "m1_74_n5025#" "m1_123_n3010#" 32.8664
+cap "m1_40342_n5959#" "m1_40322_n3983#" 39.5239
+cap "m1_103_3200#" "m1_94_1146#" 33.6241
+cap "m1_40313_15104#" "m1_40322_13099#" 37.7637
+cap "m1_40313_19076#" "m1_40361_17148#" 41.9003
+cap "m1_40342_n5959#" "m1_40332_n7974#" 36.7388
+cap "m1_40332_6130#" "m1_40322_8164#" 35.1041
 cap "resistor_100k_38/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_40/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 0.424401
-cap "resistor_100k_40/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_38/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 2.30148
-cap "resistor_100k_37/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_40/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 26.2219
-cap "resistor_100k_40/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_38/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 49.3438
-cap "resistor_100k_40/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_38/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 13.0209
-cap "resistor_100k_37/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_35/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 1.44833
-cap "resistor_100k_37/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_40/a_310_720#" 63.8376
+cap "resistor_100k_38/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_40/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 2.30148
+cap "resistor_100k_40/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_37/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 24.136
+cap "resistor_100k_38/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_40/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 45.835
+cap "resistor_100k_40/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_38/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 12.1806
+cap "resistor_100k_35/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_37/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 1.44833
+cap "resistor_100k_40/a_310_720#" "resistor_100k_37/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 61.0273
+cap "resistor_100k_40/a_310_720#" "resistor_100k_38/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 2.44969
 cap "resistor_100k_36/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_38/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 1.15871
-cap "resistor_100k_40/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_38/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 2.80144
-cap "resistor_100k_36/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_40/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 0.329937
-cap "resistor_100k_40/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_36/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 7.90293
+cap "resistor_100k_40/a_310_720#" "resistor_100k_36/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 0.297077
+cap "resistor_100k_40/a_310_720#" "resistor_100k_36/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 7.00131
 cap "resistor_100k_38/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_36/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 2.05115
-cap "resistor_100k_38/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_40/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 10.8628
+cap "resistor_100k_38/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_40/a_310_720#" 9.43953
+cap "resistor_100k_35/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_38/a_310_n30#" 73.1167
 cap "resistor_100k_35/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_37/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 1.61563
-cap "resistor_100k_38/a_310_n30#" "resistor_100k_37/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 25.691
-cap "resistor_100k_38/a_310_n30#" "resistor_100k_35/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 77.0868
+cap "resistor_100k_37/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_38/a_310_n30#" 22.7737
+cap "resistor_100k_36/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_38/a_310_n30#" 44.3849
 cap "resistor_100k_36/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_34/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 0.454085
-cap "resistor_100k_38/a_310_n30#" "resistor_100k_36/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 49.5491
+cap "resistor_100k_38/a_310_n30#" "resistor_100k_36/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 7.02672
 cap "resistor_100k_34/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_36/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 1.0734
-cap "resistor_100k_38/a_310_n30#" "resistor_100k_36/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 7.06241
+cap "resistor_100k_37/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_33/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 23.9952
+cap "resistor_100k_35/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_37/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 30.9794
 cap "resistor_100k_35/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_33/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 3.1981
-cap "resistor_100k_37/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_33/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 26.1625
-cap "resistor_100k_37/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_35/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 34.6588
 cap "resistor_100k_36/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_34/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 0.313428
-cap "resistor_100k_37/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_34/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 7.9125
-cap "resistor_100k_37/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_34/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 35.3443
-cap "resistor_100k_34/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_36/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 1.34483
-cap "resistor_100k_33/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_41/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 1.48823
-cap "resistor_100k_35/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_33/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 85.2847
-cap "resistor_100k_34/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_35/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 1.46381
-cap "resistor_100k_34/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_42/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 0.941713
-cap "resistor_100k_35/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_42/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 22.8914
-cap "resistor_100k_34/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_42/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 2.50744
-cap "resistor_100k_35/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_34/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 18.6373
-cap "resistor_100k_35/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_42/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 5.51189
-cap "resistor_100k_41/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_34/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 86.8382
-cap "resistor_100k_41/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_33/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 1.52474
-cap "resistor_100k_22/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_34/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 3.58646
-cap "resistor_100k_22/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_42/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 1.09451
-cap "resistor_100k_34/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_42/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 26.3757
-cap "resistor_100k_22/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_34/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 16.1274
+cap "resistor_100k_34/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_37/a_310_720#" 7.9125
+cap "resistor_100k_36/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_34/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 1.34483
+cap "resistor_100k_37/a_310_720#" "resistor_100k_34/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 32.018
+cap "resistor_100k_41/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_33/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 1.48823
+cap "resistor_100k_35/a_310_n30#" "resistor_100k_33/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 79.813
+cap "resistor_100k_34/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_35/a_310_n30#" 1.46381
+cap "resistor_100k_42/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_34/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 0.941713
+cap "resistor_100k_42/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_35/a_310_n30#" 20.7785
+cap "resistor_100k_42/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_35/a_310_n30#" 5.15408
+cap "resistor_100k_42/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_34/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 2.50744
+cap "resistor_100k_34/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_35/a_310_n30#" 16.4158
+cap "resistor_100k_33/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_41/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 1.52474
+cap "resistor_100k_41/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_34/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 81.6013
+cap "resistor_100k_42/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_34/a_310_720#" 23.6447
+cap "resistor_100k_42/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_22/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 1.09451
+cap "resistor_100k_34/a_310_720#" "resistor_100k_22/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 3.26397
+cap "resistor_100k_34/a_310_720#" "resistor_100k_22/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 15.378
 cap "resistor_100k_42/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_22/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 2.48945
-cap "resistor_100k_42/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_34/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 6.99267
-cap "resistor_100k_0/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_33/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 22.6582
-cap "resistor_100k_33/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_41/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 23.4301
-cap "resistor_100k_0/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_41/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 2.25981
-cap "resistor_100k_22/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_33/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 45.0295
-cap "resistor_100k_22/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_33/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" -16.8731
-cap "resistor_100k_0/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_2/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 1.54808
-cap "resistor_100k_0/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_41/a_310_n30#" 84.9866
-cap "resistor_100k_22/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_1/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 0.808917
-cap "resistor_100k_41/a_310_n30#" "resistor_100k_22/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 2.68965
-cap "resistor_100k_41/a_310_n30#" "resistor_100k_1/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 25.9367
-cap "resistor_100k_22/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_41/a_310_n30#" 14.077
-cap "resistor_100k_1/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_22/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 2.25312
-cap "resistor_100k_1/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_41/a_310_n30#" 8.46118
-cap "resistor_100k_2/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_22/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 86.2488
-cap "resistor_100k_2/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_0/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 1.60577
-cap "resistor_100k_3/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_22/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 0.370089
-cap "resistor_100k_1/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_22/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 24.2895
-cap "resistor_100k_3/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_1/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 1.03636
-cap "resistor_100k_1/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_22/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 7.56501
-cap "resistor_100k_22/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_3/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 16.9818
-cap "resistor_100k_1/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_3/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 2.21489
-cap "resistor_100k_2/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_4/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 2.84977
-cap "resistor_100k_2/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_0/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 26.0773
-cap "resistor_100k_4/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_0/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 23.2749
-cap "resistor_100k_0/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_3/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 44.5412
+cap "resistor_100k_42/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_34/a_310_720#" 6.68966
+cap "resistor_100k_41/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_0/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 2.25981
+cap "resistor_100k_33/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_0/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 20.9103
+cap "resistor_100k_41/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_33/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 20.9728
+cap "resistor_100k_33/a_310_720#" "resistor_100k_22/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 42.0631
+cap "resistor_100k_33/a_310_720#" "resistor_100k_22/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" -16.5041
+cap "resistor_100k_41/a_310_n30#" "resistor_100k_0/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 79.5879
+cap "resistor_100k_2/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_0/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 1.54808
+cap "resistor_100k_41/a_310_n30#" "resistor_100k_1/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 22.7965
+cap "resistor_100k_41/a_310_n30#" "resistor_100k_22/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 2.36294
+cap "resistor_100k_1/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_22/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 0.808917
+cap "resistor_100k_22/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_1/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 2.25312
+cap "resistor_100k_1/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_41/a_310_n30#" 8.09189
+cap "resistor_100k_22/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_41/a_310_n30#" 13.0799
+cap "resistor_100k_0/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_2/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 1.60577
+cap "resistor_100k_2/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_22/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 81.1209
+cap "resistor_100k_22/a_310_720#" "resistor_100k_1/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 23.0336
+cap "resistor_100k_22/a_310_720#" "resistor_100k_3/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 0.333657
+cap "resistor_100k_1/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_3/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 1.03636
+cap "resistor_100k_3/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_1/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 2.21489
+cap "resistor_100k_3/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_22/a_310_720#" 15.7008
+cap "resistor_100k_1/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_22/a_310_720#" 6.28707
+cap "resistor_100k_0/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_2/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 23.4645
+cap "resistor_100k_0/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_4/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 21.5784
+cap "resistor_100k_4/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_2/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 2.84977
 cap "resistor_100k_5/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_3/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 0.282153
-cap "resistor_100k_3/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_0/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" -20.2182
+cap "resistor_100k_3/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_0/a_310_720#" 41.4248
+cap "resistor_100k_3/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_0/a_310_720#" -19.6079
 cap "resistor_100k_3/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_5/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 1.25925
-cap "resistor_100k_6/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_2/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 22.2944
-cap "resistor_100k_2/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_4/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 91.3789
-cap "resistor_100k_6/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_4/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 1.64058
+cap "resistor_100k_4/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_6/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 1.64058
+cap "resistor_100k_2/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_4/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 85.5004
+cap "resistor_100k_2/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_6/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 20.9963
 cap "resistor_100k_5/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_3/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 0.443047
-cap "resistor_100k_2/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_3/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 0.399141
-cap "resistor_100k_5/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_2/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 8.359
-cap "resistor_100k_2/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_3/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 18.9261
-cap "resistor_100k_2/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_5/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 45.0962
-cap "resistor_100k_3/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_5/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 1.44335
-cap "resistor_100k_4/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_6/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 1.8114
-cap "resistor_100k_3/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_6/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 65.6057
-cap "resistor_100k_7/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_3/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 0.415062
-cap "resistor_100k_5/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_7/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 0.743749
-cap "resistor_100k_7/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_5/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 2.56381
-cap "resistor_100k_5/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_3/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 6.73433
-cap "resistor_100k_7/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_3/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 12.6795
+cap "resistor_100k_3/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_2/a_310_720#" 0.349891
+cap "resistor_100k_5/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_2/a_310_720#" 8.359
+cap "resistor_100k_5/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_2/a_310_720#" 40.5007
+cap "resistor_100k_2/a_310_720#" "resistor_100k_3/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 17.5129
+cap "resistor_100k_5/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_3/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 1.44335
+cap "resistor_100k_6/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_3/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 62.6308
+cap "resistor_100k_6/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_4/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 1.8114
+cap "resistor_100k_7/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_5/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 0.743749
+cap "resistor_100k_7/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_3/a_310_720#" 0.373967
+cap "resistor_100k_5/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_7/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 2.56381
+cap "resistor_100k_3/a_310_720#" "resistor_100k_7/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 11.369
+cap "resistor_100k_3/a_310_720#" "resistor_100k_5/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 5.54867
 cap "resistor_100k_6/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_8/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 2.8411
-cap "resistor_100k_5/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_8/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 52.8848
-cap "resistor_100k_5/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_6/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 23.6542
-cap "resistor_100k_5/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_7/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 44.8963
+cap "resistor_100k_5/a_310_n30#" "resistor_100k_6/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 21.0822
+cap "resistor_100k_5/a_310_n30#" "resistor_100k_8/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 48.9621
 cap "resistor_100k_9/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_7/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 0.323922
-cap "resistor_100k_5/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_7/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 4.08968
-cap "resistor_100k_7/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_9/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 1.10544
-cap "resistor_100k_6/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_10/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 25.5904
-cap "resistor_100k_8/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_10/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 3.33313
-cap "resistor_100k_8/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_6/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 59.4449
-cap "resistor_100k_9/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_6/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 45.6283
+cap "resistor_100k_7/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_5/a_310_n30#" 41.7358
+cap "resistor_100k_9/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_7/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 1.10544
+cap "resistor_100k_7/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_5/a_310_n30#" 2.99386
+cap "resistor_100k_6/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_8/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 55.8251
+cap "resistor_100k_10/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_6/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 23.8842
+cap "resistor_100k_10/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_8/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 3.33313
+cap "resistor_100k_6/a_310_720#" "resistor_100k_9/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 42.4413
 cap "resistor_100k_7/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_9/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 0.530708
-cap "resistor_100k_6/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_9/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 4.71685
 cap "resistor_100k_9/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_7/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 1.10211
+cap "resistor_100k_9/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_6/a_310_720#" 3.86455
+cap "resistor_100k_10/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_7/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 79.9793
 cap "resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_10/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 1.57662
-cap "resistor_100k_7/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_10/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 85.4246
-cap "resistor_100k_9/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_7/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 1.00827
-cap "resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_7/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 3.00896
-cap "resistor_100k_9/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 1.10777
-cap "resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_9/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 2.44791
-cap "resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_7/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 7.87757
-cap "resistor_100k_9/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_7/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 11.2265
-cap "resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_9/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 53.5459
+cap "resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_9/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 1.10777
+cap "resistor_100k_9/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_7/a_310_720#" 0.886318
+cap "resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_7/a_310_720#" 2.71176
+cap "resistor_100k_7/a_310_720#" "resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 6.81728
+cap "resistor_100k_7/a_310_720#" "resistor_100k_9/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 9.69939
+cap "resistor_100k_9/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 2.44791
 cap "resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_13/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 0.041585
-cap "resistor_100k_10/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 1.46149
-cap "resistor_100k_9/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 66.9465
-cap "resistor_100k_13/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 0.0110555
+cap "resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_10/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 1.46149
+cap "resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_9/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 49.6344
+cap "resistor_100k_9/a_310_720#" "resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 61.992
+cap "resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_13/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 0.0110555
+cap "resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_9/a_310_720#" -11.4081
 cap "resistor_100k_13/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 0.0635693
-cap "resistor_100k_9/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" -11.7771
-cap "resistor_100k_10/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 46.7012
-cap "resistor_100k_10/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_13/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 9.30906
+cap "resistor_100k_10/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_13/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 8.42121
+cap "resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_10/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 44.1449
 cap "resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_13/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 1.70004
-cap "resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_10/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 1.0563
+cap "resistor_100k_10/a_310_720#" "resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 3.2315
+cap "resistor_100k_10/a_310_720#" "resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 0.995154
 cap "resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 0.699396
-cap "resistor_100k_10/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 4.30537
-cap "resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 1.19635
-cap "resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_10/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 5.44419
-cap "resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_10/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 2.9045
-cap "resistor_100k_13/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_15/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 5.33719
-cap "resistor_100k_15/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -3.55271e-15
-cap "resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_13/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 130.006
-cap "resistor_100k_13/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_15/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 23.8527
+cap "resistor_100k_10/a_310_720#" "resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 5.44419
+cap "resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_10/a_310_720#" 3.03226
+cap "resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 1.19635
+cap "resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_15/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -3.55271e-15
+cap "resistor_100k_13/a_310_n30#" "resistor_100k_15/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 4.97243
+cap "resistor_100k_15/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_13/a_310_n30#" 21.8383
+cap "resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_13/a_310_n30#" 119.169
 cap "resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_15/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 4.93538
-cap "resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_16/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 0.407949
-cap "resistor_100k_13/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 45.4869
-cap "resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_13/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 2.7334
+cap "resistor_100k_16/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 0.407949
+cap "resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_13/a_310_n30#" 42.3079
 cap "resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_16/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 1.3282
-cap "resistor_100k_15/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_13/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 1.4837
-cap "resistor_100k_15/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_13/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 37.4624
+cap "resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_13/a_310_n30#" 2.01565
+cap "resistor_100k_13/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_15/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 1.40171
 cap "resistor_100k_15/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_17/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 2.99625
+cap "resistor_100k_13/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_15/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 34.7905
 cap "resistor_100k_15/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 1.50636
-cap "resistor_100k_17/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_13/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 31.3856
-cap "resistor_100k_13/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_16/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 48.9754
+cap "resistor_100k_13/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_17/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 28.9852
 cap "resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_16/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 0.560836
-cap "resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_16/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 1.00413
-cap "resistor_100k_16/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_13/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 4.53329
-cap "resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_17/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 84.455
+cap "resistor_100k_16/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_13/a_310_720#" 44.7644
+cap "resistor_100k_16/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 1.00413
+cap "resistor_100k_16/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_13/a_310_720#" 4.29391
 cap "resistor_100k_19/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_17/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 1.62058
-cap "resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_16/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 1.55017
-cap "resistor_100k_18/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_16/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 1.14135
-cap "resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_18/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 7.08363
+cap "resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_17/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 79.0035
+cap "resistor_100k_16/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_18/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 1.14135
+cap "resistor_100k_16/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_14/a_310_720#" 1.35469
+cap "resistor_100k_14/a_310_720#" "resistor_100k_18/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 6.20252
+cap "resistor_100k_14/a_310_720#" "resistor_100k_16/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 9.70555
 cap "resistor_100k_16/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_18/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 2.59822
-cap "resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_16/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 11.1255
-cap "resistor_100k_16/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_19/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 83.7609
+cap "resistor_100k_19/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_16/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 78.5697
 cap "resistor_100k_19/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_17/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 1.34092
-cap "resistor_100k_20/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_16/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 10.2398
-cap "resistor_100k_18/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_16/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 7.62938
+cap "resistor_100k_18/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_16/a_310_720#" 7.62938
 cap "resistor_100k_20/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_18/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 1.21682
-cap "resistor_100k_20/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_16/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 16.5599
-cap "resistor_100k_18/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_20/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 2.16374
-cap "resistor_100k_18/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_16/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 40.788
-cap "resistor_100k_21/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_17/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 26.9446
-cap "resistor_100k_19/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_17/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 27.5418
+cap "resistor_100k_20/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_16/a_310_720#" 9.07036
+cap "resistor_100k_20/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_16/a_310_720#" 15.7439
+cap "resistor_100k_20/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_18/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 2.16374
+cap "resistor_100k_16/a_310_720#" "resistor_100k_18/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 36.7068
+cap "resistor_100k_19/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_17/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 25.1053
+cap "resistor_100k_17/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_21/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 24.7506
 cap "resistor_100k_19/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_21/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 3.05703
-cap "resistor_100k_20/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_17/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 44.7085
-cap "resistor_100k_20/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_18/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 0.282153
-cap "resistor_100k_18/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_20/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 1.08921
-cap "resistor_100k_20/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_17/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" -19.5638
-cap "resistor_100k_21/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_23/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 1.2322
-cap "resistor_100k_21/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_19/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 81.16
-cap "resistor_100k_19/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_20/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 1.31433
-cap "resistor_100k_24/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_20/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 0.731996
-cap "resistor_100k_24/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_19/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 25.8634
-cap "resistor_100k_19/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_24/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 8.19288
-cap "resistor_100k_19/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_20/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 15.5832
-cap "resistor_100k_20/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_24/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 1.93571
-cap "resistor_100k_23/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_20/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 81.0279
-cap "resistor_100k_23/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_21/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 1.18537
-cap "resistor_100k_24/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_20/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 26.2336
-cap "resistor_100k_25/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_24/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 0.442652
-cap "resistor_100k_25/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_20/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 10.0984
-cap "resistor_100k_24/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_20/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 7.85882
-cap "resistor_100k_25/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_20/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 18.7129
+cap "resistor_100k_18/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_20/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 0.282153
+cap "resistor_100k_17/a_310_720#" "resistor_100k_20/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 41.6479
+cap "resistor_100k_20/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_17/a_310_720#" -19.0671
+cap "resistor_100k_20/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_18/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 1.08921
+cap "resistor_100k_23/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_21/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 1.2322
+cap "resistor_100k_19/a_310_n30#" "resistor_100k_21/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 75.9683
+cap "resistor_100k_20/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_19/a_310_n30#" 1.14547
+cap "resistor_100k_24/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_19/a_310_n30#" 23.5756
+cap "resistor_100k_20/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_24/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 0.731996
+cap "resistor_100k_24/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_19/a_310_n30#" 7.29906
+cap "resistor_100k_19/a_310_n30#" "resistor_100k_20/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 14.2575
+cap "resistor_100k_24/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_20/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 1.93571
+cap "resistor_100k_23/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_20/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 76.3335
+cap "resistor_100k_21/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_23/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 1.18537
+cap "resistor_100k_24/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_20/a_310_720#" 24.8556
+cap "resistor_100k_25/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_20/a_310_720#" 8.78909
+cap "resistor_100k_24/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_25/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 0.442652
+cap "resistor_100k_25/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_20/a_310_720#" 17.9616
 cap "resistor_100k_25/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_24/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 1.35747
-cap "resistor_100k_26/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_21/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 25.7698
-cap "resistor_100k_23/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_21/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 27.0398
+cap "resistor_100k_24/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_20/a_310_720#" 6.9344
+cap "resistor_100k_23/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_21/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 24.5315
 cap "resistor_100k_23/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_26/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 3.09251
-cap "resistor_100k_25/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_21/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 45.583
+cap "resistor_100k_21/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_26/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 23.6369
+cap "resistor_100k_21/a_310_720#" "resistor_100k_25/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 42.7514
 cap "resistor_100k_24/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_25/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 0.3178
+cap "resistor_100k_25/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_21/a_310_720#" -11.8531
 cap "resistor_100k_25/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_24/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 0.974588
-cap "resistor_100k_21/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_25/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" -12.3499
-cap "resistor_100k_31/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_26/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 1.88815
-cap "resistor_100k_23/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_26/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 85.0105
-cap "resistor_100k_23/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_32/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 32.291
-cap "resistor_100k_25/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_32/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 0.826489
-cap "resistor_100k_25/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_23/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 5.83164
-cap "resistor_100k_25/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_23/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 16.6805
-cap "resistor_100k_23/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_32/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 9.48585
+cap "resistor_100k_26/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_31/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 1.88815
+cap "resistor_100k_23/a_310_n30#" "resistor_100k_26/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 80.1562
+cap "resistor_100k_32/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_25/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 0.826489
+cap "resistor_100k_23/a_310_n30#" "resistor_100k_32/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 30.1437
+cap "resistor_100k_23/a_310_n30#" "resistor_100k_25/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 5.10138
+cap "resistor_100k_23/a_310_n30#" "resistor_100k_32/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 8.45075
 cap "resistor_100k_25/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_32/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 2.24193
-cap "resistor_100k_31/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_25/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 89.4101
+cap "resistor_100k_25/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_23/a_310_n30#" 15.2476
 cap "resistor_100k_31/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_26/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 1.73698
+cap "resistor_100k_25/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_31/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 84.4249
 cap "resistor_100k_30/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_32/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 1.07616
-cap "resistor_100k_32/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_25/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 15.6384
-cap "resistor_100k_30/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_25/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 0.494524
+cap "resistor_100k_25/a_310_720#" "resistor_100k_30/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 0.445268
+cap "resistor_100k_25/a_310_720#" "resistor_100k_32/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 14.3701
+cap "resistor_100k_25/a_310_720#" "resistor_100k_32/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 7.27005
 cap "resistor_100k_30/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_32/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 2.25338
-cap "resistor_100k_25/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" "resistor_100k_32/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 8.67517
-cap "resistor_100k_30/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_25/ppolyf_u_1k_6p0_XM9FDM_0/a_n436_n20334#" 13.1004
-cap "resistor_100k_29/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_26/a_310_720#" 26.3844
-cap "resistor_100k_31/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_26/a_310_720#" 20.3336
-cap "resistor_100k_29/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_31/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 2.36472
-cap "resistor_100k_30/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_26/a_310_720#" 44.9839
-cap "resistor_100k_30/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 0.463969
-cap "resistor_100k_30/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 1.42284
-cap "resistor_100k_30/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_26/a_310_720#" 1.3068
-cap "resistor_100k_29/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_27/a_310_n30#" 83.6009
+cap "resistor_100k_30/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_25/a_310_720#" 11.9498
+cap "resistor_100k_31/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_26/a_310_720#" 18.0255
+cap "resistor_100k_31/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_29/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 2.36472
+cap "resistor_100k_29/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_26/a_310_720#" 24.733
+cap "resistor_100k_30/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_26/a_310_720#" 41.8272
+cap "resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_30/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 0.463969
+cap "resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_30/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 1.42284
+cap "resistor_100k_30/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_26/a_310_720#" 0.653624
+cap "resistor_100k_29/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_27/a_310_n30#" 77.8273
 cap "resistor_100k_29/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 1.59286
-cap "resistor_100k_27/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 59.6641
-cap "resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_30/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 0.892051
-cap "resistor_100k_27/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 14.3096
-cap "resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_30/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 0.912789
-cap "resistor_100k_29/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 1.51025
-cap "resistor_100k_27/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 37.103
-cap "resistor_100k_27/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 6.65395
-cap "resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_27/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 17.6372
-merge "resistor_100k_27/a_310_720#" "resistor_100k_28/a_310_720#" -365814 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -454560509 -116418 0 0 0 0 0 0 0 0
+cap "resistor_100k_27/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 55.4799
+cap "resistor_100k_30/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 0.892051
+cap "resistor_100k_27/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 13.8937
+cap "resistor_100k_30/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 0.912789
+cap "resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_27/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 34.2877
+cap "resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_29/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" 1.51025
+cap "resistor_100k_27/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 5.92737
+cap "resistor_100k_27/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" 16.2855
+merge "resistor_100k_27/a_310_720#" "resistor_100k_28/a_310_720#" -365794 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -454560509 -116418 0 0 0 0 0 0 0 0
 merge "resistor_100k_28/a_310_720#" "resistor_100k_27/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#"
 merge "resistor_100k_27/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "m1_39530_31230#"
 merge "m1_39530_31230#" "resistor_100k_27/a_310_n30#"
@@ -450,82 +450,82 @@ merge "resistor_100k_39/a_310_720#" "m1_14742_n11669#"
 merge "m1_14742_n11669#" "resistor_100k_40/a_310_720#"
 merge "resistor_100k_40/a_310_720#" "resistor_100k_39/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#"
 merge "resistor_100k_39/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "m1_n490_n10971#"
-merge "resistor_100k_36/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_37/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" -462.235 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
+merge "resistor_100k_36/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_37/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" -456.65 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
 merge "resistor_100k_37/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "m1_40332_n7974#"
-merge "resistor_100k_21/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_20/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -587.106 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
+merge "resistor_100k_21/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_20/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -580.382 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
 merge "resistor_100k_20/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "m1_64_20137#"
-merge "resistor_100k_35/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_36/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -602.431 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
+merge "resistor_100k_35/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_36/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -595.466 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
 merge "resistor_100k_36/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "m1_84_n7001#"
-merge "resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_10/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" -482.184 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
+merge "resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_10/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" -476.717 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
 merge "resistor_100k_10/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "m1_40293_10130#"
-merge "resistor_100k_34/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_35/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" -457.665 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
+merge "resistor_100k_34/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_35/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" -452.614 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
 merge "resistor_100k_35/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "m1_40342_n5959#"
-merge "resistor_100k_31/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_32/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -583.525 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
+merge "resistor_100k_31/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_32/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -576.884 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
 merge "resistor_100k_32/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "m1_55_26181#"
-merge "resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_29/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" -539.836 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
+merge "resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_29/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" -533.755 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
 merge "resistor_100k_29/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "m1_40235_29286#"
-merge "resistor_100k_30/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_31/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" -457.212 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
+merge "resistor_100k_30/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_31/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" -452.65 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
 merge "resistor_100k_31/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "m1_40329_27281#"
-merge "resistor_100k_26/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_25/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -590.275 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
+merge "resistor_100k_26/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_25/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -583.914 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
 merge "resistor_100k_25/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "m1_64_24273#"
-merge "resistor_100k_0/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_22/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -581.373 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
+merge "resistor_100k_0/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_22/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -574.866 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
 merge "resistor_100k_22/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "m1_55_n839#"
-merge "resistor_100k_25/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_23/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" -523.716 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
+merge "resistor_100k_25/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_23/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" -517.744 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
 merge "resistor_100k_23/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "m1_40244_23222#"
-merge "resistor_100k_29/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_30/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -594.943 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
+merge "resistor_100k_29/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_30/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -588.183 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
 merge "resistor_100k_30/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "m1_74_28332#"
-merge "resistor_100k_20/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_19/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" -472.751 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
+merge "resistor_100k_20/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_19/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" -467.248 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
 merge "resistor_100k_19/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "m1_40313_19076#"
-merge "resistor_100k_37/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_38/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -620.101 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
+merge "resistor_100k_37/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_38/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -612.987 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
 merge "resistor_100k_38/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "m1_113_n9006#"
-merge "resistor_100k_22/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_41/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" -481.543 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
+merge "resistor_100k_22/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_41/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" -476.996 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
 merge "resistor_100k_41/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "m1_40283_n2027#"
-merge "resistor_100k_2/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_1/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -608.698 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
+merge "resistor_100k_2/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_1/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -601.651 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
 merge "resistor_100k_1/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "m1_94_1146#"
-merge "resistor_100k_9/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_8/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" -462.966 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
+merge "resistor_100k_9/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_8/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" -457.787 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
 merge "resistor_100k_8/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "m1_40322_8164#"
-merge "resistor_100k_16/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_15/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" -470.149 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
+merge "resistor_100k_16/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_15/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" -464.626 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
 merge "resistor_100k_15/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "m1_40313_15104#"
-merge "resistor_100k_7/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_6/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" -459.978 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
+merge "resistor_100k_7/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_6/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" -454.873 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
 merge "resistor_100k_6/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "m1_40332_6130#"
-merge "resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_13/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" -453.212 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
+merge "resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_13/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" -448.803 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
 merge "resistor_100k_13/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "m1_40322_13099#"
-merge "resistor_100k_3/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_2/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" -458.95 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
+merge "resistor_100k_3/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_2/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" -454.138 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
 merge "resistor_100k_2/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "m1_40332_2139#"
-merge "resistor_100k_18/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_17/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" -444.96 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
+merge "resistor_100k_18/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_17/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" -440.442 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
 merge "resistor_100k_17/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "m1_40361_17148#"
-merge "resistor_100k_1/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_0/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" -469.179 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
+merge "resistor_100k_1/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_0/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" -463.676 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
 merge "resistor_100k_0/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "m1_40313_105#"
-merge "resistor_100k_23/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_24/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -581.977 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
+merge "resistor_100k_23/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_24/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -575.42 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
 merge "resistor_100k_24/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "m1_55_22268#"
-merge "resistor_100k_4/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_3/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -615.87 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
+merge "resistor_100k_4/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_3/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -608.973 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
 merge "resistor_100k_3/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "m1_103_3200#"
-merge "resistor_100k_8/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_7/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -602.942 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
+merge "resistor_100k_8/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_7/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -596.074 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
 merge "resistor_100k_7/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "m1_84_7181#"
-merge "resistor_100k_38/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_39/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" -488.256 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
+merge "resistor_100k_38/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_39/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" -482.68 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
 merge "resistor_100k_39/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "m1_40293_n10057#"
-merge "resistor_100k_42/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_33/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" -462.492 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
+merge "resistor_100k_42/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_33/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" -457.48 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
 merge "resistor_100k_33/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "m1_40322_n3983#"
-merge "resistor_100k_6/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_5/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -624.572 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
+merge "resistor_100k_6/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_5/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -618.34 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
 merge "resistor_100k_5/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "m1_123_5127#"
-merge "resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "m1_n1661_30377#" -235.013 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -18216 -884 0 0 0 0 0 0 0 0
-merge "resistor_100k_10/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_9/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -599.467 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
+merge "resistor_100k_28/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "m1_n1661_30377#" -232.449 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -18216 -884 0 0 0 0 0 0 0 0
+merge "resistor_100k_10/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_9/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -592.956 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
 merge "resistor_100k_9/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "m1_80_9130#"
-merge "resistor_100k_24/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_21/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" -490.457 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
+merge "resistor_100k_24/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_21/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" -485.464 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
 merge "resistor_100k_21/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "m1_40274_21198#"
-merge "resistor_100k_15/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_13/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -495.813 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
+merge "resistor_100k_15/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_13/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -490.331 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
 merge "resistor_100k_13/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "m1_n1660_13170#"
-merge "resistor_100k_41/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_42/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -622.755 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
+merge "resistor_100k_41/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_42/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -615.749 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
 merge "resistor_100k_42/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "m1_123_n3010#"
-merge "resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -729.117 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
+merge "resistor_100k_14/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -713.362 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
 merge "resistor_100k_11/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "m1_40_11140#"
-merge "resistor_100k_5/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_4/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" -452.163 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
+merge "resistor_100k_5/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_4/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" -446.9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
 merge "resistor_100k_4/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "m1_40351_4105#"
-merge "resistor_100k_32/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_26/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" -469.195 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
+merge "resistor_100k_32/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "resistor_100k_26/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" -463.864 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
 merge "resistor_100k_26/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#" "m1_40313_25247#"
-merge "resistor_100k_17/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_16/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -616.966 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
+merge "resistor_100k_17/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_16/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -609.817 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
 merge "resistor_100k_16/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "m1_103_16097#"
-merge "resistor_100k_19/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_18/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -596.278 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
+merge "resistor_100k_19/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_18/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -589.333 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
 merge "resistor_100k_18/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "m1_74_18131#"
-merge "resistor_100k_33/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_34/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -596.41 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
+merge "resistor_100k_33/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "resistor_100k_34/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" -589.455 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36432 -1768 0 0 0 0 0 0 0 0
 merge "resistor_100k_34/ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#" "m1_74_n5025#"

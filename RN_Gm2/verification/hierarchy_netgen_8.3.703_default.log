@@ -1,0 +1,359 @@
+
+Circuit 1 cell ppolyf_u_1k_6p0 and Circuit 2 cell ppolyf_u_1k_6p0 are black boxes.
+Warning: Equate pins:  cell ppolyf_u_1k_6p0 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell ppolyf_u_1k_6p0 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: ppolyf_u_1k_6p0                 |Circuit 2: ppolyf_u_1k_6p0                 
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes ppolyf_u_1k_6p0 and ppolyf_u_1k_6p0 are equivalent.
+
+Subcircuit summary:
+Circuit 1: RN_Gm2_ppolyf_u_1k_6p0_45EQGM   |Circuit 2: RN_Gm2_ppolyf_u_1k_6p0_45EQGM   
+-------------------------------------------|-------------------------------------------
+ppolyf_u_1k_6p0 (1)                        |ppolyf_u_1k_6p0 (1)                        
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 3                          |Number of nets: 3                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: RN_Gm2_ppolyf_u_1k_6p0_45EQGM   |Circuit 2: RN_Gm2_ppolyf_u_1k_6p0_45EQGM   
+-------------------------------------------|-------------------------------------------
+a_n200_n2122#                              |a_n200_n2122#                              
+a_n200_2000#                               |a_n200_2000#                               
+a_n412_n2334#                              |a_n412_n2334#                              
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes RN_Gm2_ppolyf_u_1k_6p0_45EQGM and RN_Gm2_ppolyf_u_1k_6p0_45EQGM are equivalent.
+
+Subcircuit summary:
+Circuit 1: RN_Gm2_ppolyf_u_1k_6p0_XM9FDM   |Circuit 2: RN_Gm2_ppolyf_u_1k_6p0_XM9FDM   
+-------------------------------------------|-------------------------------------------
+ppolyf_u_1k_6p0 (1)                        |ppolyf_u_1k_6p0 (1)                        
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 3                          |Number of nets: 3                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: RN_Gm2_ppolyf_u_1k_6p0_XM9FDM   |Circuit 2: RN_Gm2_ppolyf_u_1k_6p0_XM9FDM   
+-------------------------------------------|-------------------------------------------
+a_n200_n20122#                             |a_n200_n20122#                             
+a_n200_20000#                              |a_n200_20000#                              
+a_n436_n20334#                             |a_n436_n20334#                             
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes RN_Gm2_ppolyf_u_1k_6p0_XM9FDM and RN_Gm2_ppolyf_u_1k_6p0_XM9FDM are equivalent.
+
+Circuit 1 cell pfet_05v0 and Circuit 2 cell pfet_05v0 are black boxes.
+Warning: Equate pins:  cell pfet_05v0 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell pfet_05v0 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: pfet_05v0                       |Circuit 2: pfet_05v0                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes pfet_05v0 and pfet_05v0 are equivalent.
+
+Circuit 1 cell nfet_05v0 and Circuit 2 cell nfet_05v0 are black boxes.
+Warning: Equate pins:  cell nfet_05v0 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell nfet_05v0 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: nfet_05v0                       |Circuit 2: nfet_05v0                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes nfet_05v0 and nfet_05v0 are equivalent.
+
+Subcircuit summary:
+Circuit 1: RN_Gm2_resistor_10k             |Circuit 2: RN_Gm2_resistor_10k             
+-------------------------------------------|-------------------------------------------
+RN_Gm2_ppolyf_u_1k_6p0_45EQGM (1)          |RN_Gm2_ppolyf_u_1k_6p0_45EQGM (1)          
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 3                          |Number of nets: 3                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: RN_Gm2_resistor_10k             |Circuit 2: RN_Gm2_resistor_10k             
+-------------------------------------------|-------------------------------------------
+VSUBS                                      |VSUBS                                      
+ppolyf_u_1k_6p0_45EQGM_0/a_n200_2000#      |ppolyf_u_1k_6p0_45EQGM_0/a_n200_2000#      
+ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#     |ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#     
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes RN_Gm2_resistor_10k and RN_Gm2_resistor_10k are equivalent.
+
+Cell RN_Gm2_resistor_100k (0) disconnected node: a_310_720#
+Cell RN_Gm2_resistor_100k (1) disconnected node: a_310_720#
+Subcircuit summary:
+Circuit 1: RN_Gm2_resistor_100k            |Circuit 2: RN_Gm2_resistor_100k            
+-------------------------------------------|-------------------------------------------
+RN_Gm2_ppolyf_u_1k_6p0_XM9FDM (1)          |RN_Gm2_ppolyf_u_1k_6p0_XM9FDM (1)          
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 3                          |Number of nets: 3                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: RN_Gm2_resistor_100k            |Circuit 2: RN_Gm2_resistor_100k            
+-------------------------------------------|-------------------------------------------
+a_310_n30#                                 |a_310_n30#                                 
+ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#    |ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#    
+ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#     |ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#     
+a_310_720#                                 |a_310_720#                                 
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes RN_Gm2_resistor_100k and RN_Gm2_resistor_100k are equivalent.
+
+Circuit 1 cell cap_nmos_06v0_b and Circuit 2 cell cap_nmos_06v0_b are black boxes.
+Warning: Equate pins:  cell cap_nmos_06v0_b is a placeholder, treated as a black box.
+Warning: Equate pins:  cell cap_nmos_06v0_b is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: cap_nmos_06v0_b                 |Circuit 2: cap_nmos_06v0_b                 
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cap_nmos_06v0_b and cap_nmos_06v0_b are equivalent.
+
+Subcircuit summary:
+Circuit 1: RN_Gm2_pfet_05v0_886J8L         |Circuit 2: RN_Gm2_pfet_05v0_886J8L         
+-------------------------------------------|-------------------------------------------
+pfet_05v0 (8)                              |pfet_05v0 (8)                              
+Number of devices: 8                       |Number of devices: 8                       
+Number of nets: 18                         |Number of nets: 18                         
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: RN_Gm2_pfet_05v0_886J8L         |Circuit 2: RN_Gm2_pfet_05v0_886J8L         
+-------------------------------------------|-------------------------------------------
+w_n1548_n750#                              |w_n1548_n750#                              
+a_740_n342#                                |a_740_n342#                                
+a_n980_n342#                               |a_n980_n342#                               
+a_52_n342#                                 |a_52_n342#                                 
+a_n292_n342#                               |a_n292_n342#                               
+a_396_n342#                                |a_396_n342#                                
+a_n636_n342#                               |a_n636_n342#                               
+a_1324_n250#                               |a_1324_n250#                               
+a_n1412_n250#                              |a_n1412_n250#                              
+a_1084_n342#                               |a_1084_n342#                               
+a_n1324_n342#                              |a_n1324_n342#                              
+a_636_n250#                                |a_636_n250#                                
+a_n740_n250#                               |a_n740_n250#                               
+a_n52_n250#                                |a_n52_n250#                                
+a_292_n250#                                |a_292_n250#                                
+a_n396_n250#                               |a_n396_n250#                               
+a_980_n250#                                |a_980_n250#                                
+a_n1084_n250#                              |a_n1084_n250#                              
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes RN_Gm2_pfet_05v0_886J8L and RN_Gm2_pfet_05v0_886J8L are equivalent.
+
+Subcircuit summary:
+Circuit 1: RN_Gm2_nfet_05v0_6CDBVM         |Circuit 2: RN_Gm2_nfet_05v0_6CDBVM         
+-------------------------------------------|-------------------------------------------
+nfet_05v0 (8)                              |nfet_05v0 (8)                              
+Number of devices: 8                       |Number of devices: 8                       
+Number of nets: 18                         |Number of nets: 18                         
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: RN_Gm2_nfet_05v0_6CDBVM         |Circuit 2: RN_Gm2_nfet_05v0_6CDBVM         
+-------------------------------------------|-------------------------------------------
+VSUBS                                      |VSUBS                                      
+a_n1324_n292#                              |a_n1324_n292#                              
+a_1084_n292#                               |a_1084_n292#                               
+a_n1412_n200#                              |a_n1412_n200#                              
+a_1324_n200#                               |a_1324_n200#                               
+a_n980_n292#                               |a_n980_n292#                               
+a_740_n292#                                |a_740_n292#                                
+a_n636_n292#                               |a_n636_n292#                               
+a_396_n292#                                |a_396_n292#                                
+a_n292_n292#                               |a_n292_n292#                               
+a_52_n292#                                 |a_52_n292#                                 
+a_n740_n200#                               |a_n740_n200#                               
+a_636_n200#                                |a_636_n200#                                
+a_n52_n200#                                |a_n52_n200#                                
+a_n396_n200#                               |a_n396_n200#                               
+a_292_n200#                                |a_292_n200#                                
+a_n1084_n200#                              |a_n1084_n200#                              
+a_980_n200#                                |a_980_n200#                                
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes RN_Gm2_nfet_05v0_6CDBVM and RN_Gm2_nfet_05v0_6CDBVM are equivalent.
+
+Subcircuit summary:
+Circuit 1: RN_Gm2_nfet_05v0_FBRZKH         |Circuit 2: RN_Gm2_nfet_05v0_FBRZKH         
+-------------------------------------------|-------------------------------------------
+nfet_05v0 (10)                             |nfet_05v0 (10)                             
+Number of devices: 10                      |Number of devices: 10                      
+Number of nets: 22                         |Number of nets: 22                         
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: RN_Gm2_nfet_05v0_FBRZKH         |Circuit 2: RN_Gm2_nfet_05v0_FBRZKH         
+-------------------------------------------|-------------------------------------------
+VSUBS                                      |VSUBS                                      
+a_n1556_n200#                              |a_n1556_n200#                              
+a_1468_n200#                               |a_1468_n200#                               
+a_n1468_n292#                              |a_n1468_n292#                              
+a_1268_n292#                               |a_1268_n292#                               
+a_n1164_n292#                              |a_n1164_n292#                              
+a_964_n292#                                |a_964_n292#                                
+a_660_n292#                                |a_660_n292#                                
+a_n860_n292#                               |a_n860_n292#                               
+a_n556_n292#                               |a_n556_n292#                               
+a_356_n292#                                |a_356_n292#                                
+a_52_n292#                                 |a_52_n292#                                 
+a_n252_n292#                               |a_n252_n292#                               
+a_n964_n200#                               |a_n964_n200#                               
+a_860_n200#                                |a_860_n200#                                
+a_n52_n200#                                |a_n52_n200#                                
+a_252_n200#                                |a_252_n200#                                
+a_n356_n200#                               |a_n356_n200#                               
+a_556_n200#                                |a_556_n200#                                
+a_n660_n200#                               |a_n660_n200#                               
+a_n1268_n200#                              |a_n1268_n200#                              
+a_1164_n200#                               |a_1164_n200#                               
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes RN_Gm2_nfet_05v0_FBRZKH and RN_Gm2_nfet_05v0_FBRZKH are equivalent.
+
+Subcircuit summary:
+Circuit 1: RN_Gm2_resistive_divider_1v25   |Circuit 2: RN_Gm2_resistive_divider_1v25   
+-------------------------------------------|-------------------------------------------
+RN_Gm2_resistor_10k (19)                   |RN_Gm2_resistor_10k (19)                   
+RN_Gm2_ppolyf_u_1k_6p0_45EQGM (1)          |RN_Gm2_ppolyf_u_1k_6p0_45EQGM (1)          
+Number of devices: 20                      |Number of devices: 20                      
+Number of nets: 21                         |Number of nets: 21                         
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Resolving symmetries by net name.
+Netlists match with 2 symmetries.
+
+Subcircuit pins:
+Circuit 1: RN_Gm2_resistive_divider_1v25   |Circuit 2: RN_Gm2_resistive_divider_1v25   
+-------------------------------------------|-------------------------------------------
+m1_n1090_8367#                             |m1_n1090_8367#                             
+VSUBS                                      |VSUBS                                      
+m1_8789_4393#                              |m1_8789_4393#                              
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes RN_Gm2_resistive_divider_1v25 and RN_Gm2_resistive_divider_1v25 are equivalent.
+
+Subcircuit summary:
+Circuit 1: RN_Gm2_resistive_divider_3v0    |Circuit 2: RN_Gm2_resistive_divider_3v0    
+-------------------------------------------|-------------------------------------------
+RN_Gm2_resistor_100k (42)                  |RN_Gm2_resistor_100k (42)                  
+Number of devices: 42                      |Number of devices: 42                      
+Number of nets: 41                         |Number of nets: 41                         
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Resolving symmetries by net name.
+Netlists match with 1 symmetry.
+
+Subcircuit pins:
+Circuit 1: RN_Gm2_resistive_divider_3v0    |Circuit 2: RN_Gm2_resistive_divider_3v0    
+-------------------------------------------|-------------------------------------------
+m1_n1661_30377#                            |m1_n1661_30377#                            
+VSUBS                                      |VSUBS                                      
+m1_n1660_13170#                            |m1_n1660_13170#                            
+m1_55_n839#                                |m1_55_n839#                                
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes RN_Gm2_resistive_divider_3v0 and RN_Gm2_resistive_divider_3v0 are equivalent.
+
+Subcircuit summary:
+Circuit 1: RN_Gm2_nmoscap_6p0_SBPANC       |Circuit 2: RN_Gm2_nmoscap_6p0_SBPANC       
+-------------------------------------------|-------------------------------------------
+cap_nmos_06v0_b (1)                        |cap_nmos_06v0_b (1)                        
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 2                          |Number of nets: 2                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: RN_Gm2_nmoscap_6p0_SBPANC       |Circuit 2: RN_Gm2_nmoscap_6p0_SBPANC       
+-------------------------------------------|-------------------------------------------
+a_n3000_n3092#                             |a_n3000_n3092#                             
+w_n3120_n3124#                             |w_n3120_n3124#                             
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes RN_Gm2_nmoscap_6p0_SBPANC and RN_Gm2_nmoscap_6p0_SBPANC are equivalent.
+
+Subcircuit summary:
+Circuit 1: RN_Gm2_Layout_pre_drc_post_lvs  |Circuit 2: RN_Gm2_Layout                   
+-------------------------------------------|-------------------------------------------
+RN_Gm2_pfet_05v0_886J8L (4)                |RN_Gm2_pfet_05v0_886J8L (4)                
+RN_Gm2_nfet_05v0_6CDBVM (3)                |RN_Gm2_nfet_05v0_6CDBVM (3)                
+RN_Gm2_nfet_05v0_FBRZKH (2)                |RN_Gm2_nfet_05v0_FBRZKH (2)                
+RN_Gm2_resistive_divider_1v25 (1)          |RN_Gm2_resistive_divider_1v25 (1)          
+RN_Gm2_resistive_divider_3v0 (2)           |RN_Gm2_resistive_divider_3v0 (2)           
+RN_Gm2_nmoscap_6p0_SBPANC (2)              |RN_Gm2_nmoscap_6p0_SBPANC (2)              
+Number of devices: 14                      |Number of devices: 14                      
+Number of nets: 11 **Mismatch**            |Number of nets: 10 **Mismatch**            
+---------------------------------------------------------------------------------------
+NET mismatches: Class fragments follow (with fanout counts):
+Circuit 1: RN_Gm2_Layout_pre_drc_post_lvs  |Circuit 2: RN_Gm2_Layout                   
+
+---------------------------------------------------------------------------------------
+Net: Vdd                                   |Net: Vdd                                   
+  RN_Gm2_pfet_05v0_886J8L/w_n1548_n750# =  |  RN_Gm2_pfet_05v0_886J8L/w_n1548_n750# =  
+  RN_Gm2_pfet_05v0_886J8L/a_n740_n250# = 4 |  RN_Gm2_pfet_05v0_886J8L/a_n740_n250# = 4 
+  RN_Gm2_pfet_05v0_886J8L/a_n52_n250# = 4  |  RN_Gm2_pfet_05v0_886J8L/a_n52_n250# = 4  
+  RN_Gm2_pfet_05v0_886J8L/a_1324_n250# = 4 |  RN_Gm2_pfet_05v0_886J8L/a_1324_n250# = 4 
+  RN_Gm2_pfet_05v0_886J8L/a_n1412_n250# =  |  RN_Gm2_pfet_05v0_886J8L/a_n1412_n250# =  
+  RN_Gm2_pfet_05v0_886J8L/a_636_n250# = 4  |  RN_Gm2_pfet_05v0_886J8L/a_636_n250# = 4  
+  RN_Gm2_resistive_divider_3v0/m1_n1661_30 |  RN_Gm2_resistive_divider_3v0/m1_n1661_30 
+  RN_Gm2_nmoscap_6p0_SBPANC/w_n3120_n3124# |  RN_Gm2_nmoscap_6p0_SBPANC/w_n3120_n3124# 
+                                           |  RN_Gm2_resistive_divider_1v25/m1_n1090_8 
+                                           |                                           
+Net: Vdd_uq0                               |(no matching net)                          
+  RN_Gm2_resistive_divider_1v25/m1_n1090_8 |                                           
+---------------------------------------------------------------------------------------
+Netlists do not match.
+Port matching may fail to disambiguate symmetries.
+
+Subcircuit pins:
+Circuit 1: RN_Gm2_Layout_pre_drc_post_lvs  |Circuit 2: RN_Gm2_Layout                   
+-------------------------------------------|-------------------------------------------
+Vdd                                        |Vdd                                        
+Cell pin lists are equivalent.
+Device classes RN_Gm2_Layout_pre_drc_post_lvs and RN_Gm2_Layout are equivalent.
+
+Final result: Netlists do not match.
+Port matching may fail to disambiguate symmetries.

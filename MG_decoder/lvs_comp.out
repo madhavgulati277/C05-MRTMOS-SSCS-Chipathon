@@ -1,0 +1,90 @@
+
+Circuit 1 cell pfet_05v0 and Circuit 2 cell pfet_05v0 are black boxes.
+Warning: Equate pins:  cell pfet_05v0 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell pfet_05v0 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: pfet_05v0                       |Circuit 2: pfet_05v0                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes pfet_05v0 and pfet_05v0 are equivalent.
+
+Circuit 1 cell nfet_05v0 and Circuit 2 cell nfet_05v0 are black boxes.
+Warning: Equate pins:  cell nfet_05v0 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell nfet_05v0 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: nfet_05v0                       |Circuit 2: nfet_05v0                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes nfet_05v0 and nfet_05v0 are equivalent.
+Flattening unmatched subcell MG_not_gate in circuit MG_decoder (1)(4 instances)
+Flattening unmatched subcell MG_or_gate in circuit MG_decoder (1)(4 instances)
+Flattening unmatched subcell MG_and_gate in circuit MG_decoder (1)(13 instances)
+
+Class MG_decoder_Layout (0):  Merged 55 parallel devices.
+Subcircuit summary:
+Circuit 1: MG_decoder_Layout               |Circuit 2: MG_decoder                      
+-------------------------------------------|-------------------------------------------
+pfet_05v0 (110->55)                        |pfet_05v0 (55)                             
+nfet_05v0 (55)                             |nfet_05v0 (55)                             
+Number of devices: 110                     |Number of devices: 110                     
+Number of nets: 83                         |Number of nets: 83                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: MG_decoder_Layout               |Circuit 2: MG_decoder                      
+-------------------------------------------|-------------------------------------------
+S6                                         |S6                                         
+P19                                        |P19                                        
+P15                                        |P15                                        
+P16                                        |P16                                        
+S4                                         |S4                                         
+P17                                        |P17                                        
+P18                                        |P18                                        
+GND                                        |GND                                        
+Vdd_AND_S5                                 |Vdd_AND_S5                                 
+Vdd_AND_S9                                 |Vdd_AND_S9                                 
+Vdd_AND7                                   |Vdd_AND7                                   
+Vdd_AND4                                   |Vdd_AND4                                   
+Vdd_AND1                                   |Vdd_AND1                                   
+Vdd_AND2                                   |Vdd_AND2                                   
+Vdd_AND3                                   |Vdd_AND3                                   
+Vdd_AND5                                   |Vdd_AND5                                   
+Vdd_AND6                                   |Vdd_AND6                                   
+Vdd_AND_S7                                 |Vdd_AND_S7                                 
+Vdd_AND_S3                                 |Vdd_AND_S3                                 
+Vdd_AND_S1                                 |Vdd_AND_S1                                 
+Vdd_AND_S2                                 |Vdd_AND_S2                                 
+Vdd_OR_S4                                  |Vdd_OR_S4                                  
+Vdd_OR1                                    |Vdd_OR1                                    
+Vdd_OR2                                    |Vdd_OR2                                    
+Vdd_OR_S6                                  |Vdd_OR_S6                                  
+Vdd_INV13                                  |Vdd_INV13                                  
+Vdd_INV14                                  |Vdd_INV14                                  
+Vdd_INV15                                  |Vdd_INV15                                  
+Vdd_INV16                                  |Vdd_INV16                                  
+P20                                        |P20                                        
+S9                                         |S9                                         
+S1                                         |S1                                         
+S2                                         |S2                                         
+S3                                         |S3                                         
+S7                                         |S7                                         
+S5                                         |S5                                         
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes MG_decoder_Layout and MG_decoder are equivalent.
+
+Final result: Circuits match uniquely.
+.

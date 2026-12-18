@@ -1,13 +1,13 @@
 magic
 tech gf180mcuD
 magscale 1 10
-timestamp 1788190910
+timestamp 1797619657
 << pwell >>
 rect -444 -20366 444 20366
 << mvpsubdiff >>
 rect -436 20262 426 20334
-rect -436 -20262 -332 20262
-rect 325 -20262 426 20262
+rect -436 -20262 -340 20262
+rect 340 -20262 426 20262
 rect -436 -20334 426 -20262
 << polysilicon >>
 rect -200 20109 200 20122

@@ -1,1632 +1,721 @@
-timestamp 1796661412
+timestamp 1797619657
 version 8.3
 tech gf180mcuD
 style ngspice()
 scale 1000 1 0.5
 resistclasses 1000000 3250000 6300 7000 6300 7000 7300 1000000 60000 185000 60000 185000 6300 7000 6300 7000 6800 7300 350000 310000 1000000 90 90 90 90 40
-use MG_and_gate MG_and_gate_7 1 0 11560 0 1 -13570
-use MG_and_gate MG_and_gate_8 1 0 11480 0 1 -16540
-use MG_and_gate MG_and_gate_9 1 0 17680 0 1 -16310
-use MG_or_gate MG_or_gate_4 1 0 17766 0 1 -13330
-use MG_and_gate MG_and_gate_2 1 0 5920 0 1 -7660
-use MG_and_gate MG_and_gate_3 1 0 5880 0 1 -10450
-use MG_and_gate MG_and_gate_5 1 0 11700 0 1 -7740
-use MG_and_gate MG_and_gate_6 1 0 11580 0 1 -10340
-use MG_and_gate MG_and_gate_11 1 0 17780 0 1 -7810
-use MG_and_gate MG_and_gate_12 1 0 17760 0 1 -10530
-use MG_and_gate MG_and_gate_1 1 0 5940 0 1 -4910
-use MG_not_gate MG_not_gate_2 1 0 -60 0 1 -4425
-use MG_not_gate MG_not_gate_3 1 0 -90 0 1 -6775
-use MG_or_gate MG_or_gate_2 1 0 11866 0 1 -4800
-use MG_and_gate MG_and_gate_10 1 0 17650 0 1 -4410
-use MG_and_gate MG_and_gate_0 1 0 5990 0 1 -2330
-use MG_not_gate MG_not_gate_0 1 0 -50 0 1 -75
-use MG_not_gate MG_not_gate_1 1 0 -50 0 1 -2235
-use MG_or_gate MG_or_gate_0 1 0 5916 0 1 310
-use MG_and_gate MG_and_gate_4 1 0 11920 0 1 210
-use MG_or_gate MG_or_gate_1 1 0 11896 0 1 -2130
+parameters nfet_10v0_asym l=l w=w a1=as p1=ps a2=ad p2=pd
+parameters nfet_06v0_dss l=l w=w a1=as p1=ps a2=ad p2=pd l1=s_sab l2=d_sab
+parameters nfet_05v0 l=l w=w a1=as p1=ps a2=ad p2=pd
+parameters pfet_10v0_asym l=l w=w a1=as p1=ps a2=ad p2=pd
+parameters pfet_06v0_dss l=l w=w a1=as p1=ps a2=ad p2=pd l1=s_sab l2=d_sab
+parameters pfet_05v0 l=l w=w a1=as p1=ps a2=ad p2=pd
+port "S7" 14 18880 -16500 19180 -16420 m1
 port "S9" 11 18608 -16150 18720 -15430 m2
 port "P20" 6 -510 -16890 -40 -16780 m2
 port "S6" 10 18694 -13120 18806 -12450 m2
+port "P19" 5 -260 -12970 110 -12860 m2
 port "S3" 9 18688 -10370 18800 -9650 m2
 port "S2" 8 18708 -7650 18820 -6930 m2
 port "S1" 7 18578 -4250 18690 -3530 m2
+port "P18" 4 -570 -5960 -380 -5910 m1
+port "P16" 2 -570 -1420 -380 -1370 m1
 port "S5" 12 18650 270 19090 360 m2
-port "S7" 14 18880 -16500 19180 -16420 m1
-port "Vdd_AND_S7" 31 11637 -14870 12580 -14680 m1
+port "P15" 1 -540 750 -350 800 m1
+port "S4" 13 18660 -60 19170 90 m2
+port "P17" 3 -520 -3600 -330 -3550 m1
 port "Vdd_AND_S9" 32 17837 -14640 18780 -14450 m1
-port "Vdd_AND7" 30 11717 -11900 12660 -11710 m1
+port "Vdd_AND_S7" 31 11637 -14870 12580 -14680 m1
 port "Vdd_OR_S6" 22 17816 -11623 18846 -11530 m1
-port "P19" 5 -260 -12970 110 -12860 m2
+port "Vdd_AND7" 30 11717 -11900 12660 -11710 m1
 port "Vdd_AND_S3" 35 17917 -8860 18860 -8670 m1
 port "Vdd_AND5" 29 11737 -8670 12680 -8480 m1
-port "Vdd_AND_S2" 34 17937 -6140 18880 -5950 m1
-port "Vdd_AND_S1" 33 17807 -2740 18750 -2550 m1
-port "Vdd_AND4" 28 11857 -6070 12800 -5880 m1
 port "Vdd_AND6" 26 6037 -8780 6980 -8590 m1
-port "Vdd_OR2" 21 11916 -3093 12946 -3000 m1
-port "Vdd_OR1" 20 11946 -423 12976 -330 m1
+port "Vdd_AND_S2" 34 17937 -6140 18880 -5950 m1
+port "Vdd_AND4" 28 11857 -6070 12800 -5880 m1
 port "Vdd_AND3" 25 6077 -5990 7020 -5800 m1
+port "Vdd_INV16" 18 -40 -5105 1060 -4775 m1
+port "Vdd_AND_S1" 33 17807 -2740 18750 -2550 m1
+port "Vdd_OR2" 21 11916 -3093 12946 -3000 m1
 port "Vdd_AND2" 24 6097 -3240 7040 -3050 m1
-port "S4" 13 18660 -60 19170 90 m2
+port "Vdd_INV15" 17 -10 -2755 1090 -2425 m1
+port "Vdd_OR1" 20 11946 -423 12976 -330 m1
 port "Vdd_AND1" 23 6147 -660 7090 -470 m1
+port "Vdd_INV14" 16 0 -565 1100 -235 m1
 port "Vdd_AND_S5" 27 12077 1880 13020 2070 m1
 port "Vdd_OR_S4" 19 5966 2017 6996 2110 m1
-port "Vdd_INV16" 18 -40 -5105 1060 -4775 m1
-port "P18" 4 -570 -5960 -380 -5910 m1
-port "Vdd_INV15" 17 -10 -2755 1090 -2425 m1
-port "P17" 3 -520 -3600 -330 -3550 m1
-port "Vdd_INV14" 16 0 -565 1100 -235 m1
-port "GND" 36 5 235 340 379 m1
 port "Vdd_INV13" 15 0 1595 1100 1925 m1
-port "P16" 2 -570 -1420 -380 -1370 m1
-port "P15" 1 -540 750 -350 800 m1
-node "S9" 1 297.783 18608 -16150 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 80640 1664 0 0 0 0 0 0
-node "P20" 7 6750.51 -510 -16890 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3932400 35100 0 0 0 0 0 0
-node "m2_15200_n14950#" 3 2217.06 15200 -14950 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 984200 11670 0 0 0 0 0 0
-node "m2_13030_n13560#" 1 872.124 13030 -13560 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 407200 5340 0 0 0 0 0 0
-node "S6" 1 271.026 18694 -13120 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 75040 1564 0 0 0 0 0 0
-node "S3" 1 305.695 18688 -10370 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 80640 1664 0 0 0 0 0 0
-node "S2" 1 305.189 18708 -7650 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 80640 1664 0 0 0 0 0 0
-node "m2_7490_n7610#" 2 659.478 7490 -7610 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 389800 6340 0 0 0 0 0 0
-node "m2_13220_n6240#" 2 1623.95 13220 -6240 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 858200 9560 0 0 0 0 0 0
-node "m2_7510_n4850#" 1 863.144 7510 -4850 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 813100 6180 0 0 0 0 0 0
-node "S1" 1 306.083 18578 -4250 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 80640 1664 0 0 0 0 0 0
-node "m2_13300_n3230#" 2 1080.59 13300 -3230 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 654200 7540 0 0 0 0 0 0
-node "m2_7330_n2270#" 1 744.912 7330 -2270 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 364900 5160 0 0 0 0 0 0
-node "S5" 4 1308.62 18650 270 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 824600 12060 0 0 0 0 0 0
-node "S7" 3 3305.43 18880 -16500 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 988700 9840 486400 4680 0 0 0 0 0 0
-node "Vdd_AND_S7" 0 578.013 11637 -14870 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 179170 2266 0 0 0 0 0 0 0 0
-node "Vdd_AND_S9" 0 578.013 17837 -14640 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 179170 2266 0 0 0 0 0 0 0 0
-node "m1_15210_n12400#" 2 1858.91 15210 -12400 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 43400 860 842100 9500 0 0 0 0 0 0
-node "Vdd_AND7" 0 548.704 11717 -11900 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 179170 2266 0 0 0 0 0 0 0 0
-node "Vdd_OR_S6" 1 512.986 17816 -11623 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 95790 2246 0 0 0 0 0 0 0 0
-node "P19" 5 6873.4 -260 -12970 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1362500 7000 3180800 26560 0 0 0 0 0 0
-node "m1_7160_n10550#" 3 2367.93 7160 -10550 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 674400 7780 463200 5540 0 0 0 0 0 0
-node "m1_14135_n9950#" 3 2766.99 14135 -9950 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 444900 6470 763600 6980 0 0 0 0 0 0
-node "Vdd_AND_S3" 0 578.013 17917 -8860 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 179170 2266 0 0 0 0 0 0 0 0
-node "Vdd_AND5" 0 552.519 11737 -8670 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 179170 2266 0 0 0 0 0 0 0 0
-node "Vdd_AND_S2" 0 578.013 17937 -6140 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 179170 2266 0 0 0 0 0 0 0 0
-node "Vdd_AND_S1" 0 578.013 17807 -2740 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 179170 2266 0 0 0 0 0 0 0 0
-node "Vdd_AND4" 0 578.013 11857 -6070 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 179170 2266 0 0 0 0 0 0 0 0
-node "Vdd_AND6" 0 569.19 6037 -8780 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 179170 2266 0 0 0 0 0 0 0 0
-node "Vdd_OR2" 1 509.014 11916 -3093 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 95790 2246 0 0 0 0 0 0 0 0
-node "m1_8800_n1400#" 3 2729.91 8800 -1400 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 395400 2860 1102000 12960 0 0 0 0 0 0
-node "Vdd_OR1" 1 508.897 11946 -423 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 95790 2246 0 0 0 0 0 0 0 0
-node "Vdd_AND3" 0 559.92 6077 -5990 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 179170 2266 0 0 0 0 0 0 0 0
-node "Vdd_AND2" 0 559.239 6097 -3240 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 179170 2266 0 0 0 0 0 0 0 0
-node "S4" 12 11664.9 18660 -60 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3595000 32700 3834300 32160 0 0 0 0 0 0
-node "Vdd_AND1" 0 558.517 6147 -660 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 179170 2266 0 0 0 0 0 0 0 0
-node "m1_3460_n5020#" 10 5488.33 3460 -5020 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1340500 16350 791100 14100 0 0 0 0 0 0
-node "m1_7270_n6620#" 9 7926.58 7270 -6620 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2437600 21260 2007200 22060 0 0 0 0 0 0
-node "Vdd_AND_S5" 0 569.281 12077 1880 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 179170 2266 0 0 0 0 0 0 0 0
-node "Vdd_OR_S4" 1 512.986 5966 2017 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 95790 2246 0 0 0 0 0 0 0 0
-node "Vdd_INV16" 0 795.387 -40 -5105 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 363000 2860 0 0 0 0 0 0 0 0
-node "m1_1880_n6120#" 3 1609.52 1880 -6120 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 339200 4560 450000 6260 0 0 0 0 0 0
-node "P18" 18 11927.6 -570 -5960 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3603900 40180 1589700 23460 0 0 0 0 0 0
-node "Vdd_INV15" 0 742.704 -10 -2755 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 363000 2860 0 0 0 0 0 0 0 0
-node "P17" 5 2238.93 -520 -3600 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 234700 4340 655500 10680 0 0 0 0 0 0
-node "m1_1650_n3790#" 3 1862.2 1650 -3790 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 396200 5940 538700 6100 0 0 0 0 0 0
-node "Vdd_INV14" 0 741.471 0 -565 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 363000 2860 0 0 0 0 0 0 0 0
-node "m1_1360_n1400#" 3 1374.14 1360 -1400 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 276600 3980 327400 6000 0 0 0 0 0 0
-node "GND" 0 162.58 5 235 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 48240 958 0 0 0 0 0 0 0 0
-node "m1_1180_1030#" 5 1274.04 1180 1030 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 171600 3180 222380 6044 0 0 0 0 0 0
-node "Vdd_INV13" 0 582.594 0 1595 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 363000 2860 0 0 0 0 0 0 0 0
-node "P16" 19 19028.9 -570 -1420 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7467700 65120 3577900 31780 0 0 0 0 0 0
-node "P15" 21 15717.8 -540 750 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 5120700 48560 3980400 43680 0 0 0 0 0 0
-substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-cap "m1_1650_n3790#" "P16" 131.026
-cap "S9" "m2_15200_n14950#" 3.48962
-cap "m1_1650_n3790#" "Vdd_INV15" 26.4921
-cap "m1_3460_n5020#" "m1_1360_n1400#" 26.9128
-cap "m2_13220_n6240#" "m1_14135_n9950#" 1.13515
-cap "m1_3460_n5020#" "m1_8800_n1400#" 1.27162
-cap "Vdd_AND6" "S4" 8.84745
-cap "m1_7270_n6620#" "S4" 2965.22
-cap "m1_1880_n6120#" "P15" 147.809
-cap "m2_13300_n3230#" "P15" 439.489
-cap "m1_1180_1030#" "Vdd_INV14" 14.4662
-cap "Vdd_AND_S9" "S6" 0.186035
-cap "Vdd_AND6" "P18" 8.91985
-cap "P18" "m1_7270_n6620#" 60.5456
-cap "Vdd_AND_S9" "m2_15200_n14950#" 19.6623
-cap "Vdd_AND2" "m1_7270_n6620#" 43.4852
-cap "m1_3460_n5020#" "P17" 6.91848
-cap "m1_7160_n10550#" "S4" 747.272
-cap "Vdd_AND1" "m1_7270_n6620#" 24.8299
-cap "m1_7270_n6620#" "Vdd_AND3" 21.9922
-cap "Vdd_OR2" "P15" 4.06277
-cap "P19" "P20" 125.82
-cap "P18" "m1_7160_n10550#" 1.5633
-cap "P16" "Vdd_INV15" 6.16934
-cap "m1_15210_n12400#" "m2_15200_n14950#" 2.31554
-cap "P15" "S4" 237.172
-cap "Vdd_AND_S5" "P15" 11.5648
-cap "P17" "m1_1880_n6120#" 200.569
-cap "m2_7330_n2270#" "S4" 170.253
-cap "Vdd_INV14" "P15" 0.212105
-cap "m2_7510_n4850#" "m1_7270_n6620#" 171.308
-cap "P18" "P15" 1673.98
-cap "Vdd_AND_S1" "S1" 1.81648
-cap "m1_8800_n1400#" "S4" 651.203
-cap "P16" "m1_7270_n6620#" 142.684
-cap "m1_1650_n3790#" "P15" 220.45
-cap "m1_1180_1030#" "P16" 132.555
-cap "m1_3460_n5020#" "m2_7490_n7610#" 11.0255
-cap "Vdd_INV14" "m1_1360_n1400#" 52.1676
-cap "Vdd_OR1" "S4" 68.8706
-cap "m1_15210_n12400#" "m1_14135_n9950#" 10.1893
-cap "S5" "S4" 1720.47
-cap "m1_14135_n9950#" "Vdd_AND5" 17.3893
-cap "m2_13220_n6240#" "m2_13300_n3230#" 1.32584
-cap "m1_1650_n3790#" "m1_1360_n1400#" 256.423
-cap "P18" "m1_14135_n9950#" 374.817
-cap "m1_8800_n1400#" "Vdd_AND1" 14.5639
-cap "m1_3460_n5020#" "m1_1880_n6120#" 70.9988
-cap "P19" "S4" 736.334
-cap "P17" "P18" 297.877
-cap "m1_1650_n3790#" "P17" 325.705
-cap "P16" "P15" 7600.07
-cap "Vdd_OR_S4" "P16" 20.1077
-cap "GND" "Vdd_INV14" 29.5033
-cap "Vdd_AND_S9" "S9" 1.81648
-cap "P16" "m1_1360_n1400#" 93.2525
-cap "m1_15210_n12400#" "m2_13030_n13560#" 104.862
-cap "m1_1360_n1400#" "Vdd_INV15" 0.28189
-cap "m1_3460_n5020#" "S4" 244.279
-cap "S4" "P20" 0.393635
-cap "m2_7490_n7610#" "S4" 187.137
-cap "P16" "S5" 265.485
-cap "Vdd_OR2" "m2_13300_n3230#" 5.94863
-cap "m1_3460_n5020#" "P18" 141.24
-cap "Vdd_INV16" "P17" 8.13778
-cap "m1_1180_1030#" "P15" 181.854
-cap "P18" "m2_7490_n7610#" 305.852
-cap "P15" "m1_7270_n6620#" 10.4929
-cap "m2_7330_n2270#" "m1_7270_n6620#" 238.551
-cap "m1_3460_n5020#" "m1_1650_n3790#" 27.3208
-cap "m1_3460_n5020#" "Vdd_AND3" 11.1557
-cap "P17" "P16" 123.441
-cap "P17" "Vdd_INV15" 271.225
-cap "m1_1180_1030#" "m1_1360_n1400#" 536.358
-cap "m1_1180_1030#" "Vdd_INV13" 0.364139
-cap "m1_8800_n1400#" "m1_7270_n6620#" 168.285
-cap "P18" "m1_1880_n6120#" 886.987
-cap "S6" "m2_15200_n14950#" 41.6254
-cap "m2_15200_n14950#" "S7" 1.69807
-cap "GND" "P16" 7.93704
-cap "S2" "Vdd_AND_S3" 1.10731
-cap "m1_3460_n5020#" "m2_7510_n4850#" 520.498
-cap "m2_13220_n6240#" "P16" 615.77
-cap "m2_7510_n4850#" "m2_7490_n7610#" 25.8126
-cap "P17" "m1_7270_n6620#" 83.7698
-cap "Vdd_OR_S4" "P15" 3.3312
-cap "m1_3460_n5020#" "P16" 908.018
-cap "m1_1360_n1400#" "P15" 202.24
-cap "P15" "Vdd_INV13" 614.069
-cap "GND" "m1_1180_1030#" 6.94491
-cap "m1_8800_n1400#" "m2_7330_n2270#" 45.6333
-cap "P18" "S4" 983.369
-cap "Vdd_INV16" "m1_1880_n6120#" 18.4495
-cap "m1_15210_n12400#" "P18" 129.79
-cap "Vdd_OR1" "P15" 4.07751
-cap "P18" "Vdd_AND5" 24.647
-cap "m1_7160_n10550#" "P19" 514.158
-cap "S5" "P15" 154.65
-cap "m2_13300_n3230#" "P16" 387.11
-cap "P16" "m1_1880_n6120#" 94.8256
-cap "m1_8800_n1400#" "m1_1360_n1400#" 1.76362
-cap "m1_15210_n12400#" "Vdd_AND7" 13.2761
-cap "m1_3460_n5020#" "m1_1180_1030#" 382.826
-cap "m1_1650_n3790#" "P18" 460.357
-cap "m1_3460_n5020#" "m1_7270_n6620#" 631.259
-cap "P17" "P15" 187.34
-cap "m2_7490_n7610#" "m1_7270_n6620#" 389.394
-cap "S6" "Vdd_OR_S6" 1.35937
-cap "P18" "Vdd_AND7" 28.5096
-cap "Vdd_OR_S6" "m2_15200_n14950#" 0.0461851
-cap "P17" "m1_1360_n1400#" 33.1375
-cap "m2_7510_n4850#" "S4" 263.174
-cap "GND" "P15" 17.2265
-cap "m1_1880_n6120#" "m1_7270_n6620#" 12.9822
-cap "S2" "Vdd_AND_S2" 1.81648
-cap "S3" "Vdd_OR_S6" 0.631882
-cap "Vdd_INV16" "P18" 9.93197
-cap "m2_13030_n13560#" "m2_15200_n14950#" 25.9644
-cap "P20" "S7" 852.796
-cap "P16" "S4" 386.03
-cap "Vdd_AND_S5" "P16" 21.3684
-cap "GND" "m1_1360_n1400#" 0.283782
-cap "GND" "Vdd_INV13" 6.38249
-cap "Vdd_INV14" "P16" 25.6319
-cap "m2_15200_n14950#" "P20" 22.5763
-cap "S3" "Vdd_AND_S3" 1.81648
-cap "Vdd_INV16" "m1_1650_n3790#" 1.55694
-cap "m1_3460_n5020#" "P15" 12.1402
-cap "P18" "P16" 305.608
-cap "m2_13220_n6240#" "Vdd_AND4" 9.20919
-cap "m1_3460_n5020#" "m2_7330_n2270#" 23.3424
-cap "S9" "S7" 12.9817
-cap "MG_and_gate_8/Vin_B" "MG_and_gate_8/pfet_05v0_2VHNWJ_1/a_n52_n110#" 0.025096
-cap "MG_and_gate_8/Vin_B" "MG_and_gate_8/nfet_05v0_EGQXBG_0/a_n70_n290#" 0.0655678
-cap "MG_and_gate_8/Vin_B" "MG_and_gate_8/GND" 3.75399
-cap "MG_and_gate_8/Vin_B" "P20" 29.6954
-cap "MG_and_gate_8/Vin_B" "MG_and_gate_8/XM6/a_n150_n200#" 0.27219
-cap "P20" "MG_and_gate_8/GND" 8.53679
-cap "MG_and_gate_8/Vin_B" "MG_and_gate_8/XM6/a_70_n200#" 0.438065
-cap "MG_and_gate_8/Vin_B" "MG_and_gate_8/Vin_A" -9.01854
-cap "MG_and_gate_8/Vin_B" "MG_and_gate_8/Vin_A" 0.387078
-cap "MG_and_gate_8/XM6/a_70_n200#" "P20" 4.47041
-cap "MG_and_gate_8/Vin_B" "P20" 61.4302
-cap "MG_and_gate_8/nfet_05v0_EGQXBG_0/a_n70_n290#" "P20" 3.99335
-cap "MG_and_gate_8/GND" "P20" 47.2741
-cap "MG_and_gate_8/Vin_A" "P20" 2.90881
-cap "MG_and_gate_8/XM6/a_n150_n200#" "P20" 0.808971
-cap "MG_and_gate_8/pfet_05v0_2VHNWJ_1/a_n52_n110#" "P20" 4.23901
-cap "P20" "MG_and_gate_8/Vdd" 1.91205
-cap "P20" "MG_and_gate_8/pfet_05v0_2VHNWJ_0/a_n52_n110#" 10.9866
-cap "MG_and_gate_8/Vout" "MG_and_gate_8/GND" 9.50172
-cap "P20" "MG_and_gate_8/GND" 39.7904
-cap "P20" "MG_and_gate_8/Vin_B" 0.716694
-cap "P20" "MG_and_gate_8/Vout" 92.4089
-cap "MG_and_gate_9/Vin_B" "MG_and_gate_9/XM6/a_n150_n200#" 0.555678
-cap "MG_and_gate_8/Vout" "MG_and_gate_9/Vin_A" 0.88707
-cap "MG_and_gate_8/Vout" "MG_and_gate_9/Vin_B" 3.52581
-cap "MG_and_gate_9/Vin_B" "MG_and_gate_9/GND" 6.88494
-cap "MG_and_gate_9/Vin_B" "MG_and_gate_9/Vin_A" 1.19538
-cap "MG_and_gate_9/Vin_B" "MG_and_gate_9/XM6/a_70_n200#" 1.29437
-cap "MG_and_gate_8/Vout" "MG_and_gate_9/pfet_05v0_2VHNWJ_1/w_n406_n308#" 0.224101
-cap "S7" "MG_and_gate_9/Vdd" 1.9225
-cap "MG_and_gate_9/Vin_B" "MG_and_gate_9/Vin_A" 0.350989
-cap "S7" "MG_and_gate_9/Vin_B" 11.5247
-cap "MG_and_gate_9/Vin_B" "MG_and_gate_9/GND" 5.29449
-cap "S7" "MG_and_gate_9/Vin_A" 6.31479
-cap "S7" "MG_and_gate_9/GND" 186.179
-cap "MG_and_gate_9/GND" "S7" 268.852
-cap "MG_and_gate_9/nfet_05v0_EGQXBG_0/a_n70_n290#" "S7" 0.993132
-cap "S7" "MG_and_gate_9/pfet_05v0_2VHNWJ_1/a_n52_n110#" 1.06242
-cap "S7" "MG_and_gate_9/Vout" 69.4804
-cap "S7" "MG_and_gate_9/GND" 61.7326
-cap "MG_and_gate_8/pfet_05v0_2VHNWJ_1/w_n406_n308#" "MG_and_gate_8/Vin_A" 11.5464
-cap "MG_and_gate_8/Vin_A" "MG_and_gate_8/GND" 0.0517793
-cap "MG_and_gate_8/Vdd" "MG_and_gate_8/Vin_B" 0.0780827
-cap "MG_and_gate_8/Vin_A" "MG_and_gate_8/pfet_05v0_2VHNWJ_1/a_n52_n110#" 0.730312
-cap "MG_and_gate_8/Vin_A" "MG_and_gate_8/Vdd" 9.92919
-cap "MG_and_gate_8/Vin_A" "P20" 0.570202
-cap "MG_and_gate_8/Vin_A" "MG_and_gate_8/Vin_B" -9.44733
-cap "MG_and_gate_8/Vdd" "MG_and_gate_8/GND" 1.8357
-cap "MG_and_gate_8/Vdd" "MG_and_gate_7/Vin_B" 0.446736
-cap "MG_and_gate_8/Vin_B" "MG_and_gate_7/GND" 0.249125
-cap "MG_and_gate_7/nfet_05v0_EGQXBG_0/a_n70_n290#" "MG_and_gate_8/Vin_B" 0.347491
-cap "P20" "MG_and_gate_8/Vin_B" 0.0823719
-cap "MG_and_gate_8/Vdd" "MG_and_gate_7/GND" 29.54
-cap "MG_and_gate_8/Vdd" "MG_and_gate_7/Vout" 0.266596
-cap "MG_and_gate_8/Vdd" "MG_and_gate_7/GND" 23.6745
-cap "MG_and_gate_9/Vin_B" "MG_and_gate_9/Vin_A" -9.43119
-cap "MG_and_gate_9/Vin_A" "MG_and_gate_8/Vout" -0.43819
-cap "MG_and_gate_9/Vin_A" "MG_and_gate_9/pfet_05v0_2VHNWJ_1/a_n52_n110#" 3.33679
-cap "MG_and_gate_9/pfet_05v0_2VHNWJ_1/w_n406_n308#" "MG_and_gate_9/Vin_A" 123.119
-cap "MG_and_gate_9/Vin_A" "MG_and_gate_7/Vout" 3.43166
-cap "MG_and_gate_9/Vin_B" "S7" 0.363831
-cap "MG_and_gate_9/Vin_A" "MG_and_gate_9/pfet_05v0_2VHNWJ_1/a_n52_n110#" 2.04354
-cap "MG_and_gate_9/GND" "MG_and_gate_9/Vin_A" 0.393994
-cap "MG_and_gate_9/Vin_B" "MG_and_gate_9/GND" 0.15033
-cap "MG_and_gate_9/Vin_A" "MG_or_gate_4/Vin_B" 0.283546
-cap "MG_and_gate_9/Vdd" "MG_and_gate_9/Vin_A" 15.663
-cap "MG_and_gate_9/Vin_B" "MG_or_gate_4/Vin_B" 0.119218
-cap "MG_and_gate_9/Vdd" "S7" 1.23081
-cap "MG_and_gate_9/Vin_A" "S7" 5.12673
-cap "MG_and_gate_9/Vin_B" "MG_and_gate_9/Vin_A" 10.1575
-cap "MG_and_gate_9/Vin_A" "MG_and_gate_9/Vin_B" 15.3241
-cap "MG_and_gate_9/Vout" "S7" 1.33576
-cap "MG_and_gate_9/pfet_05v0_2VHNWJ_1/a_n52_n110#" "S7" 0.354467
-cap "MG_and_gate_9/Vin_A" "MG_and_gate_9/Vdd" -3.31655
-cap "MG_and_gate_9/Vin_B" "S7" 2.64577
-cap "MG_and_gate_9/Vout" "MG_and_gate_9/Vin_A" 4.14326
-cap "MG_and_gate_9/Vin_A" "MG_and_gate_9/pfet_05v0_2VHNWJ_1/a_n52_n110#" 0.430736
-cap "MG_and_gate_9/Vin_B" "MG_and_gate_9/GND" 0.22835
-cap "MG_and_gate_9/Vdd" "MG_and_gate_9/Vout" -1.81648
-cap "MG_and_gate_9/Vout" "S7" 0.790772
-cap "MG_and_gate_9/Vdd" "MG_or_gate_4/Vout" -2.99745
-cap "MG_and_gate_9/Vout" "MG_or_gate_4/Vout" 2.56418
-cap "m1_7160_n10550#" "MG_and_gate_7/Vin_A" 1.70985
-cap "MG_and_gate_7/XM6/a_70_n200#" "MG_and_gate_7/Vin_B" 0.749378
-cap "MG_and_gate_8/GND" "MG_and_gate_7/Vin_A" 0.0659142
-cap "MG_and_gate_8/GND" "MG_and_gate_8/Vdd" 1.8357
-cap "MG_and_gate_7/Vin_A" "MG_and_gate_7/Vin_B" -13.6605
-cap "MG_and_gate_8/Vdd" "MG_and_gate_7/Vin_B" 0.756892
-cap "MG_and_gate_7/XM6/a_n150_n200#" "MG_and_gate_7/Vin_B" 0.348205
-cap "MG_and_gate_8/GND" "MG_and_gate_7/Vin_B" 11.1598
-cap "MG_and_gate_7/XM6/a_70_n200#" "MG_and_gate_7/Vin_B" 2.84217e-14
-cap "MG_and_gate_8/Vdd" "MG_and_gate_7/Vin_B" 0.898113
-cap "MG_and_gate_8/Vdd" "MG_and_gate_7/GND" 29.54
-cap "MG_and_gate_8/Vdd" "MG_and_gate_7/nfet_05v0_EGQXBG_0/a_n70_n290#" 0.549248
-cap "MG_and_gate_7/nfet_05v0_EGQXBG_0/a_n70_n290#" "MG_and_gate_8/Vin_B" 0.347491
-cap "MG_and_gate_7/Vin_A" "MG_and_gate_7/Vin_B" -7.10543e-15
-cap "MG_and_gate_8/Vdd" "MG_and_gate_7/Vin_A" 0.292535
-cap "MG_and_gate_7/GND" "MG_and_gate_8/Vdd" 23.6745
-cap "MG_and_gate_7/pfet_05v0_2VHNWJ_1/a_n52_n110#" "MG_and_gate_8/Vdd" 0.34322
-cap "MG_and_gate_7/Vout" "MG_and_gate_8/Vdd" 1.33964
-cap "MG_and_gate_7/GND" "MG_and_gate_7/Vout" 2.84217e-14
-cap "MG_or_gate_4/Vin_A" "MG_and_gate_7/Vout" 1.92947
-cap "MG_and_gate_7/Vout" "MG_and_gate_9/Vin_A" 22.4182
-cap "MG_and_gate_7/Vout" "MG_or_gate_4/Vin_A" 3.09505
-cap "MG_and_gate_9/pfet_05v0_2VHNWJ_1/w_n406_n308#" "MG_and_gate_9/Vin_A" 11.4497
-cap "MG_and_gate_9/pfet_05v0_2VHNWJ_1/w_n406_n308#" "MG_or_gate_4/Vin_A" 1.57681
-cap "MG_and_gate_7/Vout" "MG_and_gate_9/pfet_05v0_2VHNWJ_1/w_n406_n308#" 0.120554
-cap "MG_or_gate_4/Vin_A" "MG_and_gate_9/Vin_A" 0.602937
-cap "MG_or_gate_4/pfet_05v0_E5NMY2_0/w_n446_n288#" "MG_and_gate_7/Vout" -0.444291
-cap "MG_and_gate_9/Vdd" "MG_and_gate_9/Vin_A" 190.549
-cap "MG_and_gate_9/Vdd" "MG_or_gate_4/GND" 52.4471
-cap "MG_or_gate_4/Vdd" "MG_and_gate_9/Vin_A" 0.000671521
-cap "MG_or_gate_4/nfet_05v0_EGQXBG_1/a_n70_n290#" "MG_and_gate_9/Vdd" 0.407995
-cap "MG_and_gate_9/pfet_05v0_2VHNWJ_1/a_n52_n110#" "MG_and_gate_9/Vin_A" 2.43077
-cap "MG_or_gate_4/nfet_05v0_EGQXBG_1/a_n150_n200#" "MG_and_gate_9/Vin_A" 0.0267702
-cap "MG_or_gate_4/Vin_A" "MG_and_gate_9/Vin_A" 0.165763
-cap "MG_and_gate_9/Vdd" "MG_or_gate_4/nfet_05v0_EGQXBG_0/a_n70_n290#" 0.132778
-cap "MG_and_gate_9/Vin_A" "MG_or_gate_4/GND" 2.94619
-cap "MG_or_gate_4/Vin_B" "MG_and_gate_9/Vdd" 3.36773
-cap "MG_and_gate_9/Vin_B" "MG_and_gate_9/Vin_A" 13.6456
-cap "MG_or_gate_4/nfet_05v0_EGQXBG_1/a_n70_n290#" "MG_and_gate_9/Vin_A" 0.140165
-cap "MG_or_gate_4/nfet_05v0_EGQXBG_0/a_n70_n290#" "MG_and_gate_9/Vin_A" 0.0834081
-cap "MG_or_gate_4/Vin_B" "MG_or_gate_4/Vin_A" -1.77636e-15
-cap "MG_and_gate_9/XM6/a_70_n200#" "MG_and_gate_9/Vin_A" 0.052401
-cap "MG_or_gate_4/Vin_B" "MG_and_gate_9/Vin_A" 101.319
-cap "MG_and_gate_9/Vdd" "MG_or_gate_4/Vin_A" 4.60915
-cap "MG_and_gate_9/Vin_A" "MG_or_gate_4/Vdd" 0.3985
-cap "MG_and_gate_9/Vin_A" "MG_or_gate_4/nfet_05v0_EGQXBG_0/a_n150_n200#" 0.645003
-cap "MG_or_gate_4/nfet_05v0_EGQXBG_1/a_n150_n200#" "MG_and_gate_9/Vin_A" 3.99463
-cap "MG_and_gate_9/Vdd" "MG_or_gate_4/nfet_05v0_EGQXBG_1/a_n150_n200#" 0.219247
-cap "MG_and_gate_9/Vin_A" "MG_and_gate_9/Vin_B" 20.165
-cap "MG_or_gate_4/nfet_05v0_EGQXBG_0/a_70_n200#" "MG_and_gate_9/Vin_A" 0.883317
-cap "MG_and_gate_9/Vdd" "MG_and_gate_9/Vin_A" 188.032
-cap "MG_and_gate_9/Vin_A" "MG_and_gate_9/Vout" 5.27012
-cap "MG_and_gate_9/pfet_05v0_2VHNWJ_1/a_n52_n110#" "MG_and_gate_9/Vin_A" 9.23098
-cap "MG_and_gate_9/Vdd" "MG_or_gate_4/GND" 58.7239
-cap "MG_and_gate_9/Vin_A" "MG_or_gate_4/GND" 14.6986
-cap "MG_and_gate_9/Vin_A" "MG_or_gate_4/nfet_05v0_EGQXBG_0/a_n70_n290#" 1.76766
-cap "MG_and_gate_9/Vdd" "MG_or_gate_4/nfet_05v0_EGQXBG_0/a_n70_n290#" 0.293214
-cap "MG_and_gate_9/Vin_A" "MG_or_gate_4/Vin_B" 0.0164124
-cap "MG_and_gate_9/Vout" "MG_or_gate_4/Vout" 2.56418
-cap "MG_and_gate_9/Vdd" "MG_or_gate_4/GND" 13.3924
-cap "MG_or_gate_4/GND" "MG_or_gate_4/Vout" 12.515
-cap "MG_or_gate_4/Vdd" "MG_or_gate_4/Vout" -0.0133513
-cap "MG_or_gate_4/XM3/a_n52_n110#" "MG_and_gate_9/Vdd" 0.111421
-cap "MG_or_gate_4/XM3/a_n52_n110#" "MG_or_gate_4/Vout" 0.776289
-cap "MG_and_gate_9/Vdd" "MG_or_gate_4/Vout" 49.0276
-cap "MG_and_gate_9/pfet_05v0_2VHNWJ_0/a_n52_n110#" "MG_or_gate_4/Vout" 0.195872
-cap "MG_and_gate_7/Vin_A" "MG_and_gate_3/Vout" 4.50224
-cap "MG_and_gate_3/GND" "MG_and_gate_7/Vin_A" 0.0461114
-cap "MG_and_gate_7/pfet_05v0_2VHNWJ_1/w_n406_n308#" "S4" 10.7896
-cap "MG_and_gate_7/Vin_A" "S4" 0.169172
-cap "MG_and_gate_7/pfet_05v0_2VHNWJ_1/a_n52_n110#" "MG_and_gate_3/Vout" 1.29731
-cap "MG_and_gate_7/Vin_A" "P18" 0.181216
-cap "MG_and_gate_7/GND" "MG_and_gate_7/Vin_B" 2.05344
-cap "MG_and_gate_7/Vin_B" "MG_and_gate_7/Vin_A" -11.7586
-cap "MG_and_gate_7/Vin_A" "MG_and_gate_7/pfet_05v0_2VHNWJ_1/a_n52_n110#" 0.724721
-cap "MG_and_gate_7/XM6/a_n150_n200#" "MG_and_gate_7/Vin_B" 0.002588
-cap "MG_and_gate_7/Vin_B" "MG_and_gate_7/pfet_05v0_2VHNWJ_1/a_n52_n110#" 1.3271
-cap "MG_and_gate_7/pfet_05v0_2VHNWJ_1/w_n406_n308#" "S4" 9.3675
-cap "MG_and_gate_7/Vin_A" "S4" 0.00679691
-cap "MG_and_gate_7/GND" "MG_and_gate_7/Vin_A" 0.00816085
-cap "MG_and_gate_7/pfet_05v0_2VHNWJ_1/w_n406_n308#" "P18" 11.7272
-cap "MG_and_gate_7/GND" "MG_and_gate_7/Vin_B" 0.0217881
-cap "MG_and_gate_7/Vin_A" "MG_and_gate_7/Vin_B" 1.41362
-cap "MG_and_gate_7/Vin_A" "MG_and_gate_7/GND" 0.0034105
-cap "MG_and_gate_7/Vdd" "P18" 28.7028
-cap "MG_and_gate_7/Vin_B" "MG_and_gate_7/Vout" -4.44089e-16
-cap "MG_and_gate_7/Vdd" "MG_and_gate_7/Vin_B" 1.13687e-13
-cap "MG_and_gate_7/pfet_05v0_2VHNWJ_1/a_n52_n110#" "MG_and_gate_7/Vin_B" -2.27374e-13
-cap "MG_and_gate_7/Vin_A" "MG_and_gate_7/pfet_05v0_2VHNWJ_1/a_n52_n110#" 5.68434e-14
-cap "MG_and_gate_7/Vin_A" "MG_and_gate_7/XM6/a_n150_n200#" -1.42109e-14
-cap "MG_and_gate_7/Vin_B" "MG_and_gate_6/Vout" 4.10597
-cap "MG_and_gate_7/Vin_B" "P18" 0.198563
-cap "MG_and_gate_7/Vin_A" "P18" 0.0201352
-cap "MG_and_gate_7/Vdd" "P18" 10.3476
-cap "MG_and_gate_7/Vdd" "MG_and_gate_6/Vout" 20.5865
-cap "MG_and_gate_7/pfet_05v0_2VHNWJ_1/a_n52_n110#" "MG_and_gate_6/Vout" 0.391158
-cap "MG_or_gate_4/Vin_A" "MG_and_gate_7/Vout" 2.9851
-cap "MG_or_gate_4/Vin_A" "MG_and_gate_7/Vin_B" 4.10597
-cap "MG_and_gate_7/Vdd" "MG_or_gate_4/Vin_A" 46.9398
-cap "MG_or_gate_4/Vin_A" "MG_and_gate_7/nfet_05v0_ZZNR9W_0/a_n70_n192#" 6.06808
-cap "MG_or_gate_4/Vin_A" "MG_or_gate_4/pfet_05v0_E5NMY2_0/a_n52_n110#" 1.12136
-cap "MG_or_gate_4/Vin_A" "MG_or_gate_4/pfet_05v0_E5NMY2_0/w_n446_n288#" 5.87116
-cap "m2_15200_n14950#" "MG_or_gate_4/Vin_A" -1.25626
-cap "m1_14135_n9950#" "MG_or_gate_4/pfet_05v0_E5NMY2_0/w_n446_n288#" 6.6781
-cap "MG_and_gate_7/Vout" "MG_or_gate_4/Vin_A" 4.64468
-cap "MG_or_gate_4/GND" "MG_or_gate_4/Vin_A" 0.0651396
-cap "MG_or_gate_4/Vin_B" "MG_or_gate_4/Vin_A" 2.59986
-cap "MG_or_gate_4/GND" "MG_or_gate_4/Vdd" 14.9476
-cap "MG_or_gate_4/GND" "MG_or_gate_4/Vin_B" 0.0222932
-cap "MG_or_gate_4/pfet_05v0_E5NMY2_0/a_n52_n110#" "MG_or_gate_4/Vin_A" -2.84217e-14
-cap "MG_or_gate_4/GND" "MG_or_gate_4/Vdd" 23.6108
-cap "MG_or_gate_4/nfet_05v0_EGQXBG_1/a_n150_n200#" "MG_or_gate_4/Vout" 0.0143493
-cap "MG_or_gate_4/GND" "MG_or_gate_4/Vin_B" 0.102549
-cap "MG_or_gate_4/GND" "MG_or_gate_4/nfet_05v0_EGQXBG_1/a_n150_n200#" 0.0984012
-cap "MG_or_gate_4/Vdd" "MG_or_gate_4/Vout" -1.39221
-cap "MG_or_gate_4/GND" "MG_or_gate_4/Vdd" 6.51568
-cap "MG_or_gate_4/GND" "MG_or_gate_4/XM3/a_n52_n110#" 0.0291559
-cap "MG_or_gate_4/XM3/a_n52_n110#" "MG_or_gate_4/Vout" 0.000143493
-cap "MG_or_gate_4/Vdd" "MG_and_gate_12/Vout" -0.191442
-cap "MG_and_gate_3/Vout" "MG_and_gate_3/GND" 18.1698
-cap "S4" "MG_and_gate_3/Vout" 1.1717
-cap "S4" "MG_and_gate_3/pfet_05v0_2VHNWJ_0/a_n52_n110#" 0.753028
-cap "P18" "MG_and_gate_3/Vout" 0.105659
-cap "S4" "MG_and_gate_3/GND" 4.09853
-cap "MG_and_gate_3/GND" "MG_and_gate_6/Vin_A" 4.19287
-cap "MG_and_gate_6/Vin_A" "MG_and_gate_3/Vout" 0.151467
-cap "MG_and_gate_6/Vin_A" "MG_and_gate_3/nfet_05v0_ZZNR9W_0/a_n70_n192#" 0.71093
-cap "MG_and_gate_6/Vin_A" "MG_and_gate_6/Vin_B" 7.06274
-cap "MG_and_gate_6/Vin_B" "MG_and_gate_7/GND" 36.3322
-cap "MG_and_gate_6/pfet_05v0_2VHNWJ_1/w_n406_n308#" "MG_and_gate_6/Vin_B" 2.6089
-cap "MG_and_gate_7/pfet_05v0_2VHNWJ_1/w_n406_n308#" "MG_and_gate_6/Vin_B" 11.7272
-cap "MG_and_gate_6/Vin_B" "MG_and_gate_7/Vdd" 28.7028
-cap "MG_and_gate_6/GND" "MG_and_gate_6/Vin_B" 616.487
-cap "MG_and_gate_6/GND" "P18" 547.45
-cap "P18" "MG_and_gate_6/Vdd" -12.3235
-cap "MG_and_gate_7/Vdd" "P18" 10.3476
-cap "MG_and_gate_6/GND" "MG_and_gate_6/Vout" -2.73962
-cap "m1_14135_n9950#" "MG_and_gate_6/Vout" 0.0355559
-cap "MG_and_gate_7/Vdd" "MG_and_gate_6/Vout" 1.12593
-cap "MG_and_gate_6/GND" "m1_14135_n9950#" 0.56072
-cap "P18" "MG_and_gate_6/Vout" 68.7474
-cap "m1_14135_n9950#" "MG_or_gate_4/Vin_A" 0.631568
-cap "MG_and_gate_6/GND" "m1_14135_n9950#" 0.56072
-cap "P18" "MG_or_gate_4/Vin_A" 10.5943
-cap "MG_and_gate_12/Vin_A" "MG_or_gate_4/Vin_A" -4.44089e-16
-cap "MG_or_gate_4/pfet_05v0_E5NMY2_0/w_n446_n288#" "MG_and_gate_12/Vin_B" 6.6781
-cap "MG_and_gate_12/Vin_A" "MG_and_gate_12/Vin_B" 0.327591
-cap "MG_and_gate_12/GND" "MG_and_gate_12/Vin_A" 0.193081
-cap "MG_and_gate_12/GND" "MG_and_gate_12/Vin_B" 15.203
-cap "MG_and_gate_12/Vin_B" "MG_and_gate_12/GND" 15.203
-cap "MG_or_gate_4/Vdd" "MG_and_gate_12/GND" 14.9476
-cap "MG_and_gate_12/Vin_A" "MG_and_gate_12/Vin_B" 0.270441
-cap "MG_and_gate_12/Vin_A" "MG_or_gate_4/Vdd" 0.224918
-cap "MG_and_gate_12/Vin_B" "MG_and_gate_12/nfet_05v0_EGQXBG_0/a_n70_n290#" 0.000681721
-cap "MG_or_gate_4/Vdd" "MG_and_gate_12/nfet_05v0_EGQXBG_0/a_n70_n290#" 0.221075
-cap "MG_and_gate_12/pfet_05v0_2VHNWJ_1/a_n52_n110#" "MG_or_gate_4/Vdd" 0.0986293
-cap "MG_and_gate_12/GND" "MG_or_gate_4/Vdd" 23.6108
-cap "MG_and_gate_12/Vout" "MG_or_gate_4/Vdd" 1.05129
-cap "MG_and_gate_12/pfet_05v0_2VHNWJ_0/a_n52_n110#" "MG_or_gate_4/Vdd" 0.0431503
-cap "MG_or_gate_4/Vdd" "MG_and_gate_12/GND" 6.51568
-cap "P15" "MG_and_gate_3/Vin_A" 1.13687e-13
-cap "MG_and_gate_3/Vdd" "MG_and_gate_3/Vin_A" 28.4087
-cap "MG_and_gate_3/Vin_A" "MG_and_gate_3/Vin_B" -32.3478
-cap "MG_and_gate_3/GND" "MG_and_gate_3/Vin_B" 0.298784
-cap "MG_and_gate_3/GND" "MG_and_gate_3/Vin_A" 7.6462
-cap "MG_and_gate_3/Vin_B" "MG_and_gate_3/XM6/a_n150_n200#" 0.0409652
-cap "MG_and_gate_3/Vin_A" "MG_and_gate_3/pfet_05v0_2VHNWJ_1/a_n52_n110#" 10.367
-cap "MG_and_gate_3/Vin_A" "MG_and_gate_3/XM6/a_n150_n200#" 0.00288824
-cap "P18" "MG_and_gate_3/Vin_A" 18.6339
-cap "MG_and_gate_3/Vin_B" "MG_and_gate_3/XM6/a_70_n200#" 0.0609064
-cap "P18" "MG_and_gate_3/Vin_A" 5.77257
-cap "MG_and_gate_2/nfet_05v0_EGQXBG_0/a_70_n200#" "MG_and_gate_3/Vin_B" 0.0327663
-cap "P18" "MG_and_gate_3/Vin_B" 15.3001
-cap "MG_and_gate_2/GND" "MG_and_gate_3/Vin_B" 0.36271
-cap "MG_and_gate_2/XM6/a_70_n200#" "MG_and_gate_3/Vin_B" 0.0782668
-cap "MG_and_gate_3/XM6/a_70_n200#" "MG_and_gate_3/Vin_B" 2.84217e-14
-cap "MG_and_gate_2/nfet_05v0_EGQXBG_0/a_n70_n290#" "MG_and_gate_3/Vin_B" 0.22967
-cap "MG_and_gate_2/GND" "MG_and_gate_3/pfet_05v0_2VHNWJ_0/a_n52_n110#" 0.141239
-cap "MG_and_gate_3/Vout" "S4" 3.08132
-cap "MG_and_gate_3/Vin_B" "P18" 0.29384
-cap "MG_and_gate_3/pfet_05v0_2VHNWJ_0/a_n52_n110#" "S4" 11.3335
-cap "MG_and_gate_3/Vout" "P18" 3.11788
-cap "MG_and_gate_3/Vdd" "S4" 13.1197
-cap "MG_and_gate_3/pfet_05v0_2VHNWJ_0/a_n52_n110#" "P18" 0.339461
-cap "MG_and_gate_3/Vdd" "P18" -2.66019
-cap "MG_and_gate_3/Vin_B" "MG_and_gate_3/pfet_05v0_2VHNWJ_0/a_n52_n110#" 3.55271e-15
-cap "P18" "MG_and_gate_3/Vdd" 0.24877
-cap "P18" "MG_and_gate_3/Vout" 3.02035
-cap "MG_and_gate_2/Vout" "MG_and_gate_6/Vin_A" -1.38778e-17
-cap "MG_and_gate_6/Vin_A" "MG_and_gate_3/Vdd" 17.939
-cap "MG_and_gate_3/Vout" "MG_and_gate_6/Vin_A" 2.17655
-cap "P18" "MG_and_gate_6/Vin_A" -1.13687e-13
-cap "MG_and_gate_6/Vin_A" "MG_and_gate_6/pfet_05v0_2VHNWJ_1/w_n406_n308#" 0.175178
-cap "MG_and_gate_3/nfet_05v0_ZZNR9W_0/a_n70_n192#" "MG_and_gate_6/Vin_A" 13.1208
-cap "MG_and_gate_6/Vin_A" "m1_7270_n6620#" 5.7994
-cap "MG_and_gate_6/pfet_05v0_2VHNWJ_1/a_n52_n110#" "MG_and_gate_6/Vin_B" 8.39346
-cap "MG_and_gate_6/GND" "MG_and_gate_6/Vin_B" 17.0641
-cap "MG_and_gate_6/XM6/a_70_n200#" "MG_and_gate_6/Vin_B" 0.134381
-cap "MG_and_gate_6/pfet_05v0_2VHNWJ_1/w_n406_n308#" "MG_and_gate_6/Vin_B" 16.4454
-cap "MG_and_gate_6/Vin_A" "MG_and_gate_6/pfet_05v0_2VHNWJ_1/a_n52_n110#" 0.691427
-cap "MG_and_gate_6/Vin_A" "MG_and_gate_6/Vin_B" -16.4145
-cap "MG_and_gate_6/Vin_A" "MG_and_gate_6/pfet_05v0_2VHNWJ_1/w_n406_n308#" 0.711904
-cap "MG_and_gate_6/XM6/a_n150_n200#" "MG_and_gate_6/Vin_B" 0.150834
-cap "MG_and_gate_5/GND" "MG_and_gate_6/Vin_A" 1.01578
-cap "MG_and_gate_5/GND" "MG_and_gate_6/Vin_B" 1.31911
-cap "MG_and_gate_6/XM6/a_70_n200#" "MG_and_gate_6/Vin_B" 2.84217e-14
-cap "MG_and_gate_6/Vin_A" "MG_and_gate_5/XM6/a_n70_n290#" 0.0183995
-cap "MG_and_gate_6/nfet_05v0_EGQXBG_0/a_n70_n290#" "MG_and_gate_6/Vin_B" 1.09099
-cap "MG_and_gate_5/nfet_05v0_EGQXBG_0/a_n70_n290#" "MG_and_gate_6/Vin_B" 0.11885
-cap "MG_and_gate_6/Vin_A" "MG_and_gate_6/Vin_B" 1.70956
-cap "MG_and_gate_6/Vdd" "MG_and_gate_6/Vin_B" -2.27374e-13
-cap "MG_and_gate_7/pfet_05v0_2VHNWJ_1/w_n406_n308#" "MG_and_gate_6/Vin_A" 0.00488059
-cap "MG_and_gate_6/nfet_05v0_EGQXBG_0/a_n70_n290#" "MG_and_gate_7/Vdd" 0.0981849
-cap "MG_and_gate_6/nfet_05v0_EGQXBG_0/a_n70_n290#" "MG_and_gate_7/pfet_05v0_2VHNWJ_0/w_n406_n308#" 0.0301176
-cap "MG_and_gate_6/Vin_A" "MG_and_gate_7/Vdd" 0.0996378
-cap "MG_and_gate_6/Vin_B" "MG_and_gate_5/Vout" 3.84151
-cap "MG_and_gate_6/pfet_05v0_2VHNWJ_1/a_n52_n110#" "MG_and_gate_5/Vout" 5.74863
-cap "P18" "MG_and_gate_6/Vdd" -12.3235
-cap "MG_and_gate_6/Vin_B" "MG_and_gate_5/Vout" 1.9063
-cap "MG_and_gate_6/pfet_05v0_2VHNWJ_1/a_n52_n110#" "P18" 1.40116
-cap "MG_and_gate_5/Vout" "MG_and_gate_5/GND" 0.336432
-cap "MG_and_gate_6/Vout" "MG_and_gate_5/Vout" 4.09839
-cap "P18" "MG_and_gate_6/Vin_B" 0.399641
-cap "MG_and_gate_6/pfet_05v0_2VHNWJ_1/a_n52_n110#" "MG_and_gate_5/GND" 0.380502
-cap "MG_and_gate_6/pfet_05v0_2VHNWJ_1/a_n52_n110#" "MG_and_gate_7/Vdd" 0.0696803
-cap "MG_and_gate_5/Vout" "MG_and_gate_6/Vdd" 12.8652
-cap "MG_and_gate_6/pfet_05v0_2VHNWJ_1/a_n52_n110#" "MG_and_gate_5/nfet_05v0_EGQXBG_0/a_70_n200#" 0.0821373
-cap "P18" "MG_and_gate_6/Vout" 1.8383
-cap "MG_and_gate_5/Vout" "P18" 0.797247
-cap "MG_and_gate_5/Vout" "MG_and_gate_6/nfet_05v0_ZZNR9W_0/a_n70_n192#" 10.4338
-cap "MG_and_gate_5/Vout" "MG_and_gate_6/Vdd" 33.0479
-cap "MG_and_gate_5/Vout" "MG_and_gate_6/Vin_B" 5.74781
-cap "MG_and_gate_5/Vout" "MG_and_gate_5/GND" 0.336432
-cap "MG_and_gate_6/Vout" "MG_and_gate_5/Vout" 5.92141
-cap "MG_and_gate_12/GND" "MG_and_gate_5/Vout" 10.4259
-cap "MG_and_gate_12/GND" "MG_and_gate_12/Vin_A" 0.0652076
-cap "MG_and_gate_12/Vin_A" "MG_and_gate_5/Vout" 15.1114
-cap "MG_and_gate_12/XM6/a_70_n200#" "MG_and_gate_12/Vin_B" 2.84217e-14
-cap "MG_and_gate_12/Vdd" "MG_and_gate_12/Vin_B" -2.84217e-14
-cap "MG_and_gate_12/Vin_A" "MG_and_gate_12/pfet_05v0_2VHNWJ_1/a_n52_n110#" 0.730312
-cap "MG_and_gate_12/Vin_A" "MG_and_gate_12/Vin_B" 0.157892
-cap "MG_and_gate_11/GND" "MG_and_gate_12/Vin_B" 8.43518
-cap "MG_and_gate_11/GND" "MG_and_gate_12/Vin_A" 1.10242
-cap "MG_and_gate_12/Vin_B" "MG_and_gate_11/XM6/a_70_n200#" 0.0315443
-cap "MG_and_gate_12/Vin_A" "m2_13220_n6240#" 0.0167506
-cap "MG_and_gate_12/Vin_B" "MG_and_gate_12/pfet_05v0_2VHNWJ_1/a_n52_n110#" -1.13687e-13
-cap "MG_and_gate_11/GND" "MG_and_gate_12/Vin_B" 1.24201
-cap "MG_and_gate_12/Vin_B" "MG_and_gate_11/Vin_B" 3.77563e-19
-cap "MG_and_gate_12/Vin_B" "MG_and_gate_11/XM6/a_70_n200#" 0.0804996
-cap "MG_and_gate_12/Vin_B" "MG_and_gate_11/nfet_05v0_EGQXBG_0/a_70_n200#" 0.0634218
-cap "MG_and_gate_11/GND" "MG_and_gate_12/pfet_05v0_2VHNWJ_1/a_n52_n110#" 0.19212
-cap "MG_and_gate_12/Vin_B" "MG_and_gate_11/nfet_05v0_EGQXBG_0/a_n70_n290#" 0.155701
-cap "MG_and_gate_12/pfet_05v0_2VHNWJ_0/a_n52_n110#" "MG_and_gate_11/GND" 0.0501934
-cap "MG_and_gate_11/Vout" "MG_and_gate_12/Vdd" -0.675205
-cap "MG_and_gate_12/Vout" "MG_and_gate_12/Vdd" -1.81648
-cap "MG_and_gate_3/GND" "MG_and_gate_2/Vin_B" 12.1876
-cap "MG_and_gate_3/Vdd" "P18" 29.0804
-cap "MG_and_gate_3/pfet_05v0_2VHNWJ_1/a_n52_n110#" "P18" 0.923003
-cap "MG_and_gate_3/Vdd" "MG_and_gate_2/Vin_B" 19.1305
-cap "P18" "MG_and_gate_2/Vin_B" 48.9918
-cap "MG_and_gate_2/Vin_A" "P18" -1.61778
-cap "MG_and_gate_3/GND" "MG_and_gate_3/Vdd" 6.59618
-cap "MG_and_gate_3/GND" "P18" 8.13688
-cap "P18" "MG_and_gate_3/Vdd" 62.7576
-cap "MG_and_gate_3/Vin_B" "MG_and_gate_2/nfet_05v0_EGQXBG_0/a_n70_n290#" 0.22967
-cap "P18" "MG_and_gate_3/Vin_B" 20.2983
-cap "MG_and_gate_2/Vin_A" "MG_and_gate_2/Vin_B" 0.0516232
-cap "P18" "MG_and_gate_2/Vin_A" 3.29526
-cap "P18" "MG_and_gate_2/GND" 58.9648
-cap "P18" "MG_and_gate_2/pfet_05v0_2VHNWJ_1/a_n52_n110#" 4.66846
-cap "MG_and_gate_3/Vdd" "MG_and_gate_2/Vin_A" 0.387563
-cap "MG_and_gate_2/GND" "MG_and_gate_3/Vdd" 72.7138
-cap "P18" "MG_and_gate_2/XM6/a_n150_n200#" 0.981174
-cap "P18" "MG_and_gate_2/Vin_B" 39.6972
-cap "MG_and_gate_3/pfet_05v0_2VHNWJ_1/a_n52_n110#" "MG_and_gate_2/nfet_05v0_EGQXBG_0/a_n70_n290#" 0.0422324
-cap "P18" "MG_and_gate_3/pfet_05v0_2VHNWJ_1/a_n52_n110#" 1.78406
-cap "P18" "MG_and_gate_2/nfet_05v0_EGQXBG_0/a_n70_n290#" 4.5705
-cap "P18" "MG_and_gate_2/XM6/a_70_n200#" 5.51926
-cap "MG_and_gate_3/Vdd" "MG_and_gate_2/nfet_05v0_EGQXBG_0/a_n70_n290#" 0.837434
-cap "S4" "MG_and_gate_2/pfet_05v0_2VHNWJ_1/a_n52_n110#" 1.0253
-cap "P18" "MG_and_gate_2/GND" 50.3482
-cap "m1_7270_n6620#" "MG_and_gate_2/pfet_05v0_2VHNWJ_1/a_n52_n110#" 0.0241799
-cap "MG_and_gate_2/pfet_05v0_2VHNWJ_1/a_n52_n110#" "MG_and_gate_3/Vdd" 0.675333
-cap "P18" "MG_and_gate_3/pfet_05v0_2VHNWJ_0/a_n52_n110#" 4.27291
-cap "P18" "MG_and_gate_2/pfet_05v0_2VHNWJ_1/a_n52_n110#" 13.1964
-cap "P18" "MG_and_gate_2/Vin_B" 1.19992
-cap "S4" "MG_and_gate_2/Vout" 2.22934
-cap "P18" "MG_and_gate_2/Vdd" 2.48682
-cap "S4" "MG_and_gate_3/Vdd" 6.33291
-cap "m1_7270_n6620#" "MG_and_gate_2/Vout" 0.420686
-cap "MG_and_gate_2/Vout" "MG_and_gate_3/Vdd" 0.561165
-cap "P18" "MG_and_gate_3/Vout" 0.623389
-cap "P18" "MG_and_gate_2/Vout" 112.489
-cap "MG_and_gate_3/Vin_B" "P18" 0.29384
-cap "P18" "MG_and_gate_3/Vdd" 48.9457
-cap "S4" "MG_and_gate_2/GND" 6.1944
-cap "MG_and_gate_2/GND" "MG_and_gate_3/Vdd" 58.3053
-cap "MG_and_gate_2/Vout" "m1_7270_n6620#" 5.52791
-cap "MG_and_gate_3/Vdd" "MG_and_gate_6/Vin_A" 6.33291
-cap "MG_and_gate_2/Vout" "P18" 56.5752
-cap "MG_and_gate_2/nfet_05v0_ZZNR9W_0/a_n70_n192#" "MG_and_gate_6/Vin_A" 0.95385
-cap "MG_and_gate_2/GND" "MG_and_gate_2/Vout" 0.181169
-cap "MG_and_gate_2/Vout" "MG_and_gate_6/Vin_A" 2.71904
-cap "MG_and_gate_2/GND" "MG_and_gate_6/Vin_A" 6.29971
-cap "m1_7270_n6620#" "P18" -4.43186
-cap "MG_and_gate_6/pfet_05v0_2VHNWJ_1/w_n406_n308#" "MG_and_gate_2/Vout" 2.57811
-cap "MG_and_gate_5/Vin_B" "MG_and_gate_5/nfet_05v0_EGQXBG_0/a_n70_n290#" 0.0927106
-cap "MG_and_gate_6/Vin_B" "MG_and_gate_6/pfet_05v0_2VHNWJ_1/w_n406_n308#" 18.6702
-cap "MG_and_gate_5/Vin_B" "MG_and_gate_2/Vout" -1.5057
-cap "MG_and_gate_5/Vin_B" "MG_and_gate_5/XM6/a_n150_n200#" 0.33582
-cap "MG_and_gate_5/Vin_B" "MG_and_gate_6/pfet_05v0_2VHNWJ_1/w_n406_n308#" 1.06031
-cap "MG_and_gate_5/XM6/a_70_n200#" "MG_and_gate_5/Vin_B" 0.750327
-cap "MG_and_gate_6/Vin_A" "MG_and_gate_6/Vin_B" 0.0760356
-cap "MG_and_gate_5/Vin_B" "MG_and_gate_6/GND" 12.9414
-cap "MG_and_gate_6/Vin_A" "MG_and_gate_6/pfet_05v0_2VHNWJ_1/w_n406_n308#" -2.84217e-14
-cap "MG_and_gate_6/Vin_A" "MG_and_gate_5/Vin_B" 5.9763
-cap "MG_and_gate_6/Vin_B" "MG_and_gate_5/GND" 0.453667
-cap "MG_and_gate_5/GND" "MG_and_gate_6/Vdd" 92.491
-cap "MG_and_gate_6/Vin_B" "MG_and_gate_5/XM6/a_70_n200#" 0.221998
-cap "MG_and_gate_5/nfet_05v0_EGQXBG_0/a_n70_n290#" "MG_and_gate_6/Vin_B" 1.31228
-cap "MG_and_gate_5/nfet_05v0_EGQXBG_0/a_n70_n290#" "MG_and_gate_6/Vdd" 1.0026
-cap "MG_and_gate_5/GND" "MG_and_gate_5/Vin_A" 0.00160816
-cap "MG_and_gate_5/GND" "MG_and_gate_5/Vin_B" 10.5391
-cap "MG_and_gate_6/Vdd" "MG_and_gate_5/Vin_A" 1.2931
-cap "MG_and_gate_6/Vdd" "MG_and_gate_5/Vin_B" 0.0934349
-cap "MG_and_gate_5/Vin_A" "MG_and_gate_6/Vin_A" 0.00498181
-cap "MG_and_gate_6/Vin_A" "MG_and_gate_5/Vin_B" 0.034235
-cap "MG_and_gate_5/nfet_05v0_EGQXBG_0/a_n70_n290#" "MG_and_gate_5/Vin_B" 0.000268321
-cap "MG_and_gate_5/Vin_A" "MG_and_gate_5/Vin_B" 0.338755
-cap "MG_and_gate_6/Vdd" "MG_and_gate_5/Vout" 12.0384
-cap "MG_and_gate_5/Vout" "m2_13220_n6240#" 0.891908
-cap "MG_and_gate_6/Vdd" "MG_and_gate_5/GND" 83.9866
-cap "MG_and_gate_6/Vdd" "MG_and_gate_5/pfet_05v0_2VHNWJ_1/a_n52_n110#" 1.30316
-cap "MG_and_gate_5/pfet_05v0_2VHNWJ_1/a_n52_n110#" "m2_13220_n6240#" 0.0719176
-cap "MG_and_gate_5/pfet_05v0_2VHNWJ_1/a_n52_n110#" "MG_and_gate_6/pfet_05v0_2VHNWJ_1/a_n52_n110#" 0.0773625
-cap "MG_and_gate_5/Vout" "m2_13220_n6240#" 1.3985
-cap "MG_and_gate_6/Vdd" "MG_and_gate_5/Vout" 24.3323
-cap "MG_and_gate_11/Vin_B" "MG_and_gate_11/XM6/a_70_n200#" 0.261821
-cap "MG_and_gate_12/GND" "MG_and_gate_11/Vin_B" 0.392617
-cap "MG_and_gate_11/Vin_B" "MG_and_gate_11/Vin_A" 0.172692
-cap "MG_and_gate_12/GND" "MG_and_gate_11/Vin_A" 0.909156
-cap "MG_and_gate_11/Vin_B" "MG_and_gate_11/XM6/a_n150_n200#" 0.111176
-cap "MG_and_gate_11/GND" "MG_and_gate_12/Vdd" 49.4703
-cap "MG_and_gate_11/GND" "MG_and_gate_11/Vin_A" 0.909156
-cap "MG_and_gate_11/Vin_B" "MG_and_gate_12/Vdd" 0.749846
-cap "MG_and_gate_11/Vin_A" "MG_and_gate_12/Vdd" 3.44604
-cap "MG_and_gate_11/Vin_B" "MG_and_gate_11/GND" 0.349977
-cap "MG_and_gate_11/nfet_05v0_EGQXBG_0/a_n70_n290#" "MG_and_gate_12/Vdd" 1.01789
-cap "MG_and_gate_11/nfet_05v0_EGQXBG_0/a_n70_n290#" "MG_and_gate_12/Vin_B" 0.155701
-cap "MG_and_gate_11/nfet_05v0_EGQXBG_0/a_n70_n290#" "MG_and_gate_12/pfet_05v0_2VHNWJ_1/a_n52_n110#" 0.0733586
-cap "MG_and_gate_11/pfet_05v0_2VHNWJ_1/a_n52_n110#" "MG_and_gate_12/Vdd" 0.520005
-cap "MG_and_gate_11/GND" "MG_and_gate_12/Vdd" 79.9836
-cap "MG_and_gate_12/Vdd" "MG_and_gate_11/GND" 22.8881
-cap "MG_and_gate_12/Vdd" "MG_and_gate_11/Vout" 4.45101
-cap "MG_and_gate_12/Vdd" "MG_and_gate_11/pfet_05v0_2VHNWJ_0/a_n52_n110#" 0.365929
-cap "MG_not_gate_3/Vin" "MG_not_gate_3/GND" 135.228
-cap "MG_not_gate_3/GND" "MG_not_gate_3/Vdd" -0.137609
-cap "MG_not_gate_3/Vin" "MG_not_gate_3/Vdd" -4.30186
-cap "MG_not_gate_3/Vin" "MG_not_gate_3/Vout" -0.977378
-cap "MG_not_gate_3/Vin" "MG_not_gate_3/Vout" 30.1512
-cap "MG_not_gate_3/Vin" "MG_not_gate_3/GND" 85.3087
-cap "MG_not_gate_3/Vout" "MG_not_gate_2/Vout" 1.70067
-cap "MG_not_gate_3/Vout" "MG_not_gate_3/GND" 9.38831
-cap "MG_not_gate_3/Vdd" "MG_not_gate_3/Vout" 3.48132
-cap "MG_not_gate_3/Vin" "P18" 2.25294
-cap "MG_not_gate_3/GND" "P18" 4.68645
-cap "MG_not_gate_3/Vout" "MG_not_gate_3/Vin" 7.5158
-cap "MG_and_gate_2/Vin_A" "MG_not_gate_3/GND" 0.0646143
-cap "MG_not_gate_3/Vout" "MG_not_gate_3/Vdd" 0.336763
-cap "MG_not_gate_3/Vout" "P18" 0.387765
-cap "MG_and_gate_2/Vin_A" "MG_and_gate_2/Vin_B" -15.495
-cap "MG_and_gate_2/Vin_A" "P18" -0.906599
-cap "MG_and_gate_2/pfet_05v0_2VHNWJ_1/a_n52_n110#" "MG_and_gate_2/Vin_B" 9.87903
-cap "MG_and_gate_2/Vin_A" "m1_3460_n5020#" 17.9725
-cap "MG_and_gate_2/Vin_A" "MG_and_gate_2/GND" 0.298065
-cap "MG_and_gate_2/Vin_B" "MG_and_gate_2/XM6/a_n150_n200#" 0.343102
-cap "MG_and_gate_2/Vin_B" "P18" 25.2221
-cap "MG_and_gate_2/Vin_A" "MG_and_gate_2/pfet_05v0_2VHNWJ_1/w_n406_n308#" 1.13687e-13
-cap "MG_and_gate_2/Vin_B" "MG_and_gate_2/XM6/a_70_n200#" 0.626698
-cap "MG_and_gate_2/GND" "MG_and_gate_2/Vin_B" 18.0607
-cap "MG_and_gate_2/Vin_B" "MG_and_gate_2/pfet_05v0_2VHNWJ_1/w_n406_n308#" 26.8646
-cap "MG_and_gate_2/Vin_A" "MG_and_gate_2/pfet_05v0_2VHNWJ_1/a_n52_n110#" 0.080244
-cap "MG_and_gate_1/nfet_05v0_EGQXBG_0/a_70_n200#" "MG_and_gate_2/Vin_B" 0.0504246
-cap "m1_7270_n6620#" "MG_and_gate_2/Vin_B" 3.09714
-cap "MG_and_gate_2/pfet_05v0_2VHNWJ_1/a_n52_n110#" "MG_and_gate_2/Vin_B" 1.13687e-13
-cap "m1_3460_n5020#" "MG_and_gate_2/Vin_A" 7.3274
-cap "MG_and_gate_2/Vdd" "MG_and_gate_2/Vin_B" 1.13687e-13
-cap "MG_and_gate_2/XM6/a_70_n200#" "MG_and_gate_2/Vin_B" 5.68434e-14
-cap "MG_and_gate_2/Vin_A" "MG_and_gate_2/pfet_05v0_2VHNWJ_1/a_n52_n110#" 5.68434e-14
-cap "P18" "MG_and_gate_2/Vin_B" 33.9952
-cap "MG_and_gate_2/Vdd" "MG_and_gate_2/Vin_A" 1.42109e-14
-cap "MG_and_gate_1/XM6/a_70_n200#" "MG_and_gate_2/Vin_B" 0.0926438
-cap "MG_and_gate_2/Vin_A" "MG_and_gate_2/Vin_B" 2.11871
-cap "m1_3460_n5020#" "MG_and_gate_2/Vin_B" 16.0892
-cap "MG_and_gate_1/nfet_05v0_EGQXBG_0/a_n70_n290#" "MG_and_gate_2/Vin_B" 0.152143
-cap "MG_and_gate_2/GND" "MG_and_gate_2/Vin_B" 0.404812
-cap "m1_3460_n5020#" "MG_and_gate_2/Vdd" -2.95671
-cap "MG_and_gate_2/Vout" "P18" 9.30046
-cap "MG_and_gate_2/Vin_B" "MG_and_gate_2/Vdd" 1.77636e-15
-cap "MG_and_gate_2/pfet_05v0_2VHNWJ_1/a_n52_n110#" "m1_3460_n5020#" 0.330008
-cap "S4" "MG_and_gate_2/pfet_05v0_2VHNWJ_1/a_n52_n110#" 9.79718
-cap "m1_7270_n6620#" "MG_and_gate_2/Vin_B" 1.81807
-cap "MG_and_gate_2/pfet_05v0_2VHNWJ_1/a_n52_n110#" "P18" 0.200791
-cap "MG_and_gate_2/Vin_B" "m1_3460_n5020#" 0.984091
-cap "MG_and_gate_2/pfet_05v0_2VHNWJ_1/a_n52_n110#" "MG_and_gate_2/GND" 0.197822
-cap "m1_7270_n6620#" "MG_and_gate_2/Vout" 2.36465
-cap "MG_and_gate_2/Vout" "m1_3460_n5020#" 7.54284
-cap "MG_and_gate_2/Vin_B" "P18" 1.19992
-cap "m1_7270_n6620#" "MG_and_gate_2/Vdd" 36.6537
-cap "S4" "MG_and_gate_2/Vout" 2.5306
-cap "m1_7270_n6620#" "MG_and_gate_2/pfet_05v0_2VHNWJ_1/a_n52_n110#" 5.99194
-cap "MG_and_gate_2/Vout" "m1_7270_n6620#" 13.6058
-cap "MG_and_gate_2/GND" "MG_and_gate_2/Vout" 0.00173047
-cap "MG_and_gate_1/Vout" "m1_7270_n6620#" 0.0746548
-cap "m1_7270_n6620#" "MG_and_gate_2/Vin_B" 4.91521
-cap "MG_and_gate_2/Vout" "S4" 1.26368
-cap "MG_and_gate_2/nfet_05v0_ZZNR9W_0/a_n70_n192#" "m1_7270_n6620#" 12.0913
-cap "m1_7270_n6620#" "MG_and_gate_2/Vdd" 53.8442
-cap "MG_and_gate_2/Vout" "MG_and_gate_2/Vdd" 0.0992723
-cap "MG_and_gate_2/nfet_05v0_ZZNR9W_0/a_n70_n192#" "S4" 9.23297
-cap "P18" "m1_7270_n6620#" -4.43186
-cap "S4" "MG_and_gate_5/pfet_05v0_2VHNWJ_1/w_n406_n308#" 2.95573
-cap "S4" "MG_and_gate_2/Vdd" 0.218468
-cap "MG_and_gate_5/Vin_B" "MG_and_gate_6/pfet_05v0_2VHNWJ_1/a_n192_n282#" 0.285471
-cap "S4" "MG_and_gate_2/Vout" 0.180757
-cap "MG_or_gate_2/GND" "MG_and_gate_5/Vin_B" 1.15825
-cap "MG_and_gate_5/Vin_B" "MG_and_gate_2/Vout" -30.0216
-cap "MG_and_gate_5/Vin_B" "MG_and_gate_6/pfet_05v0_2VHNWJ_1/a_n192_n282#" 0.449472
-cap "MG_and_gate_6/pfet_05v0_2VHNWJ_1/w_n406_n308#" "MG_and_gate_2/Vout" 2.41611
-cap "MG_and_gate_5/pfet_05v0_2VHNWJ_1/w_n406_n308#" "MG_and_gate_2/Vout" -5.68434e-14
-cap "MG_and_gate_5/Vin_B" "MG_and_gate_6/pfet_05v0_2VHNWJ_1/a_n52_n110#" 0.0719365
-cap "MG_and_gate_5/pfet_05v0_2VHNWJ_1/w_n406_n308#" "S4" 2.2835
-cap "MG_and_gate_5/Vin_B" "MG_and_gate_6/pfet_05v0_2VHNWJ_1/w_n406_n308#" 3.70151
-cap "MG_and_gate_2/Vout" "MG_and_gate_1/Vout" 6.72453
-cap "MG_and_gate_5/nfet_05v0_EGQXBG_0/a_n70_n290#" "MG_and_gate_5/Vin_B" 0.0489875
-cap "MG_and_gate_5/XM6/a_n150_n200#" "MG_and_gate_5/Vin_B" 0.295925
-cap "MG_and_gate_5/pfet_05v0_2VHNWJ_1/a_n52_n110#" "MG_and_gate_2/Vout" 0.662491
-cap "MG_and_gate_5/Vin_B" "MG_and_gate_5/XM6/a_70_n200#" 0.83917
-cap "MG_or_gate_2/GND" "MG_and_gate_2/Vout" 0.100013
-cap "MG_and_gate_6/pfet_05v0_2VHNWJ_0/a_n52_n110#" "MG_and_gate_5/Vin_B" 0.0207692
-cap "MG_and_gate_6/Vdd" "MG_and_gate_5/Vin_A" 0.744499
-cap "MG_and_gate_5/Vin_A" "MG_and_gate_5/pfet_05v0_2VHNWJ_1/a_n52_n110#" 2.27374e-13
-cap "MG_and_gate_5/Vin_B" "MG_or_gate_2/Vin_B" 3.85863
-cap "MG_and_gate_5/Vin_B" "MG_and_gate_5/GND" 1.46824
-cap "MG_and_gate_5/Vin_B" "MG_and_gate_6/pfet_05v0_2VHNWJ_1/a_n192_n282#" 0.142229
-cap "MG_or_gate_2/nfet_05v0_EGQXBG_1/a_70_n200#" "MG_and_gate_5/Vin_A" 0.0145799
-cap "MG_and_gate_5/Vin_B" "MG_and_gate_6/Vdd" 7.14152
-cap "MG_and_gate_5/Vin_B" "MG_and_gate_5/pfet_05v0_2VHNWJ_1/a_n52_n110#" 1.13687e-13
-cap "MG_and_gate_5/Vin_B" "MG_or_gate_2/nfet_05v0_EGQXBG_0/a_70_n200#" 0.0207848
-cap "MG_and_gate_6/pfet_05v0_2VHNWJ_0/a_n192_n282#" "MG_and_gate_5/Vin_B" 0.401147
-cap "MG_and_gate_5/Vin_A" "MG_or_gate_2/Vin_B" 7.92123
-cap "MG_and_gate_5/GND" "MG_and_gate_5/Vin_A" 0.236136
-cap "MG_and_gate_5/Vin_B" "MG_and_gate_5/Vdd" 7.10543e-15
-cap "MG_or_gate_2/Vout" "MG_and_gate_5/Vout" 6.52555
-cap "MG_and_gate_5/Vin_B" "MG_and_gate_6/Vdd" 0.488598
-cap "MG_or_gate_2/Vout" "MG_and_gate_5/pfet_05v0_2VHNWJ_1/a_n52_n110#" 2.69626
-cap "MG_or_gate_2/Vout" "MG_and_gate_5/Vdd" 6.70601
-cap "MG_and_gate_5/Vout" "MG_and_gate_6/Vdd" 1.64686
-cap "MG_and_gate_5/pfet_05v0_2VHNWJ_1/a_n52_n110#" "MG_and_gate_6/Vdd" 0.181391
-cap "MG_and_gate_5/Vin_B" "MG_and_gate_5/pfet_05v0_2VHNWJ_1/a_n52_n110#" 2.84217e-14
-cap "MG_and_gate_5/Vdd" "P16" 0.12187
-cap "MG_or_gate_2/Vout" "MG_and_gate_5/Vin_B" 1.3072
-cap "MG_or_gate_2/Vout" "MG_and_gate_5/Vdd" 26.2022
-cap "MG_or_gate_2/Vout" "MG_and_gate_5/nfet_05v0_EGQXBG_0/a_70_n200#" 6.88999
-cap "MG_or_gate_2/Vout" "MG_and_gate_5/pfet_05v0_2VHNWJ_0/a_n192_n282#" 1.3072
-cap "MG_or_gate_2/Vout" "MG_and_gate_5/Vout" 7.61238
-cap "MG_and_gate_11/Vin_A" "MG_and_gate_11/pfet_05v0_2VHNWJ_1/a_n52_n110#" 5.0386
-cap "MG_and_gate_11/Vin_A" "MG_and_gate_11/pfet_05v0_2VHNWJ_1/w_n406_n308#" 21.3217
-cap "MG_and_gate_10/GND" "MG_and_gate_11/Vin_B" 0.463288
-cap "MG_and_gate_11/XM6/a_n150_n200#" "MG_and_gate_11/Vin_B" 0.147568
-cap "MG_and_gate_10/GND" "MG_and_gate_11/Vin_A" 3.9821
-cap "MG_and_gate_11/XM6/a_n150_n200#" "MG_and_gate_11/Vin_A" 0.00276987
-cap "MG_and_gate_11/Vin_B" "MG_and_gate_11/Vin_A" -32.0333
-cap "MG_and_gate_11/XM6/a_70_n200#" "MG_and_gate_11/Vin_B" 0.221871
-cap "MG_and_gate_11/Vin_A" "MG_and_gate_11/GND" 3.9821
-cap "MG_and_gate_11/Vdd" "MG_and_gate_11/Vin_A" 16.0689
-cap "MG_and_gate_11/pfet_05v0_2VHNWJ_1/a_n52_n110#" "MG_and_gate_11/Vin_A" 5.07612
-cap "MG_and_gate_11/Vin_A" "MG_and_gate_12/Vdd" 2.9178
-cap "MG_and_gate_12/pfet_05v0_2VHNWJ_1/a_n192_n282#" "MG_and_gate_11/Vin_B" 0.0598185
-cap "MG_and_gate_11/GND" "MG_and_gate_11/Vin_B" 0.544769
-cap "MG_and_gate_12/Vdd" "MG_and_gate_11/Vin_B" 6.19331
-cap "MG_and_gate_12/pfet_05v0_2VHNWJ_1/a_n192_n282#" "MG_and_gate_11/Vin_B" 0.0297393
-cap "MG_and_gate_11/Vin_A" "MG_and_gate_11/Vin_B" 0.0668054
-cap "MG_and_gate_12/pfet_05v0_2VHNWJ_0/a_n192_n282#" "MG_and_gate_11/Vin_B" 0.00764724
-cap "MG_and_gate_12/pfet_05v0_2VHNWJ_0/a_n192_n282#" "MG_and_gate_11/Vin_B" 0.00849694
-cap "MG_and_gate_11/Vin_B" "MG_and_gate_12/Vdd" 0.621799
-cap "MG_and_gate_11/Vout" "MG_and_gate_12/Vdd" 0.362566
-cap "MG_and_gate_11/pfet_05v0_2VHNWJ_1/a_n52_n110#" "MG_and_gate_12/Vdd" 0.0588222
-cap "MG_and_gate_11/Vdd" "MG_and_gate_11/Vout" -1.81648
-cap "MG_and_gate_12/Vdd" "MG_and_gate_11/Vout" 0.599442
-cap "MG_and_gate_12/Vdd" "MG_and_gate_11/pfet_05v0_2VHNWJ_0/a_n52_n110#" 0.000588222
-cap "MG_not_gate_2/GND" "MG_not_gate_3/Vdd" 9.6221
-cap "MG_not_gate_2/Vin" "MG_not_gate_3/Vdd" -3.44971
-cap "MG_not_gate_3/Vdd" "MG_not_gate_3/Vin" -4.30186
-cap "MG_not_gate_2/Vout" "MG_not_gate_3/Vin" 0.155289
-cap "MG_not_gate_2/Vout" "MG_not_gate_3/Vout" 1.86768
-cap "MG_not_gate_2/Vout" "MG_not_gate_3/Vdd" 4.94279
-cap "MG_not_gate_3/Vin" "MG_not_gate_3/Vout" 1.57324
-cap "MG_not_gate_3/Vdd" "MG_not_gate_3/Vout" 12.7116
-cap "MG_not_gate_3/Vin" "MG_not_gate_2/GND" 0.636386
-cap "MG_not_gate_2/GND" "MG_not_gate_3/Vdd" 29.4633
-cap "MG_not_gate_3/Vin" "MG_not_gate_2/Vin" 0.672821
-cap "MG_not_gate_3/Vin" "MG_not_gate_3/Vout" 1.4878
-cap "MG_not_gate_3/Vdd" "MG_not_gate_3/Vout" 12.6511
-cap "MG_not_gate_3/Vout" "MG_not_gate_2/Vout" 0.0823965
-cap "m1_3460_n5020#" "MG_and_gate_2/GND" 27.7129
-cap "m1_3460_n5020#" "MG_and_gate_1/Vin_B" 24.7634
-cap "MG_and_gate_2/Vin_B" "MG_and_gate_2/pfet_05v0_2VHNWJ_1/w_n406_n308#" 16.3799
-cap "m1_3460_n5020#" "MG_and_gate_2/Vin_A" 24.3874
-cap "MG_and_gate_2/pfet_05v0_2VHNWJ_1/a_n52_n110#" "m1_3460_n5020#" 1.1407
-cap "MG_and_gate_2/pfet_05v0_2VHNWJ_1/w_n406_n308#" "MG_and_gate_2/GND" 5.85782
-cap "MG_and_gate_2/pfet_05v0_2VHNWJ_1/w_n406_n308#" "MG_and_gate_1/Vin_B" 0.717192
-cap "m1_3460_n5020#" "MG_and_gate_2/pfet_05v0_2VHNWJ_1/w_n406_n308#" 38.5476
-cap "MG_and_gate_1/Vin_A" "m1_3460_n5020#" -0.631683
-cap "MG_and_gate_1/GND" "m1_3460_n5020#" 38.6433
-cap "MG_and_gate_1/Vin_A" "MG_and_gate_2/Vin_B" 0.0458065
-cap "m1_3460_n5020#" "MG_and_gate_2/XM6/a_70_n200#" 0.0311692
-cap "MG_and_gate_1/pfet_05v0_2VHNWJ_1/a_n52_n110#" "m1_3460_n5020#" 3.66733
-cap "MG_and_gate_1/Vin_A" "MG_and_gate_2/Vdd" 0.491098
-cap "MG_and_gate_1/XM6/a_70_n200#" "m1_3460_n5020#" 4.47041
-cap "MG_and_gate_1/GND" "MG_and_gate_2/Vdd" 76.6443
-cap "m1_3460_n5020#" "MG_and_gate_1/Vin_B" 31.0927
-cap "MG_and_gate_2/pfet_05v0_2VHNWJ_1/a_n52_n110#" "MG_and_gate_1/nfet_05v0_EGQXBG_0/a_n70_n290#" 0.061716
-cap "MG_and_gate_2/pfet_05v0_2VHNWJ_1/a_n52_n110#" "m1_3460_n5020#" 2.03722
-cap "MG_and_gate_2/Vin_A" "m1_3460_n5020#" 7.27565
-cap "m1_3460_n5020#" "MG_and_gate_1/nfet_05v0_EGQXBG_0/a_n70_n290#" 3.69845
-cap "MG_and_gate_2/Vin_B" "MG_and_gate_1/nfet_05v0_EGQXBG_0/a_n70_n290#" 0.152143
-cap "MG_and_gate_2/Vin_B" "m1_3460_n5020#" 22.2301
-cap "MG_and_gate_1/Vin_A" "m1_3460_n5020#" 2.76394
-cap "MG_and_gate_2/Vdd" "MG_and_gate_1/nfet_05v0_EGQXBG_0/a_n70_n290#" 0.951367
-cap "m1_3460_n5020#" "MG_and_gate_1/XM6/a_n150_n200#" 0.808971
-cap "m1_3460_n5020#" "MG_and_gate_2/Vdd" 89.8684
-cap "m1_7270_n6620#" "MG_and_gate_1/pfet_05v0_2VHNWJ_1/a_n52_n110#" 3.96499
-cap "m1_3460_n5020#" "MG_and_gate_1/Vout" 75.5425
-cap "S4" "MG_and_gate_1/Vout" 1.36499
-cap "MG_and_gate_2/Vdd" "MG_and_gate_1/Vout" 0.694695
-cap "m1_7270_n6620#" "MG_and_gate_2/Vdd" 15.1631
-cap "MG_and_gate_2/Vin_B" "m1_3460_n5020#" 0.984091
-cap "MG_and_gate_1/Vdd" "m1_3460_n5020#" 1.91205
-cap "S4" "MG_and_gate_1/pfet_05v0_2VHNWJ_1/a_n52_n110#" 0.145278
-cap "MG_and_gate_1/pfet_05v0_2VHNWJ_1/a_n52_n110#" "m1_3460_n5020#" 10.8964
-cap "MG_and_gate_2/Vdd" "MG_and_gate_1/pfet_05v0_2VHNWJ_1/a_n52_n110#" 0.79269
-cap "MG_and_gate_1/Vout" "MG_and_gate_1/GND" -2.84217e-14
-cap "MG_and_gate_2/Vdd" "m1_3460_n5020#" 72.1589
-cap "m1_7270_n6620#" "MG_and_gate_1/GND" 15.3728
-cap "MG_and_gate_2/Vout" "m1_3460_n5020#" 8.35591
-cap "m1_3460_n5020#" "MG_and_gate_1/Vin_B" 1.48997
-cap "m1_7270_n6620#" "MG_and_gate_1/Vout" 8.32111
-cap "m1_3460_n5020#" "MG_and_gate_1/GND" 33.4923
-cap "MG_and_gate_2/Vdd" "MG_and_gate_1/GND" 63.6574
-cap "MG_and_gate_2/pfet_05v0_2VHNWJ_1/a_n52_n110#" "m1_3460_n5020#" 5.23567
-cap "MG_and_gate_2/Vdd" "m1_7270_n6620#" 15.1631
-cap "MG_and_gate_1/GND" "MG_and_gate_1/Vout" 0.830611
-cap "m1_7270_n6620#" "MG_and_gate_1/Vout" 68.7139
-cap "MG_and_gate_5/pfet_05v0_2VHNWJ_1/w_n406_n308#" "S4" 2.44469
-cap "MG_or_gate_2/Vin_A" "m1_7270_n6620#" -10.4192
-cap "m1_7270_n6620#" "MG_and_gate_1/GND" 15.6221
-cap "MG_or_gate_2/Vin_A" "MG_and_gate_1/Vout" 41.7286
-cap "m1_7270_n6620#" "MG_and_gate_1/nfet_05v0_ZZNR9W_0/a_n70_n192#" 3.55158
-cap "MG_or_gate_2/GND" "MG_and_gate_5/pfet_05v0_2VHNWJ_1/w_n406_n308#" 6.48894
-cap "MG_and_gate_1/Vout" "MG_and_gate_5/pfet_05v0_2VHNWJ_1/w_n406_n308#" 8.61138
-cap "MG_and_gate_5/Vin_A" "MG_and_gate_1/Vout" 8.23918
-cap "MG_or_gate_2/pfet_05v0_E5NMY2_0/w_n446_n288#" "MG_and_gate_1/Vout" -0.618144
-cap "MG_and_gate_1/Vout" "MG_or_gate_2/Vin_A" -1.27565
-cap "MG_or_gate_2/GND" "MG_or_gate_2/Vin_A" 9.26617
-cap "MG_and_gate_1/Vout" "MG_or_gate_2/GND" 2.5721
-cap "MG_and_gate_5/pfet_05v0_2VHNWJ_1/a_n52_n110#" "MG_and_gate_1/Vout" 0.35079
-cap "S4" "MG_and_gate_5/pfet_05v0_2VHNWJ_1/w_n406_n308#" 2.44469
-cap "MG_and_gate_5/pfet_05v0_2VHNWJ_1/w_n406_n308#" "MG_or_gate_2/Vin_A" 4.43881
-cap "MG_and_gate_5/Vdd" "MG_or_gate_2/Vin_B" 19.5324
-cap "MG_and_gate_5/pfet_05v0_2VHNWJ_1/a_n52_n110#" "MG_or_gate_2/Vin_B" 0.375935
-cap "MG_and_gate_5/Vin_A" "MG_or_gate_2/Vin_B" 9.43513
-cap "MG_and_gate_5/Vin_B" "MG_or_gate_2/Vin_B" 5.26162
-cap "MG_or_gate_2/GND" "MG_and_gate_5/Vdd" 61.3818
-cap "MG_or_gate_2/GND" "MG_or_gate_2/Vin_B" 5.68434e-14
-cap "MG_or_gate_2/Vout" "MG_and_gate_5/Vdd" 1.77505
-cap "MG_or_gate_2/GND" "MG_and_gate_5/Vdd" 58.5851
-cap "m2_13300_n3230#" "MG_or_gate_2/Vout" 0.265169
-cap "MG_and_gate_5/Vdd" "MG_or_gate_2/Vout" 7.65801
-cap "P16" "MG_or_gate_2/Vout" 0.0331328
-cap "MG_and_gate_11/pfet_05v0_2VHNWJ_1/w_n406_n308#" "MG_and_gate_11/Vin_A" 3.61254
-cap "MG_and_gate_11/Vin_B" "MG_and_gate_11/Vin_A" 0.21633
-cap "MG_and_gate_10/GND" "MG_and_gate_11/Vdd" 14.5289
-cap "MG_and_gate_11/Vin_A" "MG_and_gate_11/Vdd" 3.61254
-cap "MG_and_gate_10/GND" "MG_and_gate_11/Vdd" 20.4176
-cap "MG_and_gate_11/Vdd" "MG_and_gate_10/Vout" 1.61869
-cap "MG_and_gate_11/Vdd" "MG_and_gate_10/GND" 4.23216
-cap "MG_not_gate_2/GND" "MG_not_gate_3/Vdd" 9.75971
-cap "MG_not_gate_2/Vdd" "MG_not_gate_2/Vin" 92.4492
-cap "MG_not_gate_2/GND" "MG_not_gate_2/Vdd" -0.275217
-cap "MG_not_gate_2/GND" "MG_not_gate_2/Vin" 0.594018
-cap "MG_not_gate_2/Vin" "MG_not_gate_3/Vdd" -3.44971
-cap "MG_not_gate_2/Vin" "MG_not_gate_2/Vout" 0.910518
-cap "MG_not_gate_2/GND" "MG_not_gate_2/Vin" 0.886669
-cap "m1_1880_n6120#" "MG_not_gate_2/GND" 5.58338
-cap "MG_not_gate_2/Vdd" "MG_not_gate_2/Vin" 1.13687e-13
-cap "P18" "MG_not_gate_2/Vin" 2.24192
-cap "MG_not_gate_2/Vin" "MG_not_gate_3/Vin" 0.65184
-cap "MG_not_gate_2/GND" "MG_not_gate_2/Vout" 9.34637
-cap "MG_not_gate_2/Vdd" "MG_not_gate_2/Vout" 28.8458
-cap "MG_not_gate_3/Vdd" "MG_not_gate_2/Vin" 1.56238
-cap "P18" "MG_not_gate_2/Vout" 1.07903
-cap "MG_not_gate_1/Vout" "MG_not_gate_2/Vin" 0.0811766
-cap "MG_not_gate_3/Vdd" "MG_not_gate_2/Vout" 1.52632
-cap "P18" "MG_not_gate_2/GND" 0.744014
-cap "MG_not_gate_2/Vin" "MG_not_gate_2/Vout" 48.2468
-cap "m1_1880_n6120#" "MG_not_gate_2/Vout" 4.15997
-cap "MG_not_gate_1/Vin" "MG_not_gate_2/Vin" 0.843746
-cap "MG_not_gate_3/Vdd" "MG_not_gate_2/GND" 29.4633
-cap "MG_and_gate_1/Vin_A" "P16" 2.22045e-16
-cap "MG_and_gate_1/Vin_A" "m1_3460_n5020#" -0.0175924
-cap "MG_not_gate_2/Vout" "MG_and_gate_1/Vin_A" 4.77583
-cap "MG_not_gate_2/Vin" "P18" 2.00638
-cap "P18" "MG_not_gate_2/GND" 0.757925
-cap "m1_1880_n6120#" "MG_not_gate_2/GND" 6.10529
-cap "MG_not_gate_2/Vout" "P18" 0.22199
-cap "MG_and_gate_1/Vin_A" "MG_not_gate_2/Vdd" 5.47001
-cap "MG_not_gate_2/Vout" "m1_1880_n6120#" 3.60352
-cap "MG_not_gate_2/Vin" "MG_and_gate_1/Vin_A" 3.70675
-cap "MG_and_gate_1/Vin_A" "MG_and_gate_1/pfet_05v0_2VHNWJ_1/w_n406_n308#" 25.9045
-cap "MG_and_gate_1/pfet_05v0_2VHNWJ_1/a_n52_n110#" "m1_3460_n5020#" 17.7195
-cap "P18" "MG_and_gate_1/Vin_B" 0.0482499
-cap "m1_3460_n5020#" "MG_and_gate_1/pfet_05v0_2VHNWJ_1/w_n406_n308#" 85.1134
-cap "MG_and_gate_1/Vin_A" "P18" 0.244366
-cap "P16" "MG_and_gate_1/Vin_B" 1.31237
-cap "MG_and_gate_1/Vin_A" "P16" 9.85118
-cap "m1_3460_n5020#" "MG_and_gate_1/XM6/a_n150_n200#" 0.00557051
-cap "P15" "MG_and_gate_1/Vin_B" 0.160409
-cap "MG_and_gate_1/Vin_A" "MG_and_gate_1/Vin_B" -19.8135
-cap "MG_and_gate_1/Vin_A" "P15" 0.748978
-cap "MG_and_gate_1/GND" "MG_and_gate_1/Vin_B" -1.31274
-cap "m1_3460_n5020#" "MG_and_gate_1/Vin_B" 107.187
-cap "MG_and_gate_1/Vin_A" "MG_and_gate_1/GND" 0.279711
-cap "MG_and_gate_1/Vin_A" "m1_3460_n5020#" 120.296
-cap "MG_and_gate_1/Vin_A" "MG_and_gate_1/pfet_05v0_2VHNWJ_1/a_n52_n110#" -0.0316117
-cap "m1_3460_n5020#" "MG_and_gate_1/GND" 18.8938
-cap "m1_3460_n5020#" "MG_and_gate_1/Vin_B" 31.3354
-cap "MG_and_gate_1/Vin_B" "MG_and_gate_0/XM6/a_70_n200#" 0.245817
-cap "MG_and_gate_1/Vin_A" "MG_and_gate_1/GND" 0.0397136
-cap "MG_and_gate_1/Vin_A" "P16" 0.0458065
-cap "MG_and_gate_1/Vin_B" "MG_and_gate_0/nfet_05v0_EGQXBG_0/a_70_n200#" 0.0987201
-cap "MG_and_gate_1/Vin_B" "MG_and_gate_1/Vin_A" 23.9983
-cap "MG_and_gate_1/Vdd" "MG_and_gate_1/Vin_B" -1.13687e-13
-cap "m1_3460_n5020#" "MG_and_gate_1/Vin_A" 3.05822
-cap "MG_and_gate_1/Vin_B" "P18" 0.00152785
-cap "MG_and_gate_1/Vin_B" "MG_and_gate_1/GND" 0.565072
-cap "MG_and_gate_0/nfet_05v0_EGQXBG_0/a_n70_n290#" "MG_and_gate_1/Vin_B" 0.590031
-cap "m1_7270_n6620#" "MG_and_gate_1/Vin_B" 1.68532
-cap "MG_and_gate_1/pfet_05v0_2VHNWJ_1/a_n52_n110#" "MG_and_gate_1/Vdd" 2.27374e-13
-cap "m1_3460_n5020#" "MG_and_gate_1/Vout" 8.54297
-cap "MG_and_gate_1/pfet_05v0_2VHNWJ_1/a_n52_n110#" "MG_and_gate_2/Vdd" 0.0317935
-cap "MG_and_gate_1/pfet_05v0_2VHNWJ_1/a_n52_n110#" "m1_7270_n6620#" 20.9696
-cap "MG_and_gate_1/pfet_05v0_2VHNWJ_1/a_n52_n110#" "S4" 0.431304
-cap "m1_7270_n6620#" "MG_and_gate_1/Vout" 18.416
-cap "MG_and_gate_1/Vout" "S4" 2.01652
-cap "MG_and_gate_1/pfet_05v0_2VHNWJ_1/a_n52_n110#" "MG_and_gate_0/nfet_05v0_EGQXBG_0/a_70_n200#" 0.490652
-cap "m1_3460_n5020#" "MG_and_gate_1/Vin_B" 1.48997
-cap "MG_and_gate_1/Vdd" "MG_and_gate_1/Vin_B" -1.77636e-15
-cap "MG_and_gate_1/Vdd" "m1_7270_n6620#" 29.8218
-cap "MG_and_gate_1/pfet_05v0_2VHNWJ_1/a_n52_n110#" "m1_3460_n5020#" 0.146661
-cap "MG_and_gate_1/pfet_05v0_2VHNWJ_1/a_n52_n110#" "MG_and_gate_1/GND" 0.388066
-cap "S4" "MG_or_gate_2/pfet_05v0_E5NMY2_0/w_n446_n288#" 3.92259
-cap "m1_7270_n6620#" "MG_and_gate_1/Vout" 4.92084
-cap "m1_7270_n6620#" "MG_and_gate_1/Vdd" 41.1748
-cap "S4" "MG_or_gate_2/Vin_A" 4.75337
-cap "m1_7270_n6620#" "MG_and_gate_1/nfet_05v0_ZZNR9W_0/a_n70_n192#" 19.3715
-cap "S4" "MG_or_gate_2/Vin_A" 5.27349
-cap "MG_or_gate_2/GND" "MG_or_gate_2/pfet_05v0_E5NMY2_0/w_n446_n288#" 2.24222
-cap "MG_and_gate_5/pfet_05v0_2VHNWJ_1/w_n406_n308#" "MG_or_gate_2/nfet_05v0_EGQXBG_1/a_n70_n290#" 0.252056
-cap "MG_and_gate_0/Vout" "MG_or_gate_2/pfet_05v0_E5NMY2_0/w_n446_n288#" 2.54688
-cap "MG_or_gate_2/Vin_A" "MG_or_gate_2/nfet_05v0_EGQXBG_1/a_n70_n290#" 2.04952
-cap "MG_or_gate_2/Vin_A" "MG_and_gate_1/Vout" 9.74183
-cap "MG_or_gate_2/Vin_A" "MG_or_gate_2/nfet_05v0_EGQXBG_1/a_70_n200#" 2.3453
-cap "MG_or_gate_2/Vin_A" "MG_or_gate_2/pfet_05v0_E5NMY2_0/w_n446_n288#" 4.33655
-cap "MG_or_gate_2/GND" "MG_or_gate_2/Vin_A" 0.337329
-cap "MG_and_gate_0/Vout" "MG_or_gate_2/Vin_A" 0.0488272
-cap "MG_or_gate_2/Vin_A" "MG_or_gate_2/nfet_05v0_EGQXBG_1/a_n150_n200#" 7.44447
-cap "S4" "MG_or_gate_2/pfet_05v0_E5NMY2_0/w_n446_n288#" 3.92259
-cap "MG_or_gate_2/Vin_A" "MG_and_gate_5/pfet_05v0_2VHNWJ_1/w_n406_n308#" 4.43881
-cap "MG_or_gate_1/Vin_A" "MG_or_gate_2/pfet_05v0_E5NMY2_0/w_n446_n288#" 8.47991
-cap "MG_or_gate_1/Vin_B" "MG_or_gate_2/Vin_B" 1.34952
-cap "MG_or_gate_2/Vin_B" "MG_or_gate_2/Vin_A" 3.57689
-cap "MG_or_gate_2/Vin_B" "MG_or_gate_2/Vdd" -1.13687e-13
-cap "MG_or_gate_2/nfet_05v0_EGQXBG_0/a_n70_n290#" "MG_and_gate_5/Vdd" 0.270393
-cap "MG_or_gate_2/Vin_A" "MG_or_gate_2/GND" 0.33378
-cap "MG_or_gate_2/GND" "MG_or_gate_2/Vdd" 26.6026
-cap "MG_or_gate_2/nfet_05v0_EGQXBG_1/a_n150_n200#" "MG_or_gate_2/Vin_B" -5.68434e-14
-cap "MG_or_gate_1/Vin_B" "MG_or_gate_2/Vin_A" 0.24657
-cap "MG_or_gate_1/Vin_B" "MG_or_gate_2/Vdd" 2.20222
-cap "MG_or_gate_2/nfet_05v0_EGQXBG_1/a_n70_n290#" "MG_and_gate_5/Vdd" 0.181864
-cap "MG_or_gate_2/Vin_B" "MG_or_gate_2/GND" 0.287493
-cap "MG_or_gate_2/GND" "MG_or_gate_2/Vin_B" 0.0397347
-cap "MG_or_gate_2/Vdd" "MG_or_gate_1/Vout" 0.0800303
-cap "MG_and_gate_5/Vdd" "MG_or_gate_2/nfet_05v0_EGQXBG_1/a_n150_n200#" 0.382078
-cap "MG_or_gate_2/GND" "MG_or_gate_2/nfet_05v0_EGQXBG_1/a_n150_n200#" 0.320712
-cap "MG_and_gate_5/Vdd" "MG_or_gate_2/nfet_05v0_EGQXBG_0/a_n70_n290#" 0.150923
-cap "MG_or_gate_2/nfet_05v0_EGQXBG_1/a_n150_n200#" "MG_or_gate_1/Vout" 2.53024
-cap "P15" "MG_or_gate_2/nfet_05v0_EGQXBG_1/a_n150_n200#" 1.12075
-cap "MG_or_gate_2/Vout" "MG_or_gate_1/Vout" 0.334577
-cap "MG_or_gate_2/GND" "MG_or_gate_2/Vdd" 26.5381
-cap "P15" "MG_or_gate_2/Vout" 0.881933
-cap "MG_or_gate_2/Vout" "MG_or_gate_1/Vout" 1.31731
-cap "P16" "MG_or_gate_1/Vout" -0.0404798
-cap "MG_or_gate_1/Vout" "MG_or_gate_2/XM3/a_n52_n110#" 6.8353
-cap "MG_or_gate_2/Vout" "MG_and_gate_10/Vin_A" 0.882537
-cap "MG_or_gate_2/Vdd" "MG_or_gate_1/Vout" 26.9184
-cap "MG_or_gate_2/XM3/a_n52_n110#" "MG_and_gate_10/Vin_A" 0.967709
-cap "MG_or_gate_2/Vdd" "MG_and_gate_10/Vin_A" 22.7506
-cap "MG_or_gate_1/Vout" "MG_and_gate_10/Vin_A" 0.615907
-cap "MG_or_gate_2/GND" "MG_or_gate_2/Vdd" 1.62805
-cap "MG_and_gate_10/Vin_B" "MG_and_gate_10/GND" 0.59815
-cap "MG_and_gate_10/pfet_05v0_2VHNWJ_1/w_n406_n308#" "P16" 2.85508
-cap "MG_and_gate_10/XM6/a_70_n200#" "MG_and_gate_10/Vin_B" 0.221161
-cap "MG_and_gate_10/Vin_A" "MG_and_gate_10/Vin_B" -12.2453
-cap "MG_and_gate_10/pfet_05v0_2VHNWJ_1/a_n52_n110#" "P16" 4.46239
-cap "MG_and_gate_10/XM6/a_n150_n200#" "P16" 0.003342
-cap "MG_and_gate_10/GND" "P16" 14.5572
-cap "MG_and_gate_10/Vin_B" "P16" 20.9028
-cap "MG_and_gate_10/Vin_A" "P16" 50.3188
-cap "MG_and_gate_10/XM6/a_n150_n200#" "MG_and_gate_10/Vin_B" 0.187236
-cap "P16" "MG_and_gate_10/Vin_A" 10.7027
-cap "MG_and_gate_10/GND" "MG_and_gate_11/pfet_05v0_2VHNWJ_1/w_n406_n308#" 14.5289
-cap "P16" "MG_and_gate_10/pfet_05v0_2VHNWJ_1/a_n52_n110#" 4.46239
-cap "MG_and_gate_10/Vin_B" "MG_and_gate_10/XM6/a_70_n200#" 5.68434e-14
-cap "MG_and_gate_10/Vin_A" "MG_and_gate_10/pfet_05v0_2VHNWJ_1/a_n52_n110#" -0.278423
-cap "P16" "MG_and_gate_10/GND" 14.5572
-cap "MG_and_gate_10/Vin_B" "MG_and_gate_10/GND" -0.232235
-cap "MG_and_gate_11/pfet_05v0_2VHNWJ_1/w_n406_n308#" "MG_and_gate_10/GND" 20.4176
-cap "MG_and_gate_11/pfet_05v0_2VHNWJ_0/w_n406_n308#" "MG_and_gate_10/GND" 4.23216
-cap "MG_and_gate_10/Vdd" "MG_and_gate_10/Vout" -0.679453
-cap "MG_not_gate_2/GND" "MG_not_gate_2/Vdd" 26.4886
-cap "MG_not_gate_1/Vin" "MG_not_gate_2/GND" 0.297009
-cap "MG_not_gate_2/Vin" "MG_not_gate_1/Vin" 1.58402
-cap "MG_not_gate_2/Vin" "MG_not_gate_2/Vdd" 48.9968
-cap "MG_not_gate_1/Vin" "MG_not_gate_2/Vdd" -2.7762
-cap "MG_not_gate_1/Vdd" "MG_not_gate_2/GND" -0.137609
-cap "MG_not_gate_2/Vin" "MG_not_gate_2/GND" 16.6384
-cap "MG_not_gate_2/Vin" "MG_not_gate_1/Vdd" 2.33925
-cap "MG_not_gate_2/Vin" "MG_not_gate_1/Vdd" 1.17534
-cap "MG_not_gate_2/Vdd" "MG_not_gate_1/Vout" 1.63963
-cap "MG_not_gate_2/GND" "MG_not_gate_1/Vout" 0.928932
-cap "MG_not_gate_2/Vout" "MG_not_gate_2/Vin" 10.3693
-cap "MG_not_gate_2/Vdd" "MG_not_gate_2/Vin" 23.2887
-cap "MG_not_gate_2/GND" "MG_not_gate_2/Vin" 50.4751
-cap "MG_not_gate_2/Vdd" "MG_not_gate_2/Vout" 10.8409
-cap "MG_not_gate_1/Vin" "MG_not_gate_2/Vin" 11.2547
-cap "MG_not_gate_1/Vout" "MG_not_gate_2/Vin" 51.2808
-cap "MG_not_gate_2/Vout" "MG_not_gate_2/GND" 19.049
-cap "MG_not_gate_1/Vout" "P15" 0.0478558
-cap "MG_not_gate_2/Vdd" "MG_not_gate_2/GND" 86.2178
-cap "MG_not_gate_1/Vin" "MG_not_gate_2/Vout" 11.1387
-cap "MG_not_gate_2/Vout" "MG_not_gate_1/Vout" 5.6497
-cap "P18" "MG_not_gate_1/Vout" 3.89474
-cap "MG_not_gate_1/Vin" "P18" 0.0888361
-cap "MG_not_gate_2/Vdd" "MG_not_gate_1/Vin" 1.78016
-cap "MG_and_gate_1/Vin_A" "MG_not_gate_2/Vdd" 2.24951
-cap "MG_not_gate_1/Vout" "P18" 2.44987
-cap "MG_not_gate_2/Vout" "P18" 2.84217e-14
-cap "MG_and_gate_1/Vin_A" "MG_not_gate_1/Vout" 0.93472
-cap "MG_and_gate_0/Vin_B" "MG_and_gate_1/pfet_05v0_2VHNWJ_1/w_n406_n308#" 0.991598
-cap "MG_and_gate_0/Vin_B" "m1_3460_n5020#" 22.7361
-cap "MG_and_gate_1/GND" "MG_and_gate_1/Vin_A" 3.88237
-cap "MG_and_gate_0/Vin_B" "MG_and_gate_0/Vin_A" 0.133882
-cap "MG_and_gate_1/pfet_05v0_2VHNWJ_1/w_n406_n308#" "MG_and_gate_1/GND" 4.0512
-cap "MG_and_gate_1/GND" "m1_3460_n5020#" 33.5697
-cap "MG_and_gate_1/pfet_05v0_2VHNWJ_1/w_n406_n308#" "MG_and_gate_1/Vin_A" 92.5953
-cap "MG_and_gate_1/Vin_A" "m1_3460_n5020#" -1.6195
-cap "MG_and_gate_1/pfet_05v0_2VHNWJ_1/w_n406_n308#" "m1_3460_n5020#" 43.3765
-cap "MG_and_gate_0/Vin_B" "MG_and_gate_0/XM6/a_n150_n200#" 0.0860353
-cap "MG_and_gate_0/Vin_B" "P16" -1.42109e-14
-cap "MG_and_gate_1/pfet_05v0_2VHNWJ_1/a_n52_n110#" "MG_and_gate_1/Vin_A" 1.5826
-cap "MG_and_gate_0/Vin_B" "MG_and_gate_1/GND" -0.344339
-cap "MG_and_gate_0/Vin_B" "MG_and_gate_0/XM6/a_70_n200#" 0.195892
-cap "MG_and_gate_1/pfet_05v0_2VHNWJ_1/w_n406_n308#" "MG_and_gate_0/Vin_A" 3.38785
-cap "MG_and_gate_0/Vin_B" "MG_and_gate_1/Vin_A" 46.0903
-cap "MG_and_gate_1/Vin_A" "MG_and_gate_1/Vin_B" 31.5281
-cap "MG_and_gate_1/Vdd" "MG_and_gate_0/nfet_05v0_EGQXBG_0/a_n70_n290#" 1.26129
-cap "MG_and_gate_1/pfet_05v0_2VHNWJ_1/a_n52_n110#" "MG_and_gate_0/nfet_05v0_EGQXBG_0/a_n70_n290#" 0.0863308
-cap "MG_and_gate_1/Vin_A" "MG_and_gate_0/pfet_05v0_2VHNWJ_1/a_n52_n110#" 3.86303
-cap "MG_and_gate_0/Vin_A" "MG_and_gate_1/Vdd" 0.570651
-cap "MG_and_gate_0/Vin_A" "m1_3460_n5020#" 0.138614
-cap "MG_and_gate_0/GND" "MG_and_gate_1/Vdd" 99.5032
-cap "MG_and_gate_1/Vin_B" "MG_and_gate_0/nfet_05v0_EGQXBG_0/a_n70_n290#" 0.59061
-cap "MG_and_gate_1/Vin_A" "MG_and_gate_1/Vdd" 191.915
-cap "MG_and_gate_1/Vin_A" "MG_and_gate_0/nfet_05v0_EGQXBG_0/a_n70_n290#" 4.71941
-cap "MG_and_gate_1/Vin_A" "MG_and_gate_1/pfet_05v0_2VHNWJ_1/a_n52_n110#" 2.65271
-cap "MG_and_gate_1/Vin_A" "MG_and_gate_1/XM6/a_70_n200#" 0.0511147
-cap "MG_and_gate_1/Vin_A" "MG_and_gate_0/Vin_A" 3.48237
-cap "MG_and_gate_0/XM6/a_70_n200#" "MG_and_gate_1/Vin_A" 5.51926
-cap "MG_and_gate_0/Vin_B" "MG_and_gate_1/Vin_A" 57.533
-cap "MG_and_gate_0/GND" "MG_and_gate_1/Vin_A" 66.645
-cap "MG_and_gate_0/Vin_A" "P16" 0.0268883
-cap "MG_and_gate_1/Vin_A" "MG_and_gate_0/XM6/a_n150_n200#" 0.981174
-cap "MG_and_gate_0/Vdd" "m1_7270_n6620#" 2.48682
-cap "m1_7270_n6620#" "MG_and_gate_0/Vout" 110.346
-cap "m1_7270_n6620#" "MG_and_gate_0/GND" 74.7985
-cap "MG_and_gate_0/pfet_05v0_2VHNWJ_1/a_n52_n110#" "m1_7270_n6620#" 26.4738
-cap "m1_7270_n6620#" "MG_and_gate_1/Vout" 9.41222
-cap "MG_and_gate_0/Vout" "MG_and_gate_1/Vdd" 1.01422
-cap "MG_and_gate_0/GND" "MG_and_gate_1/Vdd" 84.116
-cap "MG_and_gate_0/pfet_05v0_2VHNWJ_1/a_n52_n110#" "MG_and_gate_1/Vdd" 1.34162
-cap "S4" "MG_and_gate_0/Vout" 3.74237
-cap "MG_and_gate_1/pfet_05v0_2VHNWJ_1/a_n52_n110#" "m1_7270_n6620#" 7.13737
-cap "MG_and_gate_0/Vin_B" "m1_7270_n6620#" 2.62356
-cap "MG_and_gate_0/pfet_05v0_2VHNWJ_1/a_n52_n110#" "S4" 0.215791
-cap "m1_7270_n6620#" "MG_and_gate_1/Vdd" 171.011
-cap "MG_and_gate_0/pfet_05v0_2VHNWJ_1/a_n52_n110#" "MG_and_gate_1/pfet_05v0_2VHNWJ_1/a_n52_n110#" 0.48438
-cap "m1_7270_n6620#" "MG_and_gate_1/Vin_B" 1.47568
-cap "S4" "MG_or_gate_1/Vin_A" 0.70896
-cap "MG_and_gate_1/Vdd" "m1_7270_n6620#" 12.6302
-cap "MG_and_gate_0/nfet_05v0_ZZNR9W_0/a_n70_n192#" "m1_7270_n6620#" 11.7093
-cap "MG_and_gate_0/Vout" "m1_7270_n6620#" 28.2649
-cap "S4" "MG_and_gate_0/Vout" 0.0341431
-cap "MG_and_gate_0/GND" "m1_7270_n6620#" 16.6099
-cap "MG_and_gate_0/Vout" "S4" 0.00534734
-cap "MG_and_gate_0/Vout" "MG_or_gate_1/pfet_05v0_E5NMY2_0/w_n446_n288#" -0.135219
-cap "MG_or_gate_2/Vin_A" "MG_and_gate_0/Vout" 0.809359
-cap "MG_or_gate_1/Vin_A" "S4" 0.70896
-cap "MG_or_gate_1/Vin_A" "MG_and_gate_0/Vout" -1.15083
-cap "MG_and_gate_0/Vout" "MG_or_gate_2/pfet_05v0_E5NMY2_0/w_n446_n288#" 6.69459
-cap "MG_or_gate_2/GND" "MG_or_gate_2/pfet_05v0_E5NMY2_0/w_n446_n288#" 2.24222
-cap "MG_or_gate_1/Vin_A" "MG_or_gate_2/pfet_05v0_E5NMY2_0/w_n446_n288#" 8.47991
-cap "MG_or_gate_1/nfet_05v0_EGQXBG_1/a_n70_n290#" "MG_or_gate_2/pfet_05v0_E5NMY2_0/w_n446_n288#" 0.121864
-cap "MG_or_gate_2/Vin_B" "MG_or_gate_1/Vin_B" 1.94196
-cap "MG_or_gate_1/nfet_05v0_EGQXBG_1/a_n70_n290#" "MG_or_gate_2/Vdd" 0.139273
-cap "MG_or_gate_2/Vdd" "MG_or_gate_1/Vin_B" 12.011
-cap "MG_or_gate_2/Vin_A" "MG_or_gate_1/Vin_B" 2.67101
-cap "MG_or_gate_2/pfet_05v0_E5NMY2_0/a_n52_n110#" "MG_or_gate_1/Vin_B" 1.94638
-cap "MG_or_gate_2/Vdd" "MG_or_gate_1/nfet_05v0_EGQXBG_0/a_n70_n290#" 0.149721
-cap "MG_or_gate_2/GND" "MG_or_gate_2/Vdd" 26.6026
-cap "MG_or_gate_1/Vout" "MG_or_gate_2/Vdd" 0.419509
-cap "MG_or_gate_2/Vdd" "MG_or_gate_2/GND" 26.5381
-cap "MG_or_gate_1/nfet_05v0_EGQXBG_0/a_n70_n290#" "MG_or_gate_2/Vdd" 0.149721
-cap "MG_or_gate_1/Vout" "MG_or_gate_2/GND" 0.00141398
-cap "MG_or_gate_2/GND" "P15" 0.226408
-cap "MG_or_gate_1/nfet_05v0_EGQXBG_1/a_n150_n200#" "MG_or_gate_2/Vdd" 0.427433
-cap "MG_or_gate_1/nfet_05v0_EGQXBG_1/a_n150_n200#" "P15" 2.27866
-cap "MG_or_gate_2/GND" "MG_or_gate_2/Vdd" 1.62805
-cap "MG_and_gate_10/Vin_A" "MG_or_gate_2/GND" 11.0195
-cap "MG_or_gate_1/Vout" "MG_or_gate_2/Vdd" 0.895643
-cap "MG_and_gate_10/Vin_A" "MG_or_gate_1/Vout" 3.90781
-cap "MG_and_gate_10/Vin_A" "MG_or_gate_1/XM3/a_n52_n110#" 2.12515
-cap "MG_and_gate_10/Vin_A" "P16" 0.347479
-cap "P16" "MG_and_gate_10/pfet_05v0_2VHNWJ_1/a_n52_n110#" 1.33171
-cap "P16" "MG_and_gate_10/pfet_05v0_2VHNWJ_1/w_n406_n308#" 43.0635
-cap "MG_and_gate_10/Vin_A" "MG_and_gate_10/pfet_05v0_2VHNWJ_1/w_n406_n308#" 1.11022e-16
-cap "P16" "MG_and_gate_10/pfet_05v0_2VHNWJ_1/a_n52_n110#" 1.33171
-cap "MG_and_gate_10/Vdd" "MG_and_gate_10/Vin_A" -1.13687e-13
-cap "MG_and_gate_10/Vdd" "MG_and_gate_10/Vin_B" 2.84217e-14
-cap "P16" "MG_and_gate_10/Vdd" 10.1113
-cap "P16" "MG_and_gate_10/Vin_A" 0.829831
-cap "MG_and_gate_10/Vout" "MG_and_gate_10/Vdd" -1.13703
-cap "MG_not_gate_1/Vin" "MG_not_gate_1/Vdd" 21.319
-cap "m1_1650_n3790#" "MG_not_gate_1/Vin" -0.40512
-cap "MG_not_gate_0/GND" "MG_not_gate_1/Vin" 0.297009
-cap "MG_not_gate_1/Vin" "MG_not_gate_1/Vout" -0.137307
-cap "P17" "MG_not_gate_1/Vin" -0.304603
-cap "MG_not_gate_0/GND" "MG_not_gate_1/Vdd" 2.98152
-cap "MG_not_gate_2/Vdd" "MG_not_gate_1/Vin" -2.7762
-cap "MG_not_gate_1/Vin" "MG_not_gate_0/Vin" 0.889441
-cap "P17" "MG_not_gate_1/Vin" 0.202336
-cap "MG_not_gate_0/GND" "MG_not_gate_1/Vout" 3.36714
-cap "MG_not_gate_1/Vin" "MG_not_gate_0/Vout" 0.093699
-cap "MG_not_gate_0/Vout" "MG_not_gate_1/Vdd" 0.584245
-cap "P17" "MG_not_gate_1/Vout" 7.86986
-cap "MG_not_gate_1/Vout" "MG_not_gate_0/Vout" 0.584684
-cap "MG_not_gate_1/Vin" "MG_not_gate_1/Vdd" 1.13687e-13
-cap "MG_not_gate_1/Vin" "m1_1650_n3790#" 8.60854
-cap "MG_not_gate_1/Vin" "MG_not_gate_2/Vdd" 0.601886
-cap "P18" "MG_not_gate_1/Vout" 1.55155
-cap "m1_1650_n3790#" "MG_not_gate_1/Vdd" 4.50839
-cap "MG_not_gate_1/Vin" "MG_not_gate_1/Vout" 29.6046
-cap "MG_not_gate_0/GND" "MG_not_gate_1/Vin" 0.937704
-cap "MG_not_gate_1/Vout" "MG_not_gate_1/Vdd" 81.214
-cap "MG_not_gate_1/Vout" "m1_1650_n3790#" 1.53781
-cap "MG_not_gate_1/Vout" "P15" 0.00299099
-cap "MG_not_gate_0/GND" "MG_not_gate_1/Vdd" 43.7412
-cap "MG_not_gate_1/Vout" "P18" 1.50761
-cap "MG_or_gate_0/GND" "MG_and_gate_0/Vin_A" 0.696252
-cap "MG_or_gate_0/Vin_A" "MG_and_gate_0/pfet_05v0_2VHNWJ_1/a_n52_n110#" 16.2836
-cap "MG_or_gate_0/Vin_B" "MG_and_gate_0/Vin_A" 20.0115
-cap "MG_or_gate_0/Vin_A" "MG_and_gate_0/pfet_05v0_2VHNWJ_1/w_n406_n308#" 107.066
-cap "MG_and_gate_0/XM6/a_70_n200#" "MG_and_gate_0/Vin_B" 0.0175395
-cap "MG_or_gate_0/GND" "MG_and_gate_0/Vin_B" -0.354824
-cap "MG_or_gate_0/Vin_A" "MG_and_gate_0/XM6/a_n150_n200#" 0.00506981
-cap "MG_and_gate_0/Vin_A" "P16" 6.02207
-cap "MG_or_gate_0/nfet_05v0_EGQXBG_1/a_n150_n200#" "MG_and_gate_0/Vin_A" 0.0946938
-cap "MG_and_gate_0/Vin_A" "MG_and_gate_0/Vin_B" -4.67211
-cap "MG_or_gate_0/nfet_05v0_EGQXBG_1/a_70_n200#" "MG_and_gate_0/Vin_A" 0.071266
-cap "MG_or_gate_0/GND" "MG_and_gate_0/pfet_05v0_2VHNWJ_1/w_n406_n308#" 16.1658
-cap "MG_or_gate_0/nfet_05v0_EGQXBG_1/a_n70_n290#" "MG_and_gate_0/Vin_A" 0.118247
-cap "m1_7270_n6620#" "MG_and_gate_0/Vin_A" 0.697617
-cap "MG_or_gate_0/Vin_B" "MG_and_gate_0/pfet_05v0_2VHNWJ_1/w_n406_n308#" 3.29116
-cap "MG_and_gate_0/Vin_A" "MG_and_gate_0/pfet_05v0_2VHNWJ_1/a_n52_n110#" -1.2549
-cap "MG_or_gate_0/GND" "MG_or_gate_0/Vin_A" 5.46415
-cap "MG_or_gate_0/Vin_A" "MG_and_gate_0/Vin_A" 178.744
-cap "MG_and_gate_0/XM6/a_n150_n200#" "MG_and_gate_0/Vin_B" 0.0215088
-cap "MG_and_gate_0/Vin_A" "MG_and_gate_1/pfet_05v0_2VHNWJ_1/w_n406_n308#" 3.20506
-cap "MG_or_gate_0/Vin_A" "MG_and_gate_0/Vin_B" 5.27634
-cap "MG_and_gate_0/Vin_A" "P15" 0.749984
-cap "MG_and_gate_0/Vin_B" "MG_or_gate_0/Vin_B" 20.0097
-cap "MG_and_gate_0/Vin_B" "MG_and_gate_0/Vdd" 1.13687e-13
-cap "m1_7270_n6620#" "MG_and_gate_0/Vin_B" 11.3949
-cap "MG_and_gate_0/Vin_B" "MG_or_gate_0/nfet_05v0_EGQXBG_0/a_n150_n200#" 0.0652002
-cap "MG_and_gate_0/Vin_A" "MG_or_gate_0/nfet_05v0_EGQXBG_1/a_70_n200#" 0.00513629
-cap "MG_and_gate_0/Vin_A" "MG_or_gate_0/Vin_B" 7.67027
-cap "MG_and_gate_0/Vdd" "MG_or_gate_0/Vin_B" 25.1742
-cap "m1_7270_n6620#" "MG_and_gate_0/Vin_A" 0.0462147
-cap "MG_and_gate_0/Vin_B" "MG_and_gate_0/XM6/a_70_n200#" -1.42109e-14
-cap "MG_and_gate_0/Vin_B" "MG_or_gate_0/nfet_05v0_EGQXBG_0/a_70_n200#" 0.0899488
-cap "MG_and_gate_0/Vin_B" "MG_or_gate_0/nfet_05v0_EGQXBG_1/a_n150_n200#" 0.0604796
-cap "MG_and_gate_0/Vin_B" "MG_or_gate_0/nfet_05v0_EGQXBG_0/a_n70_n290#" 0.160962
-cap "MG_and_gate_0/GND" "MG_and_gate_0/Vin_B" 0.788646
-cap "MG_and_gate_0/Vin_A" "MG_or_gate_0/nfet_05v0_EGQXBG_1/a_n150_n200#" 0.0094422
-cap "MG_and_gate_0/Vin_A" "P16" 0.0268883
-cap "MG_and_gate_0/Vin_B" "MG_or_gate_0/Vin_A" 0.122901
-cap "MG_and_gate_0/GND" "MG_and_gate_0/Vin_A" 0.137416
-cap "MG_and_gate_0/Vin_A" "MG_or_gate_0/nfet_05v0_EGQXBG_1/a_n70_n290#" 0.146759
-cap "MG_and_gate_0/GND" "MG_and_gate_0/Vdd" 45.4462
-cap "MG_and_gate_0/Vin_A" "MG_or_gate_0/Vin_A" 2.90658
-cap "MG_and_gate_0/pfet_05v0_2VHNWJ_1/a_n52_n110#" "MG_and_gate_1/Vdd" 0.203726
-cap "MG_or_gate_0/Vin_B" "MG_and_gate_0/Vout" 7.8925
-cap "m1_7270_n6620#" "MG_and_gate_0/Vin_B" 2.86285
-cap "MG_or_gate_0/Vin_B" "MG_and_gate_0/pfet_05v0_2VHNWJ_1/a_n52_n110#" 0.478666
-cap "MG_and_gate_0/Vout" "MG_or_gate_0/Vout" 0.905412
-cap "MG_and_gate_0/pfet_05v0_2VHNWJ_1/a_n52_n110#" "MG_or_gate_0/Vout" 0.408234
-cap "MG_and_gate_0/Vdd" "m1_7270_n6620#" 53.7111
-cap "MG_or_gate_0/Vin_B" "MG_and_gate_0/Vin_B" 2.26482
-cap "MG_and_gate_0/Vdd" "MG_and_gate_0/GND" 36.6644
-cap "m1_7270_n6620#" "MG_and_gate_0/Vout" 14.4983
-cap "MG_or_gate_0/Vin_B" "MG_and_gate_0/Vdd" 19.9632
-cap "m1_7270_n6620#" "MG_and_gate_0/pfet_05v0_2VHNWJ_1/a_n52_n110#" 13.0621
-cap "MG_and_gate_0/Vdd" "MG_or_gate_0/Vout" 1.63926
-cap "MG_and_gate_0/GND" "MG_and_gate_0/pfet_05v0_2VHNWJ_1/a_n52_n110#" 0.359067
-cap "MG_and_gate_0/Vout" "MG_and_gate_4/Vin_A" 3.26502
-cap "MG_and_gate_4/Vin_A" "MG_and_gate_0/Vdd" 57.7824
-cap "MG_or_gate_0/Vout" "MG_or_gate_1/Vin_A" 1.8568
-cap "MG_or_gate_0/Vout" "MG_or_gate_1/pfet_05v0_E5NMY2_0/w_n446_n288#" 3.83137
-cap "MG_and_gate_4/Vin_A" "MG_and_gate_0/nfet_05v0_ZZNR9W_0/a_n70_n192#" 12.0469
-cap "MG_or_gate_1/nfet_05v0_EGQXBG_1/a_n150_n200#" "MG_or_gate_1/Vin_A" 4.25563
-cap "MG_or_gate_0/Vout" "MG_or_gate_1/GND" 0.0779091
-cap "MG_or_gate_1/Vin_A" "MG_or_gate_1/pfet_05v0_E5NMY2_0/a_n52_n110#" 3.56708
-cap "MG_or_gate_0/Vout" "MG_or_gate_1/pfet_05v0_E5NMY2_0/w_n446_n288#" 72.1166
-cap "MG_or_gate_0/Vout" "MG_or_gate_1/nfet_05v0_EGQXBG_1/a_n70_n290#" 0.324723
-cap "MG_or_gate_0/Vout" "MG_or_gate_1/Vin_A" 3.12696
-cap "MG_and_gate_0/Vout" "MG_or_gate_1/Vin_A" 3.30935
-cap "MG_or_gate_1/Vin_A" "MG_or_gate_1/pfet_05v0_E5NMY2_0/w_n446_n288#" 58.7028
-cap "MG_and_gate_4/Vin_B" "MG_and_gate_4/GND" 1.13954
-cap "MG_or_gate_1/nfet_05v0_EGQXBG_0/a_70_n200#" "MG_and_gate_4/Vin_B" 0.29732
-cap "MG_and_gate_4/Vin_B" "MG_or_gate_1/nfet_05v0_EGQXBG_0/a_n150_n200#" 0.392524
-cap "MG_and_gate_4/Vin_B" "MG_or_gate_1/Vdd" 147.873
-cap "MG_or_gate_1/Vin_B" "MG_and_gate_4/nfet_05v0_EGQXBG_0/a_n70_n290#" 0.265714
-cap "MG_and_gate_4/GND" "MG_or_gate_1/Vdd" 30.7662
-cap "MG_and_gate_4/Vin_B" "MG_or_gate_1/Vin_B" 12.7981
-cap "MG_or_gate_1/Vin_B" "MG_and_gate_4/GND" 0.378946
-cap "MG_or_gate_1/Vin_A" "MG_or_gate_1/pfet_05v0_E5NMY2_0/a_n52_n110#" 1.61665
-cap "MG_and_gate_4/XM6/a_70_n200#" "MG_or_gate_1/Vin_B" 0.152544
-cap "MG_and_gate_4/Vin_B" "MG_or_gate_1/Vin_A" 11.3616
-cap "MG_and_gate_4/GND" "MG_or_gate_1/Vin_A" 0.572116
-cap "MG_and_gate_4/Vin_B" "MG_or_gate_1/nfet_05v0_EGQXBG_1/a_n150_n200#" 6.4405
-cap "MG_and_gate_4/Vin_B" "MG_or_gate_1/nfet_05v0_EGQXBG_1/a_n70_n290#" 1.33229
-cap "MG_or_gate_1/nfet_05v0_EGQXBG_1/a_70_n200#" "MG_and_gate_4/Vin_B" 0.523355
-cap "MG_and_gate_4/Vin_B" "MG_or_gate_1/pfet_05v0_E5NMY2_0/a_n52_n110#" 9.67365
-cap "MG_or_gate_1/nfet_05v0_EGQXBG_1/a_n150_n200#" "MG_or_gate_1/nfet_05v0_EGQXBG_0/a_n150_n200#" 2.27374e-13
-cap "MG_and_gate_4/Vin_B" "MG_or_gate_1/nfet_05v0_EGQXBG_0/a_n70_n290#" 0.766269
-cap "MG_or_gate_1/Vin_B" "MG_or_gate_1/Vin_A" 5.47361
-cap "MG_and_gate_4/Vout" "MG_or_gate_1/Vdd" 0.0570997
-cap "MG_or_gate_1/nfet_05v0_EGQXBG_1/a_n150_n200#" "MG_or_gate_1/Vdd" 2.27374e-13
-cap "S4" "MG_or_gate_1/nfet_05v0_EGQXBG_0/a_n150_n200#" 0.281441
-cap "S4" "MG_or_gate_1/Vdd" 93.2248
-cap "MG_and_gate_4/GND" "MG_or_gate_1/nfet_05v0_EGQXBG_1/a_n150_n200#" 0.651329
-cap "MG_and_gate_4/nfet_05v0_EGQXBG_0/a_70_n200#" "MG_or_gate_1/nfet_05v0_EGQXBG_1/a_n150_n200#" 0.698764
-cap "S4" "MG_or_gate_1/pfet_05v0_E5NMY2_0/a_n52_n110#" 2.88228
-cap "P15" "MG_or_gate_1/nfet_05v0_EGQXBG_1/a_n150_n200#" 9.51009
-cap "S4" "MG_or_gate_1/Vin_B" 2.21511
-cap "MG_or_gate_1/nfet_05v0_EGQXBG_1/a_n150_n200#" "MG_and_gate_4/Vout" 0.0411708
-cap "S4" "MG_or_gate_1/nfet_05v0_EGQXBG_0/a_n70_n290#" 0.783502
-cap "S4" "MG_and_gate_4/GND" 0.745004
-cap "P15" "MG_or_gate_1/Vout" 0.894496
-cap "S4" "MG_or_gate_1/nfet_05v0_EGQXBG_0/a_70_n200#" 0.213045
-cap "S4" "MG_or_gate_1/nfet_05v0_EGQXBG_1/a_n150_n200#" 16.0948
-cap "S4" "MG_or_gate_1/Vout" 21.2384
-cap "MG_and_gate_4/GND" "MG_or_gate_1/Vdd" 38.2842
-cap "MG_and_gate_4/GND" "MG_or_gate_1/Vin_B" 0.088122
-cap "MG_and_gate_4/nfet_05v0_EGQXBG_0/a_70_n200#" "MG_or_gate_1/Vin_B" 0.0645025
-cap "MG_and_gate_10/pfet_05v0_2VHNWJ_1/a_n192_n282#" "MG_or_gate_1/Vout" 3.32484
-cap "MG_and_gate_10/pfet_05v0_2VHNWJ_1/a_n192_n282#" "MG_or_gate_1/Vdd" 23.3753
-cap "S4" "MG_or_gate_1/Vout" 3.31957
-cap "MG_or_gate_1/XM3/a_n52_n110#" "MG_and_gate_10/pfet_05v0_2VHNWJ_1/a_n192_n282#" 9.27199
-cap "S4" "MG_or_gate_1/Vdd" 6.17654
-cap "MG_and_gate_4/GND" "MG_or_gate_1/Vdd" 3.17526
-cap "MG_and_gate_4/Vout" "MG_or_gate_1/Vdd" 0.551816
-cap "MG_and_gate_4/GND" "S4" 0.0264099
-cap "MG_not_gate_1/Vin" "MG_not_gate_0/Vin" 13.1918
-cap "MG_not_gate_0/Vdd" "MG_not_gate_0/Vin" 66.434
-cap "MG_not_gate_1/Vdd" "MG_not_gate_0/GND" 3.11913
-cap "MG_not_gate_0/Vin" "MG_not_gate_0/GND" -16.6325
-cap "MG_not_gate_0/Vout" "MG_not_gate_0/Vin" 3.73741
-cap "MG_not_gate_1/Vin" "MG_not_gate_0/GND" 5.90303
-cap "MG_not_gate_0/Vdd" "MG_not_gate_0/GND" -2.12278
-cap "MG_not_gate_0/Vout" "MG_not_gate_0/Vin" 78.8166
-cap "MG_not_gate_1/Vdd" "MG_not_gate_0/Vin" 2.56582
-cap "MG_not_gate_0/GND" "MG_not_gate_0/Vout" 135.729
-cap "MG_not_gate_1/Vout" "MG_not_gate_0/Vout" 16.8428
-cap "MG_not_gate_0/Vdd" "MG_not_gate_0/Vout" 21.74
-cap "MG_not_gate_1/Vdd" "MG_not_gate_0/GND" 43.7412
-cap "MG_not_gate_0/Vout" "MG_not_gate_1/Vin" 0.503224
-cap "MG_not_gate_0/Vdd" "MG_not_gate_0/Vin" 2.06694
-cap "MG_not_gate_1/Vout" "MG_not_gate_0/Vin" 0.251001
-cap "MG_not_gate_1/Vin" "MG_not_gate_0/Vin" 1.43889
-cap "MG_not_gate_1/Vdd" "MG_not_gate_0/Vout" 8.35907
-cap "MG_not_gate_0/GND" "MG_not_gate_0/Vdd" -1.34368
-cap "MG_not_gate_1/Vout" "MG_not_gate_0/GND" 0.666419
-cap "MG_not_gate_0/GND" "MG_not_gate_1/Vin" 0.265131
-cap "P15" "MG_not_gate_0/Vdd" 2.06694
-cap "MG_and_gate_0/pfet_05v0_2VHNWJ_1/w_n406_n308#" "MG_or_gate_0/GND" 16.1658
-cap "MG_or_gate_0/Vin_A" "MG_or_gate_0/nfet_05v0_EGQXBG_1/a_n70_n290#" 0.347444
-cap "MG_or_gate_0/Vin_B" "P16" 0.149355
-cap "MG_and_gate_0/pfet_05v0_2VHNWJ_1/w_n406_n308#" "MG_or_gate_0/nfet_05v0_EGQXBG_1/a_n70_n290#" 0.688414
-cap "MG_or_gate_0/Vin_B" "MG_or_gate_0/Vin_A" 107.235
-cap "MG_and_gate_0/pfet_05v0_2VHNWJ_1/w_n406_n308#" "MG_or_gate_0/Vin_B" 16.8725
-cap "MG_or_gate_0/Vdd" "MG_or_gate_0/Vin_A" 0.823763
-cap "P15" "MG_or_gate_0/nfet_05v0_EGQXBG_1/a_n70_n290#" 0.176691
-cap "MG_or_gate_0/Vdd" "MG_or_gate_0/Vin_B" -0.173853
-cap "MG_or_gate_0/nfet_05v0_EGQXBG_1/a_70_n200#" "MG_or_gate_0/Vin_A" 5.65378
-cap "MG_or_gate_0/Vin_A" "MG_or_gate_0/nfet_05v0_EGQXBG_0/a_n70_n290#" 0.00247229
-cap "MG_or_gate_0/Vin_B" "MG_and_gate_0/Vin_A" 23.7316
-cap "MG_or_gate_0/nfet_05v0_EGQXBG_1/a_n150_n200#" "MG_or_gate_0/Vin_A" 3.33081
-cap "MG_or_gate_0/nfet_05v0_EGQXBG_0/a_70_n200#" "MG_or_gate_0/Vin_A" 0.0645362
-cap "MG_or_gate_0/Vin_B" "MG_and_gate_0/pfet_05v0_2VHNWJ_1/a_n52_n110#" 0.829092
-cap "P16" "MG_or_gate_0/Vin_A" 76.759
-cap "P16" "MG_or_gate_0/nfet_05v0_EGQXBG_1/a_n70_n290#" 0.232467
-cap "MG_and_gate_0/pfet_05v0_2VHNWJ_1/w_n406_n308#" "MG_or_gate_0/Vin_A" 0.894843
-cap "MG_or_gate_0/Vin_A" "MG_or_gate_0/GND" 38.9626
-cap "MG_or_gate_0/Vin_B" "MG_or_gate_0/nfet_05v0_EGQXBG_0/a_70_n200#" 2.24262
-cap "MG_and_gate_0/XM6/a_70_n200#" "MG_or_gate_0/Vin_B" 0.00898452
-cap "MG_or_gate_0/Vin_B" "MG_or_gate_0/Vin_A" 3.2855
-cap "MG_or_gate_0/Vin_B" "MG_or_gate_0/nfet_05v0_EGQXBG_1/a_n70_n290#" 3.55271e-15
-cap "MG_or_gate_0/Vin_B" "MG_or_gate_0/GND" 39.1143
-cap "P16" "MG_or_gate_0/nfet_05v0_EGQXBG_0/a_n70_n290#" 0.0126111
-cap "MG_and_gate_0/Vdd" "MG_or_gate_0/nfet_05v0_EGQXBG_0/a_n70_n290#" 1.4959
-cap "MG_or_gate_0/Vin_B" "MG_and_gate_0/Vin_A" 8.65689
-cap "MG_or_gate_0/nfet_05v0_EGQXBG_1/a_n70_n290#" "MG_and_gate_0/Vin_A" 0.13291
-cap "MG_or_gate_0/Vin_B" "MG_and_gate_0/pfet_05v0_2VHNWJ_1/a_n52_n110#" 2.04839
-cap "MG_or_gate_0/Vin_B" "MG_or_gate_0/Vdd" 2.77363
-cap "MG_or_gate_0/Vin_A" "MG_or_gate_0/nfet_05v0_EGQXBG_0/a_n70_n290#" 0.0095006
-cap "MG_or_gate_0/Vin_B" "MG_or_gate_0/nfet_05v0_EGQXBG_1/a_n150_n200#" 3.40391
-cap "MG_or_gate_0/Vin_B" "MG_or_gate_0/nfet_05v0_EGQXBG_0/a_n70_n290#" 4.59584
-cap "P16" "MG_or_gate_0/nfet_05v0_EGQXBG_1/a_n70_n290#" 0.00456215
-cap "MG_or_gate_0/Vin_B" "MG_and_gate_0/Vin_B" 26.763
-cap "MG_or_gate_0/Vin_B" "MG_and_gate_0/Vdd" 79.0157
-cap "MG_or_gate_0/nfet_05v0_EGQXBG_1/a_n70_n290#" "MG_and_gate_0/Vdd" 0.604692
-cap "MG_and_gate_0/Vdd" "MG_or_gate_0/GND" 45.4462
-cap "MG_or_gate_0/pfet_05v0_E5NMY2_0/a_n52_n110#" "MG_or_gate_0/Vin_B" 0.696025
-cap "MG_or_gate_0/Vin_B" "MG_or_gate_0/nfet_05v0_EGQXBG_0/a_n150_n200#" 1.39807
-cap "MG_or_gate_0/Vin_A" "MG_or_gate_0/nfet_05v0_EGQXBG_0/a_70_n200#" 0.0638588
-cap "MG_or_gate_0/Vin_B" "MG_and_gate_0/nfet_05v0_ZZNR9W_0/a_n158_n100#" 8.81767
-cap "MG_and_gate_0/Vdd" "MG_or_gate_0/GND" 36.6644
-cap "MG_or_gate_0/Vin_B" "MG_or_gate_0/nfet_05v0_EGQXBG_1/a_n150_n200#" 10.5821
-cap "MG_or_gate_0/Vin_B" "MG_and_gate_0/Vdd" 82.5353
-cap "MG_or_gate_0/Vin_B" "MG_or_gate_0/Vdd" 2.75668
-cap "m1_7270_n6620#" "MG_or_gate_0/Vout" 13.7258
-cap "MG_or_gate_0/GND" "MG_or_gate_0/Vout" 0.247983
-cap "MG_or_gate_0/Vin_B" "MG_and_gate_0/pfet_05v0_2VHNWJ_1/a_n52_n110#" 6.24041
-cap "MG_or_gate_0/Vin_B" "MG_or_gate_0/Vout" 110.507
-cap "MG_or_gate_0/nfet_05v0_EGQXBG_1/a_n150_n200#" "MG_and_gate_0/Vdd" 1.15953
-cap "MG_or_gate_0/GND" "m1_7270_n6620#" 12.6602
-cap "MG_or_gate_0/Vin_B" "MG_or_gate_0/GND" 47.6731
-cap "MG_or_gate_0/Vin_B" "MG_and_gate_0/Vin_B" 2.26482
-cap "P16" "MG_or_gate_0/Vout" 8.82791
-cap "MG_or_gate_0/nfet_05v0_EGQXBG_1/a_n150_n200#" "m1_7270_n6620#" 15.979
-cap "MG_or_gate_0/Vout" "MG_or_gate_0/GND" 0.200236
-cap "MG_or_gate_0/XM2/a_n70_n192#" "MG_and_gate_4/Vin_A" 15.4833
-cap "MG_or_gate_0/Vout" "MG_and_gate_4/Vin_A" 16.3159
-cap "MG_or_gate_0/Vout" "MG_or_gate_1/Vin_A" 15.5918
-cap "MG_or_gate_0/GND" "MG_and_gate_4/Vin_A" 12.8831
-cap "MG_or_gate_0/Vout" "MG_and_gate_4/XM6/a_70_n200#" 1.3769
-cap "P16" "MG_or_gate_0/Vout" -0.144247
-cap "MG_and_gate_4/XM6/a_n150_n200#" "MG_or_gate_0/Vout" 0.575987
-cap "MG_or_gate_1/pfet_05v0_E5NMY2_0/w_n446_n288#" "MG_or_gate_0/Vout" 0.691963
-cap "MG_and_gate_4/GND" "MG_or_gate_0/Vout" 7.2526
-cap "MG_and_gate_4/Vin_A" "MG_or_gate_0/Vout" -15.0843
-cap "MG_or_gate_1/pfet_05v0_E5NMY2_0/a_n52_n110#" "MG_and_gate_4/Vin_A" 0.00143278
-cap "MG_and_gate_4/Vin_A" "MG_or_gate_1/Vdd" 0.988453
-cap "MG_and_gate_4/Vin_B" "MG_and_gate_4/XM6/a_70_n200#" 5.38559
-cap "MG_or_gate_1/XM3/a_n192_n268#" "MG_and_gate_4/nfet_05v0_EGQXBG_0/a_n70_n290#" 0.265714
-cap "MG_and_gate_4/GND" "MG_and_gate_4/Vin_B" 66.0074
-cap "MG_and_gate_4/Vin_B" "MG_and_gate_4/nfet_05v0_EGQXBG_0/a_n70_n290#" 4.89111
-cap "MG_and_gate_4/nfet_05v0_EGQXBG_0/a_n70_n290#" "MG_or_gate_1/nfet_05v0_EGQXBG_1/a_n150_n200#" 0.0911346
-cap "MG_and_gate_4/Vin_A" "P16" 0.197721
-cap "MG_and_gate_4/GND" "MG_or_gate_1/Vdd" 30.7662
-cap "MG_and_gate_4/Vin_B" "MG_and_gate_4/Vin_A" 4.52806
-cap "MG_and_gate_4/pfet_05v0_2VHNWJ_1/a_n52_n110#" "MG_and_gate_4/Vin_B" 0.432644
-cap "MG_and_gate_4/Vin_B" "P16" 5.0707
-cap "MG_and_gate_4/Vin_B" "MG_and_gate_4/XM6/a_n150_n200#" 0.959532
-cap "MG_or_gate_1/pfet_05v0_E5NMY2_0/a_n52_n110#" "MG_and_gate_4/nfet_05v0_EGQXBG_0/a_n70_n290#" 0.0341752
-cap "MG_or_gate_1/Vdd" "MG_and_gate_4/nfet_05v0_EGQXBG_0/a_n70_n290#" 0.85504
-cap "P16" "MG_and_gate_4/Vout" 6.6075
-cap "S4" "MG_and_gate_4/Vdd" 2.418
-cap "MG_or_gate_1/Vdd" "MG_and_gate_4/GND" 38.2842
-cap "P15" "MG_and_gate_4/pfet_05v0_2VHNWJ_1/a_n52_n110#" 10.7119
-cap "S4" "MG_and_gate_4/Vin_B" 18.5089
-cap "MG_and_gate_4/pfet_05v0_2VHNWJ_1/a_n52_n110#" "MG_or_gate_1/nfet_05v0_EGQXBG_1/a_n150_n200#" 0.682047
-cap "S4" "MG_and_gate_4/pfet_05v0_2VHNWJ_1/a_n52_n110#" 17.983
-cap "P15" "MG_and_gate_4/GND" 0.230531
-cap "S4" "MG_and_gate_4/GND" 76.5704
-cap "MG_and_gate_4/pfet_05v0_2VHNWJ_1/a_n52_n110#" "MG_or_gate_1/Vdd" 0.932436
-cap "S4" "MG_and_gate_4/Vout" 23.0334
-cap "MG_and_gate_4/GND" "MG_or_gate_1/Vdd" 3.17526
-cap "P15" "MG_and_gate_4/Vout" 6.407
-cap "S4" "MG_and_gate_4/Vout" 109.83
-cap "P15" "MG_and_gate_4/Vdd" 0.400422
-cap "P16" "MG_and_gate_4/Vout" 1.61159
-cap "P15" "MG_and_gate_4/GND" 11.5616
-cap "S4" "MG_and_gate_4/GND" 3.83453
-cap "P15" "MG_and_gate_4/pfet_05v0_2VHNWJ_0/a_n52_n110#" 10.4536
-cap "MG_not_gate_0/Vout" "MG_not_gate_0/Vin" 0.307066
-cap "MG_not_gate_0/GND" "MG_not_gate_0/Vdd" -1.84756
-cap "MG_not_gate_0/Vin" "MG_not_gate_0/Vdd" 107.075
-cap "MG_not_gate_0/GND" "MG_not_gate_0/Vdd" -1.34368
-cap "MG_not_gate_0/Vdd" "MG_not_gate_0/Vout" -0.14214
-cap "P16" "MG_not_gate_0/Vin" 0.484435
-cap "MG_not_gate_0/Vdd" "MG_not_gate_0/Vin" 4.20278
-cap "MG_not_gate_0/Vdd" "P15" 4.20278
-cap "MG_or_gate_0/Vin_A" "P15" 0.246025
-cap "MG_or_gate_0/nfet_05v0_EGQXBG_1/a_n150_n200#" "P16" 1.02137
-cap "P15" "MG_or_gate_0/Vdd" 3.46057
-cap "P16" "MG_or_gate_0/Vdd" 103.61
-cap "P16" "MG_or_gate_0/pfet_05v0_E5NMY2_0/a_n52_n110#" 3.20417
-cap "MG_or_gate_0/Vin_A" "P16" 64.7812
-cap "MG_or_gate_0/Vin_A" "P15" 0.331557
-cap "MG_or_gate_0/Vin_A" "MG_and_gate_0/pfet_05v0_2VHNWJ_1/w_n406_n308#" 0.213569
-cap "P16" "MG_or_gate_0/nfet_05v0_EGQXBG_1/a_n70_n290#" 0.314637
-cap "MG_or_gate_0/nfet_05v0_EGQXBG_0/a_n70_n290#" "P16" 0.266119
-cap "MG_or_gate_0/Vdd" "P16" 53.3323
-cap "MG_or_gate_0/Vin_A" "P16" 2.12209
-cap "P15" "MG_or_gate_0/Vin_B" 0.422935
-cap "P15" "MG_or_gate_0/Vdd" 4.52785
-cap "P15" "MG_or_gate_0/Vin_A" 0.13647
-cap "MG_and_gate_0/pfet_05v0_2VHNWJ_1/w_n406_n308#" "MG_or_gate_0/Vin_B" 0.217322
-cap "MG_or_gate_0/nfet_05v0_EGQXBG_0/a_n150_n200#" "P16" 0.467168
-cap "MG_or_gate_0/pfet_05v0_E5NMY2_0/a_n52_n110#" "P16" 5.22445
-cap "MG_or_gate_0/nfet_05v0_EGQXBG_1/a_n150_n200#" "P16" 3.65541
-cap "MG_or_gate_0/Vin_A" "MG_and_gate_0/pfet_05v0_2VHNWJ_1/w_n406_n308#" 0.0193477
-cap "MG_or_gate_0/nfet_05v0_EGQXBG_1/a_n70_n290#" "P16" 0.0810534
-cap "MG_or_gate_0/nfet_05v0_EGQXBG_1/a_n150_n200#" "MG_or_gate_0/Vin_B" 2.84217e-14
-cap "MG_or_gate_0/Vin_B" "P16" 9.75981
-cap "MG_or_gate_0/nfet_05v0_EGQXBG_1/a_n150_n200#" "m1_7270_n6620#" 6.6124
-cap "MG_or_gate_0/nfet_05v0_EGQXBG_1/a_n150_n200#" "P16" 8.69348
-cap "MG_or_gate_0/nfet_05v0_EGQXBG_1/a_n150_n200#" "MG_or_gate_0/Vin_B" 0.211383
-cap "MG_or_gate_0/Vout" "P16" 10.1166
-cap "m1_7270_n6620#" "MG_or_gate_0/Vout" 1.43375
-cap "MG_and_gate_0/pfet_05v0_2VHNWJ_1/w_n406_n308#" "MG_or_gate_0/nfet_05v0_EGQXBG_1/a_n150_n200#" 0.138533
-cap "MG_or_gate_0/Vdd" "P16" 24.5106
-cap "m1_7270_n6620#" "MG_or_gate_0/Vdd" 6.56211
-cap "MG_or_gate_0/nfet_05v0_EGQXBG_1/a_n150_n200#" "P15" 0.418999
-cap "P15" "MG_or_gate_0/Vdd" 0.342823
-cap "MG_and_gate_4/Vin_A" "MG_or_gate_0/Vout" 2.09264
-cap "MG_and_gate_4/Vin_A" "MG_or_gate_0/Vdd" 16.5974
-cap "MG_and_gate_4/Vin_A" "MG_or_gate_0/XM2/a_n70_n192#" 9.74041
-cap "MG_or_gate_0/Vout" "MG_and_gate_4/Vin_A" -16.3666
-cap "P16" "MG_and_gate_4/Vin_A" 17.5438
-cap "P16" "MG_and_gate_4/pfet_05v0_2VHNWJ_1/w_n406_n308#" 31.7549
-cap "P15" "MG_and_gate_4/pfet_05v0_2VHNWJ_1/w_n406_n308#" 1.45179
-cap "MG_or_gate_0/Vout" "P16" -0.144247
-cap "P16" "MG_and_gate_4/pfet_05v0_2VHNWJ_1/a_n52_n110#" 3.71248
-cap "MG_and_gate_4/Vin_A" "P15" 0.698009
-cap "MG_and_gate_4/Vin_A" "P16" 47.1937
-cap "MG_and_gate_4/Vin_A" "MG_and_gate_4/Vin_B" 0.302918
-cap "P16" "MG_and_gate_4/XM6/a_70_n200#" 0.0498735
-cap "MG_and_gate_4/Vin_B" "P15" 0.469632
-cap "MG_and_gate_4/Vin_A" "MG_and_gate_4/Vdd" -1.13687e-13
-cap "P16" "MG_and_gate_4/Vin_B" 28.3671
-cap "P15" "MG_and_gate_4/Vdd" 9.58726
-cap "MG_and_gate_4/Vin_A" "MG_and_gate_4/pfet_05v0_2VHNWJ_1/a_n52_n110#" 0.796105
-cap "P16" "MG_and_gate_4/Vdd" 180.255
-cap "MG_and_gate_4/Vin_B" "MG_and_gate_4/Vdd" 5.68434e-14
-cap "MG_and_gate_4/Vin_B" "S4" 0.0860549
-cap "MG_and_gate_4/Vdd" "P15" 7.24751
-cap "P16" "MG_and_gate_4/Vin_B" 24.264
-cap "P16" "MG_and_gate_4/pfet_05v0_2VHNWJ_1/a_n52_n110#" 8.16167
-cap "P16" "MG_and_gate_4/Vout" 7.64267
-cap "P16" "MG_and_gate_4/Vdd" 176.075
-cap "MG_and_gate_4/Vin_B" "P15" 0.217842
-cap "MG_and_gate_4/pfet_05v0_2VHNWJ_1/a_n52_n110#" "P15" 1.67918
-cap "MG_and_gate_4/Vout" "P15" 0.910052
-cap "MG_and_gate_4/Vdd" "P16" 19.9935
-cap "P15" "MG_and_gate_4/Vout" 0.910694
-cap "P15" "MG_and_gate_4/Vdd" 39.2522
-cap "MG_and_gate_4/Vout" "P16" 1.61159
-cap "P15" "MG_and_gate_4/pfet_05v0_2VHNWJ_0/a_n52_n110#" 1.18946
-cap "MG_not_gate_0/Vdd" "P15" 0.611563
-cap "P15" "MG_not_gate_0/XM1/a_n192_n282#" 0.136541
-cap "P15" "MG_not_gate_0/XM1/a_n192_n282#" 0.136541
-cap "P15" "MG_not_gate_0/Vdd" 1.9764
-merge "MG_or_gate_0/Vdd" "Vdd_OR_S4" -572.229 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -95790 -2246 0 0 0 0 0 0 0 0
-merge "MG_and_gate_4/GND" "MG_or_gate_0/GND" -3337.9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -48240 -958 0 0 0 0 0 0 0 0
-merge "MG_or_gate_0/GND" "MG_not_gate_0/GND"
-merge "MG_not_gate_0/GND" "GND"
-merge "GND" "MG_or_gate_1/GND"
-merge "MG_or_gate_1/GND" "MG_and_gate_0/GND"
-merge "MG_and_gate_0/GND" "MG_not_gate_1/GND"
-merge "MG_not_gate_1/GND" "MG_and_gate_10/GND"
-merge "MG_and_gate_10/GND" "MG_or_gate_2/GND"
-merge "MG_or_gate_2/GND" "MG_and_gate_1/GND"
-merge "MG_and_gate_1/GND" "MG_not_gate_2/GND"
-merge "MG_not_gate_2/GND" "MG_not_gate_3/GND"
-merge "MG_not_gate_3/GND" "MG_and_gate_11/GND"
-merge "MG_and_gate_11/GND" "MG_and_gate_5/GND"
-merge "MG_and_gate_5/GND" "MG_and_gate_2/GND"
-merge "MG_and_gate_2/GND" "MG_and_gate_12/GND"
-merge "MG_and_gate_12/GND" "MG_and_gate_6/GND"
-merge "MG_and_gate_6/GND" "MG_and_gate_3/GND"
-merge "MG_and_gate_3/GND" "MG_or_gate_4/GND"
-merge "MG_or_gate_4/GND" "MG_and_gate_7/GND"
-merge "MG_and_gate_7/GND" "MG_and_gate_9/GND"
-merge "MG_and_gate_9/GND" "MG_and_gate_8/GND"
-merge "MG_and_gate_8/GND" "VSUBS"
-merge "MG_and_gate_3/Vdd" "Vdd_AND6" -791.834 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -179170 -2266 0 0 0 0 0 0 0 0
-merge "MG_and_gate_6/Vout" "MG_or_gate_4/Vin_A" -472.773 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -43400 -860 -15300 -520 0 0 0 0 0 0
-merge "MG_or_gate_4/Vin_A" "m1_15210_n12400#"
-merge "MG_and_gate_7/Vdd" "Vdd_AND7" -656.234 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -179170 -2266 0 0 0 0 0 0 0 0
-merge "MG_and_gate_10/Vout" "S1" -309.04 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -80640 -1664 0 0 0 0 0 0
-merge "MG_or_gate_4/Vin_B" "MG_and_gate_7/Vout" -330.582 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -13000 -820 0 0 0 0 0 0
-merge "MG_and_gate_7/Vout" "m2_13030_n13560#"
-merge "MG_or_gate_4/Vdd" "Vdd_OR_S6" -605.133 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -95790 -2246 0 0 0 0 0 0 0 0
-merge "MG_and_gate_1/Vdd" "Vdd_AND2" -831.137 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -179170 -2266 0 0 0 0 0 0 0 0
-merge "MG_and_gate_4/Vin_A" "MG_and_gate_1/Vin_A" -3768.28 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -758300 -6190 -423800 -6260 0 0 0 0 0 0
-merge "MG_and_gate_1/Vin_A" "MG_and_gate_5/Vin_B"
-merge "MG_and_gate_5/Vin_B" "m1_7270_n6620#"
-merge "m1_7270_n6620#" "MG_not_gate_2/Vin"
-merge "MG_not_gate_2/Vin" "P17"
-merge "MG_and_gate_11/Vout" "S2" -314.829 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -80640 -1664 0 0 0 0 0 0
-merge "MG_or_gate_2/Vin_B" "MG_and_gate_1/Vout" -511.205 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -29400 -968 0 0 0 0 0 0
-merge "MG_and_gate_1/Vout" "m2_7510_n4850#"
-merge "MG_or_gate_0/Vin_A" "MG_or_gate_2/Vin_A" -791.355 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -60480 -1364 -10080 -404 0 0 0 0 0 0
-merge "MG_or_gate_2/Vin_A" "m1_3460_n5020#"
-merge "m1_3460_n5020#" "MG_not_gate_0/Vout"
-merge "MG_not_gate_0/Vout" "m1_1180_1030#"
-merge "MG_and_gate_12/Vout" "S3" -308.41 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -80640 -1664 0 0 0 0 0 0
-merge "MG_or_gate_0/Vin_B" "MG_or_gate_1/Vin_A" -1577.34 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -134550 -1730 -32100 -1308 0 0 0 0 0 0
-merge "MG_or_gate_1/Vin_A" "m1_8800_n1400#"
-merge "m1_8800_n1400#" "MG_not_gate_1/Vout"
-merge "MG_not_gate_1/Vout" "m1_1360_n1400#"
-merge "MG_and_gate_4/Vin_B" "MG_or_gate_0/Vout" -6089.1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1575200 -14040 -1831680 -15172 0 0 0 0 0 0
-merge "MG_or_gate_0/Vout" "MG_and_gate_6/Vin_A"
-merge "MG_and_gate_6/Vin_A" "MG_and_gate_8/Vin_A"
-merge "MG_and_gate_8/Vin_A" "S4"
-merge "MG_and_gate_4/Vdd" "Vdd_AND_S5" -615.792 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -179170 -2266 0 0 0 0 0 0 0 0
-merge "MG_or_gate_2/Vout" "MG_and_gate_11/Vin_B" -350.071 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -65700 -1470 0 0 0 0 0 0
-merge "MG_and_gate_11/Vin_B" "m2_13220_n6240#"
-merge "MG_and_gate_4/Vout" "S5" -744.452 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -301600 -4940 0 0 0 0 0 0
-merge "MG_or_gate_1/Vin_B" "MG_and_gate_0/Vout" -486.821 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -53820 -1528 0 0 0 0 0 0
-merge "MG_and_gate_0/Vout" "m2_7330_n2270#"
-merge "MG_and_gate_10/Vdd" "Vdd_AND_S1" -597.228 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -179170 -2266 0 0 0 0 0 0 0 0
-merge "MG_and_gate_1/Vin_B" "MG_not_gate_3/Vout" -902.794 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -49600 -780 -211100 -3780 0 0 0 0 0 0
-merge "MG_not_gate_3/Vout" "m1_1880_n6120#"
-merge "MG_and_gate_3/Vout" "MG_and_gate_7/Vin_B" -355.861 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -56800 -1810 0 0 0 0 0 0
-merge "MG_and_gate_7/Vin_B" "m1_7160_n10550#"
-merge "MG_or_gate_4/Vout" "S6" -1410.79 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -159990 -3534 0 0 0 0 0 0
-merge "S6" "MG_and_gate_9/Vin_A"
-merge "MG_and_gate_9/Vin_A" "m2_15200_n14950#"
-merge "MG_and_gate_8/Vout" "S7" -2277.33 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -755600 -7410 -18000 -580 0 0 0 0 0 0
-merge "MG_or_gate_1/Vout" "MG_and_gate_10/Vin_B" -243.012 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -26610 -942 0 0 0 0 0 0
-merge "MG_and_gate_10/Vin_B" "m2_13300_n3230#"
-merge "MG_not_gate_1/Vdd" "Vdd_INV14" -976.966 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -363000 -2860 0 0 0 0 0 0 0 0
-merge "MG_and_gate_0/Vin_B" "MG_not_gate_3/Vin" -8276.38 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2411900 -23800 -1187900 -19070 0 0 0 0 0 0
-merge "MG_not_gate_3/Vin" "MG_and_gate_12/Vin_A"
-merge "MG_and_gate_12/Vin_A" "MG_and_gate_6/Vin_B"
-merge "MG_and_gate_6/Vin_B" "P18"
-merge "MG_and_gate_9/Vout" "S9" -346.342 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -80640 -1664 0 0 0 0 0 0
-merge "MG_and_gate_5/Vout" "MG_and_gate_12/Vin_B" -462.682 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -41100 -1360 0 0 0 0 0 0
-merge "MG_and_gate_12/Vin_B" "m1_14135_n9950#"
-merge "MG_not_gate_0/Vdd" "Vdd_INV13" -900.018 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -363000 -2860 0 0 0 0 0 0 0 0
-merge "MG_not_gate_1/Vin" "MG_and_gate_11/Vin_A" -15335.3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -4842100 -46220 -3116040 -28492 0 0 0 0 0 0
-merge "MG_and_gate_11/Vin_A" "MG_and_gate_2/Vin_B"
-merge "MG_and_gate_2/Vin_B" "MG_and_gate_3/Vin_A"
-merge "MG_and_gate_3/Vin_A" "P16"
-merge "MG_not_gate_0/Vin" "MG_and_gate_10/Vin_A" -11103.2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2941200 -27820 -2977600 -34110 0 0 0 0 0 0
-merge "MG_and_gate_10/Vin_A" "MG_and_gate_2/Vin_A"
-merge "MG_and_gate_2/Vin_A" "MG_and_gate_3/Vin_B"
-merge "MG_and_gate_3/Vin_B" "P15"
-merge "MG_not_gate_2/Vdd" "Vdd_INV15" -1011.38 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -363000 -2860 0 0 0 0 0 0 0 0
-merge "MG_and_gate_0/Vdd" "Vdd_AND1" -819.204 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -179170 -2266 0 0 0 0 0 0 0 0
-merge "MG_not_gate_3/Vdd" "Vdd_INV16" -910.178 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -363000 -2860 0 0 0 0 0 0 0 0
-merge "MG_and_gate_9/Vin_B" "P20" -761.522 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -329100 -4330 0 0 0 0 0 0
-merge "MG_and_gate_7/Vin_A" "MG_and_gate_8/Vin_B" -3914.48 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -797080 -5251 -1368140 -12652 0 0 0 0 0 0
-merge "MG_and_gate_8/Vin_B" "P19"
-merge "MG_and_gate_5/Vin_A" "MG_and_gate_2/Vout" -515.804 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -62400 -1280 0 0 0 0 0 0
-merge "MG_and_gate_2/Vout" "m2_7490_n7610#"
-merge "MG_and_gate_6/Vdd" "Vdd_AND5" -720.845 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -179170 -2266 0 0 0 0 0 0 0 0
-merge "MG_and_gate_12/Vdd" "Vdd_AND_S3" -732.358 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -179170 -2266 0 0 0 0 0 0 0 0
-merge "MG_and_gate_9/Vdd" "Vdd_AND_S9" -710.696 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -179170 -2266 0 0 0 0 0 0 0 0
-merge "MG_and_gate_11/Vdd" "Vdd_AND_S2" -696.702 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -179170 -2266 0 0 0 0 0 0 0 0
-merge "MG_or_gate_2/Vdd" "Vdd_OR2" -645.819 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -95790 -2246 0 0 0 0 0 0 0 0
-merge "MG_and_gate_0/Vin_A" "MG_not_gate_2/Vout" -585.531 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -5500 -560 -34500 -1330 0 0 0 0 0 0
-merge "MG_not_gate_2/Vout" "m1_1650_n3790#"
-merge "MG_or_gate_1/Vdd" "Vdd_OR1" -676.735 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -95790 -2246 0 0 0 0 0 0 0 0
-merge "MG_and_gate_8/Vdd" "Vdd_AND_S7" -709.204 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -179170 -2266 0 0 0 0 0 0 0 0
-merge "MG_and_gate_2/Vdd" "Vdd_AND3" -797.243 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -179170 -2266 0 0 0 0 0 0 0 0
-merge "MG_and_gate_5/Vdd" "Vdd_AND4" -698.343 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -179170 -2266 0 0 0 0 0 0 0 0
+port "GND" 36 5 235 340 379 m1
+node "a_16553_n15789#" 72 279.675 16553 -15789 mvndif 0 0 0 0 0 0 0 0 70400 1952 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 151591 1852 0 0 0 0 0 0 0 0
+node "a_10353_n16019#" 72 279.675 10353 -16019 mvndif 0 0 0 0 0 0 0 0 70400 1952 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 151591 1852 0 0 0 0 0 0 0 0
+node "S7" 34 4029.75 18880 -16500 m1 0 0 0 0 0 0 0 0 17600 576 22880 648 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1071194 11738 652660 7980 0 0 0 0 0 0
+node "S9" 32 761.438 18608 -16150 m2 0 0 0 0 0 0 0 0 17600 576 22880 648 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 82494 1898 184260 3880 0 0 0 0 0 0
+node "P20" 119 7733.45 -510 -16890 m2 0 0 0 0 0 0 0 0 0 0 0 0 228096 3944 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 93162 2442 4518873 41008 0 0 0 0 0 0
+node "a_15964_n14752#" 182 1875.86 15964 -14752 mvpdif 0 0 0 0 0 0 0 0 35200 976 45760 1296 200096 3544 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 601611 11244 0 0 0 0 0 0 0 0
+node "a_9764_n14982#" 182 1875.86 9764 -14982 mvpdif 0 0 0 0 0 0 0 0 35200 976 45760 1296 200096 3544 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 601611 11244 0 0 0 0 0 0 0 0
+node "a_10433_n13049#" 72 279.675 10433 -13049 mvndif 0 0 0 0 0 0 0 0 70400 1952 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 151591 1852 0 0 0 0 0 0 0 0
+node "S6" 145 3570.47 18694 -13120 m2 0 0 0 0 0 0 0 0 17600 576 22880 648 228096 3944 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 234104 5442 1580813 17388 0 0 0 0 0 0
+node "a_15936_n12614#" 190 1668.26 15936 -12614 mvndif 0 0 0 0 0 0 0 0 70400 1952 22880 648 200096 3544 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 505357 9390 0 0 0 0 0 0 0 0
+node "a_12024_n12932#" 146 3466.22 12024 -12932 mvndif 0 0 0 0 0 0 0 0 17600 576 22880 648 223448 3902 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 191495 4384 856190 14354 0 0 0 0 0 0
+node "a_16163_n12128#" 88 100.11 16163 -12128 mvpdif 0 0 0 0 0 0 0 0 0 0 61600 1880 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 204078 4734 0 0 0 0 0 0 0 0
+node "a_9844_n12012#" 182 1873.18 9844 -12012 mvpdif 0 0 0 0 0 0 0 0 35200 976 45760 1296 200096 3544 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 601611 11244 0 0 0 0 0 0 0 0
+node "P19" 243 9387.9 -260 -12970 m2 0 0 0 0 0 0 0 0 0 0 0 0 456192 7888 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1607272 12986 4126626 34826 0 0 0 0 0 0
+node "a_16633_n10009#" 72 279.675 16633 -10009 mvndif 0 0 0 0 0 0 0 0 70400 1952 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 151591 1852 0 0 0 0 0 0 0 0
+node "a_10453_n9819#" 72 279.675 10453 -9819 mvndif 0 0 0 0 0 0 0 0 70400 1952 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 151591 1852 0 0 0 0 0 0 0 0
+node "a_4753_n9929#" 72 279.675 4753 -9929 mvndif 0 0 0 0 0 0 0 0 70400 1952 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 151591 1852 0 0 0 0 0 0 0 0
+node "S3" 32 807.282 18688 -10370 m2 0 0 0 0 0 0 0 0 17600 576 22880 648 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 82494 1898 184260 3880 0 0 0 0 0 0
+node "a_16044_n8972#" 182 1876.05 16044 -8972 mvpdif 0 0 0 0 0 0 0 0 35200 976 45760 1296 200096 3544 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 601611 11244 0 0 0 0 0 0 0 0
+node "a_12044_n9702#" 143 3711.35 12044 -9702 mvndif 0 0 0 0 0 0 0 0 17600 576 22880 648 223448 3902 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 544185 6548 1011060 12860 0 0 0 0 0 0
+node "a_6344_n9812#" 146 4308.28 6344 -9812 mvndif 0 0 0 0 0 0 0 0 17600 576 22880 648 228096 3944 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 850056 12120 1209233 14788 0 0 0 0 0 0
+node "a_9864_n8782#" 182 1867.46 9864 -8782 mvpdif 0 0 0 0 0 0 0 0 35200 976 45760 1296 200096 3544 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 601611 11244 0 0 0 0 0 0 0 0
+node "a_4164_n8892#" 182 1842.27 4164 -8892 mvpdif 0 0 0 0 0 0 0 0 35200 976 45760 1296 200096 3544 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 601611 11244 0 0 0 0 0 0 0 0
+node "a_16653_n7289#" 72 279.675 16653 -7289 mvndif 0 0 0 0 0 0 0 0 70400 1952 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 151591 1852 0 0 0 0 0 0 0 0
+node "a_10573_n7219#" 72 279.675 10573 -7219 mvndif 0 0 0 0 0 0 0 0 70400 1952 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 151591 1852 0 0 0 0 0 0 0 0
+node "a_4793_n7139#" 72 279.675 4793 -7139 mvndif 0 0 0 0 0 0 0 0 70400 1952 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 151591 1852 0 0 0 0 0 0 0 0
+node "S2" 32 800.357 18708 -7650 m2 0 0 0 0 0 0 0 0 17600 576 22880 648 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 82494 1898 184260 3880 0 0 0 0 0 0
+node "a_12164_n7102#" 146 4614.78 12164 -7102 mvndif 0 0 0 0 0 0 0 0 17600 576 22880 648 228096 3944 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 620556 10810 1522633 16388 0 0 0 0 0 0
+node "a_16064_n6252#" 182 1865.54 16064 -6252 mvpdif 0 0 0 0 0 0 0 0 35200 976 45760 1296 200096 3544 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 601611 11244 0 0 0 0 0 0 0 0
+node "a_9984_n6182#" 182 1875.35 9984 -6182 mvpdif 0 0 0 0 0 0 0 0 35200 976 45760 1296 200096 3544 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 601611 11244 0 0 0 0 0 0 0 0
+node "a_6384_n7022#" 145 2619.17 6384 -7022 mvndif 0 0 0 0 0 0 0 0 17600 576 22880 648 228096 3944 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 234104 5442 996413 12918 0 0 0 0 0 0
+node "a_4204_n6102#" 182 1837.93 4204 -6102 mvpdif 0 0 0 0 0 0 0 0 35200 976 45760 1296 200096 3544 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 601611 11244 0 0 0 0 0 0 0 0
+node "a_16523_n3889#" 72 279.675 16523 -3889 mvndif 0 0 0 0 0 0 0 0 70400 1952 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 151591 1852 0 0 0 0 0 0 0 0
+node "a_4813_n4389#" 72 279.675 4813 -4389 mvndif 0 0 0 0 0 0 0 0 70400 1952 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 151591 1852 0 0 0 0 0 0 0 0
+node "a_12330_n4162#" 145 3519.97 12330 -4162 mvndif 0 0 0 0 0 0 0 0 17600 576 22880 648 228096 3944 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 175656 4340 1605183 18688 0 0 0 0 0 0
+node "a_10036_n4084#" 190 1666.75 10036 -4084 mvndif 0 0 0 0 0 0 0 0 70400 1952 22880 648 200096 3544 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 505357 9390 0 0 0 0 0 0 0 0
+node "a_10263_n3598#" 88 100.11 10263 -3598 mvpdif 0 0 0 0 0 0 0 0 0 0 61600 1880 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 204078 4734 0 0 0 0 0 0 0 0
+node "a_6404_n4272#" 144 3280.27 6404 -4272 mvndif 0 0 0 0 0 0 0 0 17600 576 22880 648 223448 3902 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 191495 4384 1245690 15046 0 0 0 0 0 0
+node "S1" 32 807.04 18578 -4250 m2 0 0 0 0 0 0 0 0 17600 576 22880 648 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 82494 1898 184260 3880 0 0 0 0 0 0
+node "a_374_n6137#" 146 3158.4 374 -6137 mvndif 0 0 0 0 0 0 0 0 17600 576 22880 648 228096 3944 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 514856 8900 1154633 14658 0 0 0 0 0 0
+node "a_4224_n3352#" 182 1815.96 4224 -3352 mvpdif 0 0 0 0 0 0 0 0 35200 976 45760 1296 200096 3544 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 601611 11244 0 0 0 0 0 0 0 0
+node "a_15934_n2852#" 182 1864.31 15934 -2852 mvpdif 0 0 0 0 0 0 0 0 35200 976 45760 1296 200096 3544 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 601611 11244 0 0 0 0 0 0 0 0
+node "a_4863_n1809#" 72 279.675 4863 -1809 mvndif 0 0 0 0 0 0 0 0 70400 1952 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 151591 1852 0 0 0 0 0 0 0 0
+node "a_12360_n1492#" 145 3083.22 12360 -1492 mvndif 0 0 0 0 0 0 0 0 17600 576 22880 648 228096 3944 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 175656 4340 1440273 17196 0 0 0 0 0 0
+node "a_10066_n1414#" 190 1643.86 10066 -1414 mvndif 0 0 0 0 0 0 0 0 70400 1952 22880 648 200096 3544 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 505357 9390 0 0 0 0 0 0 0 0
+node "a_10293_n928#" 88 96.9641 10293 -928 mvpdif 0 0 0 0 0 0 0 0 0 0 61600 1880 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 204078 4734 0 0 0 0 0 0 0 0
+node "a_6454_n1692#" 146 3183.69 6454 -1692 mvndif 0 0 0 0 0 0 0 0 17600 576 22880 648 223448 3902 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 191495 4384 773070 13466 0 0 0 0 0 0
+node "P18" 498 16947.4 -570 -5960 m1 0 0 0 0 0 0 0 0 0 0 0 0 884384 15376 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4088054 52242 3184199 38714 0 0 0 0 0 0
+node "a_4274_n772#" 182 1815.61 4274 -772 mvpdif 0 0 0 0 0 0 0 0 35200 976 45760 1296 200096 3544 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 601611 11244 0 0 0 0 0 0 0 0
+node "P16" 499 23084.9 -570 -1420 m1 0 0 0 0 0 0 0 0 0 0 0 0 884384 15376 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 8014302 78384 4998879 43724 0 0 0 0 0 0
+node "a_404_n3787#" 146 3682.48 404 -3787 mvndif 0 0 0 0 0 0 0 0 17600 576 22880 648 228096 3944 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 630304 11382 1131913 11848 0 0 0 0 0 0
+node "a_10793_731#" 72 279.675 10793 731 mvndif 0 0 0 0 0 0 0 0 70400 1952 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 151591 1852 0 0 0 0 0 0 0 0
+node "S5" 35 1899.05 18650 270 m2 0 0 0 0 0 0 0 0 17600 576 22880 648 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 82494 1898 994460 15440 0 0 0 0 0 0
+node "P15" 501 20669.8 -540 750 m1 0 0 0 0 0 0 0 0 0 0 0 0 884384 15376 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 5666502 61804 5433079 55944 0 0 0 0 0 0
+node "S4" 407 15645.4 18660 -60 m2 0 0 0 0 0 0 0 0 17600 576 22880 648 684288 11832 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4073876 44128 5484009 47762 0 0 0 0 0 0
+node "a_10204_1768#" 182 1850.21 10204 1768 mvpdif 0 0 0 0 0 0 0 0 35200 976 45760 1296 200096 3544 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 601611 11244 0 0 0 0 0 0 0 0
+node "a_4086_1026#" 190 1628.59 4086 1026 mvndif 0 0 0 0 0 0 0 0 70400 1952 22880 648 200096 3544 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 505357 9390 0 0 0 0 0 0 0 0
+node "a_414_n1597#" 275 6873.47 414 -1597 mvndif 0 0 0 0 0 0 0 0 17600 576 22880 648 446896 7804 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1190636 14144 1811090 26416 0 0 0 0 0 0
+node "a_4313_1512#" 88 98.0417 4313 1512 mvpdif 0 0 0 0 0 0 0 0 0 0 61600 1880 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 204078 4734 0 0 0 0 0 0 0 0
+node "a_414_563#" 280 8783.66 414 563 mvndif 0 0 0 0 0 0 0 0 17600 576 22880 648 446896 7804 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2421496 28584 1139460 22550 0 0 0 0 0 0
+node "P17" 494 13807.3 -520 -3600 m1 0 0 0 0 0 0 0 0 0 0 0 0 884384 15376 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3214102 38744 4090179 44224 0 0 0 0 0 0
+node "Vdd_AND_S9" 10256 7264.08 17837 -14640 m1 1890000 9540 0 0 0 0 0 0 219840 4384 116160 3696 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1704424 11642 0 0 0 0 0 0 0 0
+node "Vdd_AND_S7" 10256 7252.73 11637 -14870 m1 1890000 9540 0 0 0 0 0 0 219840 4384 116160 3696 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1704424 11642 0 0 0 0 0 0 0 0
+node "Vdd_OR_S6" 10172 6910.53 17816 -11623 m1 1871720 9496 0 0 0 0 0 0 165998 3498 77440 2464 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1156668 10708 0 0 0 0 0 0 0 0
+node "Vdd_AND7" 10256 7123.33 11717 -11900 m1 1890000 9540 0 0 0 0 0 0 219840 4384 116160 3696 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1704424 11642 0 0 0 0 0 0 0 0
+node "Vdd_AND_S3" 10256 7271.82 17917 -8860 m1 1890000 9540 0 0 0 0 0 0 219840 4384 116160 3696 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1704424 11642 0 0 0 0 0 0 0 0
+node "Vdd_AND5" 10256 7244.01 11737 -8670 m1 1890000 9540 0 0 0 0 0 0 219840 4384 116160 3696 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1704424 11642 0 0 0 0 0 0 0 0
+node "Vdd_AND6" 10256 7188.79 6037 -8780 m1 1890000 9540 0 0 0 0 0 0 219840 4384 116160 3696 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1704424 11642 0 0 0 0 0 0 0 0
+node "Vdd_AND_S2" 10256 7233.49 17937 -6140 m1 1890000 9540 0 0 0 0 0 0 219840 4384 116160 3696 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1704424 11642 0 0 0 0 0 0 0 0
+node "Vdd_AND4" 10256 7254.56 11857 -6070 m1 1890000 9540 0 0 0 0 0 0 219840 4384 116160 3696 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1704424 11642 0 0 0 0 0 0 0 0
+node "Vdd_AND3" 10256 7139.86 6077 -5990 m1 1890000 9540 0 0 0 0 0 0 219840 4384 116160 3696 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1704424 11642 0 0 0 0 0 0 0 0
+node "Vdd_INV16" 1199 2681.82 -40 -5105 m1 630000 3180 0 0 0 0 0 0 56400 1180 38720 1232 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 734426 4602 0 0 0 0 0 0 0 0
+node "Vdd_AND_S1" 10256 7228.47 17807 -2740 m1 1890000 9540 0 0 0 0 0 0 219840 4384 116160 3696 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1704424 11642 0 0 0 0 0 0 0 0
+node "Vdd_OR2" 10172 6873.28 11916 -3093 m1 1871720 9496 0 0 0 0 0 0 165998 3498 77440 2464 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1156668 10708 0 0 0 0 0 0 0 0
+node "Vdd_AND2" 10256 7102.7 6097 -3240 m1 1890000 9540 0 0 0 0 0 0 219840 4384 116160 3696 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1704424 11642 0 0 0 0 0 0 0 0
+node "Vdd_INV15" 1199 2562.19 -10 -2755 m1 630000 3180 0 0 0 0 0 0 56400 1180 38720 1232 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 734426 4602 0 0 0 0 0 0 0 0
+node "Vdd_OR1" 10172 6890.89 11946 -423 m1 1871720 9496 0 0 0 0 0 0 165998 3498 77440 2464 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1156668 10708 0 0 0 0 0 0 0 0
+node "Vdd_AND1" 10256 7107.73 6147 -660 m1 1890000 9540 0 0 0 0 0 0 219840 4384 116160 3696 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1704424 11642 0 0 0 0 0 0 0 0
+node "Vdd_INV14" 1199 2605.89 0 -565 m1 630000 3180 0 0 0 0 0 0 56400 1180 38720 1232 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 734426 4602 0 0 0 0 0 0 0 0
+node "Vdd_AND_S5" 10256 7227.31 12077 1880 m1 1890000 9540 0 0 0 0 0 0 219840 4384 116160 3696 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1704424 11642 0 0 0 0 0 0 0 0
+node "Vdd_OR_S4" 10172 6866.9 5966 2017 m1 1871720 9496 0 0 0 0 0 0 165998 3498 77440 2464 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1156668 10708 0 0 0 0 0 0 0 0
+node "Vdd_INV13" 1199 2400.74 0 1595 m1 630000 3180 0 0 0 0 0 0 56400 1180 38720 1232 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 734426 4602 0 0 0 0 0 0 0 0
+substrate "GND" 0 0 5 235 m1 0 0 0 0 0 0 0 0 1108800 32592 3771296 84466 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 13090687 130524 0 0 0 0 0 0 0 0
+cap "a_414_563#" "a_6384_n7022#" 26.9243
+cap "P18" "a_4863_n1809#" 611.637
+cap "P15" "Vdd_INV14" 2.77792
+cap "P15" "Vdd_OR_S4" 11.6624
+cap "P15" "a_4204_n6102#" 915.992
+cap "a_6404_n4272#" "Vdd_AND4" 28.5745
+cap "P18" "Vdd_INV16" 837.464
+cap "P18" "a_6454_n1692#" 7.48067
+cap "Vdd_AND2" "a_4224_n3352#" 1454.09
+cap "P15" "Vdd_AND6" 759.631
+cap "Vdd_AND3" "a_6384_n7022#" 214.943
+cap "a_414_563#" "a_10263_n3598#" 203.487
+cap "Vdd_INV14" "P16" 883.087
+cap "Vdd_OR_S4" "P16" 199.971
+cap "a_9844_n12012#" "a_12044_n9702#" 6.45924
+cap "a_4204_n6102#" "P16" 1326.89
+cap "a_414_563#" "a_414_n1597#" 759.078
+cap "a_6344_n9812#" "Vdd_AND_S7" 2.65306
+cap "Vdd_AND6" "P16" 798.467
+cap "a_16163_n12128#" "Vdd_OR_S6" 1069.91
+cap "a_414_563#" "a_6404_n4272#" 724.928
+cap "S2" "Vdd_AND_S3" 5.84512
+cap "a_12044_n9702#" "Vdd_AND5" 214.844
+cap "a_10036_n4084#" "a_12330_n4162#" 647.103
+cap "a_9764_n14982#" "Vdd_AND_S7" 1454.09
+cap "Vdd_AND_S9" "P20" 759.242
+cap "a_4164_n8892#" "S4" 25.9183
+cap "Vdd_AND3" "a_6404_n4272#" 0.694695
+cap "P19" "P18" 0.201352
+cap "Vdd_AND_S9" "a_12024_n12932#" 3.92203
+cap "P19" "a_6344_n9812#" 940.823
+cap "a_16044_n8972#" "Vdd_OR_S6" 0.14178
+cap "a_12164_n7102#" "Vdd_AND_S3" 759.242
+cap "P20" "S7" 964.265
+cap "S4" "Vdd_AND5" 750.974
+cap "Vdd_AND_S5" "P15" 69.504
+cap "Vdd_AND1" "S4" 1.63926
+cap "a_414_563#" "a_4274_n772#" 16.2836
+cap "S6" "S9" 18.0314
+cap "P17" "Vdd_INV14" 3.51459
+cap "a_414_n1597#" "a_4863_n1809#" 0.0127529
+cap "a_6454_n1692#" "a_10263_n3598#" 1.94638
+cap "P17" "Vdd_OR_S4" 23.1595
+cap "a_404_n3787#" "Vdd_INV15" 278.394
+cap "a_16633_n10009#" "a_12164_n7102#" 611.414
+cap "a_414_563#" "a_374_n6137#" 272.04
+cap "a_16163_n12128#" "S6" 0.00774328
+cap "a_4313_1512#" "S4" 0.00774328
+cap "P19" "a_9764_n14982#" 1317.04
+cap "a_10433_n13049#" "a_9844_n12012#" 56.8482
+cap "a_15936_n12614#" "a_12024_n12932#" 1021.29
+cap "P18" "Vdd_OR_S6" 0.228251
+cap "P17" "a_4204_n6102#" 18.1074
+cap "P15" "P16" 8520.59
+cap "Vdd_AND_S2" "a_16064_n6252#" 1454.09
+cap "a_10573_n7219#" "a_12164_n7102#" 0.416806
+cap "S4" "a_10353_n16019#" 423.644
+cap "P15" "Vdd_OR2" 26.8133
+cap "Vdd_AND_S5" "P16" 429.447
+cap "a_6454_n1692#" "a_414_n1597#" 136.548
+cap "a_16653_n7289#" "a_16064_n6252#" 56.8482
+cap "a_6454_n1692#" "a_6404_n4272#" 3.29148
+cap "Vdd_AND3" "a_374_n6137#" 1.67286
+cap "a_414_563#" "a_4224_n3352#" 32.57
+cap "a_12044_n9702#" "a_12164_n7102#" 20.8762
+cap "a_414_n1597#" "a_10066_n1414#" 677.404
+cap "P18" "a_4204_n6102#" 18.2244
+cap "P18" "Vdd_AND6" 147.292
+cap "a_10453_n9819#" "a_12044_n9702#" 0.416806
+cap "Vdd_AND6" "a_6344_n9812#" 214.844
+cap "Vdd_AND3" "a_4224_n3352#" 0.824484
+cap "a_4274_n772#" "a_4863_n1809#" 56.8482
+cap "a_10204_1768#" "P15" 24.0342
+cap "a_374_n6137#" "a_4863_n1809#" 0.24923
+cap "a_16553_n15789#" "S6" 423.699
+cap "a_12044_n9702#" "Vdd_AND7" 81.9282
+cap "S7" "Vdd_AND_S7" 214.844
+cap "a_10204_1768#" "Vdd_AND_S5" 1454.09
+cap "Vdd_OR_S4" "a_4086_1026#" 915.021
+cap "a_6454_n1692#" "a_4274_n772#" 650.983
+cap "P15" "P17" 199.279
+cap "a_10453_n9819#" "S4" 423.644
+cap "a_374_n6137#" "Vdd_INV16" 259.846
+cap "P17" "a_9864_n8782#" 0.0927057
+cap "a_10204_1768#" "P16" 11.8741
+cap "Vdd_AND_S5" "P17" 750.087
+cap "a_4813_n4389#" "P16" 0.0876548
+cap "S4" "Vdd_AND4" 10.1286
+cap "S4" "Vdd_AND7" 20.2633
+cap "a_6384_n7022#" "a_4204_n6102#" 650.983
+cap "Vdd_AND1" "a_404_n3787#" 750.087
+cap "P17" "a_10293_n928#" 0.00148774
+cap "P17" "P16" 364.415
+cap "Vdd_AND6" "a_6384_n7022#" 0.561165
+cap "P19" "S7" 7.48067
+cap "P15" "a_6344_n9812#" 7.48067
+cap "P15" "P18" 1710.95
+cap "Vdd_AND_S2" "S1" 1.61869
+cap "S3" "a_12164_n7102#" 7.48067
+cap "P18" "a_9864_n8782#" 1326.8
+cap "S2" "a_12330_n4162#" 7.48067
+cap "Vdd_AND2" "a_404_n3787#" 7.16589
+cap "a_414_n1597#" "Vdd_INV14" 345.597
+cap "a_414_563#" "S4" 254.305
+cap "a_12024_n12932#" "a_12044_n9702#" 186.689
+cap "a_12164_n7102#" "a_12330_n4162#" 17.8915
+cap "P18" "P16" 484.972
+cap "Vdd_OR_S4" "a_414_n1597#" 520.446
+cap "P15" "a_4086_1026#" 0.418999
+cap "P15" "a_4753_n9929#" 611.479
+cap "a_6454_n1692#" "a_12360_n1492#" 5.49293
+cap "a_15936_n12614#" "Vdd_OR_S6" 915.021
+cap "a_10204_1768#" "P17" 916.676
+cap "P15" "Vdd_AND_S1" 750.087
+cap "S5" "Vdd_OR1" 0.608916
+cap "P17" "a_4813_n4389#" 423.697
+cap "P20" "S4" 3.87626
+cap "Vdd_AND3" "S4" 0.218468
+cap "a_10036_n4084#" "Vdd_AND4" 0.382078
+cap "a_6454_n1692#" "Vdd_OR1" 514.954
+cap "a_16064_n6252#" "P16" 925.995
+cap "a_10066_n1414#" "a_12360_n1492#" 647.103
+cap "a_4086_1026#" "P16" 13.8872
+cap "a_16553_n15789#" "S9" 0.416806
+cap "a_4753_n9929#" "P16" 423.644
+cap "Vdd_AND4" "a_12330_n4162#" 51.5505
+cap "Vdd_AND_S1" "P16" 56.0299
+cap "S4" "a_10793_731#" 618.391
+cap "Vdd_AND_S9" "S6" 1341.46
+cap "a_9864_n8782#" "a_9984_n6182#" 0.1595
+cap "a_10066_n1414#" "Vdd_OR1" 915.021
+cap "a_6384_n7022#" "P16" 7.48067
+cap "S6" "S7" 13.5951
+cap "a_4204_n6102#" "a_374_n6137#" 0.0624771
+cap "a_414_563#" "a_10036_n4084#" 680.566
+cap "P17" "P18" 482.423
+cap "a_10433_n13049#" "a_12024_n12932#" 0.416806
+cap "a_15936_n12614#" "S6" 652.577
+cap "S5" "S4" 1860.81
+cap "P15" "a_414_n1597#" 202.965
+cap "P18" "a_16044_n8972#" 916.61
+cap "a_6454_n1692#" "S4" 192.017
+cap "a_15964_n14752#" "P20" 1317.01
+cap "a_12164_n7102#" "Vdd_AND5" 101.32
+cap "Vdd_OR2" "a_10263_n3598#" 1069.91
+cap "a_414_n1597#" "P16" 773.686
+cap "a_414_n1597#" "a_10293_n928#" 208.67
+cap "S4" "a_10066_n1414#" 23.3681
+cap "a_414_563#" "a_404_n3787#" 209.516
+cap "P18" "a_6344_n9812#" 8.62915
+cap "P17" "a_4086_1026#" 47.8151
+cap "S4" "Vdd_AND_S7" 771.563
+cap "a_9844_n12012#" "Vdd_AND7" 1454.09
+cap "a_414_n1597#" "Vdd_OR2" 17.2268
+cap "Vdd_OR2" "a_6404_n4272#" 514.471
+cap "P17" "a_6384_n7022#" 823.885
+cap "P15" "a_374_n6137#" 147.969
+cap "P18" "a_4086_1026#" 0.120783
+cap "P17" "a_9984_n6182#" 1317.01
+cap "a_4753_n9929#" "a_6344_n9812#" 0.416806
+cap "P19" "S4" 1162.19
+cap "a_12044_n9702#" "Vdd_OR_S6" 817.385
+cap "Vdd_AND_S9" "S9" 214.844
+cap "P18" "a_6384_n7022#" 484.216
+cap "a_404_n3787#" "a_4863_n1809#" 423.644
+cap "a_374_n6137#" "P16" 96.4427
+cap "a_4813_n4389#" "a_6404_n4272#" 0.416806
+cap "S7" "S9" 84.5886
+cap "P17" "a_414_n1597#" 261.589
+cap "a_12024_n12932#" "a_9844_n12012#" 650.983
+cap "Vdd_AND1" "a_414_563#" 109.517
+cap "a_404_n3787#" "Vdd_INV16" 8.02604
+cap "P17" "a_6404_n4272#" 290.286
+cap "a_4313_1512#" "a_414_563#" 203.487
+cap "a_10433_n13049#" "P19" 423.644
+cap "a_15936_n12614#" "a_16163_n12128#" 466.7
+cap "a_4224_n3352#" "P16" 0.0478489
+cap "P15" "a_15934_n2852#" 915.601
+cap "a_414_563#" "Vdd_AND2" 130.402
+cap "a_12164_n7102#" "Vdd_AND4" 214.844
+cap "Vdd_OR_S4" "S4" 210.436
+cap "a_414_563#" "Vdd_INV13" 234.177
+cap "P18" "a_414_n1597#" 60.8671
+cap "S6" "a_12044_n9702#" 1.97126
+cap "S4" "a_4204_n6102#" 21.0093
+cap "P20" "a_10353_n16019#" 4.62262
+cap "P15" "a_12360_n1492#" 879.746
+cap "Vdd_AND6" "S4" 52.572
+cap "a_15934_n2852#" "P16" 11.5882
+cap "P15" "Vdd_OR1" 27.4528
+cap "a_4813_n4389#" "a_374_n6137#" 611.414
+cap "Vdd_AND_S2" "a_12330_n4162#" 759.242
+cap "S3" "Vdd_OR_S6" 1.49173
+cap "Vdd_AND_S3" "P16" 6.36586
+cap "P17" "a_4274_n772#" 67.3138
+cap "a_12360_n1492#" "P16" 407.972
+cap "a_10293_n928#" "a_12360_n1492#" 0.00774328
+cap "a_16653_n7289#" "a_12330_n4162#" 611.913
+cap "a_9984_n6182#" "a_6384_n7022#" 916.542
+cap "P17" "a_374_n6137#" 696.185
+cap "a_414_n1597#" "a_4086_1026#" 1036.91
+cap "Vdd_OR2" "a_12360_n1492#" 34.2622
+cap "a_9844_n12012#" "Vdd_AND_S7" 0.34322
+cap "a_10293_n928#" "Vdd_OR1" 1069.91
+cap "a_4813_n4389#" "a_4224_n3352#" 56.8482
+cap "Vdd_AND1" "a_6454_n1692#" 214.844
+cap "a_9864_n8782#" "a_12044_n9702#" 650.983
+cap "P18" "a_4274_n772#" 1317.01
+cap "a_9764_n14982#" "S7" 650.983
+cap "P17" "a_4224_n3352#" 975.078
+cap "a_4793_n7139#" "a_414_563#" 0.030862
+cap "P18" "a_374_n6137#" 1569.14
+cap "P15" "S4" 237.86
+cap "S4" "a_9864_n8782#" 916.571
+cap "a_6384_n7022#" "a_6404_n4272#" 58.1326
+cap "a_414_563#" "Vdd_AND4" 9.32025
+cap "a_6454_n1692#" "Vdd_AND2" 1.01422
+cap "P19" "a_9844_n12012#" 916.605
+cap "Vdd_AND_S5" "S4" 761.66
+cap "a_9984_n6182#" "a_6404_n4272#" 0.726726
+cap "S1" "Vdd_AND_S1" 214.844
+cap "Vdd_INV14" "a_404_n3787#" 4.50839
+cap "a_15964_n14752#" "S6" 933.548
+cap "P18" "a_4224_n3352#" 0.0865774
+cap "a_10263_n3598#" "a_6404_n4272#" 262.496
+cap "S4" "a_10293_n928#" 12.5902
+cap "S4" "P16" 462.388
+cap "a_16044_n8972#" "Vdd_AND_S3" 1454.09
+cap "a_10204_1768#" "Vdd_OR1" 0.932436
+cap "a_12024_n12932#" "Vdd_AND7" 214.844
+cap "S4" "Vdd_OR2" 7.84518
+cap "a_16163_n12128#" "a_12044_n9702#" 204.608
+cap "a_16633_n10009#" "a_16044_n8972#" 56.8482
+cap "P17" "a_10573_n7219#" 613.067
+cap "P17" "Vdd_OR1" 0.992914
+cap "P15" "a_16523_n3889#" 423.644
+cap "P18" "Vdd_AND_S3" 750.087
+cap "P19" "a_10353_n16019#" 611.868
+cap "P15" "a_10036_n4084#" 2.08846
+cap "P18" "a_16633_n10009#" 423.644
+cap "Vdd_AND3" "a_414_563#" 208.774
+cap "Vdd_AND_S9" "S7" 3.37741
+cap "P15" "a_12330_n4162#" 1.76447
+cap "Vdd_AND_S2" "S2" 214.844
+cap "a_10204_1768#" "S4" 1335.58
+cap "P18" "a_10573_n7219#" 0.221998
+cap "a_16064_n6252#" "Vdd_AND_S3" 0.945344
+cap "a_414_n1597#" "a_4274_n772#" 9.59656
+cap "P20" "a_12024_n12932#" 0.119218
+cap "Vdd_AND_S9" "a_15936_n12614#" 0.330667
+cap "Vdd_AND6" "a_4164_n8892#" 1454.09
+cap "a_16653_n7289#" "S2" 0.416806
+cap "a_15934_n2852#" "Vdd_AND_S1" 1454.09
+cap "P15" "a_404_n3787#" 221.2
+cap "P17" "S4" 3428.63
+cap "P18" "a_12044_n9702#" 218.451
+cap "a_12044_n9702#" "a_6344_n9812#" 8.21194
+cap "P16" "a_12330_n4162#" 1027.99
+cap "Vdd_OR2" "a_10036_n4084#" 915.021
+cap "a_6404_n4272#" "a_374_n6137#" 7.48067
+cap "P16" "Vdd_INV15" 2.99898
+cap "a_12360_n1492#" "Vdd_AND_S1" 759.242
+cap "Vdd_OR2" "a_12330_n4162#" 210.436
+cap "a_4313_1512#" "Vdd_OR_S4" 1069.91
+cap "a_16653_n7289#" "a_12164_n7102#" 0.105684
+cap "a_414_563#" "a_6454_n1692#" 27.1181
+cap "a_404_n3787#" "P16" 156.445
+cap "a_15964_n14752#" "S9" 650.983
+cap "P18" "S4" 1419.57
+cap "S4" "a_6344_n9812#" 753.853
+cap "a_6404_n4272#" "a_4224_n3352#" 650.983
+cap "a_10573_n7219#" "a_6384_n7022#" 423.644
+cap "a_12164_n7102#" "Vdd_OR_S6" 13.5806
+cap "P19" "Vdd_AND7" 750.087
+cap "P15" "a_4164_n8892#" 1317.01
+cap "a_10573_n7219#" "a_9984_n6182#" 56.8482
+cap "a_4274_n772#" "a_374_n6137#" 0.0873724
+cap "S5" "a_10793_731#" 0.416806
+cap "a_9764_n14982#" "S4" 916.61
+cap "S3" "a_16044_n8972#" 650.983
+cap "P20" "Vdd_AND_S7" 1.91205
+cap "S4" "a_4086_1026#" 647.103
+cap "a_6454_n1692#" "a_10793_731#" 0.149501
+cap "a_9864_n8782#" "Vdd_AND5" 1454.09
+cap "P17" "a_12330_n4162#" 2.6144
+cap "a_12024_n12932#" "Vdd_AND_S7" 1.60624
+cap "a_10433_n13049#" "a_6344_n9812#" 612.189
+cap "a_4164_n8892#" "P16" 926.29
+cap "P17" "Vdd_INV15" 1279.82
+cap "a_414_n1597#" "Vdd_OR1" 869.186
+cap "a_6454_n1692#" "a_4863_n1809#" 0.416806
+cap "a_4274_n772#" "a_4224_n3352#" 0.975032
+cap "a_16044_n8972#" "a_12330_n4162#" 0.0741524
+cap "S4" "a_6384_n7022#" 196.08
+cap "a_374_n6137#" "a_4224_n3352#" 1317.01
+cap "S1" "a_15934_n2852#" 650.983
+cap "a_16553_n15789#" "a_15964_n14752#" 56.8482
+cap "a_4793_n7139#" "a_4204_n6102#" 56.8482
+cap "P17" "a_404_n3787#" 1035.03
+cap "P15" "Vdd_INV13" 1638.84
+cap "S1" "a_12360_n1492#" 7.48067
+cap "P19" "P20" 221.724
+cap "a_4313_1512#" "P16" 8.42862
+cap "P18" "a_12330_n4162#" 0.106308
+cap "S5" "a_10066_n1414#" 0.0411708
+cap "Vdd_AND_S9" "a_12044_n9702#" 6.60303
+cap "a_6454_n1692#" "a_10066_n1414#" 1021.29
+cap "P18" "a_404_n3787#" 901.035
+cap "S4" "a_414_n1597#" 802.198
+cap "a_414_563#" "Vdd_INV14" 23.4095
+cap "S4" "a_6404_n4272#" 266.555
+cap "a_16064_n6252#" "a_12330_n4162#" 1317.01
+cap "a_12024_n12932#" "Vdd_OR_S6" 514.645
+cap "a_15936_n12614#" "a_12044_n9702#" 673.065
+cap "a_9864_n8782#" "a_12164_n7102#" 16.1824
+cap "a_414_563#" "a_4204_n6102#" 8.7436
+cap "Vdd_OR_S4" "a_414_563#" 812.421
+cap "a_10453_n9819#" "a_9864_n8782#" 56.8482
+cap "P17" "Vdd_AND5" 13.4919
+cap "a_4793_n7139#" "P15" 423.719
+cap "a_4086_1026#" "a_404_n3787#" 0.0948532
+cap "Vdd_AND1" "P17" 138.81
+cap "a_9844_n12012#" "a_6344_n9812#" 1319.63
+cap "Vdd_AND3" "a_4204_n6102#" 1454.09
+cap "a_9864_n8782#" "Vdd_AND7" 0.0696803
+cap "P18" "a_4164_n8892#" 7.31944
+cap "a_9984_n6182#" "a_12330_n4162#" 9.65817
+cap "a_4164_n8892#" "a_6344_n9812#" 650.983
+cap "a_10036_n4084#" "a_10263_n3598#" 466.7
+cap "a_15934_n2852#" "a_12360_n1492#" 1317.01
+cap "S4" "a_4274_n772#" 0.624024
+cap "P19" "Vdd_AND_S7" 759.614
+cap "a_10263_n3598#" "a_12330_n4162#" 0.00774328
+cap "P20" "S6" 507.027
+cap "a_4793_n7139#" "P16" 612.063
+cap "P18" "Vdd_AND5" 796.967
+cap "P17" "Vdd_AND2" 1358.62
+cap "S6" "a_12024_n12932#" 160.77
+cap "Vdd_AND4" "P16" 0.12187
+cap "Vdd_AND1" "P18" 759.242
+cap "a_10036_n4084#" "a_6404_n4272#" 1021.29
+cap "a_414_n1597#" "Vdd_INV15" 1.92152
+cap "Vdd_OR1" "a_12360_n1492#" 210.436
+cap "P15" "a_414_563#" 975.496
+cap "Vdd_AND_S9" "a_15964_n14752#" 1454.09
+cap "a_16523_n3889#" "S1" 0.416806
+cap "a_4753_n9929#" "a_4164_n8892#" 56.8482
+cap "a_6404_n4272#" "a_12330_n4162#" 5.49293
+cap "S4" "a_4224_n3352#" 0.576581
+cap "a_15964_n14752#" "S7" 1.41688
+cap "a_414_n1597#" "a_404_n3787#" 323.68
+cap "P18" "Vdd_AND2" 2.2577
+cap "P17" "a_12164_n7102#" 7.48067
+cap "Vdd_AND1" "a_4086_1026#" 1.29806
+cap "a_414_563#" "P16" 1225.74
+cap "a_16044_n8972#" "a_12164_n7102#" 1317.01
+cap "Vdd_AND3" "P15" 750.087
+cap "a_9764_n14982#" "a_10353_n16019#" 56.8482
+cap "a_4313_1512#" "a_4086_1026#" 466.7
+cap "a_6384_n7022#" "Vdd_AND5" 7.03401
+cap "a_414_563#" "Vdd_OR2" 815.934
+cap "S4" "a_12360_n1492#" 24.558
+cap "a_9984_n6182#" "Vdd_AND5" 1.48455
+cap "P18" "a_12164_n7102#" 846.744
+cap "Vdd_AND3" "P16" 802.487
+cap "S2" "a_16064_n6252#" 650.983
+cap "P17" "Vdd_AND4" 759.242
+cap "S4" "Vdd_OR1" 392.053
+cap "P16" "a_10793_731#" 0.0522252
+cap "P15" "S5" 162.877
+cap "a_10453_n9819#" "P18" 611.556
+cap "a_4274_n772#" "a_404_n3787#" 914.625
+cap "a_4793_n7139#" "P18" 5.68581
+cap "a_414_563#" "a_4813_n4389#" 4.62262
+cap "a_404_n3787#" "a_374_n6137#" 11.4142
+cap "Vdd_AND_S5" "S5" 214.844
+cap "P20" "S9" 7.48067
+cap "a_12164_n7102#" "a_16064_n6252#" 0.0595732
+cap "a_16523_n3889#" "a_15934_n2852#" 56.8482
+cap "Vdd_AND1" "a_414_n1597#" 243.163
+cap "S3" "Vdd_AND_S3" 214.844
+cap "P18" "Vdd_AND7" 130.196
+cap "a_6344_n9812#" "Vdd_AND7" 759.242
+cap "S5" "P16" 282.958
+cap "P17" "a_414_563#" 751.619
+cap "a_16523_n3889#" "a_12360_n1492#" 611.651
+cap "P15" "a_10066_n1414#" 23.1859
+cap "a_4313_1512#" "a_414_n1597#" 263.192
+cap "a_16163_n12128#" "a_12024_n12932#" 262.496
+cap "a_6454_n1692#" "a_10293_n928#" 262.496
+cap "S3" "a_16633_n10009#" 0.416806
+cap "Vdd_AND_S3" "a_12330_n4162#" 8.58744
+cap "a_10036_n4084#" "a_12360_n1492#" 9.36554
+cap "a_6454_n1692#" "Vdd_OR2" 23.197
+cap "a_10204_1768#" "a_10793_731#" 56.8482
+cap "a_9984_n6182#" "a_12164_n7102#" 650.983
+cap "Vdd_AND3" "P17" 143.309
+cap "a_10293_n928#" "a_10066_n1414#" 466.7
+cap "a_12360_n1492#" "a_12330_n4162#" 3.2429
+cap "S6" "Vdd_OR_S6" 210.835
+cap "Vdd_AND2" "a_6404_n4272#" 214.844
+cap "P18" "a_414_563#" 169.375
+cap "S7" "a_10353_n16019#" 0.416806
+cap "a_10066_n1414#" "Vdd_OR2" 0.427433
+cap "a_4793_n7139#" "a_6384_n7022#" 0.416806
+cap "P17" "a_10793_731#" 423.644
+cap "Vdd_AND6" "a_4204_n6102#" 0.675333
+cap "a_10204_1768#" "S5" 650.983
+cap "a_6384_n7022#" "Vdd_AND4" 750.087
+cap "Vdd_AND1" "a_4274_n772#" 1454.09
+cap "a_16553_n15789#" "P20" 612.747
+cap "Vdd_AND3" "P18" 2.48682
+cap "a_10204_1768#" "a_6454_n1692#" 0.0593302
+cap "P17" "a_4863_n1809#" 5.68581
+cap "a_12024_n12932#" "a_6344_n9812#" 7.48067
+cap "a_9984_n6182#" "Vdd_AND4" 1454.09
+cap "a_414_563#" "a_4086_1026#" 676.48
+cap "Vdd_AND_S2" "P16" 794.703
+cap "P17" "Vdd_INV16" 2.80073
+cap "P17" "a_6454_n1692#" 394.925
+cap "P20" "a_9764_n14982#" 15.3657
+cap "Vdd_AND2" "a_4274_n772#" 1.54534
+cap "a_10204_1768#" "a_10066_n1414#" 1.38081
+cap "a_16653_n7289#" "P16" 423.644
+cap "Vdd_AND2" "a_374_n6137#" 759.242
+device msubckt nfet_05v0 18144 -15812 18145 -15811 l=140 w=200 "GND" "a_15964_n14752#" 280 0 "GND" 200 17600,576 "S9" 200 17600,576
+device msubckt nfet_05v0 17064 -15787 17065 -15786 l=140 w=400 "GND" "P20" 280 0 "a_16553_n15789#" 400 35200,976 "a_15964_n14752#" 400 35200,976
+device msubckt nfet_05v0 16413 -15789 16414 -15788 l=140 w=400 "GND" "S6" 280 0 "GND" 400 35200,976 "a_16553_n15789#" 400 35200,976
+device msubckt nfet_05v0 11944 -16042 11945 -16041 l=140 w=200 "GND" "a_9764_n14982#" 280 0 "GND" 200 17600,576 "S7" 200 17600,576
+device msubckt nfet_05v0 10864 -16017 10865 -16016 l=140 w=400 "GND" "P19" 280 0 "a_10353_n16019#" 400 35200,976 "a_9764_n14982#" 400 35200,976
+device msubckt nfet_05v0 10213 -16019 10214 -16018 l=140 w=400 "GND" "S4" 280 0 "GND" 400 35200,976 "a_10353_n16019#" 400 35200,976
+device msubckt pfet_05v0 12098 -15342 12099 -15341 l=140 w=220 "Vdd_AND_S7" "a_9764_n14982#" 280 0 "S7" 220 11440,324 "Vdd_AND_S7" 220 19360,616
+device msubckt pfet_05v0 11854 -15342 11855 -15341 l=140 w=220 "Vdd_AND_S7" "a_9764_n14982#" 280 0 "Vdd_AND_S7" 220 19360,616 "S7" 220 11440,324
+device msubckt pfet_05v0 18298 -15112 18299 -15111 l=140 w=220 "Vdd_AND_S9" "a_15964_n14752#" 280 0 "S9" 220 11440,324 "Vdd_AND_S9" 220 19360,616
+device msubckt pfet_05v0 18054 -15112 18055 -15111 l=140 w=220 "Vdd_AND_S9" "a_15964_n14752#" 280 0 "Vdd_AND_S9" 220 19360,616 "S9" 220 11440,324
+device msubckt pfet_05v0 17188 -14762 17189 -14761 l=140 w=220 "Vdd_AND_S9" "P20" 280 0 "a_15964_n14752#" 220 11440,324 "Vdd_AND_S9" 220 19360,616
+device msubckt pfet_05v0 16944 -14762 16945 -14761 l=140 w=220 "Vdd_AND_S9" "P20" 280 0 "Vdd_AND_S9" 220 19360,616 "a_15964_n14752#" 220 11440,324
+device msubckt pfet_05v0 10988 -14992 10989 -14991 l=140 w=220 "Vdd_AND_S7" "P19" 280 0 "a_9764_n14982#" 220 11440,324 "Vdd_AND_S7" 220 19360,616
+device msubckt pfet_05v0 10744 -14992 10745 -14991 l=140 w=220 "Vdd_AND_S7" "P19" 280 0 "Vdd_AND_S7" 220 19360,616 "a_9764_n14982#" 220 11440,324
+device msubckt pfet_05v0 16068 -14752 16069 -14751 l=140 w=220 "Vdd_AND_S9" "S6" 280 0 "a_15964_n14752#" 220 11440,324 "Vdd_AND_S9" 220 19360,616
+device msubckt pfet_05v0 15824 -14752 15825 -14751 l=140 w=220 "Vdd_AND_S9" "S6" 280 0 "Vdd_AND_S9" 220 19360,616 "a_15964_n14752#" 220 11440,324
+device msubckt pfet_05v0 9868 -14982 9869 -14981 l=140 w=220 "Vdd_AND_S7" "S4" 280 0 "a_9764_n14982#" 220 11440,324 "Vdd_AND_S7" 220 19360,616
+device msubckt pfet_05v0 9624 -14982 9625 -14981 l=140 w=220 "Vdd_AND_S7" "S4" 280 0 "Vdd_AND_S7" 220 19360,616 "a_9764_n14982#" 220 11440,324
+device msubckt nfet_05v0 12024 -13072 12025 -13071 l=140 w=200 "GND" "a_9844_n12012#" 280 0 "GND" 200 17600,576 "a_12024_n12932#" 200 17600,576
+device msubckt nfet_05v0 18230 -12832 18231 -12831 l=140 w=200 "GND" "a_15936_n12614#" 280 0 "GND" 200 17600,576 "S6" 200 17600,576
+device msubckt nfet_05v0 17096 -12774 17097 -12773 l=140 w=400 "GND" "a_12024_n12932#" 280 0 "GND" 400 35200,976 "a_15936_n12614#" 400 35200,976
+device msubckt nfet_05v0 15936 -12754 15937 -12753 l=140 w=400 "GND" "a_12044_n9702#" 280 0 "GND" 400 35200,976 "a_15936_n12614#" 400 35200,976
+device msubckt nfet_05v0 10944 -13047 10945 -13046 l=140 w=400 "GND" "a_6344_n9812#" 280 0 "a_10433_n13049#" 400 35200,976 "a_9844_n12012#" 400 35200,976
+device msubckt nfet_05v0 10293 -13049 10294 -13048 l=140 w=400 "GND" "P19" 280 0 "GND" 400 35200,976 "a_10433_n13049#" 400 35200,976
+device msubckt pfet_05v0 18384 -12132 18385 -12131 l=140 w=220 "Vdd_OR_S6" "a_15936_n12614#" 280 0 "S6" 220 11440,324 "Vdd_OR_S6" 220 19360,616
+device msubckt pfet_05v0 18140 -12132 18141 -12131 l=140 w=220 "Vdd_OR_S6" "a_15936_n12614#" 280 0 "Vdd_OR_S6" 220 19360,616 "S6" 220 11440,324
+device msubckt pfet_05v0 17254 -12132 17255 -12131 l=140 w=220 "Vdd_OR_S6" "a_12024_n12932#" 280 0 "a_15936_n12614#" 220 11440,324 "a_16163_n12128#" 220 19360,616
+device msubckt pfet_05v0 17010 -12132 17011 -12131 l=140 w=220 "Vdd_OR_S6" "a_12024_n12932#" 280 0 "a_16163_n12128#" 220 19360,616 "a_15936_n12614#" 220 11440,324
+device msubckt pfet_05v0 12178 -12372 12179 -12371 l=140 w=220 "Vdd_AND7" "a_9844_n12012#" 280 0 "a_12024_n12932#" 220 11440,324 "Vdd_AND7" 220 19360,616
+device msubckt pfet_05v0 11934 -12372 11935 -12371 l=140 w=220 "Vdd_AND7" "a_9844_n12012#" 280 0 "Vdd_AND7" 220 19360,616 "a_12024_n12932#" 220 11440,324
+device msubckt pfet_05v0 16267 -12128 16268 -12127 l=140 w=220 "Vdd_OR_S6" "a_12044_n9702#" 280 0 "a_16163_n12128#" 220 11440,324 "Vdd_OR_S6" 220 19360,616
+device msubckt pfet_05v0 16023 -12128 16024 -12127 l=140 w=220 "Vdd_OR_S6" "a_12044_n9702#" 280 0 "Vdd_OR_S6" 220 19360,616 "a_16163_n12128#" 220 11440,324
+device msubckt pfet_05v0 11068 -12022 11069 -12021 l=140 w=220 "Vdd_AND7" "a_6344_n9812#" 280 0 "a_9844_n12012#" 220 11440,324 "Vdd_AND7" 220 19360,616
+device msubckt pfet_05v0 10824 -12022 10825 -12021 l=140 w=220 "Vdd_AND7" "a_6344_n9812#" 280 0 "Vdd_AND7" 220 19360,616 "a_9844_n12012#" 220 11440,324
+device msubckt pfet_05v0 9948 -12012 9949 -12011 l=140 w=220 "Vdd_AND7" "P19" 280 0 "a_9844_n12012#" 220 11440,324 "Vdd_AND7" 220 19360,616
+device msubckt pfet_05v0 9704 -12012 9705 -12011 l=140 w=220 "Vdd_AND7" "P19" 280 0 "Vdd_AND7" 220 19360,616 "a_9844_n12012#" 220 11440,324
+device msubckt nfet_05v0 18224 -10032 18225 -10031 l=140 w=200 "GND" "a_16044_n8972#" 280 0 "GND" 200 17600,576 "S3" 200 17600,576
+device msubckt nfet_05v0 17144 -10007 17145 -10006 l=140 w=400 "GND" "a_12164_n7102#" 280 0 "a_16633_n10009#" 400 35200,976 "a_16044_n8972#" 400 35200,976
+device msubckt nfet_05v0 16493 -10009 16494 -10008 l=140 w=400 "GND" "P18" 280 0 "GND" 400 35200,976 "a_16633_n10009#" 400 35200,976
+device msubckt nfet_05v0 12044 -9842 12045 -9841 l=140 w=200 "GND" "a_9864_n8782#" 280 0 "GND" 200 17600,576 "a_12044_n9702#" 200 17600,576
+device msubckt nfet_05v0 10964 -9817 10965 -9816 l=140 w=400 "GND" "P18" 280 0 "a_10453_n9819#" 400 35200,976 "a_9864_n8782#" 400 35200,976
+device msubckt nfet_05v0 10313 -9819 10314 -9818 l=140 w=400 "GND" "S4" 280 0 "GND" 400 35200,976 "a_10453_n9819#" 400 35200,976
+device msubckt nfet_05v0 6344 -9952 6345 -9951 l=140 w=200 "GND" "a_4164_n8892#" 280 0 "GND" 200 17600,576 "a_6344_n9812#" 200 17600,576
+device msubckt nfet_05v0 5264 -9927 5265 -9926 l=140 w=400 "GND" "P15" 280 0 "a_4753_n9929#" 400 35200,976 "a_4164_n8892#" 400 35200,976
+device msubckt nfet_05v0 4613 -9929 4614 -9928 l=140 w=400 "GND" "P16" 280 0 "GND" 400 35200,976 "a_4753_n9929#" 400 35200,976
+device msubckt pfet_05v0 18378 -9332 18379 -9331 l=140 w=220 "Vdd_AND_S3" "a_16044_n8972#" 280 0 "S3" 220 11440,324 "Vdd_AND_S3" 220 19360,616
+device msubckt pfet_05v0 18134 -9332 18135 -9331 l=140 w=220 "Vdd_AND_S3" "a_16044_n8972#" 280 0 "Vdd_AND_S3" 220 19360,616 "S3" 220 11440,324
+device msubckt pfet_05v0 17268 -8982 17269 -8981 l=140 w=220 "Vdd_AND_S3" "a_12164_n7102#" 280 0 "a_16044_n8972#" 220 11440,324 "Vdd_AND_S3" 220 19360,616
+device msubckt pfet_05v0 17024 -8982 17025 -8981 l=140 w=220 "Vdd_AND_S3" "a_12164_n7102#" 280 0 "Vdd_AND_S3" 220 19360,616 "a_16044_n8972#" 220 11440,324
+device msubckt pfet_05v0 16148 -8972 16149 -8971 l=140 w=220 "Vdd_AND_S3" "P18" 280 0 "a_16044_n8972#" 220 11440,324 "Vdd_AND_S3" 220 19360,616
+device msubckt pfet_05v0 15904 -8972 15905 -8971 l=140 w=220 "Vdd_AND_S3" "P18" 280 0 "Vdd_AND_S3" 220 19360,616 "a_16044_n8972#" 220 11440,324
+device msubckt pfet_05v0 12198 -9142 12199 -9141 l=140 w=220 "Vdd_AND5" "a_9864_n8782#" 280 0 "a_12044_n9702#" 220 11440,324 "Vdd_AND5" 220 19360,616
+device msubckt pfet_05v0 11954 -9142 11955 -9141 l=140 w=220 "Vdd_AND5" "a_9864_n8782#" 280 0 "Vdd_AND5" 220 19360,616 "a_12044_n9702#" 220 11440,324
+device msubckt pfet_05v0 6498 -9252 6499 -9251 l=140 w=220 "Vdd_AND6" "a_4164_n8892#" 280 0 "a_6344_n9812#" 220 11440,324 "Vdd_AND6" 220 19360,616
+device msubckt pfet_05v0 6254 -9252 6255 -9251 l=140 w=220 "Vdd_AND6" "a_4164_n8892#" 280 0 "Vdd_AND6" 220 19360,616 "a_6344_n9812#" 220 11440,324
+device msubckt pfet_05v0 11088 -8792 11089 -8791 l=140 w=220 "Vdd_AND5" "P18" 280 0 "a_9864_n8782#" 220 11440,324 "Vdd_AND5" 220 19360,616
+device msubckt pfet_05v0 10844 -8792 10845 -8791 l=140 w=220 "Vdd_AND5" "P18" 280 0 "Vdd_AND5" 220 19360,616 "a_9864_n8782#" 220 11440,324
+device msubckt pfet_05v0 9968 -8782 9969 -8781 l=140 w=220 "Vdd_AND5" "S4" 280 0 "a_9864_n8782#" 220 11440,324 "Vdd_AND5" 220 19360,616
+device msubckt pfet_05v0 9724 -8782 9725 -8781 l=140 w=220 "Vdd_AND5" "S4" 280 0 "Vdd_AND5" 220 19360,616 "a_9864_n8782#" 220 11440,324
+device msubckt pfet_05v0 5388 -8902 5389 -8901 l=140 w=220 "Vdd_AND6" "P15" 280 0 "a_4164_n8892#" 220 11440,324 "Vdd_AND6" 220 19360,616
+device msubckt pfet_05v0 5144 -8902 5145 -8901 l=140 w=220 "Vdd_AND6" "P15" 280 0 "Vdd_AND6" 220 19360,616 "a_4164_n8892#" 220 11440,324
+device msubckt pfet_05v0 4268 -8892 4269 -8891 l=140 w=220 "Vdd_AND6" "P16" 280 0 "a_4164_n8892#" 220 11440,324 "Vdd_AND6" 220 19360,616
+device msubckt pfet_05v0 4024 -8892 4025 -8891 l=140 w=220 "Vdd_AND6" "P16" 280 0 "Vdd_AND6" 220 19360,616 "a_4164_n8892#" 220 11440,324
+device msubckt nfet_05v0 18244 -7312 18245 -7311 l=140 w=200 "GND" "a_16064_n6252#" 280 0 "GND" 200 17600,576 "S2" 200 17600,576
+device msubckt nfet_05v0 17164 -7287 17165 -7286 l=140 w=400 "GND" "a_12330_n4162#" 280 0 "a_16653_n7289#" 400 35200,976 "a_16064_n6252#" 400 35200,976
+device msubckt nfet_05v0 16513 -7289 16514 -7288 l=140 w=400 "GND" "P16" 280 0 "GND" 400 35200,976 "a_16653_n7289#" 400 35200,976
+device msubckt nfet_05v0 12164 -7242 12165 -7241 l=140 w=200 "GND" "a_9984_n6182#" 280 0 "GND" 200 17600,576 "a_12164_n7102#" 200 17600,576
+device msubckt nfet_05v0 11084 -7217 11085 -7216 l=140 w=400 "GND" "P17" 280 0 "a_10573_n7219#" 400 35200,976 "a_9984_n6182#" 400 35200,976
+device msubckt nfet_05v0 10433 -7219 10434 -7218 l=140 w=400 "GND" "a_6384_n7022#" 280 0 "GND" 400 35200,976 "a_10573_n7219#" 400 35200,976
+device msubckt nfet_05v0 6384 -7162 6385 -7161 l=140 w=200 "GND" "a_4204_n6102#" 280 0 "GND" 200 17600,576 "a_6384_n7022#" 200 17600,576
+device msubckt nfet_05v0 5304 -7137 5305 -7136 l=140 w=400 "GND" "P16" 280 0 "a_4793_n7139#" 400 35200,976 "a_4204_n6102#" 400 35200,976
+device msubckt nfet_05v0 4653 -7139 4654 -7138 l=140 w=400 "GND" "P15" 280 0 "GND" 400 35200,976 "a_4793_n7139#" 400 35200,976
+device msubckt pfet_05v0 18398 -6612 18399 -6611 l=140 w=220 "Vdd_AND_S2" "a_16064_n6252#" 280 0 "S2" 220 11440,324 "Vdd_AND_S2" 220 19360,616
+device msubckt pfet_05v0 18154 -6612 18155 -6611 l=140 w=220 "Vdd_AND_S2" "a_16064_n6252#" 280 0 "Vdd_AND_S2" 220 19360,616 "S2" 220 11440,324
+device msubckt pfet_05v0 12318 -6542 12319 -6541 l=140 w=220 "Vdd_AND4" "a_9984_n6182#" 280 0 "a_12164_n7102#" 220 11440,324 "Vdd_AND4" 220 19360,616
+device msubckt pfet_05v0 12074 -6542 12075 -6541 l=140 w=220 "Vdd_AND4" "a_9984_n6182#" 280 0 "Vdd_AND4" 220 19360,616 "a_12164_n7102#" 220 11440,324
+device msubckt pfet_05v0 17288 -6262 17289 -6261 l=140 w=220 "Vdd_AND_S2" "a_12330_n4162#" 280 0 "a_16064_n6252#" 220 11440,324 "Vdd_AND_S2" 220 19360,616
+device msubckt pfet_05v0 17044 -6262 17045 -6261 l=140 w=220 "Vdd_AND_S2" "a_12330_n4162#" 280 0 "Vdd_AND_S2" 220 19360,616 "a_16064_n6252#" 220 11440,324
+device msubckt pfet_05v0 16168 -6252 16169 -6251 l=140 w=220 "Vdd_AND_S2" "P16" 280 0 "a_16064_n6252#" 220 11440,324 "Vdd_AND_S2" 220 19360,616
+device msubckt pfet_05v0 15924 -6252 15925 -6251 l=140 w=220 "Vdd_AND_S2" "P16" 280 0 "Vdd_AND_S2" 220 19360,616 "a_16064_n6252#" 220 11440,324
+device msubckt pfet_05v0 11208 -6192 11209 -6191 l=140 w=220 "Vdd_AND4" "P17" 280 0 "a_9984_n6182#" 220 11440,324 "Vdd_AND4" 220 19360,616
+device msubckt pfet_05v0 10964 -6192 10965 -6191 l=140 w=220 "Vdd_AND4" "P17" 280 0 "Vdd_AND4" 220 19360,616 "a_9984_n6182#" 220 11440,324
+device msubckt pfet_05v0 6538 -6462 6539 -6461 l=140 w=220 "Vdd_AND3" "a_4204_n6102#" 280 0 "a_6384_n7022#" 220 11440,324 "Vdd_AND3" 220 19360,616
+device msubckt pfet_05v0 6294 -6462 6295 -6461 l=140 w=220 "Vdd_AND3" "a_4204_n6102#" 280 0 "Vdd_AND3" 220 19360,616 "a_6384_n7022#" 220 11440,324
+device msubckt pfet_05v0 10088 -6182 10089 -6181 l=140 w=220 "Vdd_AND4" "a_6384_n7022#" 280 0 "a_9984_n6182#" 220 11440,324 "Vdd_AND4" 220 19360,616
+device msubckt pfet_05v0 9844 -6182 9845 -6181 l=140 w=220 "Vdd_AND4" "a_6384_n7022#" 280 0 "Vdd_AND4" 220 19360,616 "a_9984_n6182#" 220 11440,324
+device msubckt pfet_05v0 5428 -6112 5429 -6111 l=140 w=220 "Vdd_AND3" "P16" 280 0 "a_4204_n6102#" 220 11440,324 "Vdd_AND3" 220 19360,616
+device msubckt pfet_05v0 5184 -6112 5185 -6111 l=140 w=220 "Vdd_AND3" "P16" 280 0 "Vdd_AND3" 220 19360,616 "a_4204_n6102#" 220 11440,324
+device msubckt nfet_05v0 374 -6277 375 -6276 l=140 w=200 "GND" "P18" 280 0 "GND" 200 17600,576 "a_374_n6137#" 200 17600,576
+device msubckt pfet_05v0 4308 -6102 4309 -6101 l=140 w=220 "Vdd_AND3" "P15" 280 0 "a_4204_n6102#" 220 11440,324 "Vdd_AND3" 220 19360,616
+device msubckt pfet_05v0 4064 -6102 4065 -6101 l=140 w=220 "Vdd_AND3" "P15" 280 0 "Vdd_AND3" 220 19360,616 "a_4204_n6102#" 220 11440,324
+device msubckt pfet_05v0 528 -5577 529 -5576 l=140 w=220 "Vdd_INV16" "P18" 280 0 "a_374_n6137#" 220 11440,324 "Vdd_INV16" 220 19360,616
+device msubckt pfet_05v0 284 -5577 285 -5576 l=140 w=220 "Vdd_INV16" "P18" 280 0 "Vdd_INV16" 220 19360,616 "a_374_n6137#" 220 11440,324
+device msubckt nfet_05v0 12330 -4302 12331 -4301 l=140 w=200 "GND" "a_10036_n4084#" 280 0 "GND" 200 17600,576 "a_12330_n4162#" 200 17600,576
+device msubckt nfet_05v0 6404 -4412 6405 -4411 l=140 w=200 "GND" "a_4224_n3352#" 280 0 "GND" 200 17600,576 "a_6404_n4272#" 200 17600,576
+device msubckt nfet_05v0 18114 -3912 18115 -3911 l=140 w=200 "GND" "a_15934_n2852#" 280 0 "GND" 200 17600,576 "S1" 200 17600,576
+device msubckt nfet_05v0 17034 -3887 17035 -3886 l=140 w=400 "GND" "a_12360_n1492#" 280 0 "a_16523_n3889#" 400 35200,976 "a_15934_n2852#" 400 35200,976
+device msubckt nfet_05v0 16383 -3889 16384 -3888 l=140 w=400 "GND" "P15" 280 0 "GND" 400 35200,976 "a_16523_n3889#" 400 35200,976
+device msubckt nfet_05v0 11196 -4244 11197 -4243 l=140 w=400 "GND" "a_6404_n4272#" 280 0 "GND" 400 35200,976 "a_10036_n4084#" 400 35200,976
+device msubckt nfet_05v0 10036 -4224 10037 -4223 l=140 w=400 "GND" "a_414_563#" 280 0 "GND" 400 35200,976 "a_10036_n4084#" 400 35200,976
+device msubckt nfet_05v0 5324 -4387 5325 -4386 l=140 w=400 "GND" "a_374_n6137#" 280 0 "a_4813_n4389#" 400 35200,976 "a_4224_n3352#" 400 35200,976
+device msubckt nfet_05v0 4673 -4389 4674 -4388 l=140 w=400 "GND" "P17" 280 0 "GND" 400 35200,976 "a_4813_n4389#" 400 35200,976
+device msubckt nfet_05v0 404 -3927 405 -3926 l=140 w=200 "GND" "P17" 280 0 "GND" 200 17600,576 "a_404_n3787#" 200 17600,576
+device msubckt pfet_05v0 12484 -3602 12485 -3601 l=140 w=220 "Vdd_OR2" "a_10036_n4084#" 280 0 "a_12330_n4162#" 220 11440,324 "Vdd_OR2" 220 19360,616
+device msubckt pfet_05v0 12240 -3602 12241 -3601 l=140 w=220 "Vdd_OR2" "a_10036_n4084#" 280 0 "Vdd_OR2" 220 19360,616 "a_12330_n4162#" 220 11440,324
+device msubckt pfet_05v0 11354 -3602 11355 -3601 l=140 w=220 "Vdd_OR2" "a_6404_n4272#" 280 0 "a_10036_n4084#" 220 11440,324 "a_10263_n3598#" 220 19360,616
+device msubckt pfet_05v0 11110 -3602 11111 -3601 l=140 w=220 "Vdd_OR2" "a_6404_n4272#" 280 0 "a_10263_n3598#" 220 19360,616 "a_10036_n4084#" 220 11440,324
+device msubckt pfet_05v0 10367 -3598 10368 -3597 l=140 w=220 "Vdd_OR2" "a_414_563#" 280 0 "a_10263_n3598#" 220 11440,324 "Vdd_OR2" 220 19360,616
+device msubckt pfet_05v0 10123 -3598 10124 -3597 l=140 w=220 "Vdd_OR2" "a_414_563#" 280 0 "Vdd_OR2" 220 19360,616 "a_10263_n3598#" 220 11440,324
+device msubckt pfet_05v0 6558 -3712 6559 -3711 l=140 w=220 "Vdd_AND2" "a_4224_n3352#" 280 0 "a_6404_n4272#" 220 11440,324 "Vdd_AND2" 220 19360,616
+device msubckt pfet_05v0 6314 -3712 6315 -3711 l=140 w=220 "Vdd_AND2" "a_4224_n3352#" 280 0 "Vdd_AND2" 220 19360,616 "a_6404_n4272#" 220 11440,324
+device msubckt pfet_05v0 18268 -3212 18269 -3211 l=140 w=220 "Vdd_AND_S1" "a_15934_n2852#" 280 0 "S1" 220 11440,324 "Vdd_AND_S1" 220 19360,616
+device msubckt pfet_05v0 18024 -3212 18025 -3211 l=140 w=220 "Vdd_AND_S1" "a_15934_n2852#" 280 0 "Vdd_AND_S1" 220 19360,616 "S1" 220 11440,324
+device msubckt pfet_05v0 5448 -3362 5449 -3361 l=140 w=220 "Vdd_AND2" "a_374_n6137#" 280 0 "a_4224_n3352#" 220 11440,324 "Vdd_AND2" 220 19360,616
+device msubckt pfet_05v0 5204 -3362 5205 -3361 l=140 w=220 "Vdd_AND2" "a_374_n6137#" 280 0 "Vdd_AND2" 220 19360,616 "a_4224_n3352#" 220 11440,324
+device msubckt pfet_05v0 4328 -3352 4329 -3351 l=140 w=220 "Vdd_AND2" "P17" 280 0 "a_4224_n3352#" 220 11440,324 "Vdd_AND2" 220 19360,616
+device msubckt pfet_05v0 4084 -3352 4085 -3351 l=140 w=220 "Vdd_AND2" "P17" 280 0 "Vdd_AND2" 220 19360,616 "a_4224_n3352#" 220 11440,324
+device msubckt pfet_05v0 558 -3227 559 -3226 l=140 w=220 "Vdd_INV15" "P17" 280 0 "a_404_n3787#" 220 11440,324 "Vdd_INV15" 220 19360,616
+device msubckt pfet_05v0 314 -3227 315 -3226 l=140 w=220 "Vdd_INV15" "P17" 280 0 "Vdd_INV15" 220 19360,616 "a_404_n3787#" 220 11440,324
+device msubckt pfet_05v0 17158 -2862 17159 -2861 l=140 w=220 "Vdd_AND_S1" "a_12360_n1492#" 280 0 "a_15934_n2852#" 220 11440,324 "Vdd_AND_S1" 220 19360,616
+device msubckt pfet_05v0 16914 -2862 16915 -2861 l=140 w=220 "Vdd_AND_S1" "a_12360_n1492#" 280 0 "Vdd_AND_S1" 220 19360,616 "a_15934_n2852#" 220 11440,324
+device msubckt pfet_05v0 16038 -2852 16039 -2851 l=140 w=220 "Vdd_AND_S1" "P15" 280 0 "a_15934_n2852#" 220 11440,324 "Vdd_AND_S1" 220 19360,616
+device msubckt pfet_05v0 15794 -2852 15795 -2851 l=140 w=220 "Vdd_AND_S1" "P15" 280 0 "Vdd_AND_S1" 220 19360,616 "a_15934_n2852#" 220 11440,324
+device msubckt nfet_05v0 6454 -1832 6455 -1831 l=140 w=200 "GND" "a_4274_n772#" 280 0 "GND" 200 17600,576 "a_6454_n1692#" 200 17600,576
+device msubckt nfet_05v0 12360 -1632 12361 -1631 l=140 w=200 "GND" "a_10066_n1414#" 280 0 "GND" 200 17600,576 "a_12360_n1492#" 200 17600,576
+device msubckt nfet_05v0 11226 -1574 11227 -1573 l=140 w=400 "GND" "a_6454_n1692#" 280 0 "GND" 400 35200,976 "a_10066_n1414#" 400 35200,976
+device msubckt nfet_05v0 10066 -1554 10067 -1553 l=140 w=400 "GND" "a_414_n1597#" 280 0 "GND" 400 35200,976 "a_10066_n1414#" 400 35200,976
+device msubckt nfet_05v0 5374 -1807 5375 -1806 l=140 w=400 "GND" "P18" 280 0 "a_4863_n1809#" 400 35200,976 "a_4274_n772#" 400 35200,976
+device msubckt nfet_05v0 4723 -1809 4724 -1808 l=140 w=400 "GND" "a_404_n3787#" 280 0 "GND" 400 35200,976 "a_4863_n1809#" 400 35200,976
+device msubckt nfet_05v0 414 -1737 415 -1736 l=140 w=200 "GND" "P16" 280 0 "GND" 200 17600,576 "a_414_n1597#" 200 17600,576
+device msubckt pfet_05v0 12514 -932 12515 -931 l=140 w=220 "Vdd_OR1" "a_10066_n1414#" 280 0 "a_12360_n1492#" 220 11440,324 "Vdd_OR1" 220 19360,616
+device msubckt pfet_05v0 12270 -932 12271 -931 l=140 w=220 "Vdd_OR1" "a_10066_n1414#" 280 0 "Vdd_OR1" 220 19360,616 "a_12360_n1492#" 220 11440,324
+device msubckt pfet_05v0 11384 -932 11385 -931 l=140 w=220 "Vdd_OR1" "a_6454_n1692#" 280 0 "a_10066_n1414#" 220 11440,324 "a_10293_n928#" 220 19360,616
+device msubckt pfet_05v0 11140 -932 11141 -931 l=140 w=220 "Vdd_OR1" "a_6454_n1692#" 280 0 "a_10293_n928#" 220 19360,616 "a_10066_n1414#" 220 11440,324
+device msubckt pfet_05v0 10397 -928 10398 -927 l=140 w=220 "Vdd_OR1" "a_414_n1597#" 280 0 "a_10293_n928#" 220 11440,324 "Vdd_OR1" 220 19360,616
+device msubckt pfet_05v0 10153 -928 10154 -927 l=140 w=220 "Vdd_OR1" "a_414_n1597#" 280 0 "Vdd_OR1" 220 19360,616 "a_10293_n928#" 220 11440,324
+device msubckt pfet_05v0 6608 -1132 6609 -1131 l=140 w=220 "Vdd_AND1" "a_4274_n772#" 280 0 "a_6454_n1692#" 220 11440,324 "Vdd_AND1" 220 19360,616
+device msubckt pfet_05v0 6364 -1132 6365 -1131 l=140 w=220 "Vdd_AND1" "a_4274_n772#" 280 0 "Vdd_AND1" 220 19360,616 "a_6454_n1692#" 220 11440,324
+device msubckt pfet_05v0 5498 -782 5499 -781 l=140 w=220 "Vdd_AND1" "P18" 280 0 "a_4274_n772#" 220 11440,324 "Vdd_AND1" 220 19360,616
+device msubckt pfet_05v0 5254 -782 5255 -781 l=140 w=220 "Vdd_AND1" "P18" 280 0 "Vdd_AND1" 220 19360,616 "a_4274_n772#" 220 11440,324
+device msubckt pfet_05v0 568 -1037 569 -1036 l=140 w=220 "Vdd_INV14" "P16" 280 0 "a_414_n1597#" 220 11440,324 "Vdd_INV14" 220 19360,616
+device msubckt pfet_05v0 324 -1037 325 -1036 l=140 w=220 "Vdd_INV14" "P16" 280 0 "Vdd_INV14" 220 19360,616 "a_414_n1597#" 220 11440,324
+device msubckt pfet_05v0 4378 -772 4379 -771 l=140 w=220 "Vdd_AND1" "a_404_n3787#" 280 0 "a_4274_n772#" 220 11440,324 "Vdd_AND1" 220 19360,616
+device msubckt pfet_05v0 4134 -772 4135 -771 l=140 w=220 "Vdd_AND1" "a_404_n3787#" 280 0 "Vdd_AND1" 220 19360,616 "a_4274_n772#" 220 11440,324
+device msubckt nfet_05v0 12384 708 12385 709 l=140 w=200 "GND" "a_10204_1768#" 280 0 "GND" 200 17600,576 "S5" 200 17600,576
+device msubckt nfet_05v0 11304 733 11305 734 l=140 w=400 "GND" "S4" 280 0 "a_10793_731#" 400 35200,976 "a_10204_1768#" 400 35200,976
+device msubckt nfet_05v0 10653 731 10654 732 l=140 w=400 "GND" "P17" 280 0 "GND" 400 35200,976 "a_10793_731#" 400 35200,976
+device msubckt nfet_05v0 414 423 415 424 l=140 w=200 "GND" "P15" 280 0 "GND" 200 17600,576 "a_414_563#" 200 17600,576
+device msubckt nfet_05v0 6380 808 6381 809 l=140 w=200 "GND" "a_4086_1026#" 280 0 "GND" 200 17600,576 "S4" 200 17600,576
+device msubckt nfet_05v0 5246 866 5247 867 l=140 w=400 "GND" "a_414_n1597#" 280 0 "GND" 400 35200,976 "a_4086_1026#" 400 35200,976
+device msubckt nfet_05v0 4086 886 4087 887 l=140 w=400 "GND" "a_414_563#" 280 0 "GND" 400 35200,976 "a_4086_1026#" 400 35200,976
+device msubckt pfet_05v0 568 1123 569 1124 l=140 w=220 "Vdd_INV13" "P15" 280 0 "a_414_563#" 220 11440,324 "Vdd_INV13" 220 19360,616
+device msubckt pfet_05v0 324 1123 325 1124 l=140 w=220 "Vdd_INV13" "P15" 280 0 "Vdd_INV13" 220 19360,616 "a_414_563#" 220 11440,324
+device msubckt pfet_05v0 12538 1408 12539 1409 l=140 w=220 "Vdd_AND_S5" "a_10204_1768#" 280 0 "S5" 220 11440,324 "Vdd_AND_S5" 220 19360,616
+device msubckt pfet_05v0 12294 1408 12295 1409 l=140 w=220 "Vdd_AND_S5" "a_10204_1768#" 280 0 "Vdd_AND_S5" 220 19360,616 "S5" 220 11440,324
+device msubckt pfet_05v0 11428 1758 11429 1759 l=140 w=220 "Vdd_AND_S5" "S4" 280 0 "a_10204_1768#" 220 11440,324 "Vdd_AND_S5" 220 19360,616
+device msubckt pfet_05v0 11184 1758 11185 1759 l=140 w=220 "Vdd_AND_S5" "S4" 280 0 "Vdd_AND_S5" 220 19360,616 "a_10204_1768#" 220 11440,324
+device msubckt pfet_05v0 6534 1508 6535 1509 l=140 w=220 "Vdd_OR_S4" "a_4086_1026#" 280 0 "S4" 220 11440,324 "Vdd_OR_S4" 220 19360,616
+device msubckt pfet_05v0 6290 1508 6291 1509 l=140 w=220 "Vdd_OR_S4" "a_4086_1026#" 280 0 "Vdd_OR_S4" 220 19360,616 "S4" 220 11440,324
+device msubckt pfet_05v0 5404 1508 5405 1509 l=140 w=220 "Vdd_OR_S4" "a_414_n1597#" 280 0 "a_4086_1026#" 220 11440,324 "a_4313_1512#" 220 19360,616
+device msubckt pfet_05v0 5160 1508 5161 1509 l=140 w=220 "Vdd_OR_S4" "a_414_n1597#" 280 0 "a_4313_1512#" 220 19360,616 "a_4086_1026#" 220 11440,324
+device msubckt pfet_05v0 10308 1768 10309 1769 l=140 w=220 "Vdd_AND_S5" "P17" 280 0 "a_10204_1768#" 220 11440,324 "Vdd_AND_S5" 220 19360,616
+device msubckt pfet_05v0 10064 1768 10065 1769 l=140 w=220 "Vdd_AND_S5" "P17" 280 0 "Vdd_AND_S5" 220 19360,616 "a_10204_1768#" 220 11440,324
+device msubckt pfet_05v0 4417 1512 4418 1513 l=140 w=220 "Vdd_OR_S4" "a_414_563#" 280 0 "a_4313_1512#" 220 11440,324 "Vdd_OR_S4" 220 19360,616
+device msubckt pfet_05v0 4173 1512 4174 1513 l=140 w=220 "Vdd_OR_S4" "a_414_563#" 280 0 "Vdd_OR_S4" 220 19360,616 "a_4313_1512#" 220 11440,324
