@@ -8,7 +8,7 @@
     "LVS_FLATTEN": [""],
     "LVS_NOFLATTEN": [""],
     "LVS_IGNORE": [""],
-    "LVS_SPICE_FILES": ["$UPRJ_ROOT/MRTMOS_chip_final/MRTMOS_chip_final_layout.spice"],
+    "LVS_SPICE_FILES": ["$UPRJ_ROOT/MRTMOS_chip_final/MRTMOS_chip_final_schematic.spice"],
     "LVS_VERILOG_FILES": [""],
     "LAYOUT_FILE": "$UPRJ_ROOT/MRTMOS_chip_final/MRTMOS_chip_final.gds"
 }
