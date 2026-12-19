@@ -17,7 +17,7 @@ node "external_input_pin" 92 59593.1 3260 950 m2 0 0 0 0 0 0 0 0 0 0 0 0 122000 
 node "Vdd" 72811 101477 720 760 m2 16019584 66608 0 0 0 0 0 0 4560768 126688 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 6456108 129532 13384400 17840 0 0 0 0 0 0
 substrate "GND" 0 0 5170 -6450 m2 0 0 0 0 0 0 0 0 0 0 10325952 286832 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 10388721 292722 21361400 68580 0 0 0 0 0 0
 cap "Vdd" "pin_facing_input" 5342.68
-cap "pin_facing_input" "external_input_pin" 331.475
+cap "external_input_pin" "pin_facing_input" 331.475
 cap "Vdd" "external_input_pin" 44851.9
 device ndiode diode_nd2ps_06v0 8146 -5613 8147 -5612 a=540000 p=6360 "GND" "pin_facing_input" 308 0 "GND" 0 0
 device rsubckt ppolyf_u_1k_6p0 6300 -4928 6301 -4927 l=2000 w=1000 "GND" "a_6300_n4928#" 0 0 "external_input_pin" 1000 122000,2244 "pin_facing_input" 1000 122000,2244
