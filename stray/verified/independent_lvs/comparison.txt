@@ -1,0 +1,36 @@
+Input original
+Layout MRTMOS_chip_final pins 62 nets 161
+    cap_nmos_06v0_b 7
+    diode_nd2ps_06v0 39
+    diode_pd2nw_06v0 39
+    nfet_05v0 121
+    pfet_05v0 116
+    ppolyf_u_1k_6p0 52
+Reference MRTMOS_CHIP_FINAL pins 22 nets 161
+    cap_mim_2f0ff 3
+    cap_nmos_06v0 3
+    cap_nmos_06v0_b 7
+    diode_nd2ps_06v0 39
+    diode_pd2nw_06v0 39
+    nfet_05v0 121
+    pfet_05v0 116
+    ppolyf_u_1k_6p0 52
+
+Input revised
+Layout MRTMOS_chip_final pins 62 nets 161
+    cap_nmos_06v0_b 7
+    diode_nd2ps_06v0 39
+    diode_pd2nw_06v0 39
+    nfet_05v0 121
+    pfet_05v0 116
+    ppolyf_u_1k_6p0 52
+Reference MRTMOS_CHIP_FINAL pins 22 nets 161
+    cap_mim_2f0ff 3
+    cap_nmos_06v0 3
+    cap_nmos_06v0_b 7
+    diode_nd2ps_06v0 39
+    diode_pd2nw_06v0 39
+    nfet_05v0 121
+    pfet_05v0 116
+    ppolyf_u_1k_6p0 52
+

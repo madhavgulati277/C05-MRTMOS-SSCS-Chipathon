@@ -1,7 +1,7 @@
 magic
 tech gf180mcuD
 magscale 1 10
-timestamp 1797619856
+timestamp 1797693784
 << nwell >>
 rect 3900 216900 221600 218100
 rect 3900 40350 5100 216900
@@ -7832,184 +7832,204 @@ rect 202900 20600 217900 21400
 rect 218700 20600 221000 21400
 rect 202900 19100 221000 20600
 rect 1000 19000 221000 19100
+use C05_BufferSlot  C05_BufferSlot_0
+timestamp 1797693784
+transform 1 0 48685 0 1 42200
+box 0 0 400 11400
+use C05_ClampHres  C05_ClampHres_0
+timestamp 1797693784
+transform 1 0 69542 0 1 12080
+box 0 0 12404 3640
+use C05_ClampHres  C05_ClampHres_1
+timestamp 1797693784
+transform 1 0 100054 0 1 12080
+box 0 0 12404 3640
+use C05_ClampHres  C05_ClampHres_2
+timestamp 1797693784
+transform 1 0 201542 0 1 12080
+box 0 0 12404 3640
+use C05_SupplySlots  C05_SupplySlots_0
+timestamp 1797693784
+transform 1 0 2600 0 1 25700
+box 0 0 20000 5600
 use cap_mim_2p0fF_BE8D2G  cap_mim_2p0fF_BE8D2G_0
-timestamp 1797619657
-transform 1 0 139384 0 -1 162184
-box -10240 -30540 10240 30540
+timestamp 1797693784
+transform 1 0 139384 0 -1 162484
+box -10240 -30540 10240 30840
 use cap_mim_2p0fF_BE8D2G  cap_mim_2p0fF_BE8D2G_1
-timestamp 1797619657
-transform 0 -1 64296 -1 0 72048
-box -10240 -30540 10240 30540
+timestamp 1797693784
+transform 0 -1 64596 -1 0 72048
+box -10240 -30540 10240 30840
 use cap_mim_2p0fF_BE8D2G  cap_mim_2p0fF_BE8D2G_2
-timestamp 1797619657
-transform 0 1 152608 1 0 57304
-box -10240 -30540 10240 30540
-use cmos_cross_switch  cmos_cross_switch_0 /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_switch
-timestamp 1797619836
+timestamp 1797693784
+transform 0 1 152308 1 0 57304
+box -10240 -30540 10240 30840
+use cmos_cross_switch  cmos_cross_switch_0
+timestamp 1797693784
 transform 1 0 166824 0 -1 141646
 box -7444 -4633 6523 4906
 use cmos_cross_switch  cmos_cross_switch_1
-timestamp 1797619836
+timestamp 1797693784
 transform 1 0 71964 0 -1 142106
 box -7444 -4633 6523 4906
 use cmos_cross_switch  cmos_cross_switch_2
-timestamp 1797619836
+timestamp 1797693784
 transform 0 1 28193 -1 0 138283
 box -7444 -4633 6523 4906
-use cmos_neg_switch  cmos_neg_switch_0 /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_switch
-timestamp 1797619657
+use cmos_neg_switch  cmos_neg_switch_0
+timestamp 1797693784
 transform 1 0 192681 0 -1 139709
 box -2381 -540 1140 2729
 use cmos_neg_switch  cmos_neg_switch_1
-timestamp 1797619657
+timestamp 1797693784
 transform 1 0 107901 0 1 127640
 box -2381 -540 1140 2729
 use cmos_neg_switch  cmos_neg_switch_2
-timestamp 1797619657
+timestamp 1797693784
 transform -1 0 95620 0 -1 145009
 box -2381 -540 1140 2729
-use cmos_switch  cmos_switch_0 /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_switch
-timestamp 1797619657
+use cmos_switch  cmos_switch_0
+timestamp 1797693784
 transform 0 -1 36889 1 0 94541
 box -2381 -726 1110 2729
 use cmos_switch  cmos_switch_1
-timestamp 1797619657
+timestamp 1797693784
 transform -1 0 95250 0 1 92766
 box -2381 -726 1110 2729
 use cmos_switch  cmos_switch_2
-timestamp 1797619657
+timestamp 1797693784
 transform -1 0 109810 0 1 109806
 box -2381 -726 1110 2729
 use cmos_switch  cmos_switch_3
-timestamp 1797619657
+timestamp 1797693784
 transform 0 -1 193809 1 0 61461
 box -2381 -726 1110 2729
 use cmos_switch  cmos_switch_4
-timestamp 1797619657
+timestamp 1797693784
 transform 0 -1 161629 -1 0 160470
 box -2381 -726 1110 2729
 use cmos_switch  cmos_switch_5
-timestamp 1797619657
+timestamp 1797693784
 transform -1 0 115670 0 1 142986
 box -2381 -726 1110 2729
 use cmos_switch  cmos_switch_6
-timestamp 1797619657
+timestamp 1797693784
 transform 0 -1 95889 -1 0 109710
 box -2381 -726 1110 2729
-use MG_6T_OTA_Layout  MG_6T_OTA_Layout_0 /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_6T_OTA
-timestamp 1797619657
+use MG_6T_OTA_Layout  MG_6T_OTA_Layout_0
+timestamp 1797693784
 transform 0 1 201480 -1 0 188820
 box -9340 -26400 27300 15980
-use MG_decoder_Layout  MG_decoder_Layout_0 /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_decoder
-timestamp 1797619657
+use MG_decoder_Layout  MG_decoder_Layout_0
+timestamp 1797693784
 transform 1 0 26980 0 1 120150
 box -1140 -16910 19350 3220
-use MG_ESD_protection  MG_ESD_protection_0 ../MG_ESD_protection
-timestamp 1797619657
+use MG_ESD_protection  MG_ESD_protection_0
+timestamp 1797693784
 transform 0 -1 8200 -1 0 54440
 box -310 -6450 12270 1290
 use MG_ESD_protection  MG_ESD_protection_1
-timestamp 1797619657
+timestamp 1797693784
 transform 0 -1 8200 -1 0 74440
 box -310 -6450 12270 1290
 use MG_ESD_protection  MG_ESD_protection_2
-timestamp 1797619657
+timestamp 1797693784
 transform 0 -1 8200 -1 0 94440
 box -310 -6450 12270 1290
 use MG_ESD_protection  MG_ESD_protection_3
-timestamp 1797619657
+timestamp 1797693784
 transform 0 -1 8200 -1 0 114440
 box -310 -6450 12270 1290
 use MG_ESD_protection  MG_ESD_protection_4
-timestamp 1797619657
+timestamp 1797693784
 transform 0 -1 8200 -1 0 134440
 box -310 -6450 12270 1290
 use MG_ESD_protection  MG_ESD_protection_5
-timestamp 1797619657
+timestamp 1797693784
 transform 0 -1 8200 -1 0 154440
 box -310 -6450 12270 1290
 use MG_ESD_protection  MG_ESD_protection_6
-timestamp 1797619657
+timestamp 1797693784
 transform 0 -1 8200 -1 0 174440
 box -310 -6450 12270 1290
 use MG_ESD_protection  MG_ESD_protection_7
-timestamp 1797619657
+timestamp 1797693784
 transform 0 -1 8200 -1 0 193340
 box -310 -6450 12270 1290
 use MG_ESD_protection  MG_ESD_protection_8
-timestamp 1797619657
+timestamp 1797693784
 transform 0 -1 8200 -1 0 206440
 box -310 -6450 12270 1290
 use MG_ESD_protection  MG_ESD_protection_9
-timestamp 1797619657
+timestamp 1797693784
 transform 1 0 15560 0 1 213800
 box -310 -6450 12270 1290
 use MG_ESD_protection  MG_ESD_protection_10
-timestamp 1797619657
+timestamp 1797693784
 transform 1 0 28660 0 1 213800
 box -310 -6450 12270 1290
 use MG_ESD_protection  MG_ESD_protection_11
-timestamp 1797619657
+timestamp 1797693784
 transform 1 0 47560 0 1 213800
 box -310 -6450 12270 1290
 use MG_ESD_protection  MG_ESD_protection_12
-timestamp 1797619657
+timestamp 1797693784
 transform 1 0 67560 0 1 213800
 box -310 -6450 12270 1290
 use MG_ESD_protection  MG_ESD_protection_13
-timestamp 1797619657
+timestamp 1797693784
 transform 1 0 87560 0 1 213800
 box -310 -6450 12270 1290
 use MG_ESD_protection  MG_ESD_protection_14
-timestamp 1797619657
+timestamp 1797693784
 transform 1 0 107560 0 1 213800
 box -310 -6450 12270 1290
 use MG_ESD_protection  MG_ESD_protection_15
-timestamp 1797619657
+timestamp 1797693784
 transform 1 0 127560 0 1 213800
 box -310 -6450 12270 1290
 use MG_ESD_protection  MG_ESD_protection_16
-timestamp 1797619657
+timestamp 1797693784
 transform 1 0 147560 0 1 213800
 box -310 -6450 12270 1290
 use MG_ESD_protection  MG_ESD_protection_17
-timestamp 1797619657
+timestamp 1797693784
 transform 1 0 167560 0 1 213800
 box -310 -6450 12270 1290
 use MG_ESD_protection  MG_ESD_protection_18
-timestamp 1797619657
+timestamp 1797693784
 transform 1 0 187560 0 1 213800
 box -310 -6450 12270 1290
 use MG_ESD_protection  MG_ESD_protection_19
-timestamp 1797619657
+timestamp 1797693784
 transform 1 0 206310 0 1 213800
 box -310 -6450 12270 1290
-use MG_power_clamp_ESD  MG_power_clamp_ESD_0 /foss/designs/C05-MRTMOS-SSCS-Chipathon/MG_ESD_protection
-timestamp 1797619657
+use MG_power_clamp_ESD  MG_power_clamp_ESD_0
+timestamp 1797693784
 transform -1 0 83400 0 1 8800
 box 0 0 38800 18400
 use MG_power_clamp_ESD  MG_power_clamp_ESD_1
-timestamp 1797619657
+timestamp 1797693784
 transform 1 0 98600 0 1 8800
 box 0 0 38800 18400
 use MG_power_clamp_ESD  MG_power_clamp_ESD_2
-timestamp 1797619657
+timestamp 1797693784
 transform -1 0 215400 0 1 8800
 box 0 0 38800 18400
-use RN_buffer  RN_buffer_0 /foss/designs/C05-MRTMOS-SSCS-Chipathon/RN_buffer
-timestamp 1797619657
+use RN_buffer  RN_buffer_0
+timestamp 1797693784
 transform -1 0 74430 0 -1 46531
 box -44730 -10957 49350 8791
-use RN_Gm2_Layout  RN_Gm2_Layout_0 /foss/designs/C05-MRTMOS-SSCS-Chipathon/RN_Gm2
-timestamp 1797619657
+use RN_Gm2_Layout  RN_Gm2_Layout_0
+timestamp 1797693784
 transform 1 0 165215 0 1 98860
 box -45255 -25760 52251 28589
-use RN_GM3_Layout  RN_GM3_Layout_0 /foss/designs/C05-MRTMOS-SSCS-Chipathon/RN_Gm3
-timestamp 1797619657
+use RN_GM3_Layout  RN_GM3_Layout_0
+timestamp 1797693784
 transform 0 -1 71246 1 0 150276
 box 3344 -52537 47556 46386
-use TG_Gm_ff_Layout  TG_Gm_ff_Layout_1 /foss/designs/C05-MRTMOS-SSCS-Chipathon/TG_gm_ff
-timestamp 1797619657
+use TG_Gm_ff_Layout  TG_Gm_ff_Layout_1
+timestamp 1797693784
 transform 1 0 47690 0 -1 107130
 box 6350 -22970 35670 21970
 << labels >>
@@ -8066,4 +8086,6 @@ string build_step4 done
 string build_version 3
 string esd_supply_tie done
 string FIXED_BBOX 0 0 222000 222000
+string MASKHINTS_DUALGATE 199720 188032 199898 188206 75330 49130 75536 49241
+string MASKHINTS_NPLUS 36948 122266 36956 122294 37537 122266 37552 122294 38068 122274 38078 122302 38659 122274 38672 122302 31018 119726 31026 119754 31607 119726 31622 119754 32138 119734 32148 119762 32729 119734 32742 119762 42678 117646 42686 117674 43267 117646 43282 117674 43798 117654 43808 117682 44389 117654 44402 117682 30968 117146 30976 117174 31557 117146 31572 117174 32088 117154 32098 117182 32679 117154 32692 117182 30948 114396 30956 114424 31537 114396 31552 114424 32068 114404 32078 114432 32659 114404 32672 114432 36728 114316 36736 114344 37317 114316 37332 114344 37848 114324 37858 114352 38439 114324 38452 114352 42808 114246 42816 114274 43397 114246 43412 114274 43928 114254 43938 114282 44519 114254 44532 114282 36608 111716 36616 111744 37197 111716 37212 111744 37728 111724 37738 111752 38319 111724 38332 111752 30908 111606 30916 111634 31497 111606 31512 111634 32028 111614 32038 111642 32619 111614 32632 111642 42788 111526 42796 111554 43377 111526 43392 111554 43908 111534 43918 111562 44499 111534 44512 111562 36588 108486 36596 108514 37177 108486 37192 108514 37708 108494 37718 108522 38299 108494 38312 108522 42708 105746 42716 105774 43297 105746 43312 105774 43828 105754 43838 105782 44419 105754 44432 105782 36508 105516 36516 105544 37097 105516 37112 105544 37628 105524 37638 105552 38219 105524 38232 105552 168713 103489 168741 103500 171431 103489 171459 103500 75729 47660 75736 47688 75729 46756 75736 46784
 << end >>

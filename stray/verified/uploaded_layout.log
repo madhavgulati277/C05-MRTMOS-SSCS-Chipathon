@@ -1,0 +1,803 @@
+Netgen 1.5.318 compiled on Sat Dec 19 18:54:12 IST 2026
+Warning: netgen command 'format' use fully-qualified name '::netgen::format'
+Warning: netgen command 'global' use fully-qualified name '::netgen::global'
+Reading netlist file MRTMOS_chip_final_layout.spice for MRTMOS_chip_final_layout.spice MRTMOS_chip_final
+Call to undefined subcircuit pfet_05v0
+Creating placeholder cell definition.
+Call to undefined subcircuit nfet_05v0
+Creating placeholder cell definition.
+Call to undefined subcircuit ppolyf_u_1k_6p0
+Creating placeholder cell definition.
+Call to undefined subcircuit cap_nmos_06v0_b
+Creating placeholder cell definition.
+Call to undefined subcircuit cap_nmos_06v0
+Creating placeholder cell definition.
+Call to undefined subcircuit cap_mim_2f0_m4m5_noshield
+Creating placeholder cell definition.
+Reading netlist file uploaded_layout.spice for uploaded_layout.spice MRTMOS_chip_final
+Call to undefined subcircuit pfet_05v0
+Creating placeholder cell definition.
+Call to undefined subcircuit nfet_05v0
+Creating placeholder cell definition.
+Call to undefined subcircuit ppolyf_u_1k_6p0
+Creating placeholder cell definition.
+Call to undefined subcircuit cap_nmos_06v0_b
+Creating placeholder cell definition.
+Call to undefined subcircuit cap_nmos_06v0
+Creating placeholder cell definition.
+Call to undefined subcircuit cap_mim_2f0_m4m5_noshield
+Creating placeholder cell definition.
+
+Reading setup file /workspace/scratch/8003f71ae5f5/work/release/MRTMOS_chip_final/pdk/gf180mcuD/libs.tech/netgen/gf180mcuD_setup.tcl
+
+Model ppolyf_u_1k_6p0 pin 1 == 2
+No property par1 found for device ppolyf_u_1k_6p0
+No property pm found for device ppolyf_u_1k_6p0
+No property par found for device ppolyf_u_1k_6p0
+No property r found for device ppolyf_u_1k_6p0
+Model ppolyf_u_1k_6p0 pin 1 == 2
+No property par1 found for device ppolyf_u_1k_6p0
+No property pm found for device ppolyf_u_1k_6p0
+No property par found for device ppolyf_u_1k_6p0
+No property r found for device ppolyf_u_1k_6p0
+Model nfet_05v0 pin 1 == 3
+No property par1 found for device nfet_05v0
+No property NRD found for device nfet_05v0
+No property NRS found for device nfet_05v0
+No property par found for device nfet_05v0
+No property sa found for device nfet_05v0
+No property sb found for device nfet_05v0
+No property sd found for device nfet_05v0
+No property par found for device nfet_05v0
+No property dtemp found for device nfet_05v0
+No property nf found for device nfet_05v0
+No property $D found for device nfet_05v0
+No property $X found for device nfet_05v0
+No property $Y found for device nfet_05v0
+Model nfet_05v0 pin 1 == 3
+No property par1 found for device nfet_05v0
+No property NRD found for device nfet_05v0
+No property NRS found for device nfet_05v0
+No property par found for device nfet_05v0
+No property sa found for device nfet_05v0
+No property sb found for device nfet_05v0
+No property sd found for device nfet_05v0
+No property par found for device nfet_05v0
+No property dtemp found for device nfet_05v0
+No property nf found for device nfet_05v0
+No property $D found for device nfet_05v0
+No property $X found for device nfet_05v0
+No property $Y found for device nfet_05v0
+Model pfet_05v0 pin 1 == 3
+No property par1 found for device pfet_05v0
+No property NRD found for device pfet_05v0
+No property NRS found for device pfet_05v0
+No property par found for device pfet_05v0
+No property sa found for device pfet_05v0
+No property sb found for device pfet_05v0
+No property sd found for device pfet_05v0
+No property par found for device pfet_05v0
+No property dtemp found for device pfet_05v0
+No property nf found for device pfet_05v0
+No property $D found for device pfet_05v0
+No property $X found for device pfet_05v0
+No property $Y found for device pfet_05v0
+Model pfet_05v0 pin 1 == 3
+No property par1 found for device pfet_05v0
+No property NRD found for device pfet_05v0
+No property NRS found for device pfet_05v0
+No property par found for device pfet_05v0
+No property sa found for device pfet_05v0
+No property sb found for device pfet_05v0
+No property sd found for device pfet_05v0
+No property par found for device pfet_05v0
+No property dtemp found for device pfet_05v0
+No property nf found for device pfet_05v0
+No property $D found for device pfet_05v0
+No property $X found for device pfet_05v0
+No property $Y found for device pfet_05v0
+No property par1 found for device cap_nmos_06v0
+No property NRD found for device cap_nmos_06v0
+No property NRS found for device cap_nmos_06v0
+No property as found for device cap_nmos_06v0
+No property ad found for device cap_nmos_06v0
+No property ps found for device cap_nmos_06v0
+No property pd found for device cap_nmos_06v0
+No property par1 found for device cap_nmos_06v0
+No property NRD found for device cap_nmos_06v0
+No property NRS found for device cap_nmos_06v0
+No property as found for device cap_nmos_06v0
+No property ad found for device cap_nmos_06v0
+No property ps found for device cap_nmos_06v0
+No property pd found for device cap_nmos_06v0
+No property par1 found for device cap_nmos_06v0_b
+No property NRD found for device cap_nmos_06v0_b
+No property NRS found for device cap_nmos_06v0_b
+No property as found for device cap_nmos_06v0_b
+No property ad found for device cap_nmos_06v0_b
+No property ps found for device cap_nmos_06v0_b
+No property pd found for device cap_nmos_06v0_b
+No property par1 found for device cap_nmos_06v0_b
+No property NRD found for device cap_nmos_06v0_b
+No property NRS found for device cap_nmos_06v0_b
+No property as found for device cap_nmos_06v0_b
+No property ad found for device cap_nmos_06v0_b
+No property ps found for device cap_nmos_06v0_b
+No property pd found for device cap_nmos_06v0_b
+No property par1 found for device diode_nd2ps_06v0
+No property par1 found for device diode_nd2ps_06v0
+No property par1 found for device diode_pd2nw_06v0
+No property par1 found for device diode_pd2nw_06v0
+No property par1 found for device cap_mim_2f0_m4m5_noshield
+No property par1 found for device cap_mim_2f0_m4m5_noshield
+Comparison output logged to file uploaded_layout.out
+Logging to file "uploaded_layout.out" enabled
+Circuit ppolyf_u_1k_6p0 contains no devices.
+Circuit pfet_05v0 contains no devices.
+Circuit nfet_05v0 contains no devices.
+
+Contents of circuit 1:  Circuit: 'RN_Gm3_ppolyf_u_1k_6p0_45EQGM'
+Circuit RN_Gm3_ppolyf_u_1k_6p0_45EQGM contains 1 device instances.
+  Class: ppolyf_u_1k_6p0       instances:   1
+Circuit contains 3 nets.
+Contents of circuit 2:  Circuit: 'RN_Gm3_ppolyf_u_1k_6p0_45EQGM'
+Circuit RN_Gm3_ppolyf_u_1k_6p0_45EQGM contains 1 device instances.
+  Class: ppolyf_u_1k_6p0       instances:   1
+Circuit contains 3 nets.
+
+Circuit 1 contains 1 devices, Circuit 2 contains 1 devices.
+Circuit 1 contains 3 nets,    Circuit 2 contains 3 nets.
+
+
+Contents of circuit 1:  Circuit: 'RN_Gm3_ppolyf_u_1k_6p0_XM9FDM'
+Circuit RN_Gm3_ppolyf_u_1k_6p0_XM9FDM contains 1 device instances.
+  Class: ppolyf_u_1k_6p0       instances:   1
+Circuit contains 3 nets.
+Contents of circuit 2:  Circuit: 'RN_Gm3_ppolyf_u_1k_6p0_XM9FDM'
+Circuit RN_Gm3_ppolyf_u_1k_6p0_XM9FDM contains 1 device instances.
+  Class: ppolyf_u_1k_6p0       instances:   1
+Circuit contains 3 nets.
+
+Circuit 1 contains 1 devices, Circuit 2 contains 1 devices.
+Circuit 1 contains 3 nets,    Circuit 2 contains 3 nets.
+
+
+Contents of circuit 1:  Circuit: 'MG_switch_pfet_05v0_2VHNWJ'
+Circuit MG_switch_pfet_05v0_2VHNWJ contains 2 device instances.
+  Class: pfet_05v0             instances:   2
+Circuit contains 5 nets.
+Contents of circuit 2:  Circuit: 'MG_switch_pfet_05v0_2VHNWJ'
+Circuit MG_switch_pfet_05v0_2VHNWJ contains 2 device instances.
+  Class: pfet_05v0             instances:   2
+Circuit contains 5 nets.
+
+Circuit 1 contains 2 devices, Circuit 2 contains 2 devices.
+Circuit 1 contains 5 nets,    Circuit 2 contains 5 nets.
+
+
+Contents of circuit 1:  Circuit: 'MG_switch_nfet_05v0_ZZNR9W'
+Circuit MG_switch_nfet_05v0_ZZNR9W contains 1 device instances.
+  Class: nfet_05v0             instances:   1
+Circuit contains 4 nets.
+Contents of circuit 2:  Circuit: 'MG_switch_nfet_05v0_ZZNR9W'
+Circuit MG_switch_nfet_05v0_ZZNR9W contains 1 device instances.
+  Class: nfet_05v0             instances:   1
+Circuit contains 4 nets.
+
+Circuit 1 contains 1 devices, Circuit 2 contains 1 devices.
+Circuit 1 contains 4 nets,    Circuit 2 contains 4 nets.
+
+
+Contents of circuit 1:  Circuit: 'MG_switch_nfet_05v0_ZE6K9W'
+Circuit MG_switch_nfet_05v0_ZE6K9W contains 2 device instances.
+  Class: nfet_05v0             instances:   2
+Circuit contains 6 nets.
+Contents of circuit 2:  Circuit: 'MG_switch_nfet_05v0_ZE6K9W'
+Circuit MG_switch_nfet_05v0_ZE6K9W contains 2 device instances.
+  Class: nfet_05v0             instances:   2
+Circuit contains 6 nets.
+
+Circuit 1 contains 2 devices, Circuit 2 contains 2 devices.
+Circuit 1 contains 6 nets,    Circuit 2 contains 6 nets.
+
+
+Contents of circuit 1:  Circuit: 'MG_switch_pfet_05v0_M2W5S5'
+Circuit MG_switch_pfet_05v0_M2W5S5 contains 6 device instances.
+  Class: pfet_05v0             instances:   6
+Circuit contains 14 nets.
+Contents of circuit 2:  Circuit: 'MG_switch_pfet_05v0_M2W5S5'
+Circuit MG_switch_pfet_05v0_M2W5S5 contains 6 device instances.
+  Class: pfet_05v0             instances:   6
+Circuit contains 14 nets.
+
+Circuit 1 contains 6 devices, Circuit 2 contains 6 devices.
+Circuit 1 contains 14 nets,    Circuit 2 contains 14 nets.
+
+
+Contents of circuit 1:  Circuit: 'RN_Gm3_resistor_10k'
+Circuit RN_Gm3_resistor_10k contains 1 device instances.
+  Class: RN_Gm3_ppolyf_u_1k_6p0_45EQGM instances:   1
+Circuit contains 3 nets.
+Contents of circuit 2:  Circuit: 'RN_Gm3_resistor_10k'
+Circuit RN_Gm3_resistor_10k contains 1 device instances.
+  Class: RN_Gm3_ppolyf_u_1k_6p0_45EQGM instances:   1
+Circuit contains 3 nets.
+
+Circuit 1 contains 1 devices, Circuit 2 contains 1 devices.
+Circuit 1 contains 3 nets,    Circuit 2 contains 3 nets.
+
+Circuit cap_nmos_06v0_b contains no devices.
+
+Contents of circuit 1:  Circuit: 'RN_Gm3_resistor_100k'
+Circuit RN_Gm3_resistor_100k contains 1 device instances.
+  Class: RN_Gm3_ppolyf_u_1k_6p0_XM9FDM instances:   1
+Circuit contains 3 nets, and 1 disconnected pin.
+Contents of circuit 2:  Circuit: 'RN_Gm3_resistor_100k'
+Circuit RN_Gm3_resistor_100k contains 1 device instances.
+  Class: RN_Gm3_ppolyf_u_1k_6p0_XM9FDM instances:   1
+Circuit contains 3 nets, and 1 disconnected pin.
+
+Circuit 1 contains 1 devices, Circuit 2 contains 1 devices.
+Circuit 1 contains 3 nets,    Circuit 2 contains 3 nets.
+
+
+Contents of circuit 1:  Circuit: 'cmos_switch'
+Circuit cmos_switch contains 4 device instances.
+  Class: MG_switch_pfet_05v0_2VHNWJ instances:   1
+  Class: MG_switch_pfet_05v0_M2W5S5 instances:   1
+  Class: MG_switch_nfet_05v0_ZE6K9W instances:   1
+  Class: MG_switch_nfet_05v0_ZZNR9W instances:   1
+Circuit contains 6 nets.
+Contents of circuit 2:  Circuit: 'cmos_switch'
+Circuit cmos_switch contains 4 device instances.
+  Class: MG_switch_pfet_05v0_2VHNWJ instances:   1
+  Class: MG_switch_pfet_05v0_M2W5S5 instances:   1
+  Class: MG_switch_nfet_05v0_ZE6K9W instances:   1
+  Class: MG_switch_nfet_05v0_ZZNR9W instances:   1
+Circuit contains 6 nets.
+
+Circuit 1 contains 4 devices, Circuit 2 contains 4 devices.
+Circuit 1 contains 6 nets,    Circuit 2 contains 6 nets.
+
+
+Contents of circuit 1:  Circuit: 'cmos_neg_switch'
+Circuit cmos_neg_switch contains 4 device instances.
+  Class: MG_switch_pfet_05v0_2VHNWJ instances:   1
+  Class: MG_switch_pfet_05v0_M2W5S5 instances:   1
+  Class: MG_switch_nfet_05v0_ZE6K9W instances:   1
+  Class: MG_switch_nfet_05v0_ZZNR9W instances:   1
+Circuit contains 6 nets.
+Contents of circuit 2:  Circuit: 'cmos_neg_switch'
+Circuit cmos_neg_switch contains 4 device instances.
+  Class: MG_switch_pfet_05v0_2VHNWJ instances:   1
+  Class: MG_switch_pfet_05v0_M2W5S5 instances:   1
+  Class: MG_switch_nfet_05v0_ZE6K9W instances:   1
+  Class: MG_switch_nfet_05v0_ZZNR9W instances:   1
+Circuit contains 6 nets.
+
+Circuit 1 contains 4 devices, Circuit 2 contains 4 devices.
+Circuit 1 contains 6 nets,    Circuit 2 contains 6 nets.
+
+Circuit cap_nmos_06v0 contains no devices.
+Circuit cap_mim_2f0_m4m5_noshield contains no devices.
+
+Contents of circuit 1:  Circuit: 'RN_Gm3_nfet_05v0_4EKCKL'
+Circuit RN_Gm3_nfet_05v0_4EKCKL contains 8 device instances.
+  Class: nfet_05v0             instances:   8
+Circuit contains 18 nets.
+Contents of circuit 2:  Circuit: 'RN_Gm3_nfet_05v0_4EKCKL'
+Circuit RN_Gm3_nfet_05v0_4EKCKL contains 8 device instances.
+  Class: nfet_05v0             instances:   8
+Circuit contains 18 nets.
+
+Circuit 1 contains 8 devices, Circuit 2 contains 8 devices.
+Circuit 1 contains 18 nets,    Circuit 2 contains 18 nets.
+
+
+Contents of circuit 1:  Circuit: 'RN_Gm3_nfet_05v0_SF24D3'
+Circuit RN_Gm3_nfet_05v0_SF24D3 contains 4 device instances.
+  Class: nfet_05v0             instances:   4
+Circuit contains 10 nets.
+Contents of circuit 2:  Circuit: 'RN_Gm3_nfet_05v0_SF24D3'
+Circuit RN_Gm3_nfet_05v0_SF24D3 contains 4 device instances.
+  Class: nfet_05v0             instances:   4
+Circuit contains 10 nets.
+
+Circuit 1 contains 4 devices, Circuit 2 contains 4 devices.
+Circuit 1 contains 10 nets,    Circuit 2 contains 10 nets.
+
+
+Contents of circuit 1:  Circuit: 'RN_Gm3_resistive_divider_1v25'
+Circuit RN_Gm3_resistive_divider_1v25 contains 20 device instances.
+  Class: RN_Gm3_ppolyf_u_1k_6p0_45EQGM instances:   1
+  Class: RN_Gm3_resistor_10k   instances:  19
+Circuit contains 22 nets.
+Contents of circuit 2:  Circuit: 'RN_Gm3_resistive_divider_1v25'
+Circuit RN_Gm3_resistive_divider_1v25 contains 20 device instances.
+  Class: RN_Gm3_ppolyf_u_1k_6p0_45EQGM instances:   1
+  Class: RN_Gm3_resistor_10k   instances:  19
+Circuit contains 22 nets.
+
+Circuit 1 contains 20 devices, Circuit 2 contains 20 devices.
+Circuit 1 contains 22 nets,    Circuit 2 contains 22 nets.
+
+
+Contents of circuit 1:  Circuit: 'RN_Gm3_pfet_05v0_B5NW4X'
+Circuit RN_Gm3_pfet_05v0_B5NW4X contains 10 device instances.
+  Class: pfet_05v0             instances:  10
+Circuit contains 22 nets.
+Contents of circuit 2:  Circuit: 'RN_Gm3_pfet_05v0_B5NW4X'
+Circuit RN_Gm3_pfet_05v0_B5NW4X contains 10 device instances.
+  Class: pfet_05v0             instances:  10
+Circuit contains 22 nets.
+
+Circuit 1 contains 10 devices, Circuit 2 contains 10 devices.
+Circuit 1 contains 22 nets,    Circuit 2 contains 22 nets.
+
+
+Contents of circuit 1:  Circuit: 'RN_Gm3_nmoscap_6p0_3UAEB3'
+Circuit RN_Gm3_nmoscap_6p0_3UAEB3 contains 1 device instances.
+  Class: cap_nmos_06v0_b       instances:   1
+Circuit contains 2 nets.
+Contents of circuit 2:  Circuit: 'RN_Gm3_nmoscap_6p0_3UAEB3'
+Circuit RN_Gm3_nmoscap_6p0_3UAEB3 contains 1 device instances.
+  Class: cap_nmos_06v0_b       instances:   1
+Circuit contains 2 nets.
+
+Circuit 1 contains 1 devices, Circuit 2 contains 1 devices.
+Circuit 1 contains 2 nets,    Circuit 2 contains 2 nets.
+
+
+Contents of circuit 1:  Circuit: 'RN_Gm3_nfet_05v0_MN8BMK'
+Circuit RN_Gm3_nfet_05v0_MN8BMK contains 1 device instances.
+  Class: nfet_05v0             instances:   1
+Circuit contains 4 nets.
+Contents of circuit 2:  Circuit: 'RN_Gm3_nfet_05v0_MN8BMK'
+Circuit RN_Gm3_nfet_05v0_MN8BMK contains 1 device instances.
+  Class: nfet_05v0             instances:   1
+Circuit contains 4 nets.
+
+Circuit 1 contains 1 devices, Circuit 2 contains 1 devices.
+Circuit 1 contains 4 nets,    Circuit 2 contains 4 nets.
+
+
+Contents of circuit 1:  Circuit: 'RN_Gm3_resistive_divider_3v0'
+Circuit RN_Gm3_resistive_divider_3v0 contains 42 device instances.
+  Class: RN_Gm3_resistor_100k  instances:  42
+Circuit contains 41 nets.
+Contents of circuit 2:  Circuit: 'RN_Gm3_resistive_divider_3v0'
+Circuit RN_Gm3_resistive_divider_3v0 contains 42 device instances.
+  Class: RN_Gm3_resistor_100k  instances:  42
+Circuit contains 41 nets.
+
+Circuit 1 contains 42 devices, Circuit 2 contains 42 devices.
+Circuit 1 contains 41 nets,    Circuit 2 contains 41 nets.
+
+
+Contents of circuit 1:  Circuit: 'RN_Gm3_pfet_05v0_RM65KH'
+Circuit RN_Gm3_pfet_05v0_RM65KH contains 1 device instances.
+  Class: pfet_05v0             instances:   1
+Circuit contains 4 nets.
+Contents of circuit 2:  Circuit: 'RN_Gm3_pfet_05v0_RM65KH'
+Circuit RN_Gm3_pfet_05v0_RM65KH contains 1 device instances.
+  Class: pfet_05v0             instances:   1
+Circuit contains 4 nets.
+
+Circuit 1 contains 1 devices, Circuit 2 contains 1 devices.
+Circuit 1 contains 4 nets,    Circuit 2 contains 4 nets.
+
+
+Contents of circuit 1:  Circuit: 'TG_gm_ff_nfet_05v0_4EKCKL'
+Circuit TG_gm_ff_nfet_05v0_4EKCKL contains 8 device instances.
+  Class: nfet_05v0             instances:   8
+Circuit contains 18 nets.
+Contents of circuit 2:  Circuit: 'TG_gm_ff_nfet_05v0_4EKCKL'
+Circuit TG_gm_ff_nfet_05v0_4EKCKL contains 8 device instances.
+  Class: nfet_05v0             instances:   8
+Circuit contains 18 nets.
+
+Circuit 1 contains 8 devices, Circuit 2 contains 8 devices.
+Circuit 1 contains 18 nets,    Circuit 2 contains 18 nets.
+
+
+Contents of circuit 1:  Circuit: 'TG_gm_ff_nfet_05v0_SF24D3'
+Circuit TG_gm_ff_nfet_05v0_SF24D3 contains 4 device instances.
+  Class: nfet_05v0             instances:   4
+Circuit contains 10 nets.
+Contents of circuit 2:  Circuit: 'TG_gm_ff_nfet_05v0_SF24D3'
+Circuit TG_gm_ff_nfet_05v0_SF24D3 contains 4 device instances.
+  Class: nfet_05v0             instances:   4
+Circuit contains 10 nets.
+
+Circuit 1 contains 4 devices, Circuit 2 contains 4 devices.
+Circuit 1 contains 10 nets,    Circuit 2 contains 10 nets.
+
+
+Contents of circuit 1:  Circuit: 'TG_gm_ff_nfet_05v0_37MYH2'
+Circuit TG_gm_ff_nfet_05v0_37MYH2 contains 1 device instances.
+  Class: nfet_05v0             instances:   1
+Circuit contains 4 nets.
+Contents of circuit 2:  Circuit: 'TG_gm_ff_nfet_05v0_37MYH2'
+Circuit TG_gm_ff_nfet_05v0_37MYH2 contains 1 device instances.
+  Class: nfet_05v0             instances:   1
+Circuit contains 4 nets.
+
+Circuit 1 contains 1 devices, Circuit 2 contains 1 devices.
+Circuit 1 contains 4 nets,    Circuit 2 contains 4 nets.
+
+
+Contents of circuit 1:  Circuit: 'TG_gm_ff_pfet_05v0_B5NW4X'
+Circuit TG_gm_ff_pfet_05v0_B5NW4X contains 10 device instances.
+  Class: pfet_05v0             instances:  10
+Circuit contains 22 nets.
+Contents of circuit 2:  Circuit: 'TG_gm_ff_pfet_05v0_B5NW4X'
+Circuit TG_gm_ff_pfet_05v0_B5NW4X contains 10 device instances.
+  Class: pfet_05v0             instances:  10
+Circuit contains 22 nets.
+
+Circuit 1 contains 10 devices, Circuit 2 contains 10 devices.
+Circuit 1 contains 22 nets,    Circuit 2 contains 22 nets.
+
+
+Contents of circuit 1:  Circuit: 'TG_gm_ff_nmoscap_6p0_3UAEB3'
+Circuit TG_gm_ff_nmoscap_6p0_3UAEB3 contains 1 device instances.
+  Class: cap_nmos_06v0_b       instances:   1
+Circuit contains 2 nets.
+Contents of circuit 2:  Circuit: 'TG_gm_ff_nmoscap_6p0_3UAEB3'
+Circuit TG_gm_ff_nmoscap_6p0_3UAEB3 contains 1 device instances.
+  Class: cap_nmos_06v0_b       instances:   1
+Circuit contains 2 nets.
+
+Circuit 1 contains 1 devices, Circuit 2 contains 1 devices.
+Circuit 1 contains 2 nets,    Circuit 2 contains 2 nets.
+
+
+Contents of circuit 1:  Circuit: 'TG_gm_ff_pfet_05v0_63BLP2'
+Circuit TG_gm_ff_pfet_05v0_63BLP2 contains 1 device instances.
+  Class: pfet_05v0             instances:   1
+Circuit contains 4 nets.
+Contents of circuit 2:  Circuit: 'TG_gm_ff_pfet_05v0_63BLP2'
+Circuit TG_gm_ff_pfet_05v0_63BLP2 contains 1 device instances.
+  Class: pfet_05v0             instances:   1
+Circuit contains 4 nets.
+
+Circuit 1 contains 1 devices, Circuit 2 contains 1 devices.
+Circuit 1 contains 4 nets,    Circuit 2 contains 4 nets.
+
+
+Contents of circuit 1:  Circuit: 'cmos_cross_switch'
+Circuit cmos_cross_switch contains 4 device instances.
+  Class: cmos_switch           instances:   2
+  Class: cmos_neg_switch       instances:   2
+Circuit contains 7 nets.
+Contents of circuit 2:  Circuit: 'cmos_cross_switch'
+Circuit cmos_cross_switch contains 4 device instances.
+  Class: cmos_switch           instances:   2
+  Class: cmos_neg_switch       instances:   2
+Circuit contains 7 nets.
+
+Circuit 1 contains 4 devices, Circuit 2 contains 4 devices.
+Circuit 1 contains 7 nets,    Circuit 2 contains 7 nets.
+
+
+Contents of circuit 1:  Circuit: 'MG_ESD_protection'
+Circuit MG_ESD_protection contains 13 device instances.
+  Class: ppolyf_u_1k_6p0       instances:   1
+  Class: diode_pd2nw_06v0      instances:   6
+  Class: diode_nd2ps_06v0      instances:   6
+Circuit contains 4 nets.
+Contents of circuit 2:  Circuit: 'MG_ESD_protection'
+Circuit MG_ESD_protection contains 13 device instances.
+  Class: ppolyf_u_1k_6p0       instances:   1
+  Class: diode_pd2nw_06v0      instances:   6
+  Class: diode_nd2ps_06v0      instances:   6
+Circuit contains 4 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'MG_ESD_protection'
+Circuit MG_ESD_protection contains 5 device instances.
+  Class: ppolyf_u_1k_6p0       instances:   1
+  Class: diode_pd2nw_06v0      instances:   2
+  Class: diode_nd2ps_06v0      instances:   2
+Circuit contains 4 nets.
+Contents of circuit 2:  Circuit: 'MG_ESD_protection'
+Circuit MG_ESD_protection contains 5 device instances.
+  Class: ppolyf_u_1k_6p0       instances:   1
+  Class: diode_pd2nw_06v0      instances:   2
+  Class: diode_nd2ps_06v0      instances:   2
+Circuit contains 4 nets.
+
+Circuit 1 contains 5 devices, Circuit 2 contains 5 devices.
+Circuit 1 contains 4 nets,    Circuit 2 contains 4 nets.
+
+
+Contents of circuit 1:  Circuit: 'RN_Gm2_Layout'
+Circuit RN_Gm2_Layout contains 182 device instances.
+  Class: cap_nmos_06v0_b       instances:   2
+  Class: pfet_05v0             instances:  32
+  Class: ppolyf_u_1k_6p0       instances: 104
+  Class: nfet_05v0             instances:  44
+Circuit contains 102 nets.
+Contents of circuit 2:  Circuit: 'RN_Gm2_Layout'
+Circuit RN_Gm2_Layout contains 182 device instances.
+  Class: cap_nmos_06v0_b       instances:   2
+  Class: pfet_05v0             instances:  32
+  Class: ppolyf_u_1k_6p0       instances: 104
+  Class: nfet_05v0             instances:  44
+Circuit contains 102 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'RN_Gm2_Layout'
+Circuit RN_Gm2_Layout contains 15 device instances.
+  Class: cap_nmos_06v0_b       instances:   2
+  Class: pfet_05v0             instances:   2
+  Class: ppolyf_u_1k_6p0       instances:   8
+  Class: nfet_05v0             instances:   3
+Circuit contains 12 nets.
+Contents of circuit 2:  Circuit: 'RN_Gm2_Layout'
+Circuit RN_Gm2_Layout contains 15 device instances.
+  Class: cap_nmos_06v0_b       instances:   2
+  Class: pfet_05v0             instances:   2
+  Class: ppolyf_u_1k_6p0       instances:   8
+  Class: nfet_05v0             instances:   3
+Circuit contains 12 nets.
+
+Circuit 1 contains 15 devices, Circuit 2 contains 15 devices.
+Circuit 1 contains 9 nets,    Circuit 2 contains 9 nets.
+
+
+Contents of circuit 1:  Circuit: 'MG_power_clamp_ESD'
+Circuit MG_power_clamp_ESD contains 50 device instances.
+  Class: pfet_05v0             instances:  10
+  Class: cap_nmos_06v0         instances:   2
+  Class: ppolyf_u_1k_6p0       instances:   8
+  Class: nfet_05v0             instances:  30
+Circuit contains 11 nets.
+Contents of circuit 2:  Circuit: 'MG_power_clamp_ESD'
+Circuit MG_power_clamp_ESD contains 50 device instances.
+  Class: pfet_05v0             instances:  10
+  Class: cap_nmos_06v0         instances:   2
+  Class: ppolyf_u_1k_6p0       instances:   8
+  Class: nfet_05v0             instances:  30
+Circuit contains 11 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'MG_power_clamp_ESD'
+Circuit MG_power_clamp_ESD contains 5 device instances.
+  Class: pfet_05v0             instances:   1
+  Class: cap_nmos_06v0         instances:   1
+  Class: ppolyf_u_1k_6p0       instances:   1
+  Class: nfet_05v0             instances:   2
+Circuit contains 4 nets.
+Contents of circuit 2:  Circuit: 'MG_power_clamp_ESD'
+Circuit MG_power_clamp_ESD contains 5 device instances.
+  Class: pfet_05v0             instances:   1
+  Class: cap_nmos_06v0         instances:   1
+  Class: ppolyf_u_1k_6p0       instances:   1
+  Class: nfet_05v0             instances:   2
+Circuit contains 4 nets.
+
+Circuit 1 contains 5 devices, Circuit 2 contains 5 devices.
+Circuit 1 contains 4 nets,    Circuit 2 contains 4 nets.
+
+
+Contents of circuit 1:  Circuit: 'cap_mim_2p0fF_BE8D2G'
+Circuit cap_mim_2p0fF_BE8D2G contains 3 device instances.
+  Class: cap_mim_2f0_m4m5_noshield instances:   3
+Circuit contains 2 nets.
+Contents of circuit 2:  Circuit: 'cap_mim_2p0fF_BE8D2G'
+Circuit cap_mim_2p0fF_BE8D2G contains 3 device instances.
+  Class: cap_mim_2f0_m4m5_noshield instances:   3
+Circuit contains 2 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'cap_mim_2p0fF_BE8D2G'
+Circuit cap_mim_2p0fF_BE8D2G contains 1 device instances.
+  Class: cap_mim_2f0_m4m5_noshield instances:   1
+Circuit contains 2 nets.
+Contents of circuit 2:  Circuit: 'cap_mim_2p0fF_BE8D2G'
+Circuit cap_mim_2p0fF_BE8D2G contains 1 device instances.
+  Class: cap_mim_2f0_m4m5_noshield instances:   1
+Circuit contains 2 nets.
+
+Circuit 1 contains 1 devices, Circuit 2 contains 1 devices.
+Circuit 1 contains 2 nets,    Circuit 2 contains 2 nets.
+
+
+Contents of circuit 1:  Circuit: 'RN_GM3_Layout'
+Circuit RN_GM3_Layout contains 23 device instances.
+  Class: RN_Gm3_pfet_05v0_RM65KH instances:   2
+  Class: RN_Gm3_nfet_05v0_SF24D3 instances:   8
+  Class: RN_Gm3_resistive_divider_3v0 instances:   2
+  Class: RN_Gm3_resistive_divider_1v25 instances:   1
+  Class: RN_Gm3_nfet_05v0_MN8BMK instances:   2
+  Class: RN_Gm3_nfet_05v0_4EKCKL instances:   2
+  Class: RN_Gm3_pfet_05v0_B5NW4X instances:   4
+  Class: RN_Gm3_nmoscap_6p0_3UAEB3 instances:   2
+Circuit contains 8 nets.
+Contents of circuit 2:  Circuit: 'RN_GM3_Layout'
+Circuit RN_GM3_Layout contains 23 device instances.
+  Class: RN_Gm3_pfet_05v0_RM65KH instances:   2
+  Class: RN_Gm3_nfet_05v0_SF24D3 instances:   8
+  Class: RN_Gm3_resistive_divider_3v0 instances:   2
+  Class: RN_Gm3_resistive_divider_1v25 instances:   1
+  Class: RN_Gm3_nfet_05v0_MN8BMK instances:   2
+  Class: RN_Gm3_nfet_05v0_4EKCKL instances:   2
+  Class: RN_Gm3_pfet_05v0_B5NW4X instances:   4
+  Class: RN_Gm3_nmoscap_6p0_3UAEB3 instances:   2
+Circuit contains 8 nets.
+
+Circuit 1 contains 23 devices, Circuit 2 contains 23 devices.
+Circuit 1 contains 8 nets,    Circuit 2 contains 8 nets.
+
+
+Contents of circuit 1:  Circuit: 'TG_Gm_ff_Layout'
+Circuit TG_Gm_ff_Layout contains 29 device instances.
+  Class: TG_gm_ff_pfet_05v0_B5NW4X instances:   4
+  Class: TG_gm_ff_nmoscap_6p0_3UAEB3 instances:   8
+  Class: TG_gm_ff_nfet_05v0_SF24D3 instances:   8
+  Class: TG_gm_ff_pfet_05v0_63BLP2 instances:   2
+  Class: TG_gm_ff_nfet_05v0_37MYH2 instances:   3
+  Class: TG_gm_ff_nfet_05v0_4EKCKL instances:   4
+Circuit contains 8 nets.
+Contents of circuit 2:  Circuit: 'TG_Gm_ff_Layout'
+Circuit TG_Gm_ff_Layout contains 29 device instances.
+  Class: TG_gm_ff_pfet_05v0_B5NW4X instances:   4
+  Class: TG_gm_ff_nmoscap_6p0_3UAEB3 instances:   8
+  Class: TG_gm_ff_nfet_05v0_SF24D3 instances:   8
+  Class: TG_gm_ff_pfet_05v0_63BLP2 instances:   2
+  Class: TG_gm_ff_nfet_05v0_37MYH2 instances:   3
+  Class: TG_gm_ff_nfet_05v0_4EKCKL instances:   4
+Circuit contains 8 nets.
+
+Circuit 1 contains 29 devices, Circuit 2 contains 29 devices.
+Circuit 1 contains 8 nets,    Circuit 2 contains 8 nets.
+
+
+Contents of circuit 1:  Circuit: 'MG_decoder_Layout'
+Circuit MG_decoder_Layout contains 165 device instances.
+  Class: pfet_05v0             instances: 110
+  Class: nfet_05v0             instances:  55
+Circuit contains 83 nets.
+Contents of circuit 2:  Circuit: 'MG_decoder_Layout'
+Circuit MG_decoder_Layout contains 165 device instances.
+  Class: pfet_05v0             instances: 110
+  Class: nfet_05v0             instances:  55
+Circuit contains 83 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'MG_decoder_Layout'
+Circuit MG_decoder_Layout contains 110 device instances.
+  Class: pfet_05v0             instances:  55
+  Class: nfet_05v0             instances:  55
+Circuit contains 83 nets.
+Contents of circuit 2:  Circuit: 'MG_decoder_Layout'
+Circuit MG_decoder_Layout contains 110 device instances.
+  Class: pfet_05v0             instances:  55
+  Class: nfet_05v0             instances:  55
+Circuit contains 83 nets.
+
+Circuit 1 contains 110 devices, Circuit 2 contains 110 devices.
+Circuit 1 contains 83 nets,    Circuit 2 contains 83 nets.
+
+
+Contents of circuit 1:  Circuit: 'RN_buffer'
+Circuit RN_buffer contains 60 device instances.
+  Class: cap_nmos_06v0_b       instances:   2
+  Class: pfet_05v0             instances:  32
+  Class: ppolyf_u_1k_6p0       instances:  26
+Circuit contains 23 nets.
+Contents of circuit 2:  Circuit: 'RN_buffer'
+Circuit RN_buffer contains 60 device instances.
+  Class: cap_nmos_06v0_b       instances:   2
+  Class: pfet_05v0             instances:  32
+  Class: ppolyf_u_1k_6p0       instances:  26
+Circuit contains 23 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'RN_buffer'
+Circuit RN_buffer contains 12 device instances.
+  Class: cap_nmos_06v0_b       instances:   2
+  Class: pfet_05v0             instances:   4
+  Class: ppolyf_u_1k_6p0       instances:   6
+Circuit contains 7 nets.
+Contents of circuit 2:  Circuit: 'RN_buffer'
+Circuit RN_buffer contains 12 device instances.
+  Class: cap_nmos_06v0_b       instances:   2
+  Class: pfet_05v0             instances:   4
+  Class: ppolyf_u_1k_6p0       instances:   6
+Circuit contains 7 nets.
+
+Circuit 1 contains 12 devices, Circuit 2 contains 12 devices.
+Circuit 1 contains 7 nets,    Circuit 2 contains 7 nets.
+
+
+Contents of circuit 1:  Circuit: 'MG_6T_OTA_Layout'
+Circuit MG_6T_OTA_Layout contains 71 device instances.
+  Class: cap_nmos_06v0_b       instances:   3
+  Class: pfet_05v0             instances:  28
+  Class: ppolyf_u_1k_6p0       instances:   6
+  Class: nfet_05v0             instances:  34
+Circuit contains 12 nets.
+Contents of circuit 2:  Circuit: 'MG_6T_OTA_Layout'
+Circuit MG_6T_OTA_Layout contains 71 device instances.
+  Class: cap_nmos_06v0_b       instances:   3
+  Class: pfet_05v0             instances:  28
+  Class: ppolyf_u_1k_6p0       instances:   6
+  Class: nfet_05v0             instances:  34
+Circuit contains 12 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'MG_6T_OTA_Layout'
+Circuit MG_6T_OTA_Layout contains 14 device instances.
+  Class: cap_nmos_06v0_b       instances:   3
+  Class: pfet_05v0             instances:   2
+  Class: ppolyf_u_1k_6p0       instances:   4
+  Class: nfet_05v0             instances:   5
+Circuit contains 10 nets.
+Contents of circuit 2:  Circuit: 'MG_6T_OTA_Layout'
+Circuit MG_6T_OTA_Layout contains 14 device instances.
+  Class: cap_nmos_06v0_b       instances:   3
+  Class: pfet_05v0             instances:   2
+  Class: ppolyf_u_1k_6p0       instances:   4
+  Class: nfet_05v0             instances:   5
+Circuit contains 10 nets.
+
+Circuit 1 contains 14 devices, Circuit 2 contains 14 devices.
+Circuit 1 contains 10 nets,    Circuit 2 contains 10 nets.
+
+
+Contents of circuit 1:  Circuit: 'MRTMOS_chip_final'
+Circuit MRTMOS_chip_final contains 45 device instances.
+  Class: MG_decoder_Layout     instances:   1
+  Class: cap_mim_2p0fF_BE8D2G  instances:   3
+  Class: TG_Gm_ff_Layout       instances:   1
+  Class: cmos_switch           instances:   7
+  Class: MG_power_clamp_ESD    instances:   3
+  Class: cmos_cross_switch     instances:   3
+  Class: RN_GM3_Layout         instances:   1
+  Class: RN_Gm2_Layout         instances:   1
+  Class: MG_ESD_protection     instances:  20
+  Class: RN_buffer             instances:   1
+  Class: cmos_neg_switch       instances:   3
+  Class: MG_6T_OTA_Layout      instances:   1
+Circuit contains 62 nets.
+Contents of circuit 2:  Circuit: 'MRTMOS_chip_final'
+Circuit MRTMOS_chip_final contains 45 device instances.
+  Class: MG_decoder_Layout     instances:   1
+  Class: cap_mim_2p0fF_BE8D2G  instances:   3
+  Class: TG_Gm_ff_Layout       instances:   1
+  Class: cmos_switch           instances:   7
+  Class: MG_power_clamp_ESD    instances:   3
+  Class: cmos_cross_switch     instances:   3
+  Class: RN_GM3_Layout         instances:   1
+  Class: RN_Gm2_Layout         instances:   1
+  Class: MG_ESD_protection     instances:  20
+  Class: RN_buffer             instances:   1
+  Class: cmos_neg_switch       instances:   3
+  Class: MG_6T_OTA_Layout      instances:   1
+Circuit contains 62 nets.
+
+Circuit 1 contains 45 devices, Circuit 2 contains 45 devices.
+Circuit 1 contains 62 nets,    Circuit 2 contains 62 nets.
+
+
+Final result: 
+Circuits match uniquely.
+.
+Logging to file "uploaded_layout.out" disabled
+LVS Done.

@@ -1,0 +1,336 @@
+
+Circuit 1 cell ppolyf_u_1k_6p0 and Circuit 2 cell ppolyf_u_1k_6p0 are black boxes.
+Warning: Equate pins:  cell ppolyf_u_1k_6p0 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell ppolyf_u_1k_6p0 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: ppolyf_u_1k_6p0                 |Circuit 2: ppolyf_u_1k_6p0                 
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes ppolyf_u_1k_6p0 and ppolyf_u_1k_6p0 are equivalent.
+
+Circuit 1 cell pfet_05v0 and Circuit 2 cell pfet_05v0 are black boxes.
+Warning: Equate pins:  cell pfet_05v0 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell pfet_05v0 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: pfet_05v0                       |Circuit 2: pfet_05v0                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes pfet_05v0 and pfet_05v0 are equivalent.
+
+Circuit 1 cell nfet_05v0 and Circuit 2 cell nfet_05v0 are black boxes.
+Warning: Equate pins:  cell nfet_05v0 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell nfet_05v0 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: nfet_05v0                       |Circuit 2: nfet_05v0                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes nfet_05v0 and nfet_05v0 are equivalent.
+
+Circuit 1 cell cap_nmos_06v0_b and Circuit 2 cell cap_nmos_06v0_b are black boxes.
+Warning: Equate pins:  cell cap_nmos_06v0_b is a placeholder, treated as a black box.
+Warning: Equate pins:  cell cap_nmos_06v0_b is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: cap_nmos_06v0_b                 |Circuit 2: cap_nmos_06v0_b                 
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cap_nmos_06v0_b and cap_nmos_06v0_b are equivalent.
+Flattening unmatched subcell MG_switch_pfet_05v0_2VHNWJ in circuit cmos_switch (0)(1 instance)
+Flattening unmatched subcell MG_switch_nfet_05v0_ZZNR9W in circuit cmos_switch (0)(1 instance)
+Flattening unmatched subcell MG_switch_nfet_05v0_ZE6K9W in circuit cmos_switch (0)(1 instance)
+Flattening unmatched subcell MG_switch_pfet_05v0_M2W5S5 in circuit cmos_switch (0)(1 instance)
+
+Class cmos_switch (0):  Merged 7 parallel devices.
+Subcircuit summary:
+Circuit 1: cmos_switch                     |Circuit 2: cmos_switch                     
+-------------------------------------------|-------------------------------------------
+pfet_05v0 (8->2)                           |pfet_05v0 (2)                              
+nfet_05v0 (3->2)                           |nfet_05v0 (2)                              
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 6                          |Number of nets: 6                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: cmos_switch                     |Circuit 2: cmos_switch                     
+-------------------------------------------|-------------------------------------------
+in                                         |in                                         
+out                                        |out                                        
+Vin                                        |Vin                                        
+GND                                        |GND                                        
+Vdd                                        |Vdd                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cmos_switch and cmos_switch are equivalent.
+Flattening unmatched subcell MG_switch_pfet_05v0_2VHNWJ in circuit cmos_neg_switch (0)(1 instance)
+Flattening unmatched subcell MG_switch_nfet_05v0_ZZNR9W in circuit cmos_neg_switch (0)(1 instance)
+Flattening unmatched subcell MG_switch_nfet_05v0_ZE6K9W in circuit cmos_neg_switch (0)(1 instance)
+Flattening unmatched subcell MG_switch_pfet_05v0_M2W5S5 in circuit cmos_neg_switch (0)(1 instance)
+
+Class cmos_neg_switch (0):  Merged 7 parallel devices.
+Subcircuit summary:
+Circuit 1: cmos_neg_switch                 |Circuit 2: cmos_neg_switch                 
+-------------------------------------------|-------------------------------------------
+pfet_05v0 (8->2)                           |pfet_05v0 (2)                              
+nfet_05v0 (3->2)                           |nfet_05v0 (2)                              
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 6                          |Number of nets: 6                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: cmos_neg_switch                 |Circuit 2: cmos_neg_switch                 
+-------------------------------------------|-------------------------------------------
+in                                         |in                                         
+out                                        |out                                        
+GND                                        |GND                                        
+Vin                                        |Vin                                        
+Vdd                                        |Vdd                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cmos_neg_switch and cmos_neg_switch are equivalent.
+
+Circuit 1 cell cap_nmos_06v0 and Circuit 2 cell cap_nmos_06v0 are black boxes.
+Warning: Equate pins:  cell cap_nmos_06v0 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell cap_nmos_06v0 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: cap_nmos_06v0                   |Circuit 2: cap_nmos_06v0                   
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cap_nmos_06v0 and cap_nmos_06v0 are equivalent.
+
+Circuit 1 cell cap_mim_2f0_m4m5_noshield and Circuit 2 cell cap_mim_2f0fF are black boxes.
+Warning: Equate pins:  cell cap_mim_2f0_m4m5_noshield is a placeholder, treated as a black box.
+Warning: Equate pins:  cell cap_mim_2f0fF is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: cap_mim_2f0_m4m5_noshield       |Circuit 2: cap_mim_2f0fF                   
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cap_mim_2f0_m4m5_noshield and cap_mim_2f0fF are equivalent.
+
+Subcircuit summary:
+Circuit 1: cmos_cross_switch               |Circuit 2: cmos_cross_switch               
+-------------------------------------------|-------------------------------------------
+cmos_switch (2)                            |cmos_switch (2)                            
+cmos_neg_switch (2)                        |cmos_neg_switch (2)                        
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 7                          |Number of nets: 7                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: cmos_cross_switch               |Circuit 2: cmos_cross_switch               
+-------------------------------------------|-------------------------------------------
+Vin_B                                      |Vin_B                                      
+Vin_A                                      |Vin_A                                      
+Vin_D                                      |Vin_D                                      
+Vin_C                                      |Vin_C                                      
+Vdd                                        |Vdd                                        
+Vin                                        |Vin                                        
+GND                                        |GND                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cmos_cross_switch and cmos_cross_switch are equivalent.
+
+Class MG_ESD_protection (0):  Merged 8 parallel devices.
+Class MG_ESD_protection (1):  Merged 8 parallel devices.
+Subcircuit summary:
+Circuit 1: MG_ESD_protection               |Circuit 2: MG_ESD_protection               
+-------------------------------------------|-------------------------------------------
+diode_pd2nw_06v0 (6->2)                    |diode_pd2nw_06v0 (6->2)                    
+diode_nd2ps_06v0 (6->2)                    |diode_nd2ps_06v0 (6->2)                    
+ppolyf_u_1k_6p0 (1)                        |ppolyf_u_1k_6p0 (1)                        
+Number of devices: 5                       |Number of devices: 5                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: MG_ESD_protection               |Circuit 2: MG_ESD_protection               
+-------------------------------------------|-------------------------------------------
+Vdd                                        |Vdd                                        
+external_input_pin                         |external_input_pin                         
+pin_facing_input                           |pin_facing_input                           
+GND                                        |GND                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes MG_ESD_protection and MG_ESD_protection are equivalent.
+
+Class MG_power_clamp_ESD (0):  Merged 38 parallel devices.
+Class MG_power_clamp_ESD (0):  Merged 7 series devices.
+Class MG_power_clamp_ESD (1):  Merged 25 parallel devices.
+Class MG_power_clamp_ESD (1):  Merged 7 series devices.
+Subcircuit summary:
+Circuit 1: MG_power_clamp_ESD              |Circuit 2: MG_power_clamp_ESD              
+-------------------------------------------|-------------------------------------------
+nfet_05v0 (30->2)                          |nfet_05v0 (27->2)                          
+pfet_05v0 (10->1)                          |pfet_05v0 (1)                              
+cap_nmos_06v0 (2->1)                       |cap_nmos_06v0 (1)                          
+ppolyf_u_1k_6p0 (8->1)                     |ppolyf_u_1k_6p0 (8->1)                     
+Number of devices: 5                       |Number of devices: 5                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: MG_power_clamp_ESD              |Circuit 2: MG_power_clamp_ESD              
+-------------------------------------------|-------------------------------------------
+Vdd                                        |Vdd                                        
+GND                                        |GND                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes MG_power_clamp_ESD and MG_power_clamp_ESD are equivalent.
+
+Class RN_buffer (0):  Merged 32 parallel devices.
+Class RN_buffer (0):  Merged 16 series devices.
+Class RN_buffer (1):  Merged 8 parallel devices.
+Class RN_buffer (1):  Merged 16 series devices.
+Subcircuit summary:
+Circuit 1: RN_buffer                       |Circuit 2: RN_buffer                       
+-------------------------------------------|-------------------------------------------
+ppolyf_u_1k_6p0 (26->6)                    |ppolyf_u_1k_6p0 (26->6)                    
+pfet_05v0 (32->4)                          |pfet_05v0 (8->4)                           
+cap_nmos_06v0_b (2)                        |cap_nmos_06v0_b (2)                        
+Number of devices: 12                      |Number of devices: 12                      
+Number of nets: 7                          |Number of nets: 7                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Resolving symmetries by net name.
+Netlists match with 1 symmetry.
+
+Subcircuit pins:
+Circuit 1: RN_buffer                       |Circuit 2: RN_buffer                       
+-------------------------------------------|-------------------------------------------
+Vdd                                        |Vdd                                        
+Vout                                       |Vout                                       
+GND                                        |GND                                        
+Vin                                        |Vin                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes RN_buffer and RN_buffer are equivalent.
+Flattening unmatched subcell RN_Gm2_Layout in circuit MRTMOS_chip_final (0)(1 instance)
+Flattening unmatched subcell cap_mim_2p0fF_BE8D2G in circuit MRTMOS_chip_final (0)(3 instances)
+Flattening unmatched subcell RN_GM3_Layout in circuit MRTMOS_chip_final (0)(1 instance)
+Flattening unmatched subcell RN_Gm3_nfet_05v0_4EKCKL in circuit MRTMOS_chip_final (0)(2 instances)
+Flattening unmatched subcell RN_Gm3_nfet_05v0_SF24D3 in circuit MRTMOS_chip_final (0)(8 instances)
+Flattening unmatched subcell RN_Gm3_resistive_divider_1v25 in circuit MRTMOS_chip_final (0)(1 instance)
+Flattening unmatched subcell RN_Gm3_resistor_10k in circuit MRTMOS_chip_final (0)(19 instances)
+Flattening unmatched subcell RN_Gm3_ppolyf_u_1k_6p0_45EQGM in circuit MRTMOS_chip_final (0)(20 instances)
+Flattening unmatched subcell RN_Gm3_pfet_05v0_B5NW4X in circuit MRTMOS_chip_final (0)(4 instances)
+Flattening unmatched subcell RN_Gm3_nmoscap_6p0_3UAEB3 in circuit MRTMOS_chip_final (0)(2 instances)
+Flattening unmatched subcell RN_Gm3_nfet_05v0_MN8BMK in circuit MRTMOS_chip_final (0)(2 instances)
+Flattening unmatched subcell RN_Gm3_resistive_divider_3v0 in circuit MRTMOS_chip_final (0)(2 instances)
+Flattening unmatched subcell RN_Gm3_resistor_100k in circuit MRTMOS_chip_final (0)(84 instances)
+Flattening unmatched subcell RN_Gm3_ppolyf_u_1k_6p0_XM9FDM in circuit MRTMOS_chip_final (0)(84 instances)
+Flattening unmatched subcell RN_Gm3_pfet_05v0_RM65KH in circuit MRTMOS_chip_final (0)(2 instances)
+Flattening unmatched subcell TG_Gm_ff_Layout in circuit MRTMOS_chip_final (0)(1 instance)
+Flattening unmatched subcell TG_gm_ff_nfet_05v0_4EKCKL in circuit MRTMOS_chip_final (0)(4 instances)
+Flattening unmatched subcell TG_gm_ff_nfet_05v0_SF24D3 in circuit MRTMOS_chip_final (0)(8 instances)
+Flattening unmatched subcell TG_gm_ff_nfet_05v0_37MYH2 in circuit MRTMOS_chip_final (0)(3 instances)
+Flattening unmatched subcell TG_gm_ff_pfet_05v0_B5NW4X in circuit MRTMOS_chip_final (0)(4 instances)
+Flattening unmatched subcell TG_gm_ff_nmoscap_6p0_3UAEB3 in circuit MRTMOS_chip_final (0)(8 instances)
+Flattening unmatched subcell TG_gm_ff_pfet_05v0_63BLP2 in circuit MRTMOS_chip_final (0)(2 instances)
+Flattening unmatched subcell MG_decoder_Layout in circuit MRTMOS_chip_final (0)(1 instance)
+Flattening unmatched subcell MG_6T_OTA_Layout in circuit MRTMOS_chip_final (0)(1 instance)
+Flattening unmatched subcell MG_6T_OTA in circuit MRTMOS_chip_final (1)(1 instance)
+Flattening unmatched subcell RN_gm2_ota in circuit MRTMOS_chip_final (1)(1 instance)
+Flattening unmatched subcell RN_gm3_ota in circuit MRTMOS_chip_final (1)(1 instance)
+Flattening unmatched subcell TG_gm_ff in circuit MRTMOS_chip_final (1)(1 instance)
+Flattening unmatched subcell MG_decoder in circuit MRTMOS_chip_final (1)(1 instance)
+Flattening unmatched subcell MG_not_gate in circuit MRTMOS_chip_final (1)(4 instances)
+Flattening unmatched subcell MG_or_gate in circuit MRTMOS_chip_final (1)(4 instances)
+Flattening unmatched subcell MG_and_gate in circuit MRTMOS_chip_final (1)(13 instances)
+
+Class MRTMOS_chip_final (0):  Merged 399 parallel devices.
+Class MRTMOS_chip_final (0):  Merged 182 series devices.
+Class MRTMOS_chip_final (1):  Merged 30 parallel devices.
+Class MRTMOS_chip_final (1):  Merged 54 series devices.
+Subcircuit summary:
+Circuit 1: MRTMOS_chip_final               |Circuit 2: MRTMOS_chip_final               
+-------------------------------------------|-------------------------------------------
+cmos_cross_switch (3)                      |cmos_cross_switch (3)                      
+MG_ESD_protection (20)                     |MG_ESD_protection (20)                     
+cmos_switch (7)                            |cmos_switch (7)                            
+ppolyf_u_1k_6p0 (214->17)                  |ppolyf_u_1k_6p0 (86->17)                   
+nfet_05v0 (250->70)                        |nfet_05v0 (97->70)                         
+cap_nmos_06v0_b (15->7)                    |cap_nmos_06v0_b (15->7)                    
+pfet_05v0 (254->64)                        |pfet_05v0 (73->64)                         
+MG_power_clamp_ESD (3)                     |MG_power_clamp_ESD (3)                     
+cmos_neg_switch (3)                        |cmos_neg_switch (3)                        
+cap_mim_2f0_m4m5_noshield (9->3)           |cap_mim_2f0fF (9->3)                       
+RN_buffer (1)                              |RN_buffer (1)                              
+Number of devices: 198                     |Number of devices: 198                     
+Number of nets: 123                        |Number of nets: 123                        
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Resolving symmetries by net name.
+Netlists match with 1 symmetry.
+
+Subcircuit pins:
+Circuit 1: MRTMOS_chip_final               |Circuit 2: MRTMOS_chip_final               
+-------------------------------------------|-------------------------------------------
+pin19                                      |pin19                                      
+pin18                                      |pin18                                      
+pin21                                      |pin21                                      
+pin3                                       |pin3                                       
+pin16                                      |pin16                                      
+pin4                                       |pin4                                       
+pin17                                      |pin17                                      
+pin5                                       |pin5                                       
+pin7                                       |pin7                                       
+pin1                                       |pin1                                       
+pin2                                       |pin2                                       
+pin8                                       |pin8                                       
+pin9                                       |pin9                                       
+pin10                                      |pin10                                      
+pin11                                      |pin11                                      
+pin6                                       |pin6                                       
+pin22                                      |pin22                                      
+pin12                                      |pin12                                      
+pin20                                      |pin20                                      
+pin13                                      |pin13                                      
+pin15                                      |pin15                                      
+pin14                                      |pin14                                      
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes MRTMOS_chip_final and MRTMOS_chip_final are equivalent.
+
+Final result: Circuits match uniquely.
+.

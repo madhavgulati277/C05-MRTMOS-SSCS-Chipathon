@@ -1,0 +1,27 @@
+The top cell, both reference netlists, Magic technology and startup files
+and the KLayout DRC and LVS entry scripts came from the uploads.
+
+The uploaded top cell matched the repository version byte for byte.
+The 37 original referenced cells came from this revision. Their reference
+timestamps agreed with the submitted hierarchy.
+https://github.com/madhavgulati277/C05-MRTMOS-SSCS-Chipathon/tree/c721b1b03610078cee17328dde2559542a95457b
+
+The main directory contains the modified design. See README.md for the
+edits, verified/cell_changes.csv for individual cell hashes and LICENSE
+and NOTICE for the project attribution. Three new companion cells carry
+the physical HRES and slot polygons in C05_ProcessMasks.gds.
+
+The uploaded KLayout entry scripts referenced missing rule_decks folders.
+Both upstream revisions below have entry scripts byte-identical to the
+uploads. These revisions supplied the included modules. Any unsubmitted
+local changes to those modules could not be checked. The PDK folder is
+the subset used for this project.
+
+KLayout DRC dependencies
+https://github.com/wafer-space/gf180mcu/tree/ac7d8696de96a4d708e768b607ae37f02207a354/gf180mcuD/libs.tech/klayout/tech/drc
+
+KLayout LVS dependencies
+https://github.com/fossi-foundation/globalfoundries-pdk-libs-gf180mcu_fd_pv/tree/b4c62662071b9da6bf46bbbf5583fae54af3785b/klayout/lvs
+
+Magic Tcl helper and Netgen setup
+https://github.com/RTimothyEdwards/open_pdks/tree/7b70722e33c03fcb5dabcf4d479fb0822d9251c9/gf180mcu

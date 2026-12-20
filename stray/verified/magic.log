@@ -1,0 +1,164 @@
+
+Magic 8.3 revision 636 - Compiled on Sat Dec 19 18:54:08 IST 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=16384]
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology gf180mcuD ...
+10 Magic internal units = 1 Lambda
+Input style import: scaleFactor=10, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    obsactive mvobsactive filldiff fillpoly m1hole obsm1 fillm1 obsv1 m2hole obsm2 fillm2 obsv2 m3hole obsm3 fillm3 m4hole obsm4 fillm4 m5hole obsm5 fillm5 glass fillblock lvstext obscomment 
+Scaled tech values by 10 / 1 to match internal grid scaling
+Loading gf180mcuD Device Generator Menu ...
+Using technology "gf180mcuD", version 1.0.575-2-g7b70722
+Version 8.3 revision 636.  Compiled on Sat Dec 19 18:54:08 IST 2026.
+VERSION 
+PDK gf180mcuD 1.0.575-2-g7b70722 {Global Foundries 180mcu: open PDK rules and DRC}
+Cell MRTMOS_chip_final read from current working directory
+Cell C05_ClampHres read from current working directory
+Cell C05_SupplySlots read from current working directory
+Cell MG_power_clamp_ESD read from current working directory
+Cell C05_BufferSlot read from current working directory
+Cell RN_buffer read from current working directory
+Cell MG_ESD_protection read from current working directory
+Cell cap_mim_2p0fF_BE8D2G read from current working directory
+Scaled magic input cell cap_mim_2p0fF_BE8D2G geometry by factor of 10
+Cell cmos_switch read from current working directory
+Cell MG_switch_pfet_05v0_2VHNWJ read from current working directory
+Cell MG_switch_pfet_05v0_M2W5S5 read from current working directory
+Cell MG_switch_nfet_05v0_ZZNR9W read from current working directory
+Cell MG_switch_nfet_05v0_ZE6K9W read from current working directory
+Cell MG_switch_nfet_05v0_L8FQZ4 read from current working directory
+Scaled magic input cell MG_switch_nfet_05v0_L8FQZ4 geometry by factor of 10
+Cell MG_decoder_Layout read from current working directory
+Cell TG_Gm_ff_Layout read from current working directory
+Cell TG_gm_ff_ppolyf_u_1k_V44B55 read from current working directory
+Scaled magic input cell TG_gm_ff_ppolyf_u_1k_V44B55 geometry by factor of 10
+Cell TG_gm_ff_ppolyf_u_1k_6p0_MVF2LK read from current working directory
+Scaled magic input cell TG_gm_ff_ppolyf_u_1k_6p0_MVF2LK geometry by factor of 10
+Cell TG_gm_ff_pfet_05v0_B5NW4X read from current working directory
+Cell TG_gm_ff_pfet_05v0_63BLP2 read from current working directory
+Cell TG_gm_ff_nfet_05v0_4EKCKL read from current working directory
+Cell TG_gm_ff_nmoscap_6p0_3UAEB3 read from current working directory
+Cell TG_gm_ff_nfet_05v0_SF24D3 read from current working directory
+Cell TG_gm_ff_nfet_05v0_37MYH2 read from current working directory
+Cell cmos_neg_switch read from current working directory
+Cell RN_Gm2_Layout read from current working directory
+Cell cmos_cross_switch read from current working directory
+Cell RN_GM3_Layout read from current working directory
+Cell RN_Gm3_resistive_divider_3v0 read from current working directory
+Cell RN_Gm3_resistor_100k read from current working directory
+Cell RN_Gm3_ppolyf_u_1k_6p0_XM9FDM read from current working directory
+Cell RN_Gm3_resistive_divider_1v25 read from current working directory
+Cell RN_Gm3_resistor_10k read from current working directory
+Scaled magic input cell RN_Gm3_resistor_10k geometry by factor of 2
+Cell RN_Gm3_ppolyf_u_1k_6p0_45EQGM read from current working directory
+Cell RN_Gm3_pfet_05v0_B5NW4X read from current working directory
+Cell RN_Gm3_pfet_05v0_RM65KH read from current working directory
+Cell RN_Gm3_nmoscap_6p0_3UAEB3 read from current working directory
+Cell RN_Gm3_nfet_05v0_4EKCKL read from current working directory
+Cell RN_Gm3_nfet_05v0_SF24D3 read from current working directory
+Cell RN_Gm3_nfet_05v0_MN8BMK read from current working directory
+Cell MG_6T_OTA_Layout read from current working directory
+TOP (UNNAMED) MRTMOS_chip_final
+ALL CELLS (UNNAMED) C05_BufferSlot C05_ClampHres C05_SupplySlots cap_mim_2p0fF_BE8D2G cmos_cross_switch cmos_neg_switch cmos_switch MG_6T_OTA_Layout MG_decoder_Layout MG_ESD_protection MG_power_clamp_ESD MG_switch_nfet_05v0_L8FQZ4 MG_switch_nfet_05v0_ZE6K9W MG_switch_nfet_05v0_ZZNR9W MG_switch_pfet_05v0_2VHNWJ MG_switch_pfet_05v0_M2W5S5 MRTMOS_chip_final RN_buffer RN_Gm2_Layout RN_GM3_Layout RN_Gm3_nfet_05v0_4EKCKL RN_Gm3_nfet_05v0_MN8BMK RN_Gm3_nfet_05v0_SF24D3 RN_Gm3_nmoscap_6p0_3UAEB3 RN_Gm3_pfet_05v0_B5NW4X RN_Gm3_pfet_05v0_RM65KH RN_Gm3_ppolyf_u_1k_6p0_45EQGM RN_Gm3_ppolyf_u_1k_6p0_XM9FDM RN_Gm3_resistive_divider_1v25 RN_Gm3_resistive_divider_3v0 RN_Gm3_resistor_10k RN_Gm3_resistor_100k TG_Gm_ff_Layout TG_gm_ff_nfet_05v0_4EKCKL TG_gm_ff_nfet_05v0_37MYH2 TG_gm_ff_nfet_05v0_SF24D3 TG_gm_ff_nmoscap_6p0_3UAEB3 TG_gm_ff_pfet_05v0_63BLP2 TG_gm_ff_pfet_05v0_B5NW4X TG_gm_ff_ppolyf_u_1k_6p0_MVF2LK TG_gm_ff_ppolyf_u_1k_V44B55
+DRC style is now "drc(full)"
+Loading DRC CIF style.
+Total DRC errors found: 0
+No errors found.
+There are no errors in MRTMOS_chip_final.
+No errors found.
+
+Recursive DRC 0
+Box 0 1000 221600 222000
+Extracting C05_ClampHres into C05_ClampHres.ext:
+Extracting C05_SupplySlots into C05_SupplySlots.ext:
+Extracting MG_power_clamp_ESD into MG_power_clamp_ESD.ext:
+Extracting C05_BufferSlot into C05_BufferSlot.ext:
+Extracting RN_buffer into RN_buffer.ext:
+freeMagic called with NULL argument.
+RN_buffer: 12 warnings
+Extracting MG_ESD_protection into MG_ESD_protection.ext:
+Extracting cap_mim_2p0fF_BE8D2G into cap_mim_2p0fF_BE8D2G.ext:
+Extracting MG_switch_pfet_05v0_2VHNWJ into MG_switch_pfet_05v0_2VHNWJ.ext:
+Extracting MG_switch_pfet_05v0_M2W5S5 into MG_switch_pfet_05v0_M2W5S5.ext:
+Extracting MG_switch_nfet_05v0_ZZNR9W into MG_switch_nfet_05v0_ZZNR9W.ext:
+Extracting MG_switch_nfet_05v0_ZE6K9W into MG_switch_nfet_05v0_ZE6K9W.ext:
+Extracting cmos_switch into cmos_switch.ext:
+Extracting MG_decoder_Layout into MG_decoder_Layout.ext:
+Extracting TG_gm_ff_nmoscap_6p0_3UAEB3 into TG_gm_ff_nmoscap_6p0_3UAEB3.ext:
+Extracting TG_gm_ff_nfet_05v0_4EKCKL into TG_gm_ff_nfet_05v0_4EKCKL.ext:
+Extracting TG_gm_ff_nfet_05v0_37MYH2 into TG_gm_ff_nfet_05v0_37MYH2.ext:
+Extracting TG_gm_ff_nfet_05v0_SF24D3 into TG_gm_ff_nfet_05v0_SF24D3.ext:
+Extracting TG_gm_ff_pfet_05v0_63BLP2 into TG_gm_ff_pfet_05v0_63BLP2.ext:
+Extracting TG_gm_ff_pfet_05v0_B5NW4X into TG_gm_ff_pfet_05v0_B5NW4X.ext:
+Extracting TG_Gm_ff_Layout into TG_Gm_ff_Layout.ext:
+Extracting cmos_neg_switch into cmos_neg_switch.ext:
+Extracting RN_Gm2_Layout into RN_Gm2_Layout.ext:
+RN_Gm2_Layout: 6 warnings
+Extracting cmos_cross_switch into cmos_cross_switch.ext:
+Extracting RN_Gm3_ppolyf_u_1k_6p0_45EQGM into RN_Gm3_ppolyf_u_1k_6p0_45EQGM.ext:
+Extracting RN_Gm3_resistor_10k into RN_Gm3_resistor_10k.ext:
+Extracting RN_Gm3_resistive_divider_1v25 into RN_Gm3_resistive_divider_1v25.ext:
+Extracting RN_Gm3_ppolyf_u_1k_6p0_XM9FDM into RN_Gm3_ppolyf_u_1k_6p0_XM9FDM.ext:
+Extracting RN_Gm3_resistor_100k into RN_Gm3_resistor_100k.ext:
+Extracting RN_Gm3_resistive_divider_3v0 into RN_Gm3_resistive_divider_3v0.ext:
+Extracting RN_Gm3_nmoscap_6p0_3UAEB3 into RN_Gm3_nmoscap_6p0_3UAEB3.ext:
+Extracting RN_Gm3_nfet_05v0_MN8BMK into RN_Gm3_nfet_05v0_MN8BMK.ext:
+Extracting RN_Gm3_pfet_05v0_RM65KH into RN_Gm3_pfet_05v0_RM65KH.ext:
+Extracting RN_Gm3_pfet_05v0_B5NW4X into RN_Gm3_pfet_05v0_B5NW4X.ext:
+Extracting RN_Gm3_nfet_05v0_4EKCKL into RN_Gm3_nfet_05v0_4EKCKL.ext:
+Extracting RN_Gm3_nfet_05v0_SF24D3 into RN_Gm3_nfet_05v0_SF24D3.ext:
+Extracting RN_GM3_Layout into RN_GM3_Layout.ext:
+Extracting MG_6T_OTA_Layout into MG_6T_OTA_Layout.ext:
+MG_6T_OTA_Layout: 7 warnings
+Extracting MRTMOS_chip_final into MRTMOS_chip_final.ext:
+Total of 25 warnings.
+exttospice finished.
+   Copying output for cell C05_ClampHres from C05_ProcessMasks.gds
+   Copying output for cell C05_SupplySlots from C05_ProcessMasks.gds
+   Generating output for cell MG_power_clamp_ESD
+   Copying output for cell C05_BufferSlot from C05_ProcessMasks.gds
+   Generating output for cell RN_buffer
+   Generating output for cell MG_ESD_protection
+   Generating output for cell cap_mim_2p0fF_BE8D2G
+   Generating output for cell MG_switch_nfet_05v0_L8FQZ4
+   Generating output for cell MG_switch_pfet_05v0_2VHNWJ
+   Generating output for cell MG_switch_pfet_05v0_M2W5S5
+   Generating output for cell MG_switch_nfet_05v0_ZZNR9W
+   Generating output for cell MG_switch_nfet_05v0_ZE6K9W
+   Generating output for cell cmos_switch
+   Generating output for cell MG_decoder_Layout
+   Generating output for cell TG_gm_ff_nmoscap_6p0_3UAEB3
+   Generating output for cell TG_gm_ff_ppolyf_u_1k_V44B55
+   Generating output for cell TG_gm_ff_ppolyf_u_1k_6p0_MVF2LK
+   Generating output for cell TG_gm_ff_nfet_05v0_4EKCKL
+   Generating output for cell TG_gm_ff_nfet_05v0_37MYH2
+   Generating output for cell TG_gm_ff_nfet_05v0_SF24D3
+   Generating output for cell TG_gm_ff_pfet_05v0_63BLP2
+   Generating output for cell TG_gm_ff_pfet_05v0_B5NW4X
+   Generating output for cell TG_Gm_ff_Layout
+   Generating output for cell cmos_neg_switch
+   Generating output for cell RN_Gm2_Layout
+   Generating output for cell cmos_cross_switch
+   Generating output for cell RN_Gm3_ppolyf_u_1k_6p0_45EQGM
+   Generating output for cell RN_Gm3_resistor_10k
+   Generating output for cell RN_Gm3_resistive_divider_1v25
+   Generating output for cell RN_Gm3_ppolyf_u_1k_6p0_XM9FDM
+   Generating output for cell RN_Gm3_resistor_100k
+   Generating output for cell RN_Gm3_resistive_divider_3v0
+   Generating output for cell RN_Gm3_nmoscap_6p0_3UAEB3
+   Generating output for cell RN_Gm3_nfet_05v0_MN8BMK
+   Generating output for cell RN_Gm3_pfet_05v0_RM65KH
+   Generating output for cell RN_Gm3_pfet_05v0_B5NW4X
+   Generating output for cell RN_Gm3_nfet_05v0_4EKCKL
+   Generating output for cell RN_Gm3_nfet_05v0_SF24D3
+   Generating output for cell RN_GM3_Layout
+   Generating output for cell MG_6T_OTA_Layout
+   Generating output for cell MRTMOS_chip_final

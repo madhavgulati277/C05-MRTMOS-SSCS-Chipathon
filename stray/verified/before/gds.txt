@@ -1,0 +1,28 @@
+box 25550 136471 25578 136791
+feedback add "CIF error in cell cmos_switch, layer NPLUS: parent and child disagree on CIF" pale
+box 25633 137718 25699 137746
+feedback add "CIF error in cell cmos_switch, layer NPLUS: parent and child disagree on CIF" pale
+box 25633 138224 25699 138252
+feedback add "CIF error in cell cmos_switch, layer NPLUS: parent and child disagree on CIF" pale
+box 25699 137718 25727 138252
+feedback add "CIF error in cell cmos_switch, layer NPLUS: parent and child disagree on CIF" pale
+box 25946 141378 26266 141406
+feedback add "CIF error in cell cmos_neg_switch, layer NPLUS: parent and child disagree on CIF" pale
+box 27193 141257 27221 141323
+feedback add "CIF error in cell cmos_neg_switch, layer NPLUS: parent and child disagree on CIF" pale
+box 27699 141257 27727 141323
+feedback add "CIF error in cell cmos_neg_switch, layer NPLUS: parent and child disagree on CIF" pale
+box 27193 141229 27727 141257
+feedback add "CIF error in cell cmos_neg_switch, layer NPLUS: parent and child disagree on CIF" pale
+box 67458 104410 67486 104514
+feedback add "CIF error in cell TG_Gm_ff_Layout, layer NPLUS: parent and child disagree on CIF" pale
+box 68654 104410 68682 104514
+feedback add "CIF error in cell TG_Gm_ff_Layout, layer NPLUS: parent and child disagree on CIF" pale
+box 67458 104514 68682 104542
+feedback add "CIF error in cell TG_Gm_ff_Layout, layer NPLUS: parent and child disagree on CIF" pale
+box 68526 170044 68630 170072
+feedback add "CIF error in cell RN_GM3_Layout, layer NPLUS: parent and child disagree on CIF" pale
+box 68526 171240 68630 171268
+feedback add "CIF error in cell RN_GM3_Layout, layer NPLUS: parent and child disagree on CIF" pale
+box 68630 170044 68658 171268
+feedback add "CIF error in cell RN_GM3_Layout, layer NPLUS: parent and child disagree on CIF" pale

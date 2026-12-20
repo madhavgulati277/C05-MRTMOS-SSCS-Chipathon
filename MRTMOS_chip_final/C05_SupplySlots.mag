@@ -1,0 +1,12 @@
+magic
+tech gf180mcuD
+timestamp 1797693784
+<< comment >>
+rect 120 520 2000 560
+rect 0 0 1880 40
+<< properties >>
+string FIXED_BBOX 0 0 2000 560
+string GDS_END 242
+string GDS_FILE C05_ProcessMasks.gds
+string GDS_START 110
+<< end >>

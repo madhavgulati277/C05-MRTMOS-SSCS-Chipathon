@@ -1,0 +1,70 @@
+box 26489 43170 26491 43172
+feedback add "Label \"Vdd\" attached to more than one unconnected node: a_47908_3366#" pale
+box 119159 43040 119161 43042
+feedback add "Label \"Vdd\" attached to more than one unconnected node: a_n44024_3516#" pale
+box 76159 46640 76161 46642
+feedback add "Label \"Vdd\" attached to more than one unconnected node: w_n1424_n1268#" pale
+box 78332 55385 118332 55785
+feedback add "device missing 1 terminal;
+ connecting remainder to node GND" pale
+box 74892 49307 75292 49447
+feedback add "device missing 1 terminal;
+ connecting remainder to node Vdd" pale
+box 70216 48343 70416 48943
+feedback add "device missing 1 terminal;
+ connecting remainder to node Vout" pale
+box 70236 46813 70436 47413
+feedback add "device missing 1 terminal;
+ connecting remainder to node Vout" pale
+box 78322 46785 118322 47185
+feedback add "device missing 1 terminal;
+ connecting remainder to node GND" pale
+box 74882 46307 75282 46447
+feedback add "device missing 1 terminal;
+ connecting remainder to node Vdd" pale
+box 78322 45745 118322 46145
+feedback add "device missing 1 terminal;
+ connecting remainder to node GND" pale
+box 26512 41685 66512 42085
+feedback add "device missing 1 terminal;
+ connecting remainder to node GND" pale
+box 78332 41605 118332 42005
+feedback add "device missing 1 terminal;
+ connecting remainder to node GND" pale
+box 173554 73099 173556 73101
+feedback add "Label \"Vdd\" attached to more than one unconnected node: a_7812_n20951#" pale
+box 161817 110669 161819 110671
+feedback add "Label \"Vdd\" attached to more than one unconnected node: w_n104_3566#" pale
+box 177023 77409 217023 77809
+feedback add "device missing 1 terminal;
+ connecting remainder to node GND" pale
+box 120403 77339 160403 77739
+feedback add "device missing 1 terminal;
+ connecting remainder to node GND" pale
+box 177023 119761 217023 120161
+feedback add "device missing 1 terminal;
+ connecting remainder to node GND" pale
+box 120403 119691 160403 120091
+feedback add "device missing 1 terminal;
+ connecting remainder to node GND" pale
+box 194524 179980 194924 180230
+feedback add "device missing 1 terminal;
+ connecting remainder to node GND" pale
+box 194494 182930 194894 183180
+feedback add "device missing 1 terminal;
+ connecting remainder to node GND" pale
+box 179996 195806 195996 196206
+feedback add "device missing 1 terminal;
+ connecting remainder to node GND" pale
+box 199134 174830 199534 175080
+feedback add "device missing 1 terminal;
+ connecting remainder to node GND" pale
+box 199264 178330 199664 178580
+feedback add "device missing 1 terminal;
+ connecting remainder to node GND" pale
+box 199324 183690 199724 183940
+feedback add "device missing 1 terminal;
+ connecting remainder to node GND" pale
+box 199274 187760 199674 188010
+feedback add "device missing 1 terminal;
+ connecting remainder to node GND" pale

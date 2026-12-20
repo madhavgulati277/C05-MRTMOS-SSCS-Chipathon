@@ -1,0 +1,974 @@
+* NGSPICE file created from MRTMOS_chip_final.ext - technology: gf180mcuD
+
+.subckt MG_switch_pfet_05v0_2VHNWJ a_192_n110# a_n280_n110# a_n52_n110# w_n406_n308#
++ a_n192_n282#
+X0 a_192_n110# a_n192_n282# a_n52_n110# w_n406_n308# pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X1 a_n52_n110# a_n192_n282# a_n280_n110# w_n406_n308# pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+.ends
+
+.subckt MG_switch_nfet_05v0_ZZNR9W a_70_n100# a_n158_n100# a_n70_n192# VSUBS
+X0 a_70_n100# a_n70_n192# a_n158_n100# VSUBS nfet_05v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=0.7u
+.ends
+
+.subckt MG_switch_nfet_05v0_ZE6K9W a_192_n100# a_n280_n100# a_n52_n100# a_52_n192#
++ a_n192_n192# VSUBS
+X0 a_192_n100# a_52_n192# a_n52_n100# VSUBS nfet_05v0 ad=0.44p pd=2.88u as=0.26p ps=1.52u w=1u l=0.7u
+X1 a_n52_n100# a_n192_n192# a_n280_n100# VSUBS nfet_05v0 ad=0.26p pd=1.52u as=0.44p ps=2.88u w=1u l=0.7u
+.ends
+
+.subckt MG_switch_pfet_05v0_M2W5S5 a_436_n100# a_192_n100# a_n768_n100# a_n680_n192#
++ a_n296_n100# a_n52_n100# a_296_n192# a_680_n100# a_52_n192# w_n1061_n278# a_n540_n100#
++ a_n436_n192# a_n192_n192# a_540_n192#
+X0 a_436_n100# a_296_n192# a_192_n100# w_n1061_n278# pfet_05v0 ad=0.26p pd=1.52u as=0.26p ps=1.52u w=1u l=0.7u
+X1 a_192_n100# a_52_n192# a_n52_n100# w_n1061_n278# pfet_05v0 ad=0.26p pd=1.52u as=0.26p ps=1.52u w=1u l=0.7u
+X2 a_680_n100# a_540_n192# a_436_n100# w_n1061_n278# pfet_05v0 ad=0.44p pd=2.88u as=0.26p ps=1.52u w=1u l=0.7u
+X3 a_n52_n100# a_n192_n192# a_n296_n100# w_n1061_n278# pfet_05v0 ad=0.26p pd=1.52u as=0.26p ps=1.52u w=1u l=0.7u
+X4 a_n296_n100# a_n436_n192# a_n540_n100# w_n1061_n278# pfet_05v0 ad=0.26p pd=1.52u as=0.26p ps=1.52u w=1u l=0.7u
+X5 a_n540_n100# a_n680_n192# a_n768_n100# w_n1061_n278# pfet_05v0 ad=0.26p pd=1.52u as=0.44p ps=2.88u w=1u l=0.7u
+.ends
+
+.subckt cmos_switch Vdd GND Vin out in
+XXM1 Vdd Vdd a_n590_179# Vdd Vin MG_switch_pfet_05v0_2VHNWJ
+Xnfet_05v0_ZZNR9W_0 GND a_n590_179# Vin GND MG_switch_nfet_05v0_ZZNR9W
+Xnfet_05v0_ZE6K9W_0 out out in Vin Vin GND MG_switch_nfet_05v0_ZE6K9W
+Xpfet_05v0_M2W5S5_0 out in in a_n590_179# in out a_n590_179# in a_n590_179# Vdd out
++ a_n590_179# a_n590_179# a_n590_179# MG_switch_pfet_05v0_M2W5S5
+.ends
+
+.subckt cmos_neg_switch Vdd GND Vin in out
+XXM1 Vdd Vdd m1_n2205_529# Vdd Vin MG_switch_pfet_05v0_2VHNWJ
+Xnfet_05v0_ZZNR9W_0 GND m1_n2205_529# Vin GND MG_switch_nfet_05v0_ZZNR9W
+Xnfet_05v0_ZE6K9W_0 out out in m1_n2205_529# m1_n2205_529# GND MG_switch_nfet_05v0_ZE6K9W
+Xpfet_05v0_M2W5S5_0 out in in Vin in out Vin in Vin Vdd out Vin Vin Vin MG_switch_pfet_05v0_M2W5S5
+.ends
+
+.subckt cmos_cross_switch Vin Vdd Vin_B Vin_D Vin_A GND Vin_C
+Xcmos_switch_0 Vdd GND Vin Vin_C Vin_A cmos_switch
+Xcmos_switch_1 Vdd GND Vin Vin_D Vin_B cmos_switch
+Xcmos_neg_switch_0 Vdd GND Vin Vin_A Vin_D cmos_neg_switch
+Xcmos_neg_switch_1 Vdd GND Vin Vin_B Vin_C cmos_neg_switch
+.ends
+
+.subckt MG_ESD_protection Vdd GND pin_facing_input external_input_pin
+D0 external_input_pin Vdd diode_pd2nw_06v0 pj=51.8u area=22.5p
+D1 pin_facing_input Vdd diode_pd2nw_06v0 pj=31.8u area=13.5p
+D2 GND pin_facing_input diode_nd2ps_06v0 pj=31.8u area=13.5p
+D3 GND external_input_pin diode_nd2ps_06v0 pj=51.8u area=22.5p
+D4 external_input_pin Vdd diode_pd2nw_06v0 pj=51.8u area=22.5p
+D5 GND external_input_pin diode_nd2ps_06v0 pj=51.8u area=22.5p
+D6 GND external_input_pin diode_nd2ps_06v0 pj=51.8u area=22.5p
+X0 external_input_pin pin_facing_input GND ppolyf_u_1k_6p0 r_width=5u r_length=10u
+D7 GND external_input_pin diode_nd2ps_06v0 pj=51.8u area=22.5p
+D8 external_input_pin Vdd diode_pd2nw_06v0 pj=51.8u area=22.5p
+D9 external_input_pin Vdd diode_pd2nw_06v0 pj=51.8u area=22.5p
+D10 GND external_input_pin diode_nd2ps_06v0 pj=51.8u area=22.5p
+D11 external_input_pin Vdd diode_pd2nw_06v0 pj=51.8u area=22.5p
+.ends
+
+.subckt RN_Gm2_Layout Vdd GND Vout Vin- Vin+
+X0 a_3690_n20951# Vdd GND ppolyf_u_1k_6p0 r_width=2u r_length=20u
+X1 a_n44934_2646# a_n4812_646# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X2 a_11686_17920# a_51808_18920# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X3 a_11686_n15453# a_51808_n14453# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X4 a_n44934_n8354# a_n4812_n9354# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X5 GND w_n52_n9898# a_n722_n3028# GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1.2u
+X6 a_n44934_2646# Vin+ GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X7 a_11686_17920# a_51808_16795# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X8 GND w_n52_n9898# cap_nmos_06v0_b c_width=30u c_length=30u
+X9 a_n44934_n8354# a_n4812_n7354# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X10 a_11686_n13453# a_51808_n14453# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X11 Vdd a_38_n1643# Vout Vdd pfet_05v0 ad=0.65p pd=3.02u as=0.65p ps=3.02u w=2.5u l=1.2u
+X12 a_n722_n3028# w_n52_n9898# GND GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1.2u
+X13 a_n44934_18850# Vdd GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X14 a_38_n1643# Vin+ a_n722_n3028# GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1u
+X15 a_11686_n13453# a_51808_n12453# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X16 a_n44934_n6354# a_n4812_n7354# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X17 a_n722_n3028# w_n52_n9898# GND GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1.2u
+X18 Vout Vin- a_n722_n3028# GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1u
+X19 a_11686_9716# a_51808_8716# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X20 a_n722_n3028# w_n52_n9898# GND GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1.2u
+X21 Vout a_38_n1643# Vdd Vdd pfet_05v0 ad=0.65p pd=3.02u as=0.65p ps=3.02u w=2.5u l=1.2u
+X22 GND w_n52_n9898# a_n722_n3028# GND nfet_05v0 ad=0.88p pd=4.88u as=0.52p ps=2.52u w=2u l=1.2u
+X23 GND Vdd cap_nmos_06v0_b c_width=30u c_length=30u
+X24 a_38_n1643# a_38_n1643# Vdd Vdd pfet_05v0 ad=0.65p pd=3.02u as=1.1p ps=5.88u w=2.5u l=1.2u
+X25 a_n44934_n20523# GND GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X26 a_n44934_n6354# a_n4812_n5354# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X27 a_n722_n3028# Vin- Vout GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1u
+X28 a_11686_7716# a_51808_8716# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X29 a_n722_n3028# Vin+ a_38_n1643# GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1u
+X30 a_n722_n3028# Vin- Vout GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1u
+X31 a_11686_13822# a_51808_14822# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X32 Vdd a_38_n1643# a_38_n1643# Vdd pfet_05v0 ad=1.1p pd=5.88u as=0.65p ps=3.02u w=2.5u l=1.2u
+X33 a_n44934_n4354# a_n4812_n5354# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X34 a_n44934_18850# a_n4812_17850# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X35 a_n44934_16725# a_n4812_15725# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X36 a_11686_7716# a_51808_6716# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X37 a_n722_n3028# Vin- Vout GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1u
+X38 Vdd a_38_n1643# a_38_n1643# Vdd pfet_05v0 ad=0.65p pd=3.02u as=0.65p ps=3.02u w=2.5u l=1.2u
+X39 a_11686_13822# a_51808_12841# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X40 a_11686_n11282# a_51808_n10284# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X41 a_n44934_n4354# a_n4812_n3354# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X42 a_n44934_16725# a_n4812_17850# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X43 a_n44934_14752# a_n4812_15725# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X44 a_11686_5716# a_51808_6716# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X45 a_n44934_n2354# a_n4812_n3354# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X46 a_11686_5716# a_51808_4716# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X47 GND w_n52_n9898# a_n722_n3028# GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1.2u
+X48 Vout a_38_n1643# Vdd Vdd pfet_05v0 ad=0.65p pd=3.02u as=0.65p ps=3.02u w=2.5u l=1.2u
+X49 a_11686_15795# a_51808_16795# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X50 a_11686_11841# a_51808_12841# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X51 a_11686_9716# a_51808_10716# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X52 Vdd a_38_n1643# Vout Vdd pfet_05v0 ad=1.1p pd=5.88u as=0.65p ps=3.02u w=2.5u l=1.2u
+X53 a_n44934_n12523# a_n4812_n11352# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X54 a_n44934_n2354# a_n4812_n1354# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X55 Vin- a_51808_4716# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X56 Vout a_38_n1643# Vdd Vdd pfet_05v0 ad=0.65p pd=3.02u as=1.1p ps=5.88u w=2.5u l=1.2u
+X57 a_38_n1643# Vin+ a_n722_n3028# GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1u
+X58 a_n722_n3028# w_n52_n9898# GND GND nfet_05v0 ad=0.52p pd=2.52u as=0.88p ps=4.88u w=2u l=1.2u
+X59 a_11686_15795# a_51808_14822# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X60 a_n44934_14752# a_n4812_13752# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X61 a_11686_11841# a_51808_10716# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X62 a_n722_n3028# w_n52_n9898# GND GND nfet_05v0 ad=0.52p pd=2.52u as=0.88p ps=4.88u w=2u l=1.2u
+X63 a_38_n1643# a_38_n1643# Vdd Vdd pfet_05v0 ad=0.65p pd=3.02u as=0.65p ps=3.02u w=2.5u l=1.2u
+X64 a_11686_716# a_51808_2716# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X65 a_n722_n3028# Vin+ a_38_n1643# GND nfet_05v0 ad=0.88p pd=4.88u as=0.52p ps=2.52u w=2u l=1u
+X66 a_n722_n3028# w_n52_n9898# GND GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1.2u
+X67 a_n44934_12771# a_n4812_13752# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X68 GND a_51808_n20453# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X69 Vin- a_51808_2716# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X70 Vdd a_38_n1643# Vout Vdd pfet_05v0 ad=0.65p pd=3.02u as=0.65p ps=3.02u w=2.5u l=1.2u
+X71 Vdd a_38_n1643# a_38_n1643# Vdd pfet_05v0 ad=0.65p pd=3.02u as=0.65p ps=3.02u w=2.5u l=1.2u
+X72 a_n722_n3028# w_n52_n9898# GND GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1.2u
+X73 Vout a_38_n1643# Vdd Vdd pfet_05v0 ad=0.65p pd=3.02u as=0.65p ps=3.02u w=2.5u l=1.2u
+X74 Vout Vin- a_n722_n3028# GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1u
+X75 GND GND GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X76 a_n1110_n19951# a_3012_n20951# GND ppolyf_u_1k_6p0 r_width=2u r_length=20u
+X77 Vdd a_38_n1643# Vout Vdd pfet_05v0 ad=0.65p pd=3.02u as=0.65p ps=3.02u w=2.5u l=1.2u
+X78 a_38_n1643# a_38_n1643# Vdd Vdd pfet_05v0 ad=0.65p pd=3.02u as=0.65p ps=3.02u w=2.5u l=1.2u
+X79 a_n44934_12771# a_n4812_11771# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X80 a_n44934_10646# a_n4812_9646# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X81 a_38_n1643# a_38_n1643# Vdd Vdd pfet_05v0 ad=0.65p pd=3.02u as=0.65p ps=3.02u w=2.5u l=1.2u
+X82 GND GND GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X83 a_n1110_n19951# a_3012_n18951# GND ppolyf_u_1k_6p0 r_width=2u r_length=20u
+X84 GND w_n52_n9898# a_n722_n3028# GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1.2u
+X85 a_n44934_10646# a_n4812_11771# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X86 Vdd a_38_n1643# Vout Vdd pfet_05v0 ad=0.65p pd=3.02u as=0.65p ps=3.02u w=2.5u l=1.2u
+X87 Vout a_38_n1643# Vdd Vdd pfet_05v0 ad=0.65p pd=3.02u as=0.65p ps=3.02u w=2.5u l=1.2u
+X88 a_n722_n3028# w_n52_n9898# GND GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1.2u
+X89 w_n52_n9898# a_3012_n18951# GND ppolyf_u_1k_6p0 r_width=2u r_length=20u
+X90 a_11686_n11282# a_51808_n12453# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X91 a_3690_n20951# a_7812_n19951# GND ppolyf_u_1k_6p0 r_width=2u r_length=20u
+X92 w_n52_n9898# a_3012_n16951# GND ppolyf_u_1k_6p0 r_width=2u r_length=20u
+X93 Vdd a_38_n1643# Vout Vdd pfet_05v0 ad=0.65p pd=3.02u as=0.65p ps=3.02u w=2.5u l=1.2u
+X94 a_3690_n18951# a_7812_n19951# GND ppolyf_u_1k_6p0 r_width=2u r_length=20u
+X95 GND w_n52_n9898# a_n722_n3028# GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1.2u
+X96 a_n1110_n15951# a_3012_n16951# GND ppolyf_u_1k_6p0 r_width=2u r_length=20u
+X97 GND w_n52_n9898# a_n722_n3028# GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1.2u
+X98 Vout Vin- a_n722_n3028# GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1u
+X99 Vout a_38_n1643# Vdd Vdd pfet_05v0 ad=0.65p pd=3.02u as=1.1p ps=5.88u w=2.5u l=1.2u
+X100 a_3690_n18951# a_7812_n17951# GND ppolyf_u_1k_6p0 r_width=2u r_length=20u
+X101 a_n1110_n15951# a_3012_n14951# GND ppolyf_u_1k_6p0 r_width=2u r_length=20u
+X102 GND GND GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X103 a_3690_n16951# a_7812_n17951# GND ppolyf_u_1k_6p0 r_width=2u r_length=20u
+X104 a_11686_n9284# a_51808_n10284# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X105 Vdd a_38_n1643# a_38_n1643# Vdd pfet_05v0 ad=0.65p pd=3.02u as=0.65p ps=3.02u w=2.5u l=1.2u
+X106 a_n722_n3028# Vin+ a_38_n1643# GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1u
+X107 a_n44934_n20523# a_n4812_n19523# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X108 a_n1110_n13951# a_3012_n14951# GND ppolyf_u_1k_6p0 r_width=2u r_length=20u
+X109 a_n722_n3028# Vin- Vout GND nfet_05v0 ad=0.88p pd=4.88u as=0.52p ps=2.52u w=2u l=1u
+X110 GND GND GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X111 GND w_n52_n9898# a_n722_n3028# GND nfet_05v0 ad=0.88p pd=4.88u as=0.52p ps=2.52u w=2u l=1.2u
+X112 a_11686_n9284# a_51808_n8284# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X113 GND w_n52_n9898# a_n722_n3028# GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1.2u
+X114 a_3690_n16951# a_7812_n15951# GND ppolyf_u_1k_6p0 r_width=2u r_length=20u
+X115 GND w_n52_n9898# a_n722_n3028# GND nfet_05v0 ad=0.88p pd=4.88u as=0.52p ps=2.52u w=2u l=1.2u
+X116 Vout a_38_n1643# Vdd Vdd pfet_05v0 ad=0.65p pd=3.02u as=0.65p ps=3.02u w=2.5u l=1.2u
+X117 a_38_n1643# Vin+ a_n722_n3028# GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1u
+X118 a_n44934_n18523# a_n4812_n19523# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X119 a_3690_n14951# a_7812_n15951# GND ppolyf_u_1k_6p0 r_width=2u r_length=20u
+X120 GND a_3012_n12954# GND ppolyf_u_1k_6p0 r_width=2u r_length=20u
+X121 a_11686_n7284# a_51808_n8284# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X122 a_n44934_n18523# a_n4812_n17523# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X123 Vout Vin- a_n722_n3028# GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1u
+X124 a_11686_n7284# a_51808_n6284# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X125 a_3690_n14951# a_n1110_n13951# GND ppolyf_u_1k_6p0 r_width=2u r_length=20u
+X126 GND w_n52_n9898# a_n722_n3028# GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1.2u
+X127 a_n44934_n16523# a_n4812_n17523# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X128 a_11686_n5284# a_51808_n6284# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X129 a_n44934_n354# a_n4812_646# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X130 a_n44934_n16523# a_n4812_n15523# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X131 a_3690_n12954# GND GND ppolyf_u_1k_6p0 r_width=2u r_length=20u
+X132 a_38_n1643# Vin+ a_n722_n3028# GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1u
+X133 a_11686_n5284# a_51808_n4284# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X134 a_n44934_8646# a_n4812_9646# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X135 a_n722_n3028# w_n52_n9898# GND GND nfet_05v0 ad=0.52p pd=2.52u as=0.88p ps=4.88u w=2u l=1.2u
+X136 a_n44934_n14523# a_n4812_n15523# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X137 Vdd a_38_n1643# a_38_n1643# Vdd pfet_05v0 ad=0.65p pd=3.02u as=0.65p ps=3.02u w=2.5u l=1.2u
+X138 Vdd a_38_n1643# a_38_n1643# Vdd pfet_05v0 ad=0.65p pd=3.02u as=0.65p ps=3.02u w=2.5u l=1.2u
+X139 a_n722_n3028# Vin+ a_38_n1643# GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1u
+X140 a_38_n1643# a_38_n1643# Vdd Vdd pfet_05v0 ad=0.65p pd=3.02u as=0.65p ps=3.02u w=2.5u l=1.2u
+X141 a_11686_n3284# a_51808_n4284# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X142 a_n44934_n354# a_n4812_n1354# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X143 a_n44934_8646# a_n4812_7646# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X144 a_n44934_n14523# a_n4812_n13523# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X145 a_11686_n19453# a_51808_n20453# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X146 a_11686_n3284# a_51808_n2284# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X147 Vout Vin- a_n722_n3028# GND nfet_05v0 ad=0.52p pd=2.52u as=0.88p ps=4.88u w=2u l=1u
+X148 a_n44934_6646# a_n4812_7646# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X149 a_38_n1643# a_38_n1643# Vdd Vdd pfet_05v0 ad=0.65p pd=3.02u as=1.1p ps=5.88u w=2.5u l=1.2u
+X150 a_38_n1643# a_38_n1643# Vdd Vdd pfet_05v0 ad=0.65p pd=3.02u as=0.65p ps=3.02u w=2.5u l=1.2u
+X151 GND a_3012_n21951# GND ppolyf_u_1k_6p0 r_width=2u r_length=20u
+X152 a_n44934_n12523# a_n4812_n13523# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X153 a_11686_n19453# a_51808_n18453# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X154 a_11686_716# a_51808_n284# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X155 a_n722_n3028# w_n52_n9898# GND GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1.2u
+X156 a_11686_n1284# a_51808_n2284# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X157 a_n44934_6646# a_n4812_5646# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X158 Vdd a_38_n1643# Vout Vdd pfet_05v0 ad=0.65p pd=3.02u as=0.65p ps=3.02u w=2.5u l=1.2u
+X159 a_11686_n1284# a_51808_n284# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X160 GND a_3012_n20951# GND ppolyf_u_1k_6p0 r_width=2u r_length=20u
+X161 Vdd a_38_n1643# a_38_n1643# Vdd pfet_05v0 ad=0.65p pd=3.02u as=0.65p ps=3.02u w=2.5u l=1.2u
+X162 a_11686_n17453# a_51808_n18453# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X163 Vdd a_38_n1643# a_38_n1643# Vdd pfet_05v0 ad=1.1p pd=5.88u as=0.65p ps=3.02u w=2.5u l=1.2u
+X164 Vout a_38_n1643# Vdd Vdd pfet_05v0 ad=0.65p pd=3.02u as=0.65p ps=3.02u w=2.5u l=1.2u
+X165 a_n722_n3028# w_n52_n9898# GND GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1.2u
+X166 a_38_n1643# a_38_n1643# Vdd Vdd pfet_05v0 ad=0.65p pd=3.02u as=0.65p ps=3.02u w=2.5u l=1.2u
+X167 GND w_n52_n9898# a_n722_n3028# GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1.2u
+X168 a_n722_n3028# Vin- Vout GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1u
+X169 Vdd a_51808_18920# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X170 a_n44934_4646# a_n4812_5646# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X171 a_38_n1643# Vin+ a_n722_n3028# GND nfet_05v0 ad=0.52p pd=2.52u as=0.88p ps=4.88u w=2u l=1u
+X172 a_n722_n3028# Vin+ a_38_n1643# GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1u
+X173 a_11686_n17453# a_51808_n16453# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X174 Vdd a_38_n1643# Vout Vdd pfet_05v0 ad=1.1p pd=5.88u as=0.65p ps=3.02u w=2.5u l=1.2u
+X175 a_3690_n21951# GND GND ppolyf_u_1k_6p0 r_width=2u r_length=20u
+X176 a_n44934_4646# Vin+ GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X177 a_11686_n15453# a_51808_n16453# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X178 a_n44934_n10354# a_n4812_n11352# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X179 a_n44934_n10354# a_n4812_n9354# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X180 a_n722_n3028# w_n52_n9898# GND GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1.2u
+X181 GND w_n52_n9898# a_n722_n3028# GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1.2u
+.ends
+
+.subckt MG_power_clamp_ESD Vdd GND
+X0 net8 net7 GND ppolyf_u_1k_6p0 r_width=2u r_length=60u
+X1 GND clamp Vdd GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X2 Vdd clamp GND GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X3 clamp net1 Vdd Vdd pfet_05v0 ad=1.8p pd=6.6u as=1.8p ps=6.6u w=6u l=0.9u
+X4 GND net1 clamp GND nfet_05v0 ad=1.8p pd=6.6u as=1.8p ps=6.6u w=6u l=0.9u
+X5 net1 GND cap_nmos_06v0 c_width=25u c_length=50u
+X6 Vdd net1 clamp Vdd pfet_05v0 ad=1.8p pd=6.6u as=1.8p ps=6.6u w=6u l=0.9u
+X7 net4 net5 GND ppolyf_u_1k_6p0 r_width=2u r_length=60u
+X8 GND clamp Vdd GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X9 Vdd clamp GND GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X10 net8 Vdd GND ppolyf_u_1k_6p0 r_width=2u r_length=60u
+X11 clamp net1 Vdd Vdd pfet_05v0 ad=1.8p pd=6.6u as=3.6p ps=13.2u w=6u l=0.9u
+X12 GND clamp Vdd GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X13 Vdd net1 clamp Vdd pfet_05v0 ad=1.8p pd=6.6u as=1.8p ps=6.6u w=6u l=0.9u
+X14 Vdd clamp GND GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X15 net6 net5 GND ppolyf_u_1k_6p0 r_width=2u r_length=60u
+X16 GND clamp Vdd GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X17 Vdd clamp GND GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X18 Vdd net1 clamp Vdd pfet_05v0 ad=1.8p pd=6.6u as=1.8p ps=6.6u w=6u l=0.9u
+X19 clamp net1 GND GND nfet_05v0 ad=1.8p pd=6.6u as=1.8p ps=6.6u w=6u l=0.9u
+X20 clamp net1 Vdd Vdd pfet_05v0 ad=1.8p pd=6.6u as=1.8p ps=6.6u w=6u l=0.9u
+X21 GND clamp Vdd GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X22 Vdd clamp GND GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X23 net6 net3 GND ppolyf_u_1k_6p0 r_width=2u r_length=60u
+X24 clamp net1 GND GND nfet_05v0 ad=1.8p pd=6.6u as=3.6p ps=13.2u w=6u l=0.9u
+X25 GND clamp Vdd GND nfet_05v0 ad=40p pd=53.2u as=20p ps=26.6u w=25u l=0.9u
+X26 GND clamp Vdd GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X27 clamp net1 Vdd Vdd pfet_05v0 ad=1.8p pd=6.6u as=1.8p ps=6.6u w=6u l=0.9u
+X28 Vdd clamp GND GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X29 GND clamp Vdd GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X30 GND clamp Vdd GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X31 GND net1 clamp GND nfet_05v0 ad=3.6p pd=13.2u as=1.8p ps=6.6u w=6u l=0.9u
+X32 Vdd clamp GND GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X33 GND clamp Vdd GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X34 Vdd net1 clamp Vdd pfet_05v0 ad=3.6p pd=13.2u as=1.8p ps=6.6u w=6u l=0.9u
+X35 net2 net3 GND ppolyf_u_1k_6p0 r_width=2u r_length=60u
+X36 GND clamp Vdd GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X37 Vdd clamp GND GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X38 net1 GND cap_nmos_06v0 c_width=25u c_length=50u
+X39 Vdd clamp GND GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X40 Vdd clamp GND GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X41 net2 net7 GND ppolyf_u_1k_6p0 r_width=2u r_length=60u
+X42 Vdd net1 clamp Vdd pfet_05v0 ad=1.8p pd=6.6u as=1.8p ps=6.6u w=6u l=0.9u
+X43 Vdd clamp GND GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X44 GND clamp Vdd GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X45 Vdd clamp GND GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X46 Vdd clamp GND GND nfet_05v0 ad=20p pd=26.6u as=40p ps=53.2u w=25u l=0.9u
+X47 net4 net1 GND ppolyf_u_1k_6p0 r_width=2u r_length=60u
+X48 GND clamp Vdd GND nfet_05v0 ad=20p pd=26.6u as=20p ps=26.6u w=25u l=0.9u
+X49 clamp net1 Vdd Vdd pfet_05v0 ad=1.8p pd=6.6u as=1.8p ps=6.6u w=6u l=0.9u
+.ends
+
+.subckt cap_mim_2p0fF_BE8D2G m4_n10120_n30360# m4_n10240_n30480#
+X0 m4_n10120_n30360# m4_n10240_n30480# cap_mim_2f0_m4m5_noshield c_width=100u c_length=100u
+X1 m4_n10120_n30360# m4_n10240_n30480# cap_mim_2f0_m4m5_noshield c_width=100u c_length=100u
+X2 m4_n10120_n30360# m4_n10240_n30480# cap_mim_2f0_m4m5_noshield c_width=100u c_length=100u
+.ends
+
+.subckt RN_Gm3_nfet_05v0_4EKCKL a_n52_n200# a_n1324_n244# a_n292_n244# a_1324_n200#
++ a_n1412_n200# a_636_n200# a_n396_n200# a_n636_n244# a_740_n244# a_52_n244# a_1084_n244#
++ a_396_n244# a_980_n200# a_n740_n200# a_n1084_n200# a_292_n200# a_n980_n244# VSUBS
+X0 a_292_n200# a_52_n244# a_n52_n200# VSUBS nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1.2u
+X1 a_636_n200# a_396_n244# a_292_n200# VSUBS nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1.2u
+X2 a_980_n200# a_740_n244# a_636_n200# VSUBS nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1.2u
+X3 a_1324_n200# a_1084_n244# a_980_n200# VSUBS nfet_05v0 ad=0.88p pd=4.88u as=0.52p ps=2.52u w=2u l=1.2u
+X4 a_n396_n200# a_n636_n244# a_n740_n200# VSUBS nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1.2u
+X5 a_n740_n200# a_n980_n244# a_n1084_n200# VSUBS nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1.2u
+X6 a_n1084_n200# a_n1324_n244# a_n1412_n200# VSUBS nfet_05v0 ad=0.52p pd=2.52u as=0.88p ps=4.88u w=2u l=1.2u
+X7 a_n52_n200# a_n292_n244# a_n396_n200# VSUBS nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1.2u
+.ends
+
+.subckt RN_Gm3_nfet_05v0_SF24D3 a_n556_n232# a_n252_n232# a_556_n188# a_252_n188#
++ a_n644_n188# a_356_n232# a_n356_n188# a_52_n232# a_n52_n188# VSUBS
+X0 a_n356_n188# a_n556_n232# a_n644_n188# VSUBS nfet_05v0 ad=0.4888p pd=2.4u as=0.8272p ps=4.64u w=1.88u l=1u
+X1 a_556_n188# a_356_n232# a_252_n188# VSUBS nfet_05v0 ad=0.8272p pd=4.64u as=0.4888p ps=2.4u w=1.88u l=1u
+X2 a_252_n188# a_52_n232# a_n52_n188# VSUBS nfet_05v0 ad=0.4888p pd=2.4u as=0.4888p ps=2.4u w=1.88u l=1u
+X3 a_n52_n188# a_n252_n232# a_n356_n188# VSUBS nfet_05v0 ad=0.4888p pd=2.4u as=0.4888p ps=2.4u w=1.88u l=1u
+.ends
+
+.subckt RN_Gm3_ppolyf_u_1k_6p0_45EQGM a_n412_n2334# a_n200_2000# a_n200_n2122#
+X0 a_n200_2000# a_n200_n2122# a_n412_n2334# ppolyf_u_1k_6p0 r_width=2u r_length=20u
+.ends
+
+.subckt RN_Gm3_resistor_10k ppolyf_u_1k_6p0_45EQGM_0/a_n200_2000# ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#
++ VSUBS
+Xppolyf_u_1k_6p0_45EQGM_0 VSUBS ppolyf_u_1k_6p0_45EQGM_0/a_n200_2000# ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122#
++ RN_Gm3_ppolyf_u_1k_6p0_45EQGM
+.ends
+
+.subckt RN_Gm3_resistive_divider_1v25 m1_8789_4393# m1_8767_8367# m1_n1090_8367# VSUBS
+Xresistor_10k_23 m1_4608_1365# m1_n534_1394# VSUBS RN_Gm3_resistor_10k
+Xresistor_10k_0 m1_n534_1394# m1_3967_1408# VSUBS RN_Gm3_resistor_10k
+Xresistor_10k_1 m1_n202_2348# m1_3967_1408# VSUBS RN_Gm3_resistor_10k
+Xresistor_10k_3 m1_n202_4351# m1_3967_3376# VSUBS RN_Gm3_resistor_10k
+Xresistor_10k_2 m1_n202_2348# m1_3967_3376# VSUBS RN_Gm3_resistor_10k
+Xresistor_10k_16 m1_4597_7353# m1_8767_8367# VSUBS RN_Gm3_resistor_10k
+Xresistor_10k_4 m1_n202_4351# m1_3956_5364# VSUBS RN_Gm3_resistor_10k
+Xresistor_10k_17 m1_4597_7353# m1_8778_6407# VSUBS RN_Gm3_resistor_10k
+Xresistor_10k_18 m1_4597_5375# m1_8778_6407# VSUBS RN_Gm3_resistor_10k
+Xresistor_10k_5 m1_n223_6375# m1_3956_5364# VSUBS RN_Gm3_resistor_10k
+Xresistor_10k_6 m1_n223_6375# m1_3967_7342# VSUBS RN_Gm3_resistor_10k
+Xresistor_10k_19 m1_4597_5375# m1_8789_4393# VSUBS RN_Gm3_resistor_10k
+Xresistor_10k_7 m1_n1090_8367# m1_3967_7342# VSUBS RN_Gm3_resistor_10k
+Xresistor_10k_8 VSUBS resistor_10k_8/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122# VSUBS
++ RN_Gm3_resistor_10k
+Xresistor_10k_9 VSUBS resistor_10k_9/ppolyf_u_1k_6p0_45EQGM_0/a_n200_n2122# VSUBS
++ RN_Gm3_resistor_10k
+Xppolyf_u_1k_6p0_45EQGM_1 VSUBS ppolyf_u_1k_6p0_45EQGM_1/a_n200_2000# VSUBS RN_Gm3_ppolyf_u_1k_6p0_45EQGM
+Xresistor_10k_20 m1_4576_3365# m1_8789_4393# VSUBS RN_Gm3_resistor_10k
+Xresistor_10k_21 m1_4576_3365# m1_8767_2358# VSUBS RN_Gm3_resistor_10k
+Xresistor_10k_10 resistor_10k_10/ppolyf_u_1k_6p0_45EQGM_0/a_n200_2000# VSUBS VSUBS
++ RN_Gm3_resistor_10k
+Xresistor_10k_22 m1_4608_1365# m1_8767_2358# VSUBS RN_Gm3_resistor_10k
+.ends
+
+.subckt RN_Gm3_pfet_05v0_B5NW4X a_1964_n170# a_n956_n214# a_1060_n214# a_n52_n170#
++ a_2468_n170# a_n2556_n170# a_556_n214# a_n1964_n214# a_n1060_n170# a_452_n170# a_n2468_n214#
++ w_n2882_n620# a_n556_n170# a_1564_n214# a_1460_n170# a_n452_n214# a_n1564_n170#
++ a_2068_n214# a_956_n170# a_n1460_n214# a_n2068_n170# a_52_n214#
+X0 a_2468_n170# a_2068_n214# a_1964_n170# w_n2882_n620# pfet_05v0 ad=0.748p pd=4.28u as=0.442p ps=2.22u w=1.7u l=2u
+X1 a_452_n170# a_52_n214# a_n52_n170# w_n2882_n620# pfet_05v0 ad=0.442p pd=2.22u as=0.442p ps=2.22u w=1.7u l=2u
+X2 a_n1060_n170# a_n1460_n214# a_n1564_n170# w_n2882_n620# pfet_05v0 ad=0.442p pd=2.22u as=0.442p ps=2.22u w=1.7u l=2u
+X3 a_956_n170# a_556_n214# a_452_n170# w_n2882_n620# pfet_05v0 ad=0.442p pd=2.22u as=0.442p ps=2.22u w=1.7u l=2u
+X4 a_1460_n170# a_1060_n214# a_956_n170# w_n2882_n620# pfet_05v0 ad=0.442p pd=2.22u as=0.442p ps=2.22u w=1.7u l=2u
+X5 a_n1564_n170# a_n1964_n214# a_n2068_n170# w_n2882_n620# pfet_05v0 ad=0.442p pd=2.22u as=0.442p ps=2.22u w=1.7u l=2u
+X6 a_n2068_n170# a_n2468_n214# a_n2556_n170# w_n2882_n620# pfet_05v0 ad=0.442p pd=2.22u as=0.748p ps=4.28u w=1.7u l=2u
+X7 a_n556_n170# a_n956_n214# a_n1060_n170# w_n2882_n620# pfet_05v0 ad=0.442p pd=2.22u as=0.442p ps=2.22u w=1.7u l=2u
+X8 a_n52_n170# a_n452_n214# a_n556_n170# w_n2882_n620# pfet_05v0 ad=0.442p pd=2.22u as=0.442p ps=2.22u w=1.7u l=2u
+X9 a_1964_n170# a_1564_n214# a_1460_n170# w_n2882_n620# pfet_05v0 ad=0.442p pd=2.22u as=0.442p ps=2.22u w=1.7u l=2u
+.ends
+
+.subckt RN_Gm3_nmoscap_6p0_3UAEB3 w_n3120_n3100# a_n3000_n3068#
+X0 a_n3000_n3068# w_n3120_n3100# cap_nmos_06v0_b c_width=30u c_length=30u
+.ends
+
+.subckt RN_Gm3_nfet_05v0_MN8BMK a_n188_n176# a_100_n176# a_n100_n232# VSUBS
+X0 a_100_n176# a_n100_n232# a_n188_n176# VSUBS nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=1u
+.ends
+
+.subckt RN_Gm3_ppolyf_u_1k_6p0_XM9FDM a_n436_n20334# a_n200_n20122# a_n200_20000#
+X0 a_n200_20000# a_n200_n20122# a_n436_n20334# ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+.ends
+
+.subckt RN_Gm3_resistor_100k ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000# ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122#
++ a_310_n30# a_310_720#
+Xppolyf_u_1k_6p0_XM9FDM_0 a_310_n30# ppolyf_u_1k_6p0_XM9FDM_0/a_n200_n20122# ppolyf_u_1k_6p0_XM9FDM_0/a_n200_20000#
++ RN_Gm3_ppolyf_u_1k_6p0_XM9FDM
+.ends
+
+.subckt RN_Gm3_resistive_divider_3v0 m1_n1660_13170# m1_n1661_30377# VSUBS
+Xresistor_100k_1 m1_94_1146# m1_40313_105# VSUBS VSUBS RN_Gm3_resistor_100k
+Xresistor_100k_0 m1_55_n839# m1_40313_105# VSUBS VSUBS RN_Gm3_resistor_100k
+Xresistor_100k_2 m1_94_1146# m1_40332_2139# VSUBS VSUBS RN_Gm3_resistor_100k
+Xresistor_100k_3 m1_103_3200# m1_40332_2139# VSUBS VSUBS RN_Gm3_resistor_100k
+Xresistor_100k_4 m1_103_3200# m1_40351_4105# VSUBS VSUBS RN_Gm3_resistor_100k
+Xresistor_100k_5 m1_123_5127# m1_40351_4105# VSUBS VSUBS RN_Gm3_resistor_100k
+Xresistor_100k_6 m1_123_5127# m1_40332_6130# VSUBS VSUBS RN_Gm3_resistor_100k
+Xresistor_100k_7 m1_84_7181# m1_40332_6130# VSUBS VSUBS RN_Gm3_resistor_100k
+Xresistor_100k_8 m1_84_7181# m1_40322_8164# VSUBS VSUBS RN_Gm3_resistor_100k
+Xresistor_100k_9 m1_80_9130# m1_40322_8164# VSUBS VSUBS RN_Gm3_resistor_100k
+Xresistor_100k_40 VSUBS VSUBS VSUBS VSUBS RN_Gm3_resistor_100k
+Xresistor_100k_30 m1_74_28332# m1_40329_27281# VSUBS VSUBS RN_Gm3_resistor_100k
+Xresistor_100k_41 m1_123_n3010# m1_40283_n2027# VSUBS VSUBS RN_Gm3_resistor_100k
+Xresistor_100k_31 m1_55_26181# m1_40329_27281# VSUBS VSUBS RN_Gm3_resistor_100k
+Xresistor_100k_32 m1_55_26181# m1_40313_25247# VSUBS VSUBS RN_Gm3_resistor_100k
+Xresistor_100k_21 m1_64_20137# m1_40274_21198# VSUBS VSUBS RN_Gm3_resistor_100k
+Xresistor_100k_20 m1_64_20137# m1_40313_19076# VSUBS VSUBS RN_Gm3_resistor_100k
+Xresistor_100k_10 m1_80_9130# m1_40293_10130# VSUBS VSUBS RN_Gm3_resistor_100k
+Xresistor_100k_42 m1_123_n3010# m1_40322_n3983# VSUBS VSUBS RN_Gm3_resistor_100k
+Xresistor_100k_11 m1_40_11140# m1_40293_10130# VSUBS VSUBS RN_Gm3_resistor_100k
+Xresistor_100k_22 m1_55_n839# m1_40283_n2027# VSUBS VSUBS RN_Gm3_resistor_100k
+Xresistor_100k_33 m1_74_n5025# m1_40322_n3983# VSUBS VSUBS RN_Gm3_resistor_100k
+Xresistor_100k_23 m1_55_22268# m1_40244_23222# VSUBS VSUBS RN_Gm3_resistor_100k
+Xresistor_100k_34 m1_74_n5025# m1_40342_n5959# VSUBS VSUBS RN_Gm3_resistor_100k
+Xresistor_100k_24 m1_55_22268# m1_40274_21198# VSUBS VSUBS RN_Gm3_resistor_100k
+Xresistor_100k_13 m1_n1660_13170# m1_40322_13099# VSUBS VSUBS RN_Gm3_resistor_100k
+Xresistor_100k_35 m1_84_n7001# m1_40342_n5959# VSUBS VSUBS RN_Gm3_resistor_100k
+Xresistor_100k_25 m1_64_24273# m1_40244_23222# VSUBS VSUBS RN_Gm3_resistor_100k
+Xresistor_100k_14 m1_40_11140# m1_40322_13099# VSUBS VSUBS RN_Gm3_resistor_100k
+Xresistor_100k_36 m1_84_n7001# m1_40332_n7974# VSUBS VSUBS RN_Gm3_resistor_100k
+Xresistor_100k_26 m1_64_24273# m1_40313_25247# VSUBS VSUBS RN_Gm3_resistor_100k
+Xresistor_100k_15 m1_n1660_13170# m1_40313_15104# VSUBS VSUBS RN_Gm3_resistor_100k
+Xresistor_100k_37 m1_113_n9006# m1_40332_n7974# VSUBS VSUBS RN_Gm3_resistor_100k
+Xresistor_100k_27 VSUBS VSUBS VSUBS VSUBS RN_Gm3_resistor_100k
+Xresistor_100k_16 m1_103_16097# m1_40313_15104# VSUBS VSUBS RN_Gm3_resistor_100k
+Xresistor_100k_38 m1_113_n9006# m1_40293_n10057# VSUBS VSUBS RN_Gm3_resistor_100k
+Xresistor_100k_28 m1_n1661_30377# m1_40235_29286# VSUBS VSUBS RN_Gm3_resistor_100k
+Xresistor_100k_17 m1_103_16097# m1_40361_17148# VSUBS VSUBS RN_Gm3_resistor_100k
+Xresistor_100k_39 VSUBS m1_40293_n10057# VSUBS VSUBS RN_Gm3_resistor_100k
+Xresistor_100k_29 m1_74_28332# m1_40235_29286# VSUBS VSUBS RN_Gm3_resistor_100k
+Xresistor_100k_19 m1_74_18131# m1_40313_19076# VSUBS VSUBS RN_Gm3_resistor_100k
+Xresistor_100k_18 m1_74_18131# m1_40361_17148# VSUBS VSUBS RN_Gm3_resistor_100k
+.ends
+
+.subckt RN_Gm3_pfet_05v0_RM65KH a_n188_n151# a_n100_n207# a_100_n151# w_n308_n329#
+X0 a_100_n151# a_n100_n207# a_n188_n151# w_n308_n329# pfet_05v0 ad=0.77p pd=4.38u as=0.77p ps=4.38u w=1.75u l=1u
+.ends
+
+.subckt RN_GM3_Layout VDD GND Vout Vin- Vin+
+Xnfet_05v0_4EKCKL_0 GND a_17520_n2180# a_17520_n2180# GND GND GND m1_16820_n1480#
++ a_17520_n2180# a_17520_n2180# a_17520_n2180# a_17520_n2180# a_17520_n2180# m1_16820_n1480#
++ GND m1_16820_n1480# m1_16820_n1480# a_17520_n2180# GND RN_Gm3_nfet_05v0_4EKCKL
+Xnfet_05v0_SF24D3_0 Vin+ Vin+ m1_16820_n1480# a_12320_1819# m1_16820_n1480# Vin+ a_12320_1819#
++ Vin+ m1_16820_n1480# GND RN_Gm3_nfet_05v0_SF24D3
+Xnfet_05v0_SF24D3_1 Vin- Vin- m1_16820_n1480# Vout m1_16820_n1480# Vin- Vout Vin-
++ m1_16820_n1480# GND RN_Gm3_nfet_05v0_SF24D3
+Xnfet_05v0_SF24D3_2 Vin- Vin- m1_16820_n1480# Vout m1_16820_n1480# Vin- Vout Vin-
++ m1_16820_n1480# GND RN_Gm3_nfet_05v0_SF24D3
+Xnfet_05v0_SF24D3_3 Vin+ Vin+ m1_16820_n1480# a_12320_1819# m1_16820_n1480# Vin+ a_12320_1819#
++ Vin+ m1_16820_n1480# GND RN_Gm3_nfet_05v0_SF24D3
+Xnfet_05v0_SF24D3_4 Vin- Vin- m1_16820_n1480# Vout m1_16820_n1480# Vin- Vout Vin-
++ m1_16820_n1480# GND RN_Gm3_nfet_05v0_SF24D3
+Xnfet_05v0_SF24D3_5 Vin+ Vin+ m1_16820_n1480# a_12320_1819# m1_16820_n1480# Vin+ a_12320_1819#
++ Vin+ m1_16820_n1480# GND RN_Gm3_nfet_05v0_SF24D3
+Xnfet_05v0_SF24D3_6 Vin+ Vin+ m1_16820_n1480# a_12320_1819# m1_16820_n1480# Vin+ a_12320_1819#
++ Vin+ m1_16820_n1480# GND RN_Gm3_nfet_05v0_SF24D3
+Xnfet_05v0_SF24D3_7 Vin- Vin- m1_16820_n1480# Vout m1_16820_n1480# Vin- Vout Vin-
++ m1_16820_n1480# GND RN_Gm3_nfet_05v0_SF24D3
+Xresistive_divider_1v25_0 a_17520_n2180# GND VDD GND RN_Gm3_resistive_divider_1v25
+Xpfet_05v0_B5NW4X_0 Vout a_12320_1819# a_12320_1819# Vout VDD VDD a_12320_1819# a_12320_1819#
++ Vout VDD a_12320_1819# VDD VDD a_12320_1819# VDD a_12320_1819# VDD a_12320_1819#
++ Vout a_12320_1819# Vout a_12320_1819# RN_Gm3_pfet_05v0_B5NW4X
+Xpfet_05v0_B5NW4X_1 Vout a_12320_1819# a_12320_1819# Vout VDD VDD a_12320_1819# a_12320_1819#
++ Vout VDD a_12320_1819# VDD VDD a_12320_1819# VDD a_12320_1819# VDD a_12320_1819#
++ Vout a_12320_1819# Vout a_12320_1819# RN_Gm3_pfet_05v0_B5NW4X
+Xnmoscap_6p0_3UAEB3_0 VDD GND RN_Gm3_nmoscap_6p0_3UAEB3
+Xpfet_05v0_B5NW4X_2 a_12320_1819# a_12320_1819# a_12320_1819# a_12320_1819# VDD VDD
++ a_12320_1819# a_12320_1819# a_12320_1819# VDD a_12320_1819# VDD VDD a_12320_1819#
++ VDD a_12320_1819# VDD a_12320_1819# a_12320_1819# a_12320_1819# a_12320_1819# a_12320_1819#
++ RN_Gm3_pfet_05v0_B5NW4X
+Xnfet_05v0_MN8BMK_0 GND GND GND GND RN_Gm3_nfet_05v0_MN8BMK
+Xnmoscap_6p0_3UAEB3_1 a_17520_n2180# GND RN_Gm3_nmoscap_6p0_3UAEB3
+Xnfet_05v0_MN8BMK_1 GND GND GND GND RN_Gm3_nfet_05v0_MN8BMK
+XPMOS1 a_12320_1819# a_12320_1819# a_12320_1819# a_12320_1819# VDD VDD a_12320_1819#
++ a_12320_1819# a_12320_1819# VDD a_12320_1819# VDD VDD a_12320_1819# VDD a_12320_1819#
++ VDD a_12320_1819# a_12320_1819# a_12320_1819# a_12320_1819# a_12320_1819# RN_Gm3_pfet_05v0_B5NW4X
+XNMOS GND a_17520_n2180# a_17520_n2180# GND GND GND m1_16820_n1480# a_17520_n2180#
++ a_17520_n2180# a_17520_n2180# a_17520_n2180# a_17520_n2180# m1_16820_n1480# GND
++ m1_16820_n1480# m1_16820_n1480# a_17520_n2180# GND RN_Gm3_nfet_05v0_4EKCKL
+Xresistive_divider_3v0_0 Vin+ VDD GND RN_Gm3_resistive_divider_3v0
+Xpfet_05v0_RM65KH_0 VDD VDD VDD VDD RN_Gm3_pfet_05v0_RM65KH
+Xpfet_05v0_RM65KH_1 VDD VDD VDD VDD RN_Gm3_pfet_05v0_RM65KH
+Xresistive_divider_3v0_1 Vin- VDD GND RN_Gm3_resistive_divider_3v0
+.ends
+
+.subckt TG_gm_ff_nfet_05v0_4EKCKL a_n52_n200# a_n1324_n244# a_n292_n244# a_1324_n200#
++ a_n1412_n200# a_636_n200# a_n396_n200# a_n636_n244# a_740_n244# a_52_n244# a_1084_n244#
++ a_396_n244# a_980_n200# a_n740_n200# a_n1084_n200# a_292_n200# a_n980_n244# VSUBS
+X0 a_292_n200# a_52_n244# a_n52_n200# VSUBS nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1.2u
+X1 a_636_n200# a_396_n244# a_292_n200# VSUBS nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1.2u
+X2 a_980_n200# a_740_n244# a_636_n200# VSUBS nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1.2u
+X3 a_1324_n200# a_1084_n244# a_980_n200# VSUBS nfet_05v0 ad=0.88p pd=4.88u as=0.52p ps=2.52u w=2u l=1.2u
+X4 a_n396_n200# a_n636_n244# a_n740_n200# VSUBS nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1.2u
+X5 a_n740_n200# a_n980_n244# a_n1084_n200# VSUBS nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1.2u
+X6 a_n1084_n200# a_n1324_n244# a_n1412_n200# VSUBS nfet_05v0 ad=0.52p pd=2.52u as=0.88p ps=4.88u w=2u l=1.2u
+X7 a_n52_n200# a_n292_n244# a_n396_n200# VSUBS nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1.2u
+.ends
+
+.subckt TG_gm_ff_nfet_05v0_SF24D3 a_n556_n232# a_n252_n232# a_556_n188# a_252_n188#
++ a_n644_n188# a_356_n232# a_n356_n188# a_52_n232# a_n52_n188# VSUBS
+X0 a_n356_n188# a_n556_n232# a_n644_n188# VSUBS nfet_05v0 ad=0.4888p pd=2.4u as=0.8272p ps=4.64u w=1.88u l=1u
+X1 a_556_n188# a_356_n232# a_252_n188# VSUBS nfet_05v0 ad=0.8272p pd=4.64u as=0.4888p ps=2.4u w=1.88u l=1u
+X2 a_252_n188# a_52_n232# a_n52_n188# VSUBS nfet_05v0 ad=0.4888p pd=2.4u as=0.4888p ps=2.4u w=1.88u l=1u
+X3 a_n52_n188# a_n252_n232# a_n356_n188# VSUBS nfet_05v0 ad=0.4888p pd=2.4u as=0.4888p ps=2.4u w=1.88u l=1u
+.ends
+
+.subckt TG_gm_ff_nfet_05v0_37MYH2 a_125_n200# a_n213_n200# a_n125_n256# VSUBS
+X0 a_125_n200# a_n125_n256# a_n213_n200# VSUBS nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=1.25u
+.ends
+
+.subckt TG_gm_ff_pfet_05v0_B5NW4X a_1964_n170# a_n956_n214# a_1060_n214# a_n52_n170#
++ a_2468_n170# a_n2556_n170# a_556_n214# a_n1964_n214# a_n1060_n170# a_452_n170# a_n2468_n214#
++ w_n2882_n620# a_n556_n170# a_1564_n214# a_1460_n170# a_n452_n214# a_n1564_n170#
++ a_2068_n214# a_956_n170# a_n1460_n214# a_n2068_n170# a_52_n214#
+X0 a_2468_n170# a_2068_n214# a_1964_n170# w_n2882_n620# pfet_05v0 ad=0.748p pd=4.28u as=0.442p ps=2.22u w=1.7u l=2u
+X1 a_452_n170# a_52_n214# a_n52_n170# w_n2882_n620# pfet_05v0 ad=0.442p pd=2.22u as=0.442p ps=2.22u w=1.7u l=2u
+X2 a_n1060_n170# a_n1460_n214# a_n1564_n170# w_n2882_n620# pfet_05v0 ad=0.442p pd=2.22u as=0.442p ps=2.22u w=1.7u l=2u
+X3 a_956_n170# a_556_n214# a_452_n170# w_n2882_n620# pfet_05v0 ad=0.442p pd=2.22u as=0.442p ps=2.22u w=1.7u l=2u
+X4 a_1460_n170# a_1060_n214# a_956_n170# w_n2882_n620# pfet_05v0 ad=0.442p pd=2.22u as=0.442p ps=2.22u w=1.7u l=2u
+X5 a_n1564_n170# a_n1964_n214# a_n2068_n170# w_n2882_n620# pfet_05v0 ad=0.442p pd=2.22u as=0.442p ps=2.22u w=1.7u l=2u
+X6 a_n2068_n170# a_n2468_n214# a_n2556_n170# w_n2882_n620# pfet_05v0 ad=0.442p pd=2.22u as=0.748p ps=4.28u w=1.7u l=2u
+X7 a_n556_n170# a_n956_n214# a_n1060_n170# w_n2882_n620# pfet_05v0 ad=0.442p pd=2.22u as=0.442p ps=2.22u w=1.7u l=2u
+X8 a_n52_n170# a_n452_n214# a_n556_n170# w_n2882_n620# pfet_05v0 ad=0.442p pd=2.22u as=0.442p ps=2.22u w=1.7u l=2u
+X9 a_1964_n170# a_1564_n214# a_1460_n170# w_n2882_n620# pfet_05v0 ad=0.442p pd=2.22u as=0.442p ps=2.22u w=1.7u l=2u
+.ends
+
+.subckt TG_gm_ff_nmoscap_6p0_3UAEB3 w_n3120_n3100# a_n3000_n3068#
+X0 a_n3000_n3068# w_n3120_n3100# cap_nmos_06v0_b c_width=30u c_length=30u
+.ends
+
+.subckt TG_gm_ff_pfet_05v0_63BLP2 a_125_n200# a_n213_n200# w_n299_n378# a_n125_n256#
+X0 a_125_n200# a_n125_n256# a_n213_n200# w_n299_n378# pfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=1.25u
+.ends
+
+.subckt TG_Gm_ff_Layout Vin+ Vin- GND VDD Vout ext_bias
+Xnfet_05v0_4EKCKL_0 GND ext_bias ext_bias GND GND GND m1_16820_n1480# ext_bias ext_bias
++ ext_bias ext_bias ext_bias m1_16820_n1480# GND m1_16820_n1480# m1_16820_n1480# ext_bias
++ GND TG_gm_ff_nfet_05v0_4EKCKL
+Xnfet_05v0_4EKCKL_1 GND ext_bias ext_bias GND GND GND ext_bias ext_bias ext_bias ext_bias
++ ext_bias ext_bias ext_bias GND ext_bias ext_bias ext_bias GND TG_gm_ff_nfet_05v0_4EKCKL
+Xnfet_05v0_SF24D3_0 Vin+ Vin+ m1_16820_n1480# a_12320_1819# m1_16820_n1480# Vin+ a_12320_1819#
++ Vin+ m1_16820_n1480# GND TG_gm_ff_nfet_05v0_SF24D3
+Xnfet_05v0_4EKCKL_2 GND ext_bias ext_bias GND GND GND ext_bias ext_bias ext_bias ext_bias
++ ext_bias ext_bias ext_bias GND ext_bias ext_bias ext_bias GND TG_gm_ff_nfet_05v0_4EKCKL
+Xnfet_05v0_37MYH2_0 GND GND GND GND TG_gm_ff_nfet_05v0_37MYH2
+Xnfet_05v0_SF24D3_2 Vin- Vin- m1_16820_n1480# Vout m1_16820_n1480# Vin- Vout Vin-
++ m1_16820_n1480# GND TG_gm_ff_nfet_05v0_SF24D3
+Xnfet_05v0_SF24D3_1 Vin- Vin- m1_16820_n1480# Vout m1_16820_n1480# Vin- Vout Vin-
++ m1_16820_n1480# GND TG_gm_ff_nfet_05v0_SF24D3
+Xnfet_05v0_SF24D3_3 Vin+ Vin+ m1_16820_n1480# a_12320_1819# m1_16820_n1480# Vin+ a_12320_1819#
++ Vin+ m1_16820_n1480# GND TG_gm_ff_nfet_05v0_SF24D3
+Xnfet_05v0_37MYH2_1 GND GND GND GND TG_gm_ff_nfet_05v0_37MYH2
+Xnfet_05v0_37MYH2_2 GND GND GND GND TG_gm_ff_nfet_05v0_37MYH2
+Xnfet_05v0_SF24D3_4 Vin- Vin- m1_16820_n1480# Vout m1_16820_n1480# Vin- Vout Vin-
++ m1_16820_n1480# GND TG_gm_ff_nfet_05v0_SF24D3
+Xnfet_05v0_SF24D3_5 Vin+ Vin+ m1_16820_n1480# a_12320_1819# m1_16820_n1480# Vin+ a_12320_1819#
++ Vin+ m1_16820_n1480# GND TG_gm_ff_nfet_05v0_SF24D3
+Xnfet_05v0_SF24D3_6 Vin+ Vin+ m1_16820_n1480# a_12320_1819# m1_16820_n1480# Vin+ a_12320_1819#
++ Vin+ m1_16820_n1480# GND TG_gm_ff_nfet_05v0_SF24D3
+Xnfet_05v0_SF24D3_7 Vin- Vin- m1_16820_n1480# Vout m1_16820_n1480# Vin- Vout Vin-
++ m1_16820_n1480# GND TG_gm_ff_nfet_05v0_SF24D3
+Xpfet_05v0_B5NW4X_0 Vout a_12320_1819# a_12320_1819# Vout VDD VDD a_12320_1819# a_12320_1819#
++ Vout VDD a_12320_1819# VDD VDD a_12320_1819# VDD a_12320_1819# VDD a_12320_1819#
++ Vout a_12320_1819# Vout a_12320_1819# TG_gm_ff_pfet_05v0_B5NW4X
+Xpfet_05v0_B5NW4X_1 Vout a_12320_1819# a_12320_1819# Vout VDD VDD a_12320_1819# a_12320_1819#
++ Vout VDD a_12320_1819# VDD VDD a_12320_1819# VDD a_12320_1819# VDD a_12320_1819#
++ Vout a_12320_1819# Vout a_12320_1819# TG_gm_ff_pfet_05v0_B5NW4X
+Xnmoscap_6p0_3UAEB3_0 GND ext_bias TG_gm_ff_nmoscap_6p0_3UAEB3
+Xpfet_05v0_B5NW4X_2 a_12320_1819# a_12320_1819# a_12320_1819# a_12320_1819# VDD VDD
++ a_12320_1819# a_12320_1819# a_12320_1819# VDD a_12320_1819# VDD VDD a_12320_1819#
++ VDD a_12320_1819# VDD a_12320_1819# a_12320_1819# a_12320_1819# a_12320_1819# a_12320_1819#
++ TG_gm_ff_pfet_05v0_B5NW4X
+Xnmoscap_6p0_3UAEB3_1 GND ext_bias TG_gm_ff_nmoscap_6p0_3UAEB3
+Xnmoscap_6p0_3UAEB3_2 GND ext_bias TG_gm_ff_nmoscap_6p0_3UAEB3
+Xnmoscap_6p0_3UAEB3_3 GND ext_bias TG_gm_ff_nmoscap_6p0_3UAEB3
+Xnmoscap_6p0_3UAEB3_4 GND VDD TG_gm_ff_nmoscap_6p0_3UAEB3
+Xnmoscap_6p0_3UAEB3_5 GND VDD TG_gm_ff_nmoscap_6p0_3UAEB3
+XPMOS1 a_12320_1819# a_12320_1819# a_12320_1819# a_12320_1819# VDD VDD a_12320_1819#
++ a_12320_1819# a_12320_1819# VDD a_12320_1819# VDD VDD a_12320_1819# VDD a_12320_1819#
++ VDD a_12320_1819# a_12320_1819# a_12320_1819# a_12320_1819# a_12320_1819# TG_gm_ff_pfet_05v0_B5NW4X
+Xnmoscap_6p0_3UAEB3_6 GND VDD TG_gm_ff_nmoscap_6p0_3UAEB3
+XNMOS GND ext_bias ext_bias GND GND GND m1_16820_n1480# ext_bias ext_bias ext_bias
++ ext_bias ext_bias m1_16820_n1480# GND m1_16820_n1480# m1_16820_n1480# ext_bias GND
++ TG_gm_ff_nfet_05v0_4EKCKL
+Xnmoscap_6p0_3UAEB3_7 GND VDD TG_gm_ff_nmoscap_6p0_3UAEB3
+Xpfet_05v0_63BLP2_0 VDD VDD VDD VDD TG_gm_ff_pfet_05v0_63BLP2
+Xpfet_05v0_63BLP2_1 VDD VDD VDD VDD TG_gm_ff_pfet_05v0_63BLP2
+.ends
+
+.subckt MG_decoder_Layout P15 P16 P17 P18 P19 P20 S1 S2 S3 S6 S9 S5 S4 S7 Vdd_INV13
++ Vdd_INV14 Vdd_INV15 Vdd_INV16 Vdd_OR_S4 Vdd_OR1 Vdd_OR2 Vdd_OR_S6 Vdd_AND1 Vdd_AND2
++ Vdd_AND3 Vdd_AND6 Vdd_AND_S5 Vdd_AND4 Vdd_AND5 Vdd_AND7 Vdd_AND_S7 Vdd_AND_S9 Vdd_AND_S1
++ Vdd_AND_S2 Vdd_AND_S3 GND
+X0 S5 a_10204_1768# Vdd_AND_S5 Vdd_AND_S5 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X1 S3 a_16044_n8972# GND GND nfet_05v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=0.7u
+X2 Vdd_INV14 P16 a_414_n1597# Vdd_INV14 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X3 a_10204_1768# S4 a_10793_731# GND nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=0.7u
+X4 a_15934_n2852# a_12360_n1492# a_16523_n3889# GND nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=0.7u
+X5 Vdd_AND_S2 P16 a_16064_n6252# Vdd_AND_S2 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X6 Vdd_AND_S5 a_10204_1768# S5 Vdd_AND_S5 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X7 a_10036_n4084# a_6404_n4272# GND GND nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=0.7u
+X8 a_15964_n14752# P20 Vdd_AND_S9 Vdd_AND_S9 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X9 a_414_563# P15 GND GND nfet_05v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=0.7u
+X10 a_4164_n8892# P15 Vdd_AND6 Vdd_AND6 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X11 Vdd_AND_S2 a_16064_n6252# S2 Vdd_AND_S2 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X12 Vdd_INV16 P18 a_374_n6137# Vdd_INV16 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X13 a_6404_n4272# a_4224_n3352# Vdd_AND2 Vdd_AND2 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X14 Vdd_OR_S6 a_15936_n12614# S6 Vdd_OR_S6 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X15 a_9864_n8782# S4 Vdd_AND5 Vdd_AND5 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X16 a_374_n6137# P18 Vdd_INV16 Vdd_INV16 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X17 a_4813_n4389# P17 GND GND nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=0.7u
+X18 a_374_n6137# P18 GND GND nfet_05v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=0.7u
+X19 a_6404_n4272# a_4224_n3352# GND GND nfet_05v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=0.7u
+X20 a_414_563# P15 Vdd_INV13 Vdd_INV13 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X21 Vdd_AND_S9 P20 a_15964_n14752# Vdd_AND_S9 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X22 S3 a_16044_n8972# Vdd_AND_S3 Vdd_AND_S3 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X23 a_16044_n8972# a_12164_n7102# Vdd_AND_S3 Vdd_AND_S3 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X24 a_4204_n6102# P16 a_4793_n7139# GND nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=0.7u
+X25 Vdd_AND_S2 a_12330_n4162# a_16064_n6252# Vdd_AND_S2 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X26 a_4086_1026# a_414_563# GND GND nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=0.7u
+X27 a_6454_n1692# a_4274_n772# GND GND nfet_05v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=0.7u
+X28 a_4224_n3352# a_374_n6137# Vdd_AND2 Vdd_AND2 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X29 a_12024_n12932# a_9844_n12012# Vdd_AND7 Vdd_AND7 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X30 a_16044_n8972# P18 Vdd_AND_S3 Vdd_AND_S3 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X31 Vdd_AND_S1 P15 a_15934_n2852# Vdd_AND_S1 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X32 Vdd_AND1 a_4274_n772# a_6454_n1692# Vdd_AND1 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X33 a_10066_n1414# a_6454_n1692# a_10293_n928# Vdd_OR1 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X34 a_10036_n4084# a_6404_n4272# a_10263_n3598# Vdd_OR2 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X35 Vdd_AND4 a_6384_n7022# a_9984_n6182# Vdd_AND4 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X36 a_10204_1768# S4 Vdd_AND_S5 Vdd_AND_S5 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X37 a_6454_n1692# a_4274_n772# Vdd_AND1 Vdd_AND1 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X38 a_16163_n12128# a_12024_n12932# a_15936_n12614# Vdd_OR_S6 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X39 Vdd_AND7 a_9844_n12012# a_12024_n12932# Vdd_AND7 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X40 a_404_n3787# P17 GND GND nfet_05v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=0.7u
+X41 Vdd_AND_S5 S4 a_10204_1768# Vdd_AND_S5 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X42 a_12044_n9702# a_9864_n8782# GND GND nfet_05v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=0.7u
+X43 a_4164_n8892# P16 Vdd_AND6 Vdd_AND6 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X44 a_404_n3787# P17 Vdd_INV15 Vdd_INV15 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X45 Vdd_AND3 P15 a_4204_n6102# Vdd_AND3 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X46 a_10793_731# P17 GND GND nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=0.7u
+X47 Vdd_AND_S1 a_15934_n2852# S1 Vdd_AND_S1 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X48 a_10036_n4084# a_414_563# GND GND nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=0.7u
+X49 a_4863_n1809# a_404_n3787# GND GND nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=0.7u
+X50 Vdd_AND_S1 a_12360_n1492# a_15934_n2852# Vdd_AND_S1 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X51 a_4204_n6102# P15 Vdd_AND3 Vdd_AND3 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X52 a_16044_n8972# a_12164_n7102# a_16633_n10009# GND nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=0.7u
+X53 a_6344_n9812# a_4164_n8892# GND GND nfet_05v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=0.7u
+X54 a_15934_n2852# P15 Vdd_AND_S1 Vdd_AND_S1 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X55 Vdd_OR2 a_414_563# a_10263_n3598# Vdd_OR2 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X56 a_6344_n9812# a_4164_n8892# Vdd_AND6 Vdd_AND6 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X57 a_15964_n14752# P20 a_16553_n15789# GND nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=0.7u
+X58 a_12330_n4162# a_10036_n4084# Vdd_OR2 Vdd_OR2 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X59 a_10453_n9819# S4 GND GND nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=0.7u
+X60 Vdd_AND3 P16 a_4204_n6102# Vdd_AND3 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X61 a_414_n1597# P16 GND GND nfet_05v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=0.7u
+X62 a_9844_n12012# a_6344_n9812# a_10433_n13049# GND nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=0.7u
+X63 a_4204_n6102# P16 Vdd_AND3 Vdd_AND3 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X64 a_12330_n4162# a_10036_n4084# GND GND nfet_05v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=0.7u
+X65 a_9764_n14982# P19 Vdd_AND_S7 Vdd_AND_S7 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X66 S6 a_15936_n12614# GND GND nfet_05v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=0.7u
+X67 S5 a_10204_1768# GND GND nfet_05v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=0.7u
+X68 a_4313_1512# a_414_563# Vdd_OR_S4 Vdd_OR_S4 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X69 a_414_n1597# P16 Vdd_INV14 Vdd_INV14 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X70 a_4753_n9929# P16 GND GND nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=0.7u
+X71 a_12044_n9702# a_9864_n8782# Vdd_AND5 Vdd_AND5 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X72 a_15964_n14752# S6 Vdd_AND_S9 Vdd_AND_S9 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X73 a_9864_n8782# P18 Vdd_AND5 Vdd_AND5 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X74 a_4274_n772# P18 a_4863_n1809# GND nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=0.7u
+X75 a_16553_n15789# S6 GND GND nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=0.7u
+X76 Vdd_OR_S4 a_414_563# a_4313_1512# Vdd_OR_S4 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X77 Vdd_INV13 P15 a_414_563# Vdd_INV13 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X78 a_4274_n772# P18 Vdd_AND1 Vdd_AND1 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X79 Vdd_AND_S9 S6 a_15964_n14752# Vdd_AND_S9 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X80 Vdd_AND_S7 S4 a_9764_n14982# Vdd_AND_S7 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X81 S2 a_16064_n6252# Vdd_AND_S2 Vdd_AND_S2 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X82 a_9984_n6182# a_6384_n7022# Vdd_AND4 Vdd_AND4 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X83 S2 a_16064_n6252# GND GND nfet_05v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=0.7u
+X84 S4 a_4086_1026# Vdd_OR_S4 Vdd_OR_S4 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X85 a_10293_n928# a_6454_n1692# a_10066_n1414# Vdd_OR1 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X86 a_16633_n10009# P18 GND GND nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=0.7u
+X87 S6 a_15936_n12614# Vdd_OR_S6 Vdd_OR_S6 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X88 a_16064_n6252# a_12330_n4162# Vdd_AND_S2 Vdd_AND_S2 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X89 a_10353_n16019# S4 GND GND nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=0.7u
+X90 Vdd_OR_S4 a_4086_1026# S4 Vdd_OR_S4 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X91 a_12024_n12932# a_9844_n12012# GND GND nfet_05v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=0.7u
+X92 a_15936_n12614# a_12044_n9702# GND GND nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=0.7u
+X93 Vdd_OR_S6 a_12044_n9702# a_16163_n12128# Vdd_OR_S6 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X94 a_16064_n6252# P16 Vdd_AND_S2 Vdd_AND_S2 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X95 a_9844_n12012# a_6344_n9812# Vdd_AND7 Vdd_AND7 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X96 Vdd_AND3 a_4204_n6102# a_6384_n7022# Vdd_AND3 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X97 a_4164_n8892# P15 a_4753_n9929# GND nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=0.7u
+X98 a_6384_n7022# a_4204_n6102# Vdd_AND3 Vdd_AND3 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X99 a_10293_n928# a_414_n1597# Vdd_OR1 Vdd_OR1 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X100 a_6384_n7022# a_4204_n6102# GND GND nfet_05v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=0.7u
+X101 Vdd_AND4 a_9984_n6182# a_12164_n7102# Vdd_AND4 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X102 a_16523_n3889# P15 GND GND nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=0.7u
+X103 a_12164_n7102# a_9984_n6182# Vdd_AND4 Vdd_AND4 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X104 S1 a_15934_n2852# GND GND nfet_05v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=0.7u
+X105 Vdd_AND_S9 a_15964_n14752# S9 Vdd_AND_S9 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X106 Vdd_AND7 a_6344_n9812# a_9844_n12012# Vdd_AND7 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X107 a_15936_n12614# a_12024_n12932# a_16163_n12128# Vdd_OR_S6 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X108 a_12164_n7102# a_9984_n6182# GND GND nfet_05v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=0.7u
+X109 Vdd_AND7 P19 a_9844_n12012# Vdd_AND7 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X110 a_9864_n8782# P18 a_10453_n9819# GND nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=0.7u
+X111 S1 a_15934_n2852# Vdd_AND_S1 Vdd_AND_S1 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X112 a_4224_n3352# a_374_n6137# a_4813_n4389# GND nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=0.7u
+X113 Vdd_AND4 P17 a_9984_n6182# Vdd_AND4 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X114 a_10263_n3598# a_414_563# Vdd_OR2 Vdd_OR2 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X115 a_4793_n7139# P15 GND GND nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=0.7u
+X116 a_4274_n772# a_404_n3787# Vdd_AND1 Vdd_AND1 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X117 a_10573_n7219# a_6384_n7022# GND GND nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=0.7u
+X118 Vdd_AND_S3 P18 a_16044_n8972# Vdd_AND_S3 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X119 a_4086_1026# a_414_n1597# a_4313_1512# Vdd_OR_S4 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X120 Vdd_AND2 P17 a_4224_n3352# Vdd_AND2 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X121 a_15934_n2852# a_12360_n1492# Vdd_AND_S1 Vdd_AND_S1 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X122 Vdd_AND1 P18 a_4274_n772# Vdd_AND1 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X123 a_4224_n3352# P17 Vdd_AND2 Vdd_AND2 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X124 Vdd_AND6 P15 a_4164_n8892# Vdd_AND6 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X125 a_9984_n6182# P17 Vdd_AND4 Vdd_AND4 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X126 a_4313_1512# a_414_n1597# a_4086_1026# Vdd_OR_S4 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X127 S7 a_9764_n14982# GND GND nfet_05v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=0.7u
+X128 Vdd_AND2 a_4224_n3352# a_6404_n4272# Vdd_AND2 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X129 Vdd_AND5 S4 a_9864_n8782# Vdd_AND5 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X130 a_10066_n1414# a_414_n1597# GND GND nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=0.7u
+X131 Vdd_AND_S3 a_16044_n8972# S3 Vdd_AND_S3 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X132 Vdd_AND_S3 a_12164_n7102# a_16044_n8972# Vdd_AND_S3 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X133 a_16653_n7289# P16 GND GND nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=0.7u
+X134 Vdd_AND2 a_374_n6137# a_4224_n3352# Vdd_AND2 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X135 S7 a_9764_n14982# Vdd_AND_S7 Vdd_AND_S7 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X136 a_10204_1768# P17 Vdd_AND_S5 Vdd_AND_S5 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X137 a_9764_n14982# S4 Vdd_AND_S7 Vdd_AND_S7 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X138 a_10263_n3598# a_6404_n4272# a_10036_n4084# Vdd_OR2 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X139 S9 a_15964_n14752# GND GND nfet_05v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=0.7u
+X140 a_9984_n6182# P17 a_10573_n7219# GND nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=0.7u
+X141 S4 a_4086_1026# GND GND nfet_05v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=0.7u
+X142 Vdd_OR1 a_414_n1597# a_10293_n928# Vdd_OR1 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X143 Vdd_AND_S7 a_9764_n14982# S7 Vdd_AND_S7 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X144 Vdd_AND_S5 P17 a_10204_1768# Vdd_AND_S5 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X145 a_12360_n1492# a_10066_n1414# GND GND nfet_05v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=0.7u
+X146 Vdd_AND6 P16 a_4164_n8892# Vdd_AND6 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X147 Vdd_INV15 P17 a_404_n3787# Vdd_INV15 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X148 a_16163_n12128# a_12044_n9702# Vdd_OR_S6 Vdd_OR_S6 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X149 Vdd_AND5 a_9864_n8782# a_12044_n9702# Vdd_AND5 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X150 a_10066_n1414# a_6454_n1692# GND GND nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=0.7u
+X151 Vdd_AND5 P18 a_9864_n8782# Vdd_AND5 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X152 a_16064_n6252# a_12330_n4162# a_16653_n7289# GND nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=0.7u
+X153 a_12360_n1492# a_10066_n1414# Vdd_OR1 Vdd_OR1 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X154 a_4086_1026# a_414_n1597# GND GND nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=0.7u
+X155 S9 a_15964_n14752# Vdd_AND_S9 Vdd_AND_S9 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X156 Vdd_AND1 a_404_n3787# a_4274_n772# Vdd_AND1 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X157 a_15936_n12614# a_12024_n12932# GND GND nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=0.7u
+X158 a_10433_n13049# P19 GND GND nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=0.7u
+X159 Vdd_AND6 a_4164_n8892# a_6344_n9812# Vdd_AND6 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X160 a_9844_n12012# P19 Vdd_AND7 Vdd_AND7 pfet_05v0 ad=0.286p pd=1.62u as=0.484p ps=3.08u w=1.1u l=0.7u
+X161 Vdd_OR2 a_10036_n4084# a_12330_n4162# Vdd_OR2 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X162 Vdd_AND_S7 P19 a_9764_n14982# Vdd_AND_S7 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X163 Vdd_OR1 a_10066_n1414# a_12360_n1492# Vdd_OR1 pfet_05v0 ad=0.484p pd=3.08u as=0.286p ps=1.62u w=1.1u l=0.7u
+X164 a_9764_n14982# P19 a_10353_n16019# GND nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=0.7u
+.ends
+
+.subckt RN_buffer Vdd GND Vout Vin
+X0 Vin a_47904_443# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X1 GND GND GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X2 Vout Vin GND Vout pfet_05v0 ad=0.78p pd=3.52u as=0.78p ps=3.52u w=3u l=1u
+X3 a_7780_n7230# GND GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X4 a_n44024_1406# w_522_2032# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X5 Vout w_522_2032# Vdd Vdd pfet_05v0 ad=0.52p pd=2.52u as=0.88p ps=4.88u w=2u l=0.7u
+X6 Vout Vin GND Vout pfet_05v0 ad=1.32p pd=6.88u as=0.78p ps=3.52u w=3u l=1u
+X7 Vout w_522_2032# Vdd Vdd pfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=0.7u
+X8 Vout Vin GND Vout pfet_05v0 ad=1.32p pd=6.88u as=0.78p ps=3.52u w=3u l=1u
+X9 a_n44024_n5024# a_n3902_n6174# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X10 a_7780_n7230# a_47902_n7230# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X11 Vout Vin GND Vout pfet_05v0 ad=0.78p pd=3.52u as=0.78p ps=3.52u w=3u l=1u
+X12 GND Vin Vout Vout pfet_05v0 ad=0.78p pd=3.52u as=0.78p ps=3.52u w=3u l=1u
+X13 GND Vin Vout Vout pfet_05v0 ad=0.78p pd=3.52u as=1.32p ps=6.88u w=3u l=1u
+X14 Vout w_522_2032# Vdd Vdd pfet_05v0 ad=0.52p pd=2.52u as=0.88p ps=4.88u w=2u l=0.7u
+X15 GND w_522_2032# cap_nmos_06v0_b c_width=30u c_length=30u
+X16 a_n44024_n7184# a_n3902_n6174# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X17 GND GND GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X18 a_7782_443# a_47906_1394# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X19 Vout Vin GND Vout pfet_05v0 ad=0.78p pd=3.52u as=0.78p ps=3.52u w=3u l=1u
+X20 Vdd Vdd Vdd Vdd pfet_05v0 ad=0.88p pd=4.88u as=9.12p ps=49.12u w=2u l=0.7u
+X21 a_7784_2374# Vdd GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X22 Vdd a_n3902_2506# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X23 Vdd w_522_2032# Vout Vdd pfet_05v0 ad=0.88p pd=4.88u as=0.52p ps=2.52u w=2u l=0.7u
+X24 GND Vin Vout Vout pfet_05v0 ad=0.78p pd=3.52u as=0.78p ps=3.52u w=3u l=1u
+X25 Vout Vout Vout Vout pfet_05v0 ad=1.32p pd=6.88u as=27.2p ps=0.13152m w=3u l=1u
+X26 a_7782_n6278# a_47902_n7230# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X27 Vout Vout Vout Vout pfet_05v0 ad=1.32p pd=6.88u as=0 ps=0 w=3u l=1u
+X28 Vout Vin GND Vout pfet_05v0 ad=0.78p pd=3.52u as=0.78p ps=3.52u w=3u l=1u
+X29 a_n44024_n2914# w_522_2032# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X30 a_n44024_n5024# a_n3902_n3924# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X31 a_7782_n6278# a_47904_n5297# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X32 Vdd w_522_2032# Vout Vdd pfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=0.7u
+X33 GND GND GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X34 GND a_n3902_n8284# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X35 GND GND GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X36 Vdd Vdd Vdd Vdd pfet_05v0 ad=0.88p pd=4.88u as=0 ps=0 w=2u l=0.7u
+X37 GND Vin Vout Vout pfet_05v0 ad=0.78p pd=3.52u as=0.78p ps=3.52u w=3u l=1u
+X38 Vout Vin GND Vout pfet_05v0 ad=0.78p pd=3.52u as=0.78p ps=3.52u w=3u l=1u
+X39 GND GND GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X40 GND Vdd cap_nmos_06v0_b c_width=30u c_length=30u
+X41 Vout Vin GND Vout pfet_05v0 ad=0.78p pd=3.52u as=0.78p ps=3.52u w=3u l=1u
+X42 GND Vin Vout Vout pfet_05v0 ad=0.78p pd=3.52u as=0.78p ps=3.52u w=3u l=1u
+X43 a_n44024_1406# a_n3902_2506# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X44 a_7786_n9274# a_47908_n9274# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X45 GND Vin Vout Vout pfet_05v0 ad=0.78p pd=3.52u as=1.32p ps=6.88u w=3u l=1u
+X46 GND Vin Vout Vout pfet_05v0 ad=0.78p pd=3.52u as=0.78p ps=3.52u w=3u l=1u
+X47 a_n44024_n2914# a_n3902_n3924# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X48 Vin a_47904_n5297# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X49 Vdd w_522_2032# Vout Vdd pfet_05v0 ad=0.88p pd=4.88u as=0.52p ps=2.52u w=2u l=0.7u
+X50 a_7782_443# a_47904_443# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X51 Vout Vin GND Vout pfet_05v0 ad=0.78p pd=3.52u as=0.78p ps=3.52u w=3u l=1u
+X52 GND Vin Vout Vout pfet_05v0 ad=0.78p pd=3.52u as=0.78p ps=3.52u w=3u l=1u
+X53 a_7784_2374# a_47906_1394# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X54 Vout w_522_2032# Vdd Vdd pfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=0.7u
+X55 GND Vin Vout Vout pfet_05v0 ad=0.78p pd=3.52u as=0.78p ps=3.52u w=3u l=1u
+X56 Vout Vin GND Vout pfet_05v0 ad=0.78p pd=3.52u as=0.78p ps=3.52u w=3u l=1u
+X57 a_n44024_n7184# a_n3902_n8284# GND ppolyf_u_1k_6p0 r_width=2u r_length=0.2m
+X58 GND Vin Vout Vout pfet_05v0 ad=0.78p pd=3.52u as=0.78p ps=3.52u w=3u l=1u
+X59 Vdd w_522_2032# Vout Vdd pfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=0.7u
+.ends
+
+.subckt MG_6T_OTA_Layout GND Vout Vin- Vin+ Vdd
+X0 Vdd a_174_122# Vout Vdd pfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=2u
+X1 a_1772_n2236# Vin+ a_174_122# GND nfet_05v0 ad=0.88p pd=4.88u as=0.52p ps=2.52u w=2u l=1u
+X2 a_174_122# a_174_122# Vdd Vdd pfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=2u
+X3 a_174_122# Vin+ a_1772_n2236# GND nfet_05v0 ad=0.52p pd=2.52u as=0.88p ps=4.88u w=2u l=1u
+X4 a_1772_n2236# Vin- Vout GND nfet_05v0 ad=0.88p pd=4.88u as=0.52p ps=2.52u w=2u l=1u
+X5 a_n1804_n21744# GND cap_nmos_06v0_b c_width=37u c_length=37u
+X6 a_174_122# a_174_122# Vdd Vdd pfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=2u
+X7 Vout a_174_122# Vdd Vdd pfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=2u
+X8 Vout Vin- a_1772_n2236# GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1u
+X9 a_1772_n2236# Vin- Vout GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1u
+X10 a_1772_n2236# a_n1804_n21744# a_5672_n4836# GND nfet_05v0 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.25u
+X11 GND a_984_n5474# a_5672_n4836# GND nfet_05v0 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.25u
+X12 Vdd a_174_122# a_174_122# Vdd pfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=2u
+X13 Vdd a_174_122# Vout Vdd pfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=2u
+X14 GND GND GND GND nfet_05v0 ad=0.88p pd=4.88u as=0.11034n ps=0.51964m w=2u l=1.25u
+X15 Vout Vin- a_1772_n2236# GND nfet_05v0 ad=0.52p pd=2.52u as=0.88p ps=4.88u w=2u l=1u
+X16 a_174_122# a_174_122# Vdd Vdd pfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=2u
+X17 Vout a_174_122# Vdd Vdd pfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=2u
+X18 a_984_n5474# GND GND ppolyf_u_1k_6p0 r_width=2u r_length=80u
+X19 Vdd a_174_122# a_174_122# Vdd pfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=2u
+X20 GND GND GND GND nfet_05v0 ad=0.88p pd=4.88u as=0 ps=0 w=2u l=1.25u
+X21 a_1772_n2236# Vin+ a_174_122# GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1u
+X22 Vdd a_174_122# a_174_122# Vdd pfet_05v0 ad=0.88p pd=4.88u as=0.52p ps=2.52u w=2u l=2u
+X23 a_1772_n2236# a_n1804_n21744# a_5672_n4836# GND nfet_05v0 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.25u
+X24 a_984_n5474# GND cap_nmos_06v0_b c_width=37u c_length=37u
+X25 Vdd a_174_122# Vout Vdd pfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=2u
+X26 a_174_122# a_174_122# Vdd Vdd pfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=2u
+X27 Vout a_174_122# Vdd Vdd pfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=2u
+X28 a_1772_n2236# Vin- Vout GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1u
+X29 a_5672_n4836# a_n1804_n21744# a_1772_n2236# GND nfet_05v0 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.25u
+X30 a_984_n5474# a_n1804_n21744# GND ppolyf_u_1k_6p0 r_width=2u r_length=80u
+X31 Vdd a_174_122# a_174_122# Vdd pfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=2u
+X32 Vdd a_174_122# Vout Vdd pfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=2u
+X33 a_1772_n2236# Vin+ a_174_122# GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1u
+X34 a_174_122# Vin+ a_1772_n2236# GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1u
+X35 GND a_984_n5474# a_5672_n4836# GND nfet_05v0 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.25u
+X36 GND GND GND GND nfet_05v0 ad=0.88p pd=4.88u as=0 ps=0 w=2u l=1.25u
+X37 Vout a_174_122# Vdd Vdd pfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=2u
+X38 GND GND GND ppolyf_u_1k_6p0 r_width=2u r_length=80u
+X39 a_n3396_n5454# a_n5516_n21456# GND ppolyf_u_1k_6p0 r_width=2u r_length=80u
+X40 a_174_122# a_174_122# Vdd Vdd pfet_05v0 ad=0.52p pd=2.52u as=0.88p ps=4.88u w=2u l=2u
+X41 a_1772_n2236# Vin- Vout GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1u
+X42 a_1772_n2236# a_n1804_n21744# a_5672_n4836# GND nfet_05v0 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.25u
+X43 Vdd a_n5516_n21456# GND ppolyf_u_1k_6p0 r_width=2u r_length=80u
+X44 Vdd a_174_122# Vout Vdd pfet_05v0 ad=0.88p pd=4.88u as=0.52p ps=2.52u w=2u l=2u
+X45 Vout Vin- a_1772_n2236# GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1u
+X46 Vout a_174_122# Vdd Vdd pfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=2u
+X47 a_174_122# Vin+ a_1772_n2236# GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1u
+X48 GND GND GND GND nfet_05v0 ad=0.88p pd=4.88u as=0 ps=0 w=2u l=1.25u
+X49 a_5672_n4836# a_n1804_n21744# a_1772_n2236# GND nfet_05v0 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.25u
+X50 a_5672_n4836# a_984_n5474# GND GND nfet_05v0 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.25u
+X51 Vdd a_174_122# Vout Vdd pfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=2u
+X52 a_174_122# a_174_122# Vdd Vdd pfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=2u
+X53 GND GND GND GND nfet_05v0 ad=0.88p pd=4.88u as=0 ps=0 w=2u l=1.25u
+X54 Vdd a_174_122# a_174_122# Vdd pfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=2u
+X55 Vout a_174_122# Vdd Vdd pfet_05v0 ad=0.52p pd=2.52u as=0.88p ps=4.88u w=2u l=2u
+X56 Vdd GND cap_nmos_06v0_b c_width=37u c_length=37u
+X57 Vdd a_174_122# a_174_122# Vdd pfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=2u
+X58 Vout Vin- a_1772_n2236# GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1u
+X59 a_5672_n4836# a_n1804_n21744# a_1772_n2236# GND nfet_05v0 ad=0.66p pd=3.88u as=0.39p ps=2.02u w=1.5u l=1.25u
+X60 a_5672_n4836# a_984_n5474# GND GND nfet_05v0 ad=0.39p pd=2.02u as=0.66p ps=3.88u w=1.5u l=1.25u
+X61 Vdd a_174_122# Vout Vdd pfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=2u
+X62 a_174_122# a_174_122# Vdd Vdd pfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=2u
+X63 GND GND GND GND nfet_05v0 ad=0.88p pd=4.88u as=0 ps=0 w=2u l=1.25u
+X64 Vdd a_174_122# a_174_122# Vdd pfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=2u
+X65 Vout a_174_122# Vdd Vdd pfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=2u
+X66 a_1772_n2236# Vin+ a_174_122# GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1u
+X67 a_174_122# Vin+ a_1772_n2236# GND nfet_05v0 ad=0.52p pd=2.52u as=0.52p ps=2.52u w=2u l=1u
+X68 a_1772_n2236# a_n1804_n21744# a_5672_n4836# GND nfet_05v0 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.25u
+X69 a_5672_n4836# a_n1804_n21744# a_1772_n2236# GND nfet_05v0 ad=0.39p pd=2.02u as=0.39p ps=2.02u w=1.5u l=1.25u
+X70 a_n3396_n5454# a_n1804_n21744# GND ppolyf_u_1k_6p0 r_width=2u r_length=80u
+.ends
+
+.subckt MRTMOS_chip_final pin1 pin2 pin3 pin4 pin5 pin6 pin7 pin8 pin9 pin10 pin11
++ pin12 pin13 pin14 pin15 pin16 pin17 pin18 pin19 pin20 pin21 pin22
+Xcmos_cross_switch_0 MG_decoder_Layout_0/S7 pin14 cmos_cross_switch_0/Vin_B RN_Gm2_Layout_0/Vin-
++ cmos_switch_3/out pin15 RN_Gm2_Layout_0/Vin+ cmos_cross_switch
+XMG_ESD_protection_0 pin14 pin15 MG_decoder_Layout_0/P20 pin13 MG_ESD_protection
+XMG_ESD_protection_10 pin14 pin15 cmos_switch_6/out pin3 MG_ESD_protection
+Xcmos_cross_switch_1 cmos_cross_switch_1/Vin pin14 cmos_cross_switch_1/Vin_B RN_GM3_Layout_0/Vin-
++ cmos_neg_switch_1/in pin15 RN_GM3_Layout_0/Vin+ cmos_cross_switch
+XMG_ESD_protection_1 pin14 pin15 MG_decoder_Layout_0/P19 pin12 MG_ESD_protection
+XMG_ESD_protection_11 pin14 pin15 cmos_cross_switch_1/Vin_B pin2 MG_ESD_protection
+Xcmos_cross_switch_2 MG_decoder_Layout_0/S9 pin14 cmos_cross_switch_2/Vin_B TG_Gm_ff_Layout_1/Vin-
++ cmos_cross_switch_2/Vin_A pin15 TG_Gm_ff_Layout_1/Vin+ cmos_cross_switch
+XMG_ESD_protection_2 pin14 pin15 MG_decoder_Layout_0/P18 pin11 MG_ESD_protection
+XMG_ESD_protection_13 pin14 pin15 cmos_switch_4/in pin22 MG_ESD_protection
+XMG_ESD_protection_12 pin14 pin15 cmos_cross_switch_0/Vin_B pin1 MG_ESD_protection
+XMG_ESD_protection_3 pin14 pin15 MG_decoder_Layout_0/P17 pin10 MG_ESD_protection
+XMG_ESD_protection_14 pin14 pin15 cmos_switch_5/in pin21 MG_ESD_protection
+XMG_ESD_protection_4 pin14 pin15 MG_decoder_Layout_0/P16 pin9 MG_ESD_protection
+XMG_ESD_protection_15 pin14 pin15 cmos_switch_1/in pin20 MG_ESD_protection
+XMG_ESD_protection_6 pin14 pin15 cmos_cross_switch_1/Vin pin7 MG_ESD_protection
+XMG_ESD_protection_5 pin14 pin15 MG_decoder_Layout_0/P15 pin8 MG_ESD_protection
+Xcmos_switch_0 pin14 pin15 cmos_switch_0/Vin cmos_switch_6/out cmos_switch_0/in cmos_switch
+XMG_ESD_protection_16 pin14 pin15 cmos_switch_5/out pin19 MG_ESD_protection
+XMG_ESD_protection_7 pin14 pin15 TG_Gm_ff_Layout_1/ext_bias pin6 MG_ESD_protection
+Xcmos_switch_1 pin14 pin15 cmos_switch_1/Vin cmos_switch_6/out cmos_switch_1/in cmos_switch
+XMG_ESD_protection_17 pin14 pin15 cmos_switch_5/in pin18 MG_ESD_protection
+XMG_ESD_protection_8 pin14 pin15 cmos_cross_switch_2/Vin_B pin5 MG_ESD_protection
+XRN_Gm2_Layout_0 pin14 pin15 cmos_switch_4/in RN_Gm2_Layout_0/Vin- RN_Gm2_Layout_0/Vin+
++ RN_Gm2_Layout
+Xcmos_switch_2 pin14 pin15 cmos_switch_2/Vin cmos_switch_4/in cmos_switch_5/in cmos_switch
+XMG_ESD_protection_18 pin14 pin15 MG_6T_OTA_Layout_0/Vin- pin17 MG_ESD_protection
+XMG_ESD_protection_9 pin14 pin15 cmos_cross_switch_2/Vin_A pin4 MG_ESD_protection
+Xcmos_switch_3 pin14 pin15 cmos_switch_4/Vin cmos_switch_3/out cmos_switch_3/in cmos_switch
+XMG_ESD_protection_19 pin14 pin15 MG_6T_OTA_Layout_0/Vin+ pin16 MG_ESD_protection
+Xcmos_switch_4 pin14 pin15 cmos_switch_4/Vin cmos_switch_4/out cmos_switch_4/in cmos_switch
+Xcmos_switch_5 pin14 pin15 cmos_switch_5/Vin cmos_switch_5/out cmos_switch_5/in cmos_switch
+XMG_power_clamp_ESD_0 pin14 pin15 MG_power_clamp_ESD
+Xcmos_switch_6 pin14 pin15 cmos_switch_6/Vin cmos_switch_6/out cmos_switch_6/in cmos_switch
+XMG_power_clamp_ESD_1 pin14 pin15 MG_power_clamp_ESD
+XMG_power_clamp_ESD_2 pin14 pin15 MG_power_clamp_ESD
+Xcmos_neg_switch_0 pin14 pin15 cmos_switch_4/Vin cmos_switch_5/in cmos_switch_3/out
++ cmos_neg_switch
+Xcmos_neg_switch_1 pin14 pin15 cmos_switch_4/Vin cmos_neg_switch_1/in cmos_switch_5/out
++ cmos_neg_switch
+Xcmos_neg_switch_2 pin14 pin15 cmos_switch_5/Vin cmos_switch_5/out cmos_switch_6/out
++ cmos_neg_switch
+Xcap_mim_2p0fF_BE8D2G_0 cmos_neg_switch_1/in cmos_switch_4/out cap_mim_2p0fF_BE8D2G
+XRN_GM3_Layout_0 pin14 pin15 cmos_switch_6/out RN_GM3_Layout_0/Vin- RN_GM3_Layout_0/Vin+
++ RN_GM3_Layout
+Xcap_mim_2p0fF_BE8D2G_2 cmos_switch_3/in cmos_switch_5/in cap_mim_2p0fF_BE8D2G
+Xcap_mim_2p0fF_BE8D2G_1 cmos_switch_0/in RN_buffer_0/Vin cap_mim_2p0fF_BE8D2G
+XTG_Gm_ff_Layout_1 TG_Gm_ff_Layout_1/Vin+ TG_Gm_ff_Layout_1/Vin- pin15 pin14 cmos_switch_6/in
++ TG_Gm_ff_Layout_1/ext_bias TG_Gm_ff_Layout
+XMG_decoder_Layout_0 MG_decoder_Layout_0/P15 MG_decoder_Layout_0/P16 MG_decoder_Layout_0/P17
++ MG_decoder_Layout_0/P18 MG_decoder_Layout_0/P19 MG_decoder_Layout_0/P20 cmos_switch_0/Vin
++ cmos_switch_1/Vin cmos_switch_2/Vin cmos_switch_6/Vin MG_decoder_Layout_0/S9 cmos_switch_5/Vin
++ cmos_switch_4/Vin MG_decoder_Layout_0/S7 pin14 pin14 pin14 pin14 pin14 pin14 pin14
++ pin14 pin14 pin14 pin14 pin14 pin14 pin14 pin14 pin14 pin14 pin14 pin14 pin14 pin14
++ pin15 MG_decoder_Layout
+XRN_buffer_0 pin14 pin15 cmos_switch_1/in RN_buffer_0/Vin RN_buffer
+XMG_6T_OTA_Layout_0 pin15 cmos_switch_5/in MG_6T_OTA_Layout_0/Vin- MG_6T_OTA_Layout_0/Vin+
++ pin14 MG_6T_OTA_Layout
+.ends
+

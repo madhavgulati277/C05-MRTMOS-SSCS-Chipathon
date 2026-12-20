@@ -1,0 +1,11 @@
+New results in /workspace/scratch/8003f71ae5f5/work/release/MRTMOS_chip_final/recheck.l3s31k
+Total DRC errors found: 0
+Recursive DRC 0
+Total of 25 warnings.
+   Copying output for cell C05_ClampHres from C05_ProcessMasks.gds
+   Copying output for cell C05_SupplySlots from C05_ProcessMasks.gds
+   Copying output for cell C05_BufferSlot from C05_ProcessMasks.gds
+Layout SPICE matches the uploaded bytes.
+Final result: Circuits match uniquely.
+Final result: Circuits match uniquely.
+KLayout main DRC, 0 markers and 660 categories

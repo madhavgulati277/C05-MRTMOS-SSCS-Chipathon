@@ -1,0 +1,37 @@
+PASS all 333 GDS labels with transforms and layers unchanged
+9 x 100.00 x 100.00 um, total area 90000 um^2
+M4 gaps in each of three banks (um) [0.6, 0.6]
+Via3 on M4 regions connected to a plate 27 inside FuseTop 0
+9 x 100.00 x 100.00 um, total area 90000 um^2
+M4 gaps in each of three banks (um) [1.35, 1.35]
+Via3 on M4 regions connected to a plate 27 inside FuseTop 0
+PASS the same bank orientations and anchored positive ends
+PASS Each square translated intact on 46/0
+PASS Each square translated intact on 75/0
+PASS Each square translated intact on 117/5
+PASS Each square translated intact on 41/0
+PASS Only original M5 links lengthened across the two wider gaps
+PASS Whole chip 30/0 unchanged
+PASS Whole chip 33/0 unchanged
+PASS Whole chip 34/0 unchanged
+PASS Whole chip 35/0 unchanged
+PASS Whole chip 36/0 unchanged
+PASS Whole chip 38/0 unchanged
+PASS Whole chip 40/0 unchanged
+PASS Whole chip 42/0 unchanged
+PASS Whole chip 49/0 unchanged
+PASS Whole chip 110/5 unchanged
+PASS Whole chip 112/1 unchanged
+PASS Whole chip 115/5 unchanged
+PASS Whole chip 166/5 unchanged
+PASS Whole chip 204/0 unchanged
+PASS Gate geometry unchanged
+PASS N-type active outside N-well unchanged
+PASS P-type active inside N-well unchanged
+PASS tap extensions are continuous with existing taps and counts unchanged
+PASS 3 M2 slot markers inside M2 with no Via1 or Via2 overlap. M2 component count unchanged after subtracting slots.
+PASS 21 HRES joins exported
+PASS External routing unchanged on 41/0
+PASS External routing unchanged on 46/0
+PASS External routing unchanged on 81/0
+PASS pre- and post-change KLayout layout extractions are equivalent. This is a regression check, separate from schematic LVS.

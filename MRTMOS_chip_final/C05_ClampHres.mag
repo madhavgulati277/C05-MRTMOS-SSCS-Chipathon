@@ -1,0 +1,18 @@
+magic
+tech gf180mcuD
+magscale 1 5
+timestamp 1797693784
+<< comment >>
+rect 0 1800 6202 1820
+rect 0 1500 6202 1520
+rect 0 1200 6202 1220
+rect 0 900 6202 920
+rect 0 600 6202 620
+rect 0 300 6202 320
+rect 0 0 6202 20
+<< properties >>
+string FIXED_BBOX 0 0 6202 1820
+string GDS_END 854
+string GDS_FILE C05_ProcessMasks.gds
+string GDS_START 402
+<< end >>
