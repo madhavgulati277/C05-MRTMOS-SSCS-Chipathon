@@ -1,6 +1,6 @@
 magic
 tech gf180mcuD
-timestamp 1797693784
+timestamp 1797954790
 << mimcap >>
 rect -1012 3058 988 3066
 rect -1012 1074 -1004 3058
@@ -63,5 +63,6 @@ rect 1002 -3054 1024 -3041
 string FIXED_BBOX -1024 -3054 1024 3084
 string gencell cap_mim_2p0fF
 string library gf180mcu
+string MASKHINTS_CAP_LENGTH -2 1066 2 3066 -2 -985 2 1015 -2 -3036 2 -1036
 string parameters w 100.0 l 100.0 val 258.0k carea 25.00 cperi 20.00 class capacitor nx 1 ny 3 dummy 0 square 1 lmin 5.00 wmin 5.00 lmax 100.0 wmax 100.0 dc 0 bconnect 1 tconnect 1
 << end >>

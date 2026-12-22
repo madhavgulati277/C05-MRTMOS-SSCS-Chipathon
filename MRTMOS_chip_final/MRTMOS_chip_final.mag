@@ -1,7 +1,7 @@
 magic
 tech gf180mcuD
 magscale 1 10
-timestamp 1797949800
+timestamp 1797954790
 << nwell >>
 rect 3900 216900 221600 218100
 rect 3900 40350 5100 216900
@@ -7839,203 +7839,203 @@ rect 218700 20600 221000 21400
 rect 202900 19100 221000 20600
 rect 1000 19000 221000 19100
 use C05_BufferSlot  C05_BufferSlot_0
-timestamp 1797949800
+timestamp 1797954790
 transform 1 0 48685 0 1 42200
 box 0 0 400 11400
 use C05_ClampHres  C05_ClampHres_0
-timestamp 1797693784
+timestamp 1797954790
 transform 1 0 69542 0 1 12080
 box 0 0 12404 3640
 use C05_ClampHres  C05_ClampHres_1
-timestamp 1797693784
+timestamp 1797954790
 transform 1 0 100054 0 1 12080
 box 0 0 12404 3640
 use C05_ClampHres  C05_ClampHres_2
-timestamp 1797693784
+timestamp 1797954790
 transform 1 0 201542 0 1 12080
 box 0 0 12404 3640
 use C05_SupplySlots  C05_SupplySlots_0
-timestamp 1797949800
+timestamp 1797954790
 transform 1 0 2600 0 1 25700
 box 0 0 20000 5600
 use cap_mim_2p0fF_BE8D2G  cap_mim_2p0fF_BE8D2G_0
-timestamp 1797693784
+timestamp 1797954790
 transform 1 0 139384 0 -1 162484
 box -10240 -30540 10240 30840
 use cap_mim_2p0fF_BE8D2G  cap_mim_2p0fF_BE8D2G_1
-timestamp 1797693784
+timestamp 1797954790
 transform 0 -1 64596 -1 0 72048
 box -10240 -30540 10240 30840
 use cap_mim_2p0fF_BE8D2G  cap_mim_2p0fF_BE8D2G_2
-timestamp 1797693784
+timestamp 1797954790
 transform 0 1 152308 1 0 57304
 box -10240 -30540 10240 30840
 use cmos_cross_switch  cmos_cross_switch_0
-timestamp 1797693784
+timestamp 1797954790
 transform 1 0 166824 0 -1 141646
 box -7444 -4633 6523 4906
 use cmos_cross_switch  cmos_cross_switch_1
-timestamp 1797693784
+timestamp 1797954790
 transform 1 0 71964 0 -1 142106
 box -7444 -4633 6523 4906
 use cmos_cross_switch  cmos_cross_switch_2
-timestamp 1797693784
+timestamp 1797954790
 transform 0 1 28193 -1 0 138283
 box -7444 -4633 6523 4906
 use cmos_neg_switch  cmos_neg_switch_0
-timestamp 1797693784
+timestamp 1797954790
 transform 1 0 192681 0 -1 139709
 box -2381 -540 1140 2729
 use cmos_neg_switch  cmos_neg_switch_1
-timestamp 1797693784
+timestamp 1797954790
 transform 1 0 107901 0 1 127640
 box -2381 -540 1140 2729
 use cmos_neg_switch  cmos_neg_switch_2
-timestamp 1797693784
+timestamp 1797954790
 transform -1 0 95620 0 -1 145009
 box -2381 -540 1140 2729
 use cmos_switch  cmos_switch_0
-timestamp 1797693784
+timestamp 1797954790
 transform 0 -1 36889 1 0 94541
 box -2381 -726 1110 2729
 use cmos_switch  cmos_switch_1
-timestamp 1797693784
+timestamp 1797954790
 transform -1 0 95250 0 1 92766
 box -2381 -726 1110 2729
 use cmos_switch  cmos_switch_2
-timestamp 1797693784
+timestamp 1797954790
 transform -1 0 109810 0 1 109806
 box -2381 -726 1110 2729
 use cmos_switch  cmos_switch_3
-timestamp 1797693784
+timestamp 1797954790
 transform 0 -1 193809 1 0 61461
 box -2381 -726 1110 2729
 use cmos_switch  cmos_switch_4
-timestamp 1797693784
+timestamp 1797954790
 transform 0 -1 161629 -1 0 160470
 box -2381 -726 1110 2729
 use cmos_switch  cmos_switch_5
-timestamp 1797693784
+timestamp 1797954790
 transform -1 0 115670 0 1 142986
 box -2381 -726 1110 2729
 use cmos_switch  cmos_switch_6
-timestamp 1797693784
+timestamp 1797954790
 transform 0 -1 95889 -1 0 109710
 box -2381 -726 1110 2729
 use MG_6T_OTA_Layout  MG_6T_OTA_Layout_0
-timestamp 1797693784
+timestamp 1797954790
 transform 0 1 201480 -1 0 188820
 box -9340 -26400 27300 15980
 use MG_decoder_Layout  MG_decoder_Layout_0
-timestamp 1797693784
+timestamp 1797954790
 transform 1 0 26980 0 1 120150
 box -1140 -16910 19350 3220
 use MG_ESD_protection  MG_ESD_protection_0
-timestamp 1797693784
+timestamp 1797954790
 transform 0 -1 8200 -1 0 54440
 box -310 -6450 12270 1290
 use MG_ESD_protection  MG_ESD_protection_1
-timestamp 1797693784
+timestamp 1797954790
 transform 0 -1 8200 -1 0 74440
 box -310 -6450 12270 1290
 use MG_ESD_protection  MG_ESD_protection_2
-timestamp 1797693784
+timestamp 1797954790
 transform 0 -1 8200 -1 0 94440
 box -310 -6450 12270 1290
 use MG_ESD_protection  MG_ESD_protection_3
-timestamp 1797693784
+timestamp 1797954790
 transform 0 -1 8200 -1 0 114440
 box -310 -6450 12270 1290
 use MG_ESD_protection  MG_ESD_protection_4
-timestamp 1797693784
+timestamp 1797954790
 transform 0 -1 8200 -1 0 134440
 box -310 -6450 12270 1290
 use MG_ESD_protection  MG_ESD_protection_5
-timestamp 1797693784
+timestamp 1797954790
 transform 0 -1 8200 -1 0 154440
 box -310 -6450 12270 1290
 use MG_ESD_protection  MG_ESD_protection_6
-timestamp 1797693784
+timestamp 1797954790
 transform 0 -1 8200 -1 0 174440
 box -310 -6450 12270 1290
 use MG_ESD_protection  MG_ESD_protection_7
-timestamp 1797693784
+timestamp 1797954790
 transform 0 -1 8200 -1 0 193340
 box -310 -6450 12270 1290
 use MG_ESD_protection  MG_ESD_protection_8
-timestamp 1797693784
+timestamp 1797954790
 transform 0 -1 8200 -1 0 206440
 box -310 -6450 12270 1290
 use MG_ESD_protection  MG_ESD_protection_9
-timestamp 1797693784
+timestamp 1797954790
 transform 1 0 15560 0 1 213800
 box -310 -6450 12270 1290
 use MG_ESD_protection  MG_ESD_protection_10
-timestamp 1797693784
+timestamp 1797954790
 transform 1 0 28660 0 1 213800
 box -310 -6450 12270 1290
 use MG_ESD_protection  MG_ESD_protection_11
-timestamp 1797693784
+timestamp 1797954790
 transform 1 0 47560 0 1 213800
 box -310 -6450 12270 1290
 use MG_ESD_protection  MG_ESD_protection_12
-timestamp 1797693784
+timestamp 1797954790
 transform 1 0 67560 0 1 213800
 box -310 -6450 12270 1290
 use MG_ESD_protection  MG_ESD_protection_13
-timestamp 1797693784
+timestamp 1797954790
 transform 1 0 87560 0 1 213800
 box -310 -6450 12270 1290
 use MG_ESD_protection  MG_ESD_protection_14
-timestamp 1797693784
+timestamp 1797954790
 transform 1 0 107560 0 1 213800
 box -310 -6450 12270 1290
 use MG_ESD_protection  MG_ESD_protection_15
-timestamp 1797693784
+timestamp 1797954790
 transform 1 0 127560 0 1 213800
 box -310 -6450 12270 1290
 use MG_ESD_protection  MG_ESD_protection_16
-timestamp 1797693784
+timestamp 1797954790
 transform 1 0 147560 0 1 213800
 box -310 -6450 12270 1290
 use MG_ESD_protection  MG_ESD_protection_17
-timestamp 1797693784
+timestamp 1797954790
 transform 1 0 167560 0 1 213800
 box -310 -6450 12270 1290
 use MG_ESD_protection  MG_ESD_protection_18
-timestamp 1797693784
+timestamp 1797954790
 transform 1 0 187560 0 1 213800
 box -310 -6450 12270 1290
 use MG_ESD_protection  MG_ESD_protection_19
-timestamp 1797693784
+timestamp 1797954790
 transform 1 0 206310 0 1 213800
 box -310 -6450 12270 1290
 use MG_power_clamp_ESD  MG_power_clamp_ESD_0
-timestamp 1797693784
+timestamp 1797954790
 transform -1 0 83400 0 1 8800
 box 0 0 38800 18400
 use MG_power_clamp_ESD  MG_power_clamp_ESD_1
-timestamp 1797693784
+timestamp 1797954790
 transform 1 0 98600 0 1 8800
 box 0 0 38800 18400
 use MG_power_clamp_ESD  MG_power_clamp_ESD_2
-timestamp 1797693784
+timestamp 1797954790
 transform -1 0 215400 0 1 8800
 box 0 0 38800 18400
 use RN_buffer  RN_buffer_0
-timestamp 1797949800
+timestamp 1797954790
 transform -1 0 74430 0 -1 46531
 box -44730 -10957 49350 8791
 use RN_Gm2_Layout  RN_Gm2_Layout_0
-timestamp 1797693784
+timestamp 1797954790
 transform 1 0 165215 0 1 98860
 box -45255 -25760 52251 28589
 use RN_GM3_Layout  RN_GM3_Layout_0
-timestamp 1797693784
+timestamp 1797954790
 transform 0 -1 71246 1 0 150276
 box 3344 -52537 47556 46386
 use TG_Gm_ff_Layout  TG_Gm_ff_Layout_1
-timestamp 1797693784
+timestamp 1797954790
 transform 1 0 47690 0 -1 107130
 box 6350 -22970 35670 21970
 << labels >>
